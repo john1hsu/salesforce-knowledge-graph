@@ -767,6 +767,87 @@
       ]
     },
     {
+      "@id": "kt:business-case",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Business Case",
+      "skos:definition": "The structured argument, usually a document backed by a financial model, that explains why a Salesforce project or other investment is worth doing: the problem, the options, the expected costs and benefits, the risks and the plan for delivering the value.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-11-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Build Your Business Case and Roadmap",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/innovation_solution/innovation_solution_build_business",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Identify and Document a Business Problem",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-skills-and-experience-building/identify-and-document-a-business-problem",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Ultimate Guide To Writing A Business Case",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/eu/blog/write-a-business-case/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Guidance on developing business cases for projects and programmes",
+          "dcterms:publisher": "HM Treasury (GOV.UK)",
+          "schema:url": "https://www.gov.uk/government/publications/guidance-on-developing-business-cases/guidance-on-developing-business-cases-for-projects-and-programmes",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/business-case.md",
+      "skos:altLabel": [
+        "business justification",
+        "project business case",
+        "investment case",
+        "five case model"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        },
+        {
+          "@id": "kt:requirements-gathering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:total-cost-of-ownership"
+        },
+        {
+          "@id": "kt:build-vs-buy-decisions"
+        },
+        {
+          "@id": "kt:capability-maps"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        },
+        {
+          "@id": "kt:rough-order-of-magnitude-estimate"
+        },
+        {
+          "@id": "kt:stakeholder-mapping"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:business-analyst"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:risk-and-assumption-logs"
+        }
+      ]
+    },
+    {
       "@id": "kt:capability-maps",
       "@type": "kto:Concept",
       "skos:prefLabel": "Capability Maps",
