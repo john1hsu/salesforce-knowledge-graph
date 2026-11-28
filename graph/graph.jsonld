@@ -59612,6 +59612,100 @@
       ]
     },
     {
+      "@id": "kt:privacy-center",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Privacy Center",
+      "skos:definition": "A paid Salesforce add-on that automates data privacy work in production orgs: data management policies that mask or delete aging personal data, Right to Be Forgotten and portability (DSAR) policies for individual requests, privacy holds, an off-platform Hyperforce retention store, and consent capture.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-11-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Privacy Center",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/privacy-center/get-to-know-privacy-center",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Handle Privacy Requests in Privacy Center",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/privacy-center/handle-privacy-requests-in-privacy-center",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create a Data Management Policy in Privacy Center",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/privacy-center/create-a-data-management-policy-in-privacy-center",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Privacy Center Software",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/platform/privacy-center/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/privacy-center.md",
+      "skos:altLabel": [
+        "Salesforce Privacy Center",
+        "Customer 360 Privacy Center",
+        "Privacy Centre"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:data-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:ccpa-and-cpra"
+        },
+        {
+          "@id": "kt:gdpr-international-transfers"
+        },
+        {
+          "@id": "kt:consent-management-in-data-cloud"
+        },
+        {
+          "@id": "kt:archiving-strategy"
+        },
+        {
+          "@id": "kt:field-history-tracking"
+        },
+        {
+          "@id": "kt:field-audit-trail"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:hyperforce"
+        },
+        {
+          "@id": "kt:salesforce-connect"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-data-mask"
+        },
+        {
+          "@id": "kt:backup-and-recover"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:data-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:profiles",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Profiles",
