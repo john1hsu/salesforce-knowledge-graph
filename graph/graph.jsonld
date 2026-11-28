@@ -55804,6 +55804,88 @@
       ]
     },
     {
+      "@id": "kt:plan-of-action-and-milestones",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Plan of Action and Milestones (POA&M)",
+      "skos:definition": "The federal risk-management document that lists each unresolved security weakness in a system together with the tasks, resources, milestones and scheduled completion dates for fixing it; required by NIST SP 800-53 control CA-5, central to FedRAMP authorization and continuous monitoring, and kept separately by agencies for the actions they own when they use a cloud service such as Salesforce.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-11-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "plan of action and milestones - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/plan_of_action_and_milestones",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Plans of Action & Milestones (legacy playbook)",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://fedramp.gov/legacy/playbook/csp/authorization/poam/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Managing POA&Ms - FedRAMP Consolidated Rules for 2026",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://fedramp.gov/2026/agencies/use/ongoing/poams/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "CMS Plan of Action and Milestones (POA&M) Handbook",
+          "dcterms:publisher": "Centers for Medicare & Medicaid Services",
+          "schema:url": "https://security.cms.gov/learn/cms-plan-action-and-milestones-poam-handbook",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "OSCAL Plan of Action and Milestones Model v1.2.0 JSON Format Index",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://pages.nist.gov/OSCAL-Reference/models/v1.2.0/plan-of-action-and-milestones/json-index/",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/plan-of-action-and-milestones.md",
+      "skos:altLabel": [
+        "POA&M",
+        "POAM",
+        "plan of action and milestones",
+        "NIST SP 800-53 CA-5",
+        "corrective action plan for security weaknesses"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:nist-risk-management-framework"
+        },
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        },
+        {
+          "@id": "kt:fisma"
+        },
+        {
+          "@id": "kt:oscal"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:nist-sp-800-53"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:authority-to-operate"
+        }
+      ]
+    },
+    {
       "@id": "kt:public-sector-solutions",
       "@type": "kto:Product",
       "skos:prefLabel": "Public Sector Solutions",
