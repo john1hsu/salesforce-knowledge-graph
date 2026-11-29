@@ -28010,6 +28010,104 @@
       ]
     },
     {
+      "@id": "kt:batch-apex-error-event",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "BatchApexErrorEvent",
+      "skos:definition": "A standard platform event that the Salesforce Platform publishes when a Batch Apex job implementing Database.RaisesPlatformEvents hits an unhandled exception, carrying the job ID, phase, failed record scope and exception details so subscribers can log, flag or retry the failure.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Firing Platform Events from Batch Apex",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_batch_platformevents.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Platform Events Developer Guide: BatchApexErrorEvent",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_batchapexerrorevent.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Platform Events Developer Guide: Deliver Test Event Messages",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_test_deliver.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Building a Batch Retry Framework With BatchApexErrorEvent",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2019/01/building-a-batch-retry-framework-with-batchapexerrorevent",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Winter '27 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/development/batch-apex-error-event.md",
+      "skos:altLabel": [
+        "Database.RaisesPlatformEvents",
+        "batch Apex error event",
+        "/event/BatchApexErrorEvent"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:batch-apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:platform-event-triggered-flow"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:limit-exception"
+        },
+        {
+          "@id": "kt:event-monitoring"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:batch-apex"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:transaction-finalizers"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:platform-event-allocations"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:pub-sub-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:platform-event-triggered-flow"
+        }
+      ]
+    },
+    {
       "@id": "kt:batch-apex",
       "@type": "kto:Feature",
       "skos:prefLabel": "Batch Apex",

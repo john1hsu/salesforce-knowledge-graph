@@ -2220,6 +2220,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/backup-and-recover> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-mask-and-seed> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/backup-and-recover> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/backup-and-recover> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2000/01/rdf-schema#label> "BatchApexErrorEvent" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#altLabel> "/event/BatchApexErrorEvent" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#altLabel> "Database.RaisesPlatformEvents" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#altLabel> "batch Apex error event" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#definition> "A standard platform event that the Salesforce Platform publishes when a Batch Apex job implementing Database.RaisesPlatformEvents hits an unhandled exception, carrying the job ID, phase, failed record scope and exception details so subscribers can log, flag or retry the failure." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#prefLabel> "BatchApexErrorEvent" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-monitoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limit-exception> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-event-triggered-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transaction-finalizers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-event-triggered-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-event-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex-error-event> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> <http://purl.org/dc/terms/created> "2026-11-03" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> <http://www.w3.org/2000/01/rdf-schema#label> "Batch Apex" .
@@ -19348,6 +19376,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/backup-and-recover/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/backup-and-recover/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/backup-and-recover/s6> <https://schema.org/url> "https://www.salesforce.com/blog/introducing-salesforce-backup-recover-next/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Firing Platform Events from Batch Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_batch_platformevents.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s2> <http://purl.org/dc/terms/title> "Platform Events Developer Guide: BatchApexErrorEvent" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_batchapexerrorevent.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s3> <http://purl.org/dc/terms/title> "Platform Events Developer Guide: Deliver Test Event Messages" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_test_deliver.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s4> <http://purl.org/dc/terms/title> "Building a Batch Retry Framework With BatchApexErrorEvent" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/2019/01/building-a-batch-retry-framework-with-batchapexerrorevent" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s5> <http://purl.org/dc/terms/title> "The Salesforce Developer's Guide to the Winter '27 Release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex-error-event/s5> <https://schema.org/url> "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Use Batch Apex" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-apex/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
