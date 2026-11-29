@@ -11194,6 +11194,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/models-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/models-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/models-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2000/01/rdf-schema#label> "Modify Metadata Through Metadata API Functions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#altLabel> "Modify Metadata (beta)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#altLabel> "Modify Metadata permission" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#altLabel> "Modify Metadata" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#altLabel> "ModifyMetadata" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#definition> "The Salesforce user permission that lets a user read and change org metadata through Metadata API (and the tools built on it, such as Salesforce CLI and change sets) without granting access to record data, making it the least-privilege alternative to Modify All Data for deployment and release roles." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#prefLabel> "Modify Metadata Through Metadata API Functions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/in-app-guidance> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/principle-of-least-privilege> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/profiles> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/view-all-data-and-modify-all-data> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> <http://purl.org/dc/terms/created> "2026-11-18" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> <http://www.w3.org/2000/01/rdf-schema#label> "Mule Runtime Engine" .
@@ -28752,6 +28779,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/models-api/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/models-api/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/models-api/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/ai/agentforce/guide/models-api-names.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s1> <http://purl.org/dc/terms/title> "Metadata API Edit Access (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_metadata_perm.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s2> <http://purl.org/dc/terms/title> "Prerequisites to Build Client Applications (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-quickstart-prereqs.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> <http://purl.org/dc/terms/publisher> "Cloud Security Alliance (AppOmni)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> <http://purl.org/dc/terms/title> "SaaS Security Series: Understanding Salesforce Administrative Permissions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> <https://schema.org/url> "https://cloudsecurityalliance.org/blog/2020/08/19/saas-security-series-understanding-salesforce-administrative-permissions" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mule-runtime-engine/s1> <http://purl.org/dc/terms/publisher> "MuleSoft (Salesforce)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mule-runtime-engine/s1> <http://purl.org/dc/terms/title> "Mule Runtime Engine Overview" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mule-runtime-engine/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

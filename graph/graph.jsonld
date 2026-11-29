@@ -60901,6 +60901,91 @@
       ]
     },
     {
+      "@id": "kt:modify-metadata-permission",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Modify Metadata Through Metadata API Functions",
+      "skos:definition": "The Salesforce user permission that lets a user read and change org metadata through Metadata API (and the tools built on it, such as Salesforce CLI and change sets) without granting access to record data, making it the least-privilege alternative to Modify All Data for deployment and release roles.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Metadata API Edit Access (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_metadata_perm.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Prerequisites to Build Client Applications (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-quickstart-prereqs.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SaaS Security Series: Understanding Salesforce Administrative Permissions",
+          "dcterms:publisher": "Cloud Security Alliance (AppOmni)",
+          "schema:url": "https://cloudsecurityalliance.org/blog/2020/08/19/saas-security-series-understanding-salesforce-administrative-permissions",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/modify-metadata-permission.md",
+      "skos:altLabel": [
+        "Modify Metadata permission",
+        "Modify Metadata",
+        "ModifyMetadata",
+        "Modify Metadata (beta)"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:principle-of-least-privilege"
+        },
+        {
+          "@id": "kt:salesforce-cli"
+        },
+        {
+          "@id": "kt:change-sets"
+        },
+        {
+          "@id": "kt:profiles"
+        },
+        {
+          "@id": "kt:in-app-guidance"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:view-all-data-and-modify-all-data"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:change-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:opportunity-teams",
       "@type": "kto:Feature",
       "skos:prefLabel": "Opportunity Teams",
