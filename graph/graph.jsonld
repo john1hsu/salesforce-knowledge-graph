@@ -25032,6 +25032,92 @@
       ]
     },
     {
+      "@id": "kt:path",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Path",
+      "skos:definition": "A Lightning Experience component that shows a record's progress through the values of a picklist such as Opportunity Stage or Lead Status as a chevron bar, with per-step key fields, guidance and optional celebrations, configured as one path per object, record type and picklist combination.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Guide Users with Path",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=path_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Leads and Opportunities for Lightning Experience: Visualize Success with Path and Kanban",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/visualize-success-with-path-and-kanban",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Optimize Salesforce for Selling: Optimize Sales Processes with Path in Salesforce",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sales_admin_optimize_salesforce_for_selling/sales_admin_optimize_for_selling_unit_1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Customize a Sales Path for Your Team: Customize Opportunity Stages",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/customize-a-sales-path-for-your-team/customize-opportunity-stages",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Tooling API Developer Guide: PathAssistant",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_api_objects_pathassistant.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/path.md",
+      "skos:altLabel": [
+        "Sales Path",
+        "Salesforce Path",
+        "PathAssistant",
+        "path assistant",
+        "Guidance for Success",
+        "path celebrations"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:business-processes"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:record-types"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        },
+        {
+          "@id": "kt:lightning-app-builder"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        },
+        {
+          "@id": "kt:salesforce-mobile-app"
+        },
+        {
+          "@id": "kt:in-app-guidance"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:record-types"
+        }
+      ]
+    },
+    {
       "@id": "kt:person-accounts",
       "@type": "kto:Feature",
       "skos:prefLabel": "Person Accounts",
