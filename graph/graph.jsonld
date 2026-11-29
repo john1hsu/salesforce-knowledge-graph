@@ -40899,6 +40899,9 @@
         },
         {
           "@id": "kt:jwt-bearer-flow"
+        },
+        {
+          "@id": "kt:user-agent-flow"
         }
       ],
       "kto:implements": [
@@ -42735,6 +42738,96 @@
       "kto:alternativeTo": [
         {
           "@id": "kt:jwt-bearer-flow"
+        }
+      ]
+    },
+    {
+      "@id": "kt:user-agent-flow",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "OAuth 2.0 User-Agent Flow",
+      "skos:definition": "Salesforce's implementation of the OAuth 2.0 implicit grant: a browser, desktop or mobile client sends the user to the authorize endpoint with response_type=token and receives the access token directly in the redirect URL's fragment, with no client secret and no token-endpoint call; it is a legacy flow that the OAuth security BCP and Mobile SDK have moved away from in favour of the web server flow with PKCE.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "OAuth 2.0 User-Agent Flow (Mobile SDK Development Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-useragent-flow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding the User-Agent OAuth Authentication Flow (REST API Developer Guide, API 47.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.222.0.api_rest.meta/api/intro_understanding_user_agent_oauth_flow.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OauthOidcSettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_oauthoidcsettings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+          "dcterms:publisher": "RFC Editor (IETF)",
+          "schema:url": "https://rfc-editor.org/rfc/rfc9700.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Secure Your Connected Apps and External Client Apps (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/isvforce/guide/secure-code-ac-eca.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/user-agent-flow.md",
+      "skos:altLabel": [
+        "user-agent flow",
+        "user-agent OAuth flow",
+        "user-agent OAuth authentication flow",
+        "implicit grant",
+        "OAuth implicit flow",
+        "response_type=token"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:oauth-2-flows-in-salesforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:proof-key-for-code-exchange"
+        },
+        {
+          "@id": "kt:refresh-token-policies"
+        },
+        {
+          "@id": "kt:oauth-scopes"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:connected-apps"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:web-server-flow"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:mobile-sdk"
         }
       ]
     },
