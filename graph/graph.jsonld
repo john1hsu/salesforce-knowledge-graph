@@ -54582,6 +54582,85 @@
       ]
     },
     {
+      "@id": "kt:dfars-252-204-7012",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "DFARS 252.204-7012",
+      "skos:definition": "The US Defense Federal Acquisition Regulation Supplement clause that obliges defense contractors and their subcontractors to provide adequate security (NIST SP 800-171) for covered defense information on their systems, report cyber incidents to DoD within 72 hours, and hold any cloud provider handling that information to the FedRAMP Moderate baseline or equivalent; it drives defense customers' requirements of platforms like Salesforce.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting",
+          "dcterms:publisher": "Acquisition.gov (GSA)",
+          "schema:url": "https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting%2E",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Subpart 204.73 — Safeguarding Covered Defense Information and Cyber Incident Reporting",
+          "dcterms:publisher": "Acquisition.gov (GSA)",
+          "schema:url": "https://www.acquisition.gov/dfars/subpart-204.73-%E2%80%94safeguarding-covered-defense-information-and-cyber-incident-reporting",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Network Penetration Reporting and Contracting for Cloud Services (DFARS Case 2013-D018); Final Rule",
+          "dcterms:publisher": "Federal Register (govinfo.gov)",
+          "schema:url": "https://www.govinfo.gov/content/pkg/FR-2016-10-21/html/2016-25315.htm",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Government Cloud Plus - Defense",
+          "dcterms:publisher": "Salesforce Compliance",
+          "schema:url": "https://compliance.salesforce.com/en/services/salesforce-government-cloud-plus-defense",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Government Cloud Plus - Defense datasheet",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/2025/03/Datasheet-Government-Cloud-Plus-Defense-Overview-1.pdf",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/dfars-252-204-7012.md",
+      "skos:altLabel": [
+        "DFARS 7012",
+        "DFARS clause 252.204-7012",
+        "Safeguarding Covered Defense Information and Cyber Incident Reporting",
+        "DFARS cyber incident reporting clause"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:cmmc"
+        },
+        {
+          "@id": "kt:government-cloud-plus"
+        },
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:shared-responsibility-model"
+        },
+        {
+          "@id": "kt:system-security-plan"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:nist-sp-800-171"
+        },
+        {
+          "@id": "kt:controlled-unclassified-information"
+        }
+      ]
+    },
+    {
       "@id": "kt:dod-cloud-computing-srg",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "DoD Cloud Computing Security Requirements Guide",
