@@ -49987,6 +49987,98 @@
       ]
     },
     {
+      "@id": "kt:lightning-experience",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Lightning Experience",
+      "skos:definition": "Salesforce's current desktop user interface, built from Lightning components that render progressively in the browser and organised into Lightning apps with a navigation bar, App Launcher, utility bar and console views; it succeeds Salesforce Classic, which remains supported but receives no new innovation.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Compare Lightning Experience to Salesforce Classic (Lightning Experience Performance Optimization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-experience-performance-optimization/compare-lightning-experience-to-salesforce-classic",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How to Transition to Lightning Experience (Spring '24)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/lex.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Drive Lightning Experience Adoption (Lightning Experience Rollout)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/lex_migration_rollout/lex_migration_rollout_enabling",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Navigate Around (Lightning Experience for Salesforce Classic Users)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-experience-for-salesforce-classic-users/navigate-around",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enhance Efficiency with Custom Lightning Apps",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_customization/lex_customization_apps",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Your Bearings (Lightning Experience for Salesforce Classic Users)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-experience-for-salesforce-classic-users/get-your-bearings",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Supported Browsers (Lightning Web Components Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/get-started-supported-browsers.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/lightning-experience.md",
+      "skos:altLabel": [
+        "Salesforce Lightning Experience",
+        "LEX",
+        "Lightning UI",
+        "Salesforce Lightning user interface"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-app-builder"
+        },
+        {
+          "@id": "kt:lightning-service-console"
+        },
+        {
+          "@id": "kt:lightning-experience-performance"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-classic"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:app-launcher"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ]
+    },
+    {
       "@id": "kt:metadata-driven-architecture",
       "@type": "kto:Concept",
       "skos:prefLabel": "Metadata-Driven Architecture",
