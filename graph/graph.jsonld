@@ -19753,6 +19753,94 @@
       ]
     },
     {
+      "@id": "kt:dynamic-data-masking-in-data-360",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Dynamic Data Masking in Data 360",
+      "skos:definition": "A Data 360 governance policy type that hides or alters sensitive field values at query time, by redaction, nullification or rounding, for users who don't meet the policy's conditions, without changing the stored data.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Dynamic Data Masking Policies in Data 360",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=data.c360_a_dynamic_data_masking_policies.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Dynamic Masking Types in Data 360",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=data.c360_a_types_of_dynamic_data_masking.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Your Policy Frameworks (Data 360 Data Governance Strategies)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-data-governance-strategies/set-up-your-policy-frameworks",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Data 360 Governance (Data Cloud Governance: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-governance-quick-look/get-to-know-data-cloud-governance",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Data Cloud Governance: Protecting Your Data in the Agentic Landscape",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2025/data-cloud-governance-protecting-your-data-agentforce",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md",
+      "skos:altLabel": [
+        "Data 360 dynamic data masking",
+        "Data Cloud dynamic data masking",
+        "query-time masking in Data 360",
+        "Data 360 masking policies"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:unstructured-data-in-data-cloud"
+        },
+        {
+          "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:einstein-trust-layer"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-360-tagging-and-classification"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:salesforce-data-mask"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:field-level-security"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-bots",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Bots",
