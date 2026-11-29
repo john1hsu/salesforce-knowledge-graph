@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:metadata-api, kt:application-lifecycle-management]
-related: [kt:change-sets, kt:release-management, kt:environment-strategy]
+related: [kt:change-sets, kt:release-management, kt:environment-strategy, kt:deployment-status-monitoring]
 relations:
   - {predicate: dependsOn, object: kt:apex-testing}
   - {predicate: configuredVia, object: kt:salesforce-cli}

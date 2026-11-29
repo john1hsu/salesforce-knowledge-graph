@@ -38,8 +38,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-processing-engine` | `kt:loyalty-management` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:custom-labels` | `kt:flow-formula-resources` |
-| `kt:opportunity-products` | `kt:price-books` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
+| `kt:opportunity-products` | `kt:price-books` |
 | `kt:value-streams` | `kt:capability-maps` |
 | `kt:change-order-process` | `kt:statement-of-work` |
 | `kt:information-management` | `kt:data-management` |
@@ -55,15 +55,15 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agentforce-vibes` | `kt:agentforce-vibes-ide` |
 | `kt:business-manager` | `kt:b2c-commerce` |
 | `kt:composable-storefront` | `kt:b2c-commerce` |
+| `kt:operating-hours` | `kt:salesforce-scheduler` |
 | `kt:salesforce-commerce-api` | `kt:b2c-commerce` |
 | `kt:storefront-reference-architecture` | `kt:b2c-commerce` |
-| `kt:operating-hours` | `kt:salesforce-scheduler` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:apex-stub-api` | `kt:apex-mocks` |
-| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
+| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
 | `kt:shared-activities` | `kt:activity-data-model` |
@@ -77,11 +77,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:software-engineering` | `kt:computer-science` |
 | `kt:hmac-based-one-time-password` | `kt:time-based-one-time-password` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
-| `kt:ldap` | `kt:delegated-authentication` |
 | `kt:apex-soap-web-services` | `kt:apex-rest-services` |
+| `kt:ldap` | `kt:delegated-authentication` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:isv-customer-debugger` | `kt:subscriber-support-console` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
+| `kt:isv-customer-debugger` | `kt:subscriber-support-console` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
@@ -127,7 +127,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:app-manager` | `kt:app-launcher` |
 | `kt:lightning-apps` | `kt:app-launcher` |
 | `kt:oscal` | `kt:plan-of-action-and-milestones` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -138,5 +137,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:messaging-for-in-app-and-web` | `kt:einstein-bots` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
