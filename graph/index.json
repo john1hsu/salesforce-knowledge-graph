@@ -3088,6 +3088,31 @@
     ]
   },
   {
+    "id": "kt:concurrent-long-running-apex-limit",
+    "title": "Concurrent Long-Running Apex Limit",
+    "aliases": [
+      "concurrent long-running Apex request limit",
+      "concurrent Apex request limit",
+      "long-running Apex transaction limit",
+      "ConcurrentLongRunningApexLimit",
+      "concurrent requests limit exceeded"
+    ],
+    "type": "Limit",
+    "domain": "platform-architecture",
+    "file": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+    "created": "2026-11-29",
+    "release": "Winter '27",
+    "status": "current",
+    "source_urls": [
+      "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-gov-limits.html",
+      "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_eventlogfile_concurrentlongrunningapexlimit.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_limits_intro.htm",
+      "https://developer.salesforce.com/blogs/engineering/2013/05/force-com-concurrent-request-limits",
+      "https://developer.salesforce.com/blogs/engineering/2015/11/avoiding-the-concurrent-request-limit-via-synchronous-callout-optimization",
+      "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-concurrency"
+    ]
+  },
+  {
     "id": "kt:connect-api",
     "title": "Connect REST API",
     "aliases": [

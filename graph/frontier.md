@@ -51,8 +51,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:mobile-sync` | `kt:mobile-sdk` |
 | `kt:smartstore` | `kt:mobile-sdk` |
 | `kt:holidays` | `kt:business-hours` |
-| `kt:business-manager` | `kt:b2c-commerce` |
 | `kt:mulesoft-for-flow-integration` | `kt:mulesoft-composer` |
+| `kt:business-manager` | `kt:b2c-commerce` |
 | `kt:salesforce-commerce-api` | `kt:b2c-commerce` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
@@ -74,8 +74,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lightning-web-runtime` | `kt:lightning-out` |
 | `kt:science` | `kt:computer-science` |
 | `kt:software-engineering` | `kt:computer-science` |
-| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:hmac-based-one-time-password` | `kt:time-based-one-time-password` |
+| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:ldap` | `kt:delegated-authentication` |
 | `kt:apex-soap-web-services` | `kt:apex-rest-services` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
@@ -88,8 +88,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:organization-wide-email-addresses` | `kt:email-alerts` |
 | `kt:client-to-authenticator-protocol` | `kt:webauthn` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
-| `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
+| `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:business-administration` | `kt:management` |
 | `kt:omnichannel-inventory` | `kt:salesforce-order-management` |
 | `kt:user-provisioning` | `kt:scim` |
@@ -122,8 +122,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:modify-metadata-permission` | `kt:view-all-data-and-modify-all-data` |
 | `kt:salesforce-maps` | `kt:geolocation-fields` |
+| `kt:modify-metadata-permission` | `kt:view-all-data-and-modify-all-data` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:apex-dml` | `kt:recycle-bin` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
