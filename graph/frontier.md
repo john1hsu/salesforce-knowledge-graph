@@ -14,6 +14,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:business-architecture` | `kt:capability-maps`, `kt:togaf` |
 | `kt:composable-storefront` | `kt:b2c-commerce`, `kt:b2c-commerce-architect-certification` |
 | `kt:storefront-reference-architecture` | `kt:b2c-commerce`, `kt:b2c-commerce-architect-certification` |
+| `kt:agentforce-vibes` | `kt:agentforce-vibes-ide`, `kt:salesforce-dx-mcp-server` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
@@ -47,26 +48,24 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:change-order-process` | `kt:statement-of-work` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:holidays` | `kt:business-hours` |
-| `kt:business-manager` | `kt:b2c-commerce` |
 | `kt:mulesoft-for-flow-integration` | `kt:mulesoft-composer` |
+| `kt:business-manager` | `kt:b2c-commerce` |
 | `kt:salesforce-commerce-api` | `kt:b2c-commerce` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:runtime-manager-agent` | `kt:anypoint-runtime-manager` |
 | `kt:aws-lambda` | `kt:amazon-connect` |
-| `kt:salesforce-dx-mcp-server` | `kt:model-context-protocol` |
-| `kt:agentforce-vibes` | `kt:agentforce-vibes-ide` |
 | `kt:operating-hours` | `kt:salesforce-scheduler` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:apex-stub-api` | `kt:apex-mocks` |
-| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
+| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:decision-matrices` | `kt:decision-tables` |
-| `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
 | `kt:shared-activities` | `kt:activity-data-model` |
+| `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
 | `kt:mobile-sync` | `kt:mobile-sdk` |
 | `kt:smartstore` | `kt:mobile-sdk` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
@@ -75,13 +74,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:computer-science` |
 | `kt:software-engineering` | `kt:computer-science` |
 | `kt:hmac-based-one-time-password` | `kt:time-based-one-time-password` |
-| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:ldap` | `kt:delegated-authentication` |
+| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:apex-soap-web-services` | `kt:apex-rest-services` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
-| `kt:isv-customer-debugger` | `kt:subscriber-support-console` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
+| `kt:isv-customer-debugger` | `kt:subscriber-support-console` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
@@ -105,8 +104,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
-| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:salesforce-classic` | `kt:lightning-experience` |
+| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
@@ -127,7 +126,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-maps` | `kt:geolocation-fields` |
 | `kt:modify-metadata-permission` | `kt:view-all-data-and-modify-all-data` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:apex-dml` | `kt:recycle-bin` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
@@ -139,5 +137,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:messaging-for-in-app-and-web` | `kt:einstein-bots` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

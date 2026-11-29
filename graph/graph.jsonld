@@ -36119,6 +36119,112 @@
       ]
     },
     {
+      "@id": "kt:salesforce-dx-mcp-server",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Salesforce DX MCP Server",
+      "skos:definition": "A local, open-source Model Context Protocol server (npm package @salesforce/mcp) from the Salesforce CLI team that gives AI coding assistants over 60 tools for working with locally authorized orgs and Salesforce DX projects: metadata deploy and retrieve, SOQL, Apex tests, Code Analyzer, DevOps Center, LWC and mobile guidance.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "beta",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce DX MCP Server and Tools (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-mcp.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Install and Configure the Salesforce DX MCP Server",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-mcp-server.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use DX MCP Tools for LWC (Beta)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/mcp-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MCP Servers (Agentforce Vibes Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-mcp-servers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MCP Server for Interacting with Salesforce Orgs (README)",
+          "dcterms:publisher": "Salesforce CLI team (GitHub, salesforcecli/mcp)",
+          "schema:url": "https://raw.githubusercontent.com/salesforcecli/mcp/main/README.md",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce DX MCP Server Release Notes",
+          "dcterms:publisher": "Salesforce CLI team (GitHub, forcedotcom/mcp)",
+          "schema:url": "https://raw.githubusercontent.com/forcedotcom/mcp/main/releasenotes/README.md",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/salesforce-dx-mcp-server.md",
+      "skos:altLabel": [
+        "DX MCP Server",
+        "@salesforce/mcp",
+        "Salesforce DX MCP",
+        "DX MCP tools",
+        "local Salesforce MCP server"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-dx"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        },
+        {
+          "@id": "kt:salesforce-hosted-mcp-servers"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:apexguru"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:model-context-protocol"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:devops-center"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce-vibes"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-hosted-mcp-servers"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-dx",
       "@type": "kto:Tool",
       "skos:prefLabel": "Salesforce DX",
