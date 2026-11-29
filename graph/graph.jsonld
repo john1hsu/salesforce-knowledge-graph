@@ -1194,6 +1194,111 @@
       ]
     },
     {
+      "@id": "kt:current-state-assessment",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Current-State Assessment",
+      "skos:definition": "The discovery work at the start of a Salesforce initiative that documents how the business and the org actually operate today (processes, people, metadata, automation, integrations and debt) so that future-state design, gap analysis and scoping start from evidence rather than assumptions.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn the Customs of Your Customer (Business Analyst Best Practices)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/business-analyst-best-practices/learn-the-customs-of-your-customer",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understand the Value of Business Analysis (Business Process Mapping)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/business-process-mapping/understand-the-value-of-business-analysis",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Take Stock of Your Org's Customizations (Package Development Readiness)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/package-development-readiness/take-stock-of-your-orgs-customizations",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "A Practitioner's Guide to AI-Assisted Org Discovery: Map the Org Before You Build",
+          "dcterms:publisher": "Salesforce Architect Blog",
+          "schema:url": "https://www.salesforce.com/blog/ai-assisted-salesforce-org-discovery-map-before-you-build/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Current State vs. Future State in Business Analysis: Why You Need Both",
+          "dcterms:publisher": "Scrum.org",
+          "schema:url": "https://www.scrum.org/resources/blog/current-state-vs-future-state-business-analysis-why-you-need-both",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/current-state-assessment.md",
+      "skos:altLabel": [
+        "current state assessment",
+        "as-is analysis",
+        "as-is assessment",
+        "current-state analysis",
+        "org discovery",
+        "current-state discovery"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:requirements-gathering"
+        },
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fit-gap-analysis"
+        },
+        {
+          "@id": "kt:org-health-assessment"
+        },
+        {
+          "@id": "kt:business-process-mapping"
+        },
+        {
+          "@id": "kt:stakeholder-mapping"
+        },
+        {
+          "@id": "kt:capability-maps"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:business-analyst"
+        },
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:fit-gap-analysis"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:technical-debt-in-salesforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-optimizer"
+        },
+        {
+          "@id": "kt:dependency-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:cutover-plan",
       "@type": "kto:Concept",
       "skos:prefLabel": "Cutover Plan",
