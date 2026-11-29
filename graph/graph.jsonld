@@ -16442,6 +16442,85 @@
       ]
     },
     {
+      "@id": "kt:agentforce-guardrails",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Agentforce Guardrails",
+      "skos:definition": "The layered rules that bound what an Agentforce agent may do: global policies (AUP, AI AUP, model containment), agent type and subagent (topic) scope, natural-language instructions, action and data access, the Einstein Trust Layer, escalation to humans, and monitoring.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understanding Agentforce Guardrails and Trust Patterns (Trusted Agentic AI)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/trusted-agentic-ai/explore-agentforce-guardrails-and-trust-patterns",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Define the Agent Guardrails (Agentforce: Agent Planning)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-planning/define-the-agent-guardrails",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "AI Guardrails: A Guide to Responsible AI",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/welcome-to-the-agentic-enterprise/ai-guardrails/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Best Practices for Secure Agentforce Implementation",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/best-practices-for-secure-agentforce-implementation/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/agentforce-guardrails.md",
+      "skos:altLabel": [
+        "agent guardrails",
+        "AI guardrails in Agentforce",
+        "Agentforce trust patterns"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentforce-subagents"
+        },
+        {
+          "@id": "kt:agent-actions"
+        },
+        {
+          "@id": "kt:agentforce-observability"
+        },
+        {
+          "@id": "kt:agent-development-lifecycle"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-trust-layer"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:prompt-injection"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:agent-script"
+        },
+        {
+          "@id": "kt:agentforce-subagents"
+        }
+      ]
+    },
+    {
       "@id": "kt:agentforce-in-slack",
       "@type": "kto:Feature",
       "skos:prefLabel": "Agentforce in Slack",
@@ -17233,6 +17312,9 @@
         },
         {
           "@id": "kt:agent-actions"
+        },
+        {
+          "@id": "kt:agentforce-guardrails"
         }
       ],
       "kto:hasPart": [

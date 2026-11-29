@@ -506,6 +506,30 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-for-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-for-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-for-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2000/01/rdf-schema#label> "Agentforce Guardrails" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#altLabel> "AI guardrails in Agentforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#altLabel> "Agentforce trust patterns" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#altLabel> "agent guardrails" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#definition> "The layered rules that bound what an Agentforce agent may do: global policies (AUP, AI AUP, model containment), agent type and subagent (topic) scope, natural-language instructions, action and data access, the Einstein Trust Layer, escalation to humans, and monitoring." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#prefLabel> "Agentforce Guardrails" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-actions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-development-lifecycle> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-observability> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-subagents> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-script> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-subagents> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-trust-layer> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-injection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-in-slack> <http://purl.org/dc/terms/created> "2026-11-25" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-in-slack> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-in-slack> <http://www.w3.org/2000/01/rdf-schema#label> "Agentforce in Slack" .
@@ -793,6 +817,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> <http://www.w3.org/2004/02/skos/core#prefLabel> "Agentforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-actions> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-development-lifecycle> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-guardrails> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce/s1> .
@@ -17608,6 +17633,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-for-flow/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-for-flow/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-for-flow/s7> <https://schema.org/url> "https://admin.salesforce.com/blog/2026/jens-top-winter-27-release-features-for-admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s1> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s1> <http://purl.org/dc/terms/title> "Understanding Agentforce Guardrails and Trust Patterns (Trusted Agentic AI)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/trusted-agentic-ai/explore-agentforce-guardrails-and-trust-patterns" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s2> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s2> <http://purl.org/dc/terms/title> "Define the Agent Guardrails (Agentforce: Agent Planning)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-planning/define-the-agent-guardrails" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s3> <http://purl.org/dc/terms/title> "AI Guardrails: A Guide to Responsible AI" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s3> <https://schema.org/url> "https://www.salesforce.com/welcome-to-the-agentic-enterprise/ai-guardrails/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s4> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s4> <http://purl.org/dc/terms/title> "Best Practices for Secure Agentforce Implementation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-guardrails/s4> <https://schema.org/url> "https://www.salesforce.com/blog/best-practices-for-secure-agentforce-implementation/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-in-slack/s1> <http://purl.org/dc/terms/publisher> "Slack (Salesforce)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-in-slack/s1> <http://purl.org/dc/terms/title> "Set up and manage Agentforce in Slack" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agentforce-in-slack/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
