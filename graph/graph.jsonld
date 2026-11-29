@@ -2450,6 +2450,92 @@
       ]
     },
     {
+      "@id": "kt:lessons-learned-retrospective",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Lessons Learned Retrospective",
+      "skos:definition": "A structured, blame-free review in which a delivery team examines what worked and what did not, during or at the end of a Salesforce release or project, and turns the findings into owned actions and reusable guidance; a general delivery practice used in Scrum sprints and in formal project closure.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Implement Scrum (Scrum and Kanban at Salesforce module)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scrum-and-kanban-at-salesforce/implement-scrum",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Programme and project management lessons learned",
+          "dcterms:publisher": "Department of Finance (Northern Ireland)",
+          "schema:url": "https://www.finance-ni.gov.uk/articles/programme-and-project-management-lessons-learned",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Post programme or project review",
+          "dcterms:publisher": "Department of Finance (Northern Ireland)",
+          "schema:url": "https://www.finance-ni.gov.uk/articles/post-programme-or-project-review",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Raising the bar at Intel: a project retrospectives case study",
+          "dcterms:publisher": "PMI (D. Lavell, PMI Global Congress North America, 2010)",
+          "schema:url": "https://www.pmi.org/learning/library/retrospectives-review-lessons-learned-intel-6588",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Lessons (Really) Learned? How to Retain Project Knowledge and Avoid Recurring Nightmares",
+          "dcterms:publisher": "PMI (M. Dülgerler and M. Negri, PMI Global Congress EMEA, 2016)",
+          "schema:url": "https://www.pmi.org/learning/library/knowledge-management-lessons-learned-10161",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/lessons-learned-retrospective.md",
+      "skos:altLabel": [
+        "project retrospective",
+        "lessons learned review",
+        "post-project review",
+        "sprint retrospective",
+        "lessons learned report",
+        "project post-mortem"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hypercare"
+        },
+        {
+          "@id": "kt:risk-and-assumption-logs"
+        },
+        {
+          "@id": "kt:go-live-readiness-assessment"
+        },
+        {
+          "@id": "kt:salesforce-center-of-excellence"
+        },
+        {
+          "@id": "kt:architecture-decision-records"
+        },
+        {
+          "@id": "kt:benefits-realization"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:benefits-realization"
+        }
+      ]
+    },
+    {
       "@id": "kt:licensing-strategy",
       "@type": "kto:Concept",
       "skos:prefLabel": "Licensing Strategy",
