@@ -14591,6 +14591,81 @@
       ]
     },
     {
+      "@id": "kt:salesforce-order-management",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Salesforce Order Management",
+      "skos:definition": "Salesforce's licensed order management system on the core platform, which consolidates orders from every channel into an Order Summary record and drives fulfillment, payment capture, invoicing, cancellations and returns with flows and ConnectApi order actions.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Use Order Summaries to Manage Orders (Salesforce Order Management, Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/om-salesforce-order-management/om-use-order-summaries",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Streamline Order Fulfillment and Payment Processing (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/om-salesforce-order-management/om-streamline-order-fulfillment-payment",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Configure Access and Permissions, and Payments (Salesforce Order Management for Salesforce Commerce, Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scom-order-management/scom-som-configure-access-and-permissions",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "OrderSummary Class (ConnectApi), Apex Reference Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexcode/apex_ConnectAPI_OrderSummary_static_methods.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/salesforce-order-management.md",
+      "skos:altLabel": [
+        "Order Management",
+        "SOM",
+        "Salesforce OMS"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:commerce-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:omnichannel-inventory"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:connect-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-set-licenses"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-pricing",
       "@type": "kto:Feature",
       "skos:prefLabel": "Salesforce Pricing",
