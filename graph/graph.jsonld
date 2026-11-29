@@ -42723,6 +42723,95 @@
       ]
     },
     {
+      "@id": "kt:anypoint-monitoring",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Anypoint Monitoring",
+      "skos:definition": "The observability service of MuleSoft Anypoint Platform that collects metrics, logs, traces and alerts for Mule applications, APIs and agentic assets across CloudHub, CloudHub 2.0, Runtime Fabric and hybrid deployments, with features gated by subscription tier and control plane.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Anypoint Monitoring Overview",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/monitoring/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Getting Started with Anypoint Monitoring",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/monitoring/quick-start",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Monitoring Metrics from Anypoint Insights",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/monitoring/anypoint-insights",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configuring Alerts in Anypoint Monitoring",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/monitoring/alerts-us-eu",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Using Connectors for External Notifications and Custom Metrics",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/monitoring/tools",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint Monitoring Release Notes",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/release-notes/monitoring/anypoint-monitoring-release-notes",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/anypoint-monitoring.md",
+      "skos:altLabel": [
+        "MuleSoft Anypoint Monitoring"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        },
+        {
+          "@id": "kt:api-visualizer"
+        },
+        {
+          "@id": "kt:cloudhub-2"
+        },
+        {
+          "@id": "kt:runtime-fabric"
+        },
+        {
+          "@id": "kt:api-led-connectivity"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:mule-runtime-engine"
+        }
+      ]
+    },
+    {
       "@id": "kt:anypoint-runtime-manager",
       "@type": "kto:Tool",
       "skos:prefLabel": "Anypoint Runtime Manager",

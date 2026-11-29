@@ -5,15 +5,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:user-stories` | `kt:business-analyst`, `kt:fit-gap-analysis`, `kt:requirements-gathering`, `kt:user-personas` |
+| `kt:cloudhub-2` | `kt:anypoint-monitoring`, `kt:anypoint-runtime-manager`, `kt:api-visualizer` |
+| `kt:runtime-fabric` | `kt:anypoint-monitoring`, `kt:anypoint-runtime-manager`, `kt:api-visualizer` |
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
 | `kt:requirements-engineering` | `kt:non-functional-requirements`, `kt:requirements-gathering` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:business-process-mapping` | `kt:current-state-assessment`, `kt:requirements-gathering` |
 | `kt:business-architecture` | `kt:capability-maps`, `kt:togaf` |
 | `kt:b2c-commerce-architect-certification` | `kt:b2c-commerce`, `kt:b2c-solution-architect-certification` |
-| `kt:anypoint-monitoring` | `kt:anypoint-runtime-manager`, `kt:api-visualizer` |
-| `kt:cloudhub-2` | `kt:anypoint-runtime-manager`, `kt:api-visualizer` |
-| `kt:runtime-fabric` | `kt:anypoint-runtime-manager`, `kt:api-visualizer` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
@@ -52,14 +51,15 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
+| `kt:runtime-manager-agent` | `kt:anypoint-runtime-manager` |
 | `kt:aws-lambda` | `kt:amazon-connect` |
 | `kt:agentforce-vibes` | `kt:agentforce-vibes-ide` |
 | `kt:salesforce-dx-mcp-server` | `kt:model-context-protocol` |
 | `kt:business-manager` | `kt:b2c-commerce` |
 | `kt:composable-storefront` | `kt:b2c-commerce` |
+| `kt:operating-hours` | `kt:salesforce-scheduler` |
 | `kt:salesforce-commerce-api` | `kt:b2c-commerce` |
 | `kt:storefront-reference-architecture` | `kt:b2c-commerce` |
-| `kt:operating-hours` | `kt:salesforce-scheduler` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:apex-stub-api` | `kt:apex-mocks` |
@@ -73,13 +73,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:smartstore` | `kt:mobile-sdk` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:slds-linter` | `kt:salesforce-lightning-design-system` |
-| `kt:runtime-manager-agent` | `kt:anypoint-runtime-manager` |
 | `kt:lightning-web-runtime` | `kt:lightning-out` |
 | `kt:science` | `kt:computer-science` |
 | `kt:software-engineering` | `kt:computer-science` |
 | `kt:hmac-based-one-time-password` | `kt:time-based-one-time-password` |
-| `kt:ldap` | `kt:delegated-authentication` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
+| `kt:ldap` | `kt:delegated-authentication` |
 | `kt:apex-soap-web-services` | `kt:apex-rest-services` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
@@ -91,9 +90,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:business-administration` | `kt:management` |
-| `kt:dfars-252-204-7012` | `kt:nist-sp-800-171` |
 | `kt:omnichannel-inventory` | `kt:salesforce-order-management` |
 | `kt:user-provisioning` | `kt:scim` |
+| `kt:dfars-252-204-7012` | `kt:nist-sp-800-171` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:einstein-prediction-builder` | `kt:einstein-next-best-action` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
@@ -106,9 +105,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
-| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:salesforce-classic` | `kt:lightning-experience` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
+| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:digital-accessibility` | `kt:section-508-accessibility` |
