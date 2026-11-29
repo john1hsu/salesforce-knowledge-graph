@@ -26282,6 +26282,93 @@
       ]
     },
     {
+      "@id": "kt:recycle-bin",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Recycle Bin",
+      "skos:definition": "The holding area for soft-deleted Salesforce records: deleted data stays restorable for 15 days, through the UI, the API or Apex undelete, until it is emptied or Salesforce schedules it for hard deletion.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "View, Restore, and Manage Items in the Recycle Bin in Salesforce Classic",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=home_delete.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Restoring Deleted Records — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/langCon_apex_dml_examples_undelete.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deleting Records — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/langCon_apex_dml_examples_delete.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deleting Data — Best Practices for Deployments with Large Data Volumes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-techniques-deleting-data.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Loader Behavior with Bulk API Enabled — Data Loader Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.dataLoader.meta/dataLoader/loader_using_bulk_api.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/recycle-bin.md",
+      "skos:altLabel": [
+        "Salesforce Recycle Bin",
+        "Org Recycle Bin",
+        "My Recycle Bin",
+        "soft-deleted records",
+        "undelete records"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        },
+        {
+          "@id": "kt:deleted-fields-and-field-undelete"
+        },
+        {
+          "@id": "kt:large-data-volumes"
+        },
+        {
+          "@id": "kt:backup-and-recover"
+        },
+        {
+          "@id": "kt:data-loader"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:bulk-api-2"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-dml"
+        }
+      ]
+    },
+    {
       "@id": "kt:rich-text-area-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Rich Text Area Fields",

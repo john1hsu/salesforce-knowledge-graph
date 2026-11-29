@@ -14280,6 +14280,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/recursive-save> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/recursive-save> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/recursive-save> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2000/01/rdf-schema#label> "Recycle Bin" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#altLabel> "My Recycle Bin" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#altLabel> "Org Recycle Bin" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Recycle Bin" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#altLabel> "soft-deleted records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#altLabel> "undelete records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#definition> "The holding area for soft-deleted Salesforce records: deleted data stays restorable for 15 days, through the UI, the API or Apex undelete, until it is emptied or Salesforce schedules it for hard deletion." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#prefLabel> "Recycle Bin" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/backup-and-recover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-loader> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deleted-fields-and-field-undelete> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-data-volumes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lookup-vs-master-detail> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/reference-architectures> <http://purl.org/dc/terms/created> "2026-11-21" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/reference-architectures> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/reference-architectures> <http://www.w3.org/2000/01/rdf-schema#label> "Reference Architectures" .
@@ -31716,6 +31743,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recursive-save/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recursive-save/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recursive-save/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_static.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s1> <http://purl.org/dc/terms/title> "View, Restore, and Manage Items in the Recycle Bin in Salesforce Classic" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s1> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=home_delete.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s2> <http://purl.org/dc/terms/title> "Restoring Deleted Records — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/langCon_apex_dml_examples_undelete.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s3> <http://purl.org/dc/terms/title> "Deleting Records — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/langCon_apex_dml_examples_delete.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s4> <http://purl.org/dc/terms/title> "Deleting Data — Best Practices for Deployments with Large Data Volumes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-techniques-deleting-data.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s5> <http://purl.org/dc/terms/title> "Data Loader Behavior with Bulk API Enabled — Data Loader Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/recycle-bin/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.dataLoader.meta/dataLoader/loader_using_bulk_api.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/reference-architectures/s1> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/reference-architectures/s1> <http://purl.org/dc/terms/title> "Salesforce Diagrams (Reference Diagrams and Reference Architecture Gallery)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/reference-architectures/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
