@@ -11927,6 +11927,32 @@
     ]
   },
   {
+    "id": "kt:proof-key-for-code-exchange",
+    "title": "Proof Key for Code Exchange (PKCE)",
+    "aliases": [
+      "PKCE",
+      "PKCE in Salesforce OAuth",
+      "RFC 7636",
+      "code_challenge and code_verifier",
+      "Require PKCE",
+      "isPkceRequired",
+      "isPkceEnabled"
+    ],
+    "type": "SecurityControl",
+    "domain": "identity",
+    "file": "articles/identity/proof-key-for-code-exchange.md",
+    "created": "2026-11-29",
+    "release": "Winter '27",
+    "status": "current",
+    "source_urls": [
+      "https://www.rfc-editor.org/rfc/rfc7636",
+      "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/secure_code_ac_eca.htm",
+      "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-extlclntappglobaloauthsettings.html",
+      "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-authprovider.html",
+      "https://developer.salesforce.com/docs/atlas.en-us.222.0.api_rest.meta/api/intro_understanding_web_server_oauth_flow.htm"
+    ]
+  },
+  {
     "id": "kt:proof-of-concept",
     "title": "Proof of Concept",
     "aliases": [

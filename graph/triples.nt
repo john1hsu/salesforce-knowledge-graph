@@ -13567,6 +13567,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-injection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-injection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-injection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2000/01/rdf-schema#label> "Proof Key for Code Exchange (PKCE)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#altLabel> "PKCE in Salesforce OAuth" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#altLabel> "PKCE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 7636" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#altLabel> "Require PKCE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#altLabel> "code_challenge and code_verifier" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#altLabel> "isPkceEnabled" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#altLabel> "isPkceRequired" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-flows-in-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#definition> "The OAuth 2.0 extension (RFC 7636) that binds an authorization code to the client that requested it: the client sends a hashed code_challenge with the authorization request and must present the matching code_verifier to redeem the code. In Salesforce it is required by default for external client apps, mandatory for partner apps, and optional for authentication providers." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#prefLabel> "Proof Key for Code Exchange (PKCE)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/appexchange-security-review> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/refresh-token-policies> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/connected-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-client-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect-authentication-providers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/web-server-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-key-for-code-exchange> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-of-concept> <http://purl.org/dc/terms/created> "2026-11-16" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-of-concept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-of-concept> <http://www.w3.org/2000/01/rdf-schema#label> "Proof of Concept" .
@@ -30766,6 +30794,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-injection/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-injection/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-injection/s6> <https://schema.org/url> "https://genai.owasp.org/llmrisk/llm01-prompt-injection/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s1> <http://purl.org/dc/terms/publisher> "IETF" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s1> <http://purl.org/dc/terms/title> "RFC 7636: Proof Key for Code Exchange by OAuth Public Clients" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc7636" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s2> <http://purl.org/dc/terms/title> "Secure Your Connected Apps and External Client Apps (ISVforce Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/secure_code_ac_eca.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s3> <http://purl.org/dc/terms/title> "ExtlClntAppGlobalOauthSettings (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-extlclntappglobaloauthsettings.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s4> <http://purl.org/dc/terms/title> "AuthProvider (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-authprovider.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s5> <http://purl.org/dc/terms/title> "How Are Apps Authenticated with the Web Server OAuth Authentication Flow? (REST API Developer Guide, API 47.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-key-for-code-exchange/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.222.0.api_rest.meta/api/intro_understanding_web_server_oauth_flow.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-of-concept/s1> <http://purl.org/dc/terms/publisher> "NASA" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-of-concept/s1> <http://purl.org/dc/terms/title> "Technology Readiness Levels" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-of-concept/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

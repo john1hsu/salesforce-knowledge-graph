@@ -40731,6 +40731,90 @@
       ]
     },
     {
+      "@id": "kt:proof-key-for-code-exchange",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Proof Key for Code Exchange (PKCE)",
+      "skos:definition": "The OAuth 2.0 extension (RFC 7636) that binds an authorization code to the client that requested it: the client sends a hashed code_challenge with the authorization request and must present the matching code_verifier to redeem the code. In Salesforce it is required by default for external client apps, mandatory for partner apps, and optional for authentication providers.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 7636: Proof Key for Code Exchange by OAuth Public Clients",
+          "dcterms:publisher": "IETF",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc7636",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Secure Your Connected Apps and External Client Apps (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/secure_code_ac_eca.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ExtlClntAppGlobalOauthSettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-extlclntappglobaloauthsettings.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AuthProvider (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-authprovider.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How Are Apps Authenticated with the Web Server OAuth Authentication Flow? (REST API Developer Guide, API 47.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.222.0.api_rest.meta/api/intro_understanding_web_server_oauth_flow.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/proof-key-for-code-exchange.md",
+      "skos:altLabel": [
+        "PKCE",
+        "PKCE in Salesforce OAuth",
+        "RFC 7636",
+        "code_challenge and code_verifier",
+        "Require PKCE",
+        "isPkceRequired",
+        "isPkceEnabled"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:oauth-2-flows-in-salesforce"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:refresh-token-policies"
+        },
+        {
+          "@id": "kt:appexchange-security-review"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:web-server-flow"
+        },
+        {
+          "@id": "kt:openid-connect-authentication-providers"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:connected-apps"
+        }
+      ]
+    },
+    {
       "@id": "kt:refresh-token-policies",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "OAuth Refresh Token Policies",
