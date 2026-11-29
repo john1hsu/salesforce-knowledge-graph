@@ -28713,6 +28713,103 @@
       ]
     },
     {
+      "@id": "kt:custom-labels",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Custom Labels",
+      "skos:definition": "Named, translatable text values stored as org metadata that Apex, Lightning web components, Aura components, Visualforce, Flow and Lightning App Builder reference by name, so user-facing strings are not hard-coded.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Custom Labels",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&amp=&id=sf.cl_about.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Metadata API Developer Guide: CustomLabels",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_customlabels.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: Label Class",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_System_Label.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Access Labels",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-labels.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Aura Components Developer Guide: Using Custom Labels",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/labels_value_provider_platform.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/custom-labels.md",
+      "skos:altLabel": [
+        "custom label",
+        "CustomLabel",
+        "CustomLabels metadata type",
+        "$Label",
+        "System.Label",
+        "@salesforce/label"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:custom-metadata-types"
+        },
+        {
+          "@id": "kt:custom-settings"
+        },
+        {
+          "@id": "kt:flow-formula-resources"
+        },
+        {
+          "@id": "kt:static-resources"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:aura-components"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:translation-workbench"
+        }
+      ]
+    },
+    {
       "@id": "kt:custom-metadata-types",
       "@type": "kto:MetadataType",
       "skos:prefLabel": "Custom Metadata Types",

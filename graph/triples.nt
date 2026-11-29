@@ -4268,6 +4268,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-indexes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-indexes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-indexes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2000/01/rdf-schema#label> "Custom Labels" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#altLabel> "$Label" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#altLabel> "@salesforce/label" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#altLabel> "CustomLabel" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#altLabel> "CustomLabels metadata type" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#altLabel> "System.Label" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#altLabel> "custom label" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-platform> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#definition> "Named, translatable text values stored as org metadata that Apex, Lightning web components, Aura components, Visualforce, Flow and Lightning App Builder reference by name, so user-facing strings are not hard-coded." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#prefLabel> "Custom Labels" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-metadata-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-settings> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/second-generation-managed-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/static-resources> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/aura-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-web-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/translation-workbench> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-metadata-types> <http://purl.org/dc/terms/created> "2026-11-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-metadata-types> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#MetadataType> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-metadata-types> <http://www.w3.org/2000/01/rdf-schema#label> "Custom Metadata Types" .
@@ -21665,6 +21696,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-indexes/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-indexes/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-indexes/s5> <https://schema.org/url> "https://developer.salesforce.com/blogs/engineering/2015/06/know-thy-salesforce-field-indexes-fast-reports-list-views-soql" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s1> <http://purl.org/dc/terms/title> "Custom Labels" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&amp=&id=sf.cl_about.htm&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s2> <http://purl.org/dc/terms/title> "Metadata API Developer Guide: CustomLabels" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_customlabels.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s3> <http://purl.org/dc/terms/title> "Apex Reference Guide: Label Class" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_System_Label.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s4> <http://purl.org/dc/terms/title> "Lightning Web Components Developer Guide: Access Labels" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/lwc/guide/create-labels.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s5> <http://purl.org/dc/terms/title> "Lightning Aura Components Developer Guide: Using Custom Labels" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-labels/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/labels_value_provider_platform.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-metadata-types/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-metadata-types/s1> <http://purl.org/dc/terms/title> "Custom Metadata Types: Get Started with Custom Metadata Types" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/custom-metadata-types/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
