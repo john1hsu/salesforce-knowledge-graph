@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:flow-builder, kt:process-automation]
-related: [kt:record-triggered-flow, kt:screen-flow, kt:autolaunched-flow, kt:transaction-control]
+related: [kt:record-triggered-flow, kt:screen-flow, kt:autolaunched-flow, kt:transaction-control, kt:flow-custom-error-element]
 relations:
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: integratesWith, object: kt:code-analyzer}

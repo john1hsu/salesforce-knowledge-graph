@@ -7071,6 +7071,86 @@
       ]
     },
     {
+      "@id": "kt:flow-custom-error-element",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Custom Error Element (Flow)",
+      "skos:definition": "A Flow Builder element for record-triggered flows that shows a builder-defined error message to the user, rolls back the current transaction and blocks the change that triggered the flow, giving admins a declarative way to stop saves and deletes that validation rules can't cover.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-11-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Flow Implementation 2: Roll Back Changes After an Error",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-implementation-2/roll-back-changes-after-an-error",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use a Custom Error Element and Flow to Prevent Record Deletion | Automate This!",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2024/use-a-custom-error-element-and-flow-to-prevent-record-deletion-automate-this",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Flow (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-flow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Flow: Custom Error Component",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforce-flow-custom-error-component/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/automation/flow-custom-error-element.md",
+      "skos:altLabel": [
+        "Flow Custom Error",
+        "Custom Error element",
+        "Custom Error flow element",
+        "FlowCustomError"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-fault-handling"
+        },
+        {
+          "@id": "kt:flow-transaction-boundaries"
+        },
+        {
+          "@id": "kt:order-of-execution"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:validation-rules"
+        },
+        {
+          "@id": "kt:apex-triggers"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transaction-control"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-data-elements",
       "@type": "kto:Feature",
       "skos:prefLabel": "Create, Update and Delete Records Elements",
@@ -7519,6 +7599,9 @@
         },
         {
           "@id": "kt:transaction-control"
+        },
+        {
+          "@id": "kt:flow-custom-error-element"
         }
       ],
       "kto:governedBy": [
