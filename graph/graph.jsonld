@@ -32850,6 +32850,107 @@
       ]
     },
     {
+      "@id": "kt:agentforce-vibes",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Agentforce Vibes",
+      "skos:definition": "Salesforce's agentic AI coding assistant for Apex, Lightning Web Components and metadata, shipped as a VS Code and Open VSX extension in the Salesforce Extension Pack and built into Agentforce Vibes IDE. It plans, edits local Salesforce DX project files and calls MCP tools, guided by skills and rules, under a paid per-org token budget.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Agentforce Vibes Overview (Agentforce Vibes Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Install Agentforce Vibes Extension",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-extension-setup.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Agentforce Vibes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-user-setup.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Agentforce Vibes (Developer Center)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/developer-centers/agentforce-vibes",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Navigate the Agentforce Vibes Landscape (Agentforce Vibes Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/es/content/learn/modules/agentforce-vibes-basics/navigate-the-agentforce-vibes-landscape",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Winter '27 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/agentforce-vibes.md",
+      "skos:altLabel": [
+        "Agentforce Vibes extension",
+        "Agentforce Vibes VS Code extension",
+        "Salesforce AI coding agent",
+        "salesforcedx-einstein-gpt"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-dx"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        },
+        {
+          "@id": "kt:salesforce-dx-mcp-server"
+        },
+        {
+          "@id": "kt:agentforce-dx"
+        },
+        {
+          "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-cli"
+        },
+        {
+          "@id": "kt:einstein-trust-layer"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:model-context-protocol"
+        },
+        {
+          "@id": "kt:salesforce-dx-mcp-server"
+        }
+      ]
+    },
+    {
       "@id": "kt:ant-migration-tool",
       "@type": "kto:Tool",
       "skos:prefLabel": "Ant Migration Tool",
