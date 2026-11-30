@@ -18269,6 +18269,109 @@
       ]
     },
     {
+      "@id": "kt:data-360-access-policies",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Data 360 Access Policies",
+      "skos:definition": "Data 360 governance policies that allow or deny users and agents access to objects, fields and records, using attribute-based access control over user attributes and data tags, with deny always overriding allow.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Your Policy Frameworks (Data 360 Data Governance Strategies)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-data-governance-strategies/set-up-your-policy-frameworks",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Manage the Allow All Policy (Data 360 Data Governance Strategies)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-data-governance-strategies/manage-the-day-zero-policy",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Data 360 Governance (Data Cloud Governance: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-governance-quick-look/get-to-know-data-cloud-governance",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Object and Record Access Policies for Agentforce Coworker (Beta)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-set-object-record-access-policies.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Data Cloud Governance is Generally Available",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-data-cloud-governance-ga/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Data 360 Governance",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/data/governance/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-access-policies.md",
+      "skos:altLabel": [
+        "Data 360 data access policies",
+        "Data Cloud access policies",
+        "Data Cloud data access policies",
+        "Data 360 ABAC policies",
+        "Data 360 record-level security policies",
+        "Allow All policy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dynamic-data-masking-in-data-360"
+        },
+        {
+          "@id": "kt:data-spaces"
+        },
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:data-lake-objects"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-360-tagging-and-classification"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:attribute-based-access-control"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        },
+        {
+          "@id": "kt:restriction-rules"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-clean-rooms",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data 360 Clean Rooms",
@@ -20092,6 +20195,9 @@
         },
         {
           "@id": "kt:einstein-trust-layer"
+        },
+        {
+          "@id": "kt:data-360-access-policies"
         }
       ],
       "kto:dependsOn": [

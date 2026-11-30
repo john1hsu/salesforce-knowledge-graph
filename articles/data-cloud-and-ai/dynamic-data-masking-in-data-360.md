@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-cloud, kt:data-governance]
-related: [kt:unstructured-data-in-data-cloud, kt:data-cloud-segmentation, kt:einstein-trust-layer]
+related: [kt:unstructured-data-in-data-cloud, kt:data-cloud-segmentation, kt:einstein-trust-layer, kt:data-360-access-policies]
 relations:
   - {predicate: dependsOn, object: kt:data-360-tagging-and-classification}
   - {predicate: alternativeTo, object: kt:salesforce-data-mask}
