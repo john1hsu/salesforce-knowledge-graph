@@ -21450,6 +21450,100 @@
       ]
     },
     {
+      "@id": "kt:private-connect-for-data-360",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Private Connect for Data 360",
+      "skos:definition": "A separately priced Data 360 capability that routes traffic between a Data 360 tenant and an external data platform such as Snowflake, Amazon Redshift or Azure Databricks over a private network route instead of the public internet, for zero copy federation and data share setup.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Private Connect Considerations (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-private-connect-considerations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Private Network Route for Amazon Redshift (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-a-pnr-redshift.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Add a PNR for Snowflake on Amazon Web Services (AWS) (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-add-network-route-snowflake.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Databricks Private Connect Integrations (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-private-connect-databricks-integrations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enhance Agentforce Data Security With Private Connect for Data Cloud",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2024/enhance-agentforce-data-security-with-private-connect-for-data-cloud",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Enhance Agentforce data security with Private Connect for Salesforce Data Cloud and Amazon Redshift – Part 3",
+          "dcterms:publisher": "AWS Big Data Blog",
+          "schema:url": "https://aws.amazon.com/blogs/big-data/enhance-agentforce-data-security-with-private-connect-for-salesforce-data-cloud-and-amazon-redshift-part-3",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/private-connect-for-data-360.md",
+      "skos:altLabel": [
+        "Private Connect for Data Cloud",
+        "Data 360 Private Connect",
+        "Data 360 private network route",
+        "Data Cloud private network route"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:zero-copy-data-federation"
+        },
+        {
+          "@id": "kt:zero-copy-data-sharing"
+        },
+        {
+          "@id": "kt:data-streams"
+        },
+        {
+          "@id": "kt:salesforce-private-connect"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:aws-privatelink"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:zero-copy-data-federation"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:data-cloud-limits"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:data-kits"
+        }
+      ]
+    },
+    {
       "@id": "kt:prompt-builder",
       "@type": "kto:Tool",
       "skos:prefLabel": "Prompt Builder",
