@@ -49394,6 +49394,86 @@
       ]
     },
     {
+      "@id": "kt:apex-cpu-time-limit",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Apex CPU Time Limit",
+      "skos:definition": "The per-transaction Apex governor that caps application-server CPU time at 10,000 ms for synchronous and 60,000 ms for asynchronous transactions; it replaced the script statement limit in Winter '14 and counts declarative automation and package code but not database time or callout waits.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Script Limits, Begone!",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2013/09/script-limits-begone",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Tune Transactions (Trailhead module: App Development Without Limits)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-transactions",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Meet ApexGuru (Trailhead module: Optimize Apex Code with ApexGuru Insights)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/apexguru/meet-apexguru",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/apex-cpu-time-limit.md",
+      "skos:altLabel": [
+        "maximum CPU time on the Salesforce servers",
+        "Apex CPU timeout",
+        "CPU time limit exceeded",
+        "Apex CPU time limit exceeded"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:asynchronous-apex"
+        },
+        {
+          "@id": "kt:bulkification"
+        },
+        {
+          "@id": "kt:order-of-execution"
+        },
+        {
+          "@id": "kt:apexguru"
+        },
+        {
+          "@id": "kt:apex-heap-size-limit"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:concurrent-long-running-apex-limit"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:limits-class"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multitenancy"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-cursors",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex Cursors",

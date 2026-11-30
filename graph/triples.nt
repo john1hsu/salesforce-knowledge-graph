@@ -1073,6 +1073,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-continuations> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-continuations> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-continuations> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2000/01/rdf-schema#label> "Apex CPU Time Limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex CPU time limit exceeded" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex CPU timeout" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#altLabel> "CPU time limit exceeded" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#altLabel> "maximum CPU time on the Salesforce servers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#definition> "The per-transaction Apex governor that caps application-server CPU time at 10,000 ms for synchronous and 60,000 ms for asynchronous transactions; it replaced the script statement limit in Winter '14 and counts declarative automation and package code but not database time or callout waits." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex CPU Time Limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apexguru> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/asynchronous-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulkification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/order-of-execution> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-long-running-apex-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multitenancy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limits-class> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <http://purl.org/dc/terms/created> "2026-11-17" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Cursors" .
@@ -18938,6 +18963,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-continuations/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-continuations/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-continuations/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2020/05/apex-continuations-implementation-and-testing-in-aura-lwc" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s1> <http://purl.org/dc/terms/title> "Execution Governors and Limits (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s2> <http://purl.org/dc/terms/title> "Script Limits, Begone!" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s2> <https://schema.org/url> "https://developer.salesforce.com/blogs/engineering/2013/09/script-limits-begone" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s3> <http://purl.org/dc/terms/title> "Tune Transactions (Trailhead module: App Development Without Limits)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-transactions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> <http://purl.org/dc/terms/title> "Meet ApexGuru (Trailhead module: Optimize Apex Code with ApexGuru Insights)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/apexguru/meet-apexguru" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Apex Cursors" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
