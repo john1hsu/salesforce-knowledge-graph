@@ -60811,6 +60811,98 @@
       ]
     },
     {
+      "@id": "kt:access-control-models",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Access Control Models",
+      "skos:definition": "The formal families used to describe who may do what to which resource: discretionary (owner-controlled), mandatory and multilevel, role-based, attribute-based and history-based models, as classified by NIST; the vocabulary architects use to explain how Salesforce layers role-like permissions with owner-driven sharing.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "NIST SP 800-192: Verification and Test Methods for Access Control Policies/Models",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-192.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST Releases SP 800-192 (CSRC news)",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/news/2017/nist-release-sp-800-192",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Role Based Access Control (project overview)",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/Projects/Role-Based-Access-Control",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Overview of Data Security (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data_security/data_security_overview",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Control Access to Records (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data_security/data_security_records",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/access-control-models.md",
+      "skos:altLabel": [
+        "access control model",
+        "authorization models",
+        "DAC MAC RBAC ABAC",
+        "discretionary and mandatory access control"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:computer-science"
+        },
+        {
+          "@id": "kt:security-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:attribute-based-access-control"
+        },
+        {
+          "@id": "kt:role-based-access-control"
+        },
+        {
+          "@id": "kt:salesforce-sharing-model"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:attribute-based-access-control"
+        },
+        {
+          "@id": "kt:role-based-access-control"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:separation-of-duties"
+        }
+      ]
+    },
+    {
       "@id": "kt:account-teams",
       "@type": "kto:Feature",
       "skos:prefLabel": "Account Teams",
