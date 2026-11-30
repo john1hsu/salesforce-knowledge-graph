@@ -5293,6 +5293,85 @@
       ]
     },
     {
+      "@id": "kt:value-stream-mapping",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Value Stream Mapping",
+      "skos:definition": "A lean technique that diagrams every step, hand-off and wait needed to deliver value to a customer, records lead time, process time and percent complete and accurate per step, and uses the gaps to find the one constraint to fix; Salesforce teams apply it to business processes and to their idea-to-release DevOps pipeline.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create Value Stream Maps (Salesforce DevOps with Copado)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-devops-with-copado/map-value-streams",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understanding the Fundamentals of Value-Stream Mapping",
+          "dcterms:publisher": "Lean Enterprise Institute",
+          "schema:url": "https://www.lean.org/the-lean-post/articles/understanding-the-fundamentals-of-value-stream-mapping/",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Creating a development value stream map (Using development value stream mapping to identify constraints to DevOps outcomes)",
+          "dcterms:publisher": "AWS Prescriptive Guidance",
+          "schema:url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-devops-value-stream-mapping/create-value-stream-map.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Mapping Your Value Stream (DA FLEX)",
+          "dcterms:publisher": "Project Management Institute (Disciplined Agile)",
+          "schema:url": "https://www.pmi.org/disciplined-agile/da-flex-toc/mapping-your-value-stream",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/value-stream-mapping.md",
+      "skos:altLabel": [
+        "value stream map",
+        "VSM",
+        "value-stream mapping",
+        "material and information flow diagram",
+        "development value stream mapping"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lean-thinking"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:value-streams"
+        },
+        {
+          "@id": "kt:current-state-assessment"
+        },
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:devops-center"
+        },
+        {
+          "@id": "kt:fit-gap-analysis"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:business-analyst"
+        },
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:business-process-mapping"
+        }
+      ]
+    },
+    {
       "@id": "kt:well-architected-framework",
       "@type": "kto:Concept",
       "skos:prefLabel": "Salesforce Well-Architected Framework",
