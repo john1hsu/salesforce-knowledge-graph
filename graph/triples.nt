@@ -9185,6 +9185,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hitrust-csf> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "public-sector-and-compliance" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hitrust-csf> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hitrust-csf> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2000/01/rdf-schema#label> "HMAC-Based One-Time Password" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#altLabel> "HOTP algorithm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#altLabel> "HOTP" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 4226" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#altLabel> "counter-based OTP" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#altLabel> "event-based one-time password" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multi-factor-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#definition> "The IETF algorithm (RFC 4226) that turns a shared secret and a synchronized 8-byte counter into a short numeric code via HMAC-SHA-1 and dynamic truncation; it is the foundation that TOTP extends with a time-based moving factor, and the reason the third-party authenticator codes Salesforce accepts for MFA work the way they do." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#prefLabel> "HMAC-Based One-Time Password" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/identity-verification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/nist-digital-identity-guidelines> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-authenticator> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/webauthn> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/time-based-one-time-password> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hypercare> <http://purl.org/dc/terms/created> "2026-11-20" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hypercare> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hypercare> <http://www.w3.org/2000/01/rdf-schema#label> "Hypercare" .
@@ -26983,6 +27008,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hitrust-csf/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hitrust-csf/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hitrust-csf/s7> <https://schema.org/url> "https://cloudsecurityalliance.org/articles/hitrust-csf-assessments-e1-i1-r2-what-s-the-difference" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s1> <http://purl.org/dc/terms/title> "RFC 4226: HOTP: An HMAC-Based One-Time Password Algorithm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc4226" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s2> <http://purl.org/dc/terms/title> "RFC 6238: TOTP: Time-Based One-Time Password Algorithm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s2> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc6238" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s3> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s3> <http://purl.org/dc/terms/title> "NIST SP 800-63B-4: Authenticators" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s3> <https://schema.org/url> "https://pages.nist.gov/800-63-4/sp800-63b/authenticators" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> <http://purl.org/dc/terms/publisher> "Salesforce Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> <http://purl.org/dc/terms/title> "Multi-Factor Authentication for Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> <https://schema.org/url> "https://security.salesforce.com/mfa" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hypercare/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hypercare/s1> <http://purl.org/dc/terms/title> "Hypercare Defined: A Complete Guide with Benefits and Best Practices" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hypercare/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
