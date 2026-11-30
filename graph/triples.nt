@@ -9285,6 +9285,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hmac-based-one-time-password> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2000/01/rdf-schema#label> "Holidays" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#altLabel> "Business Hours Holidays" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#altLabel> "Holiday object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#altLabel> "Operating Hours Holidays" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#altLabel> "company holidays" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#altLabel> "support holidays" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/business-hours> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#definition> "Setup records (the Holiday object) that mark dates or time windows when a team is closed; linked to business hours they suspend time-based service automation, and linked to operating hours they keep scheduling off closed days." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#prefLabel> "Holidays" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/action-plans> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-scheduler> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/escalation-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/business-hours> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hypercare> <http://purl.org/dc/terms/created> "2026-11-20" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hypercare> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hypercare> <http://www.w3.org/2000/01/rdf-schema#label> "Hypercare" .
@@ -27195,6 +27221,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hmac-based-one-time-password/s4> <https://schema.org/url> "https://security.salesforce.com/mfa" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s1> <http://purl.org/dc/terms/title> "Holiday (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_holiday.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s2> <http://purl.org/dc/terms/title> "Add Holidays to Operating Hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=service.fs_oh_holidays.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s3> <http://purl.org/dc/terms/title> "BusinessHours Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_businesshours.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s4> <http://purl.org/dc/terms/title> "Configure Business Hours, Working Days, and Roles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/action-plans-in-financial-services-cloud/configure-business-hours-working-days-and-roles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <http://purl.org/dc/terms/title> "Set Up Holidays in Salesforce Scheduler" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=platform.ls_set_up_holiday.htm&type=5" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hypercare/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hypercare/s1> <http://purl.org/dc/terms/title> "Hypercare Defined: A Complete Guide with Benefits and Best Practices" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hypercare/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
