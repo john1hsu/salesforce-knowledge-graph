@@ -11578,6 +11578,102 @@
       ]
     },
     {
+      "@id": "kt:composable-storefront",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Composable Storefront",
+      "skos:definition": "The headless storefront option for B2C Commerce, made of the open-source PWA Kit React framework and the serverless Managed Runtime hosting service, which talks to the commerce back end through the Salesforce Commerce API instead of SFRA cartridges.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Headless Commerce with Salesforce Commerce API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/pwa-scapi.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "PWA Kit Overview",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/pwa-kit-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Managed Runtime Overview (Composable Storefront)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/mrt-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Managed Runtime Overview (Storefront Next)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-mrt-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Discover PWA Kit and Managed Runtime (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/commerce-pwa-kit-and-managed-runtime/discover-commerce-pwa-kit-and-commerce-managed-runtime",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Plan Your Headless Commerce Implementation (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/fr/content/learn/modules/b2c-headless-commerce-basics/b2c-plan-your-headless-implementation",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/composable-storefront.md",
+      "skos:altLabel": [
+        "Salesforce Composable Storefront",
+        "PWA Kit and Managed Runtime",
+        "B2C Commerce headless storefront"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:headless-commerce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:b2c-commerce-architect-certification"
+        },
+        {
+          "@id": "kt:storefront-next"
+        },
+        {
+          "@id": "kt:content-delivery-network"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:storefront-reference-architecture"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:salesforce-commerce-api"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:pwa-kit"
+        },
+        {
+          "@id": "kt:managed-runtime"
+        }
+      ]
+    },
+    {
       "@id": "kt:contact-builder",
       "@type": "kto:Feature",
       "skos:prefLabel": "Contact Builder",
