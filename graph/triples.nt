@@ -11468,6 +11468,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sdk> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sdk> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sdk> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2000/01/rdf-schema#label> "Mobile Sync" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#altLabel> "Mobile SDK sync manager" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#altLabel> "Mobile Sync library" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#altLabel> "MobileSyncSDKManager" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sdk> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#definition> "The Mobile SDK library that moves records between a Salesforce org and the on-device SmartStore database, using configurable sync-down and sync-up targets, merge modes, incremental reSync and ghost-record cleanup so custom iOS, Android, hybrid and React Native apps can work offline." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#prefLabel> "Mobile Sync" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/briefcase-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-mobile-app> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/smartstore> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sosl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/smartstore> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/briefcase-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sdk> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sync> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/model-context-protocol-in-agentforce> <http://purl.org/dc/terms/created> "2026-11-12" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/model-context-protocol-in-agentforce> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/model-context-protocol-in-agentforce> <http://www.w3.org/2000/01/rdf-schema#label> "MCP for Agentforce" .
@@ -29503,6 +29531,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sdk/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sdk/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sdk/s7> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/mobile_sdk_hybrid/mobilesdk_hybrid_getting_started" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Mobile SDK Development Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s1> <http://purl.org/dc/terms/title> "About Sync Targets" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/entity-framework-targets-about.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Mobile SDK Development Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s2> <http://purl.org/dc/terms/title> "Syncing Down" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/entity-framework-native-sync-down.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Mobile SDK Development Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s3> <http://purl.org/dc/terms/title> "Syncing Up" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/entity-framework-native-sync-up.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Mobile SDK Development Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s4> <http://purl.org/dc/terms/title> "Incremental Syncs with reSync" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/entity-framework-native-inc-sync.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Mobile SDK Development Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s5> <http://purl.org/dc/terms/title> "Handling “Ghost” Records After Sync Down Operations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/entity-framework-sync-ghosts.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s6> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s6> <http://purl.org/dc/terms/title> "Offline Changes for Mobile Sync (Mobile SDK Offline Management module)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mobile-sync/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/mobile_sdk_offline/mobilesdk_offline_mobilesync" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/model-context-protocol-in-agentforce/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/model-context-protocol-in-agentforce/s1> <http://purl.org/dc/terms/title> "Discover MCP for Agentforce (MCP for Agentforce: Quick Look)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/model-context-protocol-in-agentforce/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
