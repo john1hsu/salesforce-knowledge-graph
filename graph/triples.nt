@@ -16569,6 +16569,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-orgs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-org-allocations> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-orgs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-orgs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2000/01/rdf-schema#label> "Screen Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#altLabel> "Flow Screen Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#altLabel> "Reactive Screen Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#altLabel> "automatically triggered screen actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#altLabel> "screen action" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#definition> "A screen flow capability, configured in a Screen element's properties rather than placed as a component, that runs an active autolaunched flow automatically when the screen loads or a referenced input changes, and exposes that flow's outputs to components on the same screen without a button click or a new screen." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#prefLabel> "Screen Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-flow-screen-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-table-screen-component> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-choice-resources> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/get-records-element> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/action-button-screen-component> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/subflows> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/autolaunched-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-run-context> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://purl.org/dc/terms/created> "2026-11-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/2000/01/rdf-schema#label> "Screen Flow" .
@@ -34140,6 +34168,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/scratch-orgs/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/scratch-orgs/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/scratch-orgs/s5> <https://schema.org/url> "https://trailhead.salesforce.com/modules/sfdx_app_dev/units/sfdx_app_dev_setup_dx" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s1> <http://purl.org/dc/terms/title> "Data Safety When Running Screen and Autolaunched Flows in System Context" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.flow_distribute_context_data_safety_system_context.htm&amp=&language=en_US&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help (Knowledge Article 004137501)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s2> <http://purl.org/dc/terms/title> "How to Dynamically Populate Contact Details Based on Selected Contact in a Salesforce Screen Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=004137501&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Secure Coding Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s3> <http://purl.org/dc/terms/title> "Security Considerations for Flow Design" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-considerations-flow-design.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s4> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog (David Fromstein)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s4> <http://purl.org/dc/terms/title> "Unlock New Automation Possibilities With Spring '25 Flow Features" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s4> <https://schema.org/url> "https://admin.salesforce.com/blog/2025/unlock-new-automation-possibilities-with-spring-25-flow-features-be-release-ready" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s5> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog (Aleksandra Radovanovic)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s5> <http://purl.org/dc/terms/title> "Accelerate Automation With Summer '25 Flow Features" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s5> <https://schema.org/url> "https://admin.salesforce.com/blog/2025/accelerate-automation-with-summer-25-flow-features-be-release-ready" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s6> <http://purl.org/dc/terms/publisher> "Salesforce Ben (Andreea Doroftei)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s6> <http://purl.org/dc/terms/title> "Salesforce Summer '25 Release: Enhance Your Screen Flows With Screen Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-actions/s6> <https://schema.org/url> "https://www.salesforceben.com/salesforce-summer-25-release-enhance-your-screen-flows-with-screen-actions/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-flow/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-flow/s1> <http://purl.org/dc/terms/title> "Screen Flows: Build a Screen Flow" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/screen-flow/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

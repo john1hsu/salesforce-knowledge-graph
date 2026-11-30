@@ -10105,6 +10105,99 @@
       ]
     },
     {
+      "@id": "kt:screen-actions",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Screen Actions",
+      "skos:definition": "A screen flow capability, configured in a Screen element's properties rather than placed as a component, that runs an active autolaunched flow automatically when the screen loads or a referenced input changes, and exposes that flow's outputs to components on the same screen without a button click or a new screen.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Data Safety When Running Screen and Autolaunched Flows in System Context",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.flow_distribute_context_data_safety_system_context.htm&amp=&language=en_US&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How to Dynamically Populate Contact Details Based on Selected Contact in a Salesforce Screen Flow",
+          "dcterms:publisher": "Salesforce Help (Knowledge Article 004137501)",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=004137501&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Security Considerations for Flow Design",
+          "dcterms:publisher": "Salesforce Developers (Secure Coding Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-considerations-flow-design.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Unlock New Automation Possibilities With Spring '25 Flow Features",
+          "dcterms:publisher": "Salesforce Admins Blog (David Fromstein)",
+          "schema:url": "https://admin.salesforce.com/blog/2025/unlock-new-automation-possibilities-with-spring-25-flow-features-be-release-ready",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Accelerate Automation With Summer '25 Flow Features",
+          "dcterms:publisher": "Salesforce Admins Blog (Aleksandra Radovanovic)",
+          "schema:url": "https://admin.salesforce.com/blog/2025/accelerate-automation-with-summer-25-flow-features-be-release-ready",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Summer '25 Release: Enhance Your Screen Flows With Screen Actions",
+          "dcterms:publisher": "Salesforce Ben (Andreea Doroftei)",
+          "schema:url": "https://www.salesforceben.com/salesforce-summer-25-release-enhance-your-screen-flows-with-screen-actions/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/screen-actions.md",
+      "skos:altLabel": [
+        "Flow Screen Actions",
+        "Reactive Screen Actions",
+        "automatically triggered screen actions",
+        "screen action"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-table-screen-component"
+        },
+        {
+          "@id": "kt:flow-choice-resources"
+        },
+        {
+          "@id": "kt:custom-flow-screen-components"
+        },
+        {
+          "@id": "kt:get-records-element"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:autolaunched-flow"
+        },
+        {
+          "@id": "kt:flow-run-context"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:action-button-screen-component"
+        },
+        {
+          "@id": "kt:subflows"
+        }
+      ]
+    },
+    {
       "@id": "kt:screen-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "Screen Flow",
