@@ -24305,6 +24305,98 @@
       ]
     },
     {
+      "@id": "kt:external-lookup-and-indirect-lookup-relationships",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "External Lookup and Indirect Lookup Relationships",
+      "skos:definition": "The two relationship field types built for external objects: an external lookup links a child record to a parent external object by the parent's External ID, and an indirect lookup links an external child to a standard or custom parent by matching a unique external ID field on that parent instead of a Salesforce record ID.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "External Objects — Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_external_objects.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Quick Start: Salesforce Connect — Create an Indirect Lookup Relationship",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/quickstart-lightning-connect/quickstart-lightning-connect3",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Quick Start: Salesforce Connect — Create an External Lookup Relationship",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/quickstart-lightning-connect/quickstart-lightning-connect4",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "External IDs for Salesforce Connect External Objects — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_connector_external_id.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Platform App Builder Certification Handbook — External lookups",
+          "dcterms:publisher": "Packt via O'Reilly",
+          "schema:url": "https://www.oreilly.com/library/view/salesforce-platform-app/9781785283697/ch02s04.html",
+          "kto:sourceType": "textbook"
+        }
+      ],
+      "kto:file": "articles/data-model/external-lookup-and-indirect-lookup-relationships.md",
+      "skos:altLabel": [
+        "external lookup relationship",
+        "indirect lookup relationship",
+        "external lookup field",
+        "indirect lookup field",
+        "external object lookup types"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:object-relationships"
+        },
+        {
+          "@id": "kt:external-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        },
+        {
+          "@id": "kt:external-id-fields"
+        },
+        {
+          "@id": "kt:salesforce-connect"
+        },
+        {
+          "@id": "kt:page-layouts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:external-id-fields"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:salesforce-connect"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:apex-connector-framework"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        }
+      ]
+    },
+    {
       "@id": "kt:external-objects",
       "@type": "kto:Feature",
       "skos:prefLabel": "External Objects",
