@@ -14,7 +14,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:business-architecture` | `kt:capability-maps`, `kt:togaf` |
 | `kt:salesforce-commerce-api` | `kt:b2c-commerce`, `kt:composable-storefront` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
-| `kt:system-security-plan` | `kt:dfars-252-204-7012`, `kt:oscal` |
 | `kt:data-360-tagging-and-classification` | `kt:data-360-access-policies`, `kt:dynamic-data-masking-in-data-360` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
@@ -28,9 +27,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-ecosystem` | `kt:salesforce-inc` |
 | `kt:heroku-postgres` | `kt:heroku-connect` |
 | `kt:revenue-intelligence` | `kt:collaborative-forecasts` |
-| `kt:backup-and-recover-next` | `kt:backup-and-recover` |
 | `kt:dynamic-revenue-orchestrator` | `kt:revenue-cloud` |
 | `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
+| `kt:backup-and-recover-next` | `kt:backup-and-recover` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:actionable-relationship-center` | `kt:financial-services-cloud` |
 | `kt:iso-iec-25010` | `kt:non-functional-requirements` |
@@ -65,27 +64,27 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:large-language-models` | `kt:generative-ai` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:decision-matrices` | `kt:decision-tables` |
-| `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
 | `kt:shared-activities` | `kt:activity-data-model` |
+| `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:slds-linter` | `kt:salesforce-lightning-design-system` |
 | `kt:lightning-web-runtime` | `kt:lightning-out` |
 | `kt:science` | `kt:computer-science` |
 | `kt:software-engineering` | `kt:computer-science` |
 | `kt:b2c-commerce-developer-certification` | `kt:b2c-commerce-architect-certification` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:hmac-based-one-time-password` | `kt:time-based-one-time-password` |
-| `kt:ldap` | `kt:delegated-authentication` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
+| `kt:ldap` | `kt:delegated-authentication` |
 | `kt:apex-soap-web-services` | `kt:apex-rest-services` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
-| `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:isv-customer-debugger` | `kt:subscriber-support-console` |
+| `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
-| `kt:organization-wide-email-addresses` | `kt:email-alerts` |
 | `kt:client-to-authenticator-protocol` | `kt:webauthn` |
+| `kt:organization-wide-email-addresses` | `kt:email-alerts` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:headless-commerce` | `kt:composable-storefront` |
 | `kt:managed-runtime` | `kt:composable-storefront` |
@@ -96,8 +95,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:business-administration` | `kt:management` |
 | `kt:user-provisioning` | `kt:scim` |
 | `kt:omnichannel-inventory` | `kt:salesforce-order-management` |
-| `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:einstein-prediction-builder` | `kt:einstein-next-best-action` |
+| `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
+| `kt:security-assessment-report` | `kt:system-security-plan` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:signup-request-api` | `kt:trialforce` |

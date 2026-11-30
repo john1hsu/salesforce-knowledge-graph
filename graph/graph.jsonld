@@ -59209,6 +59209,104 @@
       ]
     },
     {
+      "@id": "kt:system-security-plan",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "System Security Plan (SSP)",
+      "skos:definition": "The formal document that describes a system's security requirements, its authorization boundary and the controls in place or planned to meet those requirements; the centerpiece of a NIST Risk Management Framework or FedRAMP authorization package, written by the cloud provider for its offering and by each agency for its own use of a cloud service such as Salesforce.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "system security plan - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/system_security_plan/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Guide for Developing Security Plans for Information Technology Systems (SP 800-18 Rev 1)",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://www.nist.gov/node/562616",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "SP 800-18 Rev. 2, Developing Security, Privacy, and Cybersecurity Supply Chain Risk Management Plans for Systems",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/18/r2/ipd",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "System Security Plan (SSP) - FedRAMP Legacy Documentation",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://fedramp.gov/legacy/playbook/csp/authorization/ssp/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Managing Your SSP - FedRAMP Consolidated Rules for 2026",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://fedramp.gov/2026/agencies/use/initial/ssp/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FedRAMP SSP Contents (SSP template to OSCAL mapping)",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://automate.fedramp.gov/documentation/ssp/4-ssp-template-to-oscal-mapping",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/system-security-plan.md",
+      "skos:altLabel": [
+        "SSP",
+        "system security plan",
+        "information system security plan",
+        "FedRAMP SSP",
+        "agency system security plan",
+        "NIST SP 800-18 security plan"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:nist-risk-management-framework"
+        },
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:plan-of-action-and-milestones"
+        },
+        {
+          "@id": "kt:oscal"
+        },
+        {
+          "@id": "kt:shared-responsibility-model"
+        },
+        {
+          "@id": "kt:security-assessment-report"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:nist-sp-800-53"
+        },
+        {
+          "@id": "kt:fips-199"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:authority-to-operate"
+        }
+      ]
+    },
+    {
       "@id": "kt:trust-services-criteria",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Trust Services Criteria",
