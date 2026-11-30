@@ -48711,6 +48711,99 @@
       ]
     },
     {
+      "@id": "kt:runtime-fabric",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Anypoint Runtime Fabric",
+      "skos:definition": "MuleSoft's customer-managed runtime plane that deploys Mule applications and API proxies onto a Kubernetes cluster the customer owns, while Anypoint Platform's cloud control plane manages them through an in-cluster agent.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Anypoint Runtime Fabric Overview",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-fabric/latest/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Installing Runtime Fabric Using RTFCTL",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-fabric/latest/install-self-managed",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint Runtime Fabric Security Architecture",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-fabric/latest/security-architecture",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deployment Options",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-manager/deployment-strategies",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learn Deployment Models for Mule Applications (Anypoint Platform Deployment and Management of APIs)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/anypoint-platform-deployment-and-management-of-apis/learn-deployment-models-for-mule-applications",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/runtime-fabric.md",
+      "skos:altLabel": [
+        "Runtime Fabric",
+        "RTF",
+        "MuleSoft Runtime Fabric"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:cloudhub-2"
+        },
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        },
+        {
+          "@id": "kt:data-residency"
+        },
+        {
+          "@id": "kt:kubernetes"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:mule-runtime-engine"
+        },
+        {
+          "@id": "kt:mutual-tls-authentication"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:cloudhub-2"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-apis",
       "@type": "kto:Concept",
       "skos:prefLabel": "Salesforce APIs",
