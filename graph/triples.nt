@@ -10302,6 +10302,29 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/knowledge-base> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/knowledge-base> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/knowledge-base> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2000/01/rdf-schema#label> "Kubernetes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2004/02/skos/core#altLabel> "K8s" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2004/02/skos/core#altLabel> "container orchestration platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/cloud-computing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2004/02/skos/core#definition> "A portable, extensible, open-source platform, open-sourced by Google in 2014, for managing containerized workloads and services through declarative configuration and automation; in the Salesforce ecosystem it is the customer-run substrate for MuleSoft Runtime Fabric and the compute layer behind parts of Data Cloud." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kubernetes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/anypoint-monitoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hyperforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/runtime-fabric> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-as-a-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-containers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kubernetes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-data-volumes> <http://purl.org/dc/terms/created> "2026-11-02" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-data-volumes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-data-volumes> <http://www.w3.org/2000/01/rdf-schema#label> "Large Data Volumes" .
@@ -28243,6 +28266,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/knowledge-base/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/knowledge-base/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/knowledge-base/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.api.meta/api/sforce_api_guidelines_knowledge.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s1> <http://purl.org/dc/terms/publisher> "The Kubernetes Authors (CNCF)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s1> <http://purl.org/dc/terms/title> "Overview (Kubernetes Documentation)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s1> <https://schema.org/url> "https://kubernetes.io/docs/concepts/overview/?pubDate=20261012" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s2> <http://purl.org/dc/terms/publisher> "The Kubernetes Authors (CNCF)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s2> <http://purl.org/dc/terms/title> "Kubernetes Components (Kubernetes Documentation)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s2> <https://schema.org/url> "https://kubernetes.io/docs/concepts/overview/components/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s3> <http://purl.org/dc/terms/publisher> "MuleSoft (Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s3> <http://purl.org/dc/terms/title> "Requirements and Limitations for Runtime Fabric" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s3> <https://schema.org/url> "https://docs.mulesoft.com/runtime-fabric/latest/limitations-self" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s4> <http://purl.org/dc/terms/publisher> "Salesforce Engineering" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s4> <http://purl.org/dc/terms/title> "Data Cloud Migrates From Amazon EC2 to Kubernetes in 6 Months" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s4> <https://schema.org/url> "https://engineering.salesforce.com/data-clouds-lightning-fast-migration-from-amazon-ec2-to-kubernetes-in-6-months/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s5> <http://purl.org/dc/terms/publisher> "National Institute of Standards and Technology" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s5> <http://purl.org/dc/terms/title> "Application Container Security Guide (NIST SP 800-190)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kubernetes/s5> <https://schema.org/url> "https://csrc.nist.gov/pubs/sp/800/190/final" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/large-data-volumes/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/large-data-volumes/s1> <http://purl.org/dc/terms/title> "Best Practices for Deployments with Large Data Volumes: Introduction" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/large-data-volumes/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

@@ -51999,6 +51999,87 @@
       ]
     },
     {
+      "@id": "kt:kubernetes",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Kubernetes",
+      "skos:definition": "A portable, extensible, open-source platform, open-sourced by Google in 2014, for managing containerized workloads and services through declarative configuration and automation; in the Salesforce ecosystem it is the customer-run substrate for MuleSoft Runtime Fabric and the compute layer behind parts of Data Cloud.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Overview (Kubernetes Documentation)",
+          "dcterms:publisher": "The Kubernetes Authors (CNCF)",
+          "schema:url": "https://kubernetes.io/docs/concepts/overview/?pubDate=20261012",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Kubernetes Components (Kubernetes Documentation)",
+          "dcterms:publisher": "The Kubernetes Authors (CNCF)",
+          "schema:url": "https://kubernetes.io/docs/concepts/overview/components/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Requirements and Limitations for Runtime Fabric",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-fabric/latest/limitations-self",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Cloud Migrates From Amazon EC2 to Kubernetes in 6 Months",
+          "dcterms:publisher": "Salesforce Engineering",
+          "schema:url": "https://engineering.salesforce.com/data-clouds-lightning-fast-migration-from-amazon-ec2-to-kubernetes-in-6-months/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Application Container Security Guide (NIST SP 800-190)",
+          "dcterms:publisher": "National Institute of Standards and Technology",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/190/final",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/kubernetes.md",
+      "skos:altLabel": [
+        "K8s",
+        "container orchestration platform"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hyperforce"
+        },
+        {
+          "@id": "kt:mule-runtime-engine"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:runtime-fabric"
+        },
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:platform-as-a-service"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:application-containers"
+        }
+      ]
+    },
+    {
       "@id": "kt:large-data-volumes",
       "@type": "kto:Concept",
       "skos:prefLabel": "Large Data Volumes",
