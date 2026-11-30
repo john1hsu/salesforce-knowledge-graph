@@ -28415,6 +28415,107 @@
       ]
     },
     {
+      "@id": "kt:apex-schema-describe-methods",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Schema Describe Methods",
+      "skos:definition": "The Apex Schema namespace methods and result classes (getGlobalDescribe, describeSObjects, DescribeSObjectResult, DescribeFieldResult) that let code inspect an org's objects, fields, record types, picklists and the running user's object and field access at runtime instead of hard-coding metadata.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-11-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Reference Guide: Schema Class",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_methods_system_schema.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Understanding Apex Describe Information",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/pages/apex_dynamic_describe_objects_understanding.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: DescribeSObjectResult Class",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_sobject_describe.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: DescribeFieldResult Class",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_fields_describe.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Using Field Tokens",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_dynamic_field_tokens.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Dynamic Apex",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_dynamic.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/apex-schema-describe-methods.md",
+      "skos:altLabel": [
+        "Apex describe",
+        "Schema describe",
+        "Schema.getGlobalDescribe",
+        "Schema.describeSObjects",
+        "DescribeSObjectResult",
+        "DescribeFieldResult",
+        "Apex describe information"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        },
+        {
+          "@id": "kt:dynamic-apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dynamic-soql"
+        },
+        {
+          "@id": "kt:field-sets"
+        },
+        {
+          "@id": "kt:record-types"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:apex-user-mode"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:dynamic-soql"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:field-level-security"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:security-stripinaccessible"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-security-with-sharing",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Apex Sharing Keywords",
