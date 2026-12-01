@@ -15,7 +15,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
 | `kt:omnichannel-inventory` | `kt:salesforce-commerce-api`, `kt:salesforce-order-management` |
-| `kt:role-based-access-control` | `kt:access-control-models`, `kt:attribute-based-access-control` |
+| `kt:separation-of-duties` | `kt:access-control-models`, `kt:role-based-access-control` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-archive` | `kt:archiving-strategy` |
@@ -59,16 +59,17 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:aws-lambda` | `kt:amazon-connect` |
 | `kt:ui-api` | `kt:field-dependencies` |
+| `kt:science` | `kt:computer-science` |
+| `kt:software-engineering` | `kt:computer-science` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:apex-stub-api` | `kt:apex-mocks` |
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
-| `kt:science` | `kt:computer-science` |
-| `kt:software-engineering` | `kt:computer-science` |
+| `kt:xacml` | `kt:attribute-based-access-control` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:shared-activities` | `kt:activity-data-model` |
-| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
+| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:b2c-commerce-developer-certification` | `kt:b2c-commerce-architect-certification` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
@@ -78,11 +79,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:ldap` | `kt:delegated-authentication` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:apex-soap-web-services` | `kt:apex-rest-services` |
-| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:open-commerce-api` | `kt:salesforce-commerce-api` |
 | `kt:shopper-login-and-api-access-service` | `kt:salesforce-commerce-api` |
+| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:isv-customer-debugger` | `kt:subscriber-support-console` |
-| `kt:xacml` | `kt:attribute-based-access-control` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
@@ -91,8 +91,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:business-administration` | `kt:management` |
 | `kt:user-provisioning` | `kt:scim` |
-| `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:einstein-prediction-builder` | `kt:einstein-next-best-action` |
+| `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:security-assessment-report` | `kt:system-security-plan` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
@@ -105,12 +105,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-classic` | `kt:lightning-experience` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
-| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
+| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
-| `kt:separation-of-duties` | `kt:access-control-models` |
 | `kt:digital-accessibility` | `kt:section-508-accessibility` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
@@ -119,8 +118,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:app-manager` | `kt:app-launcher` |
 | `kt:lightning-apps` | `kt:app-launcher` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:json` | `kt:apex-json-serialization` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:json` | `kt:apex-json-serialization` |
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |

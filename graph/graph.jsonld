@@ -64906,6 +64906,101 @@
       ]
     },
     {
+      "@id": "kt:role-based-access-control",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Role-Based Access Control",
+      "skos:definition": "An access control model, standardised by NIST and ANSI/INCITS 359, in which permissions are attached to roles that mirror job functions and users gain permissions only through the roles they hold; in Salesforce its ideas map most closely to permission sets and permission set groups, not to the feature named Role.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Role Based Access Control (project overview)",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/Projects/Role-Based-Access-Control",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Role Based Access Control: FAQs",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/Projects/Role-Based-Access-Control/faqs",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ANSI INCITS 359-2004: American National Standard for Information Technology – Role Based Access Control",
+          "dcterms:publisher": "ANSI / InterNational Committee for Information Technology Standards (copy hosted by University of Oslo)",
+          "schema:url": "https://uio.no/studier/emner/matnat/ifi/IN2120/h18/docs/rbac-2004.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Manage Salesforce Object Access (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data_security/data_security_objects",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create & Assign Permission Set Groups (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/permission-set-groups/create-a-permission-set-group",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Admin's Guide to Profiles and Permissions",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2026/the-salesforce-admins-guide-to-profiles-and-permissions",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/role-based-access-control.md",
+      "skos:altLabel": [
+        "RBAC",
+        "role based access control",
+        "role-based security",
+        "ANSI INCITS 359",
+        "NIST RBAC model"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:access-control-models"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:permission-set-groups"
+        },
+        {
+          "@id": "kt:profiles"
+        },
+        {
+          "@id": "kt:role-hierarchy"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:access-control-models"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:attribute-based-access-control"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:separation-of-duties"
+        }
+      ]
+    },
+    {
       "@id": "kt:role-hierarchy",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Role Hierarchy",
