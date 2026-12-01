@@ -65,11 +65,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:computer-science` |
 | `kt:software-engineering` | `kt:computer-science` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:shared-activities` | `kt:activity-data-model` |
+| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
-| `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
+| `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:slds-linter` | `kt:salesforce-lightning-design-system` |
 | `kt:b2c-commerce-developer-certification` | `kt:b2c-commerce-architect-certification` |
@@ -87,10 +87,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:organization-wide-email-addresses` | `kt:email-alerts` |
 | `kt:omnichannel-inventory` | `kt:salesforce-order-management` |
-| `kt:translation-workbench` | `kt:custom-labels` |
-| `kt:business-administration` | `kt:management` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
+| `kt:business-administration` | `kt:management` |
 | `kt:user-provisioning` | `kt:scim` |
+| `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:einstein-prediction-builder` | `kt:einstein-next-best-action` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:security-assessment-report` | `kt:system-security-plan` |
@@ -98,8 +98,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:signup-request-api` | `kt:trialforce` |
 | `kt:application-containers` | `kt:kubernetes` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:hl7-v2` | `kt:fhir` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:salesforce-classic` | `kt:lightning-experience` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
@@ -115,11 +115,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:wcag` | `kt:section-508-accessibility` |
-| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:app-manager` | `kt:app-launcher` |
 | `kt:lightning-apps` | `kt:app-launcher` |
-| `kt:json` | `kt:apex-json-serialization` |
+| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:json` | `kt:apex-json-serialization` |
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -133,7 +133,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
-| `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
@@ -143,6 +142,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:messaging-for-in-app-and-web` | `kt:einstein-bots` |
+| `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:salesforce-private-connect` | `kt:private-connect-for-data-360` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

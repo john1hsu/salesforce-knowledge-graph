@@ -8130,6 +8130,9 @@
         },
         {
           "@id": "kt:custom-labels"
+        },
+        {
+          "@id": "kt:flow-variables"
         }
       ],
       "kto:contrastsWith": [
@@ -8956,6 +8959,95 @@
       "kto:partOf": [
         {
           "@id": "kt:process-automation"
+        }
+      ]
+    },
+    {
+      "@id": "kt:flow-variables",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Variables",
+      "skos:definition": "A Flow Builder resource that holds a changeable value (text, number, date, Boolean, record or another type) for one flow interview, optionally exposed as an input or output so subflows, pages, buttons and APIs can pass data in and out.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understanding and Creating Flow Variables",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-basics/learn-about-flow-variables",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Make the Most of Global Variables and Values",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-and-actions-in-flows/global-variables-values",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Combine Variables and Data Elements",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-and-actions-in-flows/combine-variables-data-elements",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Run a Flow Within a Flow",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-build-logic/run-flow-within-flow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How and When to Make Variables Available for Input or Output in Flow",
+          "dcterms:publisher": "Salesforce Time",
+          "schema:url": "https://salesforcetime.com/2024/11/26/how-and-when-to-make-variables-available-for-input-or-output-in-flow/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Salesforce Flow Resources Explained: Variables, Constants, Formulas, and More",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforce-flow-resources-explained-variables-constants-formulas-and-more/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/automation/flow-variables.md",
+      "skos:altLabel": [
+        "flow variable",
+        "flow variable resource",
+        "record variable",
+        "collection variable",
+        "flow input variable",
+        "flow output variable"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-assignment-element"
+        },
+        {
+          "@id": "kt:get-records-element"
+        },
+        {
+          "@id": "kt:subflows"
+        },
+        {
+          "@id": "kt:flow-choice-resources"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:flow-formula-resources"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:screen-flow"
         }
       ]
     },

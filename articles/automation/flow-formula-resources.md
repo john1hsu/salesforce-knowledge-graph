@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:flow-builder]
-related: [kt:record-triggered-flow, kt:workflow-rules, kt:custom-labels]
+related: [kt:record-triggered-flow, kt:workflow-rules, kt:custom-labels, kt:flow-variables]
 relations:
   - {predicate: contrastsWith, object: kt:formula-fields}
   - {predicate: governedBy, object: kt:flow-limits}

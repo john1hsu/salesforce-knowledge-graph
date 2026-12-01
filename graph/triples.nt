@@ -8289,6 +8289,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> <http://www.w3.org/2004/02/skos/core#definition> "A read-only Flow Builder resource that calculates a value from a formula expression each time the flow references it, used in assignments, decisions and entry conditions." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> <http://www.w3.org/2004/02/skos/core#prefLabel> "Flow Formula Resources" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-triggered-flow> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/workflow-rules> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-formula-resources/s1> .
@@ -8548,6 +8549,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-trigger-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/process-automation> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-trigger-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-trigger-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2000/01/rdf-schema#label> "Flow Variables" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#altLabel> "collection variable" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#altLabel> "flow input variable" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#altLabel> "flow output variable" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#altLabel> "flow variable resource" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#altLabel> "flow variable" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#altLabel> "record variable" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#definition> "A Flow Builder resource that holds a changeable value (text, number, date, Boolean, record or another type) for one flow interview, optionally exposed as an input or output so subflows, pages, buttons and APIs can pass data in and out." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#prefLabel> "Flow Variables" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-assignment-element> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-choice-resources> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/get-records-element> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/subflows> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-triggered-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-formula-resources> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-versioning> <http://purl.org/dc/terms/created> "2026-11-09" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-versioning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-versioning> <http://www.w3.org/2000/01/rdf-schema#label> "Flow Versioning" .
@@ -26709,6 +26738,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-trigger-explorer/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-trigger-explorer/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-trigger-explorer/s4> <https://schema.org/url> "https://admin.salesforce.com/blog/2022/use-flow-trigger-explorer-to-easily-view-all-of-your-record-triggered-flows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s1> <http://purl.org/dc/terms/title> "Understanding and Creating Flow Variables" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/flow-basics/learn-about-flow-variables" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s2> <http://purl.org/dc/terms/title> "Make the Most of Global Variables and Values" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/data-and-actions-in-flows/global-variables-values" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s3> <http://purl.org/dc/terms/title> "Combine Variables and Data Elements" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/data-and-actions-in-flows/combine-variables-data-elements" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s4> <http://purl.org/dc/terms/title> "Run a Flow Within a Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/flow-build-logic/run-flow-within-flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s5> <http://purl.org/dc/terms/publisher> "Salesforce Time" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s5> <http://purl.org/dc/terms/title> "How and When to Make Variables Available for Input or Output in Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s5> <https://schema.org/url> "https://salesforcetime.com/2024/11/26/how-and-when-to-make-variables-available-for-input-or-output-in-flow/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s6> <http://purl.org/dc/terms/publisher> "Salesforce Ben" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s6> <http://purl.org/dc/terms/title> "Salesforce Flow Resources Explained: Variables, Constants, Formulas, and More" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-variables/s6> <https://schema.org/url> "https://www.salesforceben.com/salesforce-flow-resources-explained-variables-constants-formulas-and-more/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-versioning/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-versioning/s1> <http://purl.org/dc/terms/title> "General Flow Limits" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-versioning/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
