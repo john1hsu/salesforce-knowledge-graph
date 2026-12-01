@@ -16755,6 +16755,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2000/01/rdf-schema#label> "OAuth 2.0 SAML Bearer Assertion Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "OAuth 2.0 SAML Bearer Assertion Flow for Previously Authorized Apps" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 7522 bearer grant" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "SAML 2.0 bearer grant" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "SAML bearer assertion flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "SAML bearer flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-flows-in-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#definition> "Salesforce's implementation of the RFC 7522 SAML 2.0 bearer authorization grant: a client signs a SAML 2.0 assertion with the private key behind a certificate registered on a connected app and exchanges it at the token endpoint for an access token for a user who has already authorized the app, with no login prompt and no refresh token." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#prefLabel> "OAuth 2.0 SAML Bearer Assertion Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/my-domain> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/single-sign-on-saml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/jwt-bearer-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/connected-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#implements> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <http://purl.org/dc/terms/created> "2026-11-21" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <http://www.w3.org/2000/01/rdf-schema#label> "Sandbox Preview" .
@@ -35125,6 +35152,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-2-0/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-2-0/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-2-0/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/identity_login/identity_login_sso" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> <http://purl.org/dc/terms/title> "OAuth 2.0 SAML Bearer Assertion Flow for Previously Authorized Apps" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=remoteaccess_oauth_SAML_bearer_flow.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s2> <http://purl.org/dc/terms/title> "RFC 7522: Security Assertion Markup Language (SAML) 2.0 Profile for OAuth 2.0 Client Authentication and Authorization Grants" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s2> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc7522" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s3> <http://purl.org/dc/terms/title> "OAuth Authorization Flows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=remoteaccess_oauth_flows.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> <http://purl.org/dc/terms/title> "Integrating Multiple Orgs using the OAuth 2.0 SAML Bearer Assertion Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/isv/2015/04/integrating-multi-orgs-using-oauth" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s1> <http://purl.org/dc/terms/title> "Access Sandbox Preview for New Features (Salesforce Releases)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

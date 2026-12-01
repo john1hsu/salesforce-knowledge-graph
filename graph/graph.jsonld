@@ -44157,6 +44157,92 @@
       ]
     },
     {
+      "@id": "kt:saml-bearer-assertion-flow",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "OAuth 2.0 SAML Bearer Assertion Flow",
+      "skos:definition": "Salesforce's implementation of the RFC 7522 SAML 2.0 bearer authorization grant: a client signs a SAML 2.0 assertion with the private key behind a certificate registered on a connected app and exchanges it at the token endpoint for an access token for a user who has already authorized the app, with no login prompt and no refresh token.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "OAuth 2.0 SAML Bearer Assertion Flow for Previously Authorized Apps",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=remoteaccess_oauth_SAML_bearer_flow.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 7522: Security Assertion Markup Language (SAML) 2.0 Profile for OAuth 2.0 Client Authentication and Authorization Grants",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc7522",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "OAuth Authorization Flows",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=remoteaccess_oauth_flows.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integrating Multiple Orgs using the OAuth 2.0 SAML Bearer Assertion Flow",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/isv/2015/04/integrating-multi-orgs-using-oauth",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/identity/saml-bearer-assertion-flow.md",
+      "skos:altLabel": [
+        "SAML bearer flow",
+        "SAML bearer assertion flow",
+        "SAML 2.0 bearer grant",
+        "RFC 7522 bearer grant",
+        "OAuth 2.0 SAML Bearer Assertion Flow for Previously Authorized Apps"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:oauth-2-flows-in-salesforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        },
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:saml-2-0"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:jwt-bearer-flow"
+        }
+      ]
+    },
+    {
       "@id": "kt:scim",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "SCIM (System for Cross-domain Identity Management)",
