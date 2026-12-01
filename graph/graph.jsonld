@@ -33826,6 +33826,96 @@
       ]
     },
     {
+      "@id": "kt:agentexchange-app-analytics",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "AgentExchange App Analytics",
+      "skos:definition": "The ISV partner feature that delivers usage data about how subscribers use a security-reviewed managed package, as CSV downloads of package usage logs, monthly package usage summaries and subscriber snapshots, requested through the AppAnalyticsQueryRequest object in the License Management Org.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Track Package Usage with AppExchange App Analytics (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packageGuide/app_analytics_intro.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Download Package Usage Logs, Package Usage Summaries, and Subscriber Snapshots",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.246.0.pkg2_dev.meta/pkg2_dev/app_analytics_download_mp_logs.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Package Usage Logs (Second-Generation Managed Packaging Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.262.0.pkg2_dev.meta/pkg2_dev/app_analytics_managed_package_log_files.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "App Analytics Use Cases",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/app-analytics-use-cases.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Explore AgentExchange App Analytics (Partner Intelligence Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/appexchange-partner-intelligence-basics/explore-appexchange-app-analytics",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Retrieve and Automate App Analytics Data (Partner Intelligence Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/appexchange-partner-intelligence-basics/retrieve-and-automate-app-analytics-data",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/agentexchange-app-analytics.md",
+      "skos:altLabel": [
+        "AppExchange App Analytics",
+        "App Analytics",
+        "ISV App Analytics",
+        "package usage analytics"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:license-management-app"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:subscriber-support-console"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        },
+        {
+          "@id": "kt:first-generation-managed-packages"
+        },
+        {
+          "@id": "kt:agentexchange"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:appexchange-security-review"
+        },
+        {
+          "@id": "kt:partner-business-org"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:scheduled-apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:agentexchange-go-to-market-app",
       "@type": "kto:Tool",
       "skos:prefLabel": "AgentExchange Go-To-Market App",
@@ -36084,6 +36174,9 @@
         }
       ],
       "skos:related": [
+        {
+          "@id": "kt:agentexchange-app-analytics"
+        },
         {
           "@id": "kt:first-generation-managed-packages"
         },
