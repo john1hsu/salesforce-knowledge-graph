@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:process-automation]
-related: [kt:workflow-rules, kt:record-triggered-flow, kt:approval-processes]
+related: [kt:workflow-rules, kt:record-triggered-flow, kt:approval-processes, kt:send-email-action]
 relations:
   - {predicate: consumedBy, object: kt:flow-builder}
   - {predicate: integratesWith, object: kt:invocable-actions-api}

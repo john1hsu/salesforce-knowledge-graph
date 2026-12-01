@@ -7053,6 +7053,9 @@
         },
         {
           "@id": "kt:approval-processes"
+        },
+        {
+          "@id": "kt:send-email-action"
         }
       ],
       "kto:consumedBy": [
@@ -10725,6 +10728,97 @@
         },
         {
           "@id": "kt:autolaunched-flow"
+        }
+      ]
+    },
+    {
+      "@id": "kt:send-email-action",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Send Email Action (Flow)",
+      "skos:definition": "The standard Flow action (API name emailSimple) that sends an email whose recipients, sender, subject, body, template, attachments and activity logging are supplied as inputs at run time, instead of being fixed in a reusable Setup definition like an email alert.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Simple Email Actions (Actions Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_email_simple.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data and Actions in Flows: Communicate Using the Action Element",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/it/content/learn/modules/data-and-actions-in-flows/communicate-with-users-flow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Build a Donor Email Flow for NPSP: Create a Preview Screen and Send Email Action",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/build-a-donor-email-flow-for-nonprofit-success-pack-npsp/create-a-preview-screen-and-send-email-action",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How to Effectively Use the Send Email Action in Salesforce Flow: A Deep Dive",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/how-to-effectively-use-the-send-email-action-in-salesforce-flow-a-deep-dive/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/send-email-action.md",
+      "skos:altLabel": [
+        "Send Email action",
+        "Simple Email Actions",
+        "emailSimple",
+        "flow send email action",
+        "Send Email core action"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:process-automation"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:custom-notifications"
+        },
+        {
+          "@id": "kt:email-to-case"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:email-alerts"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:invocable-actions-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:email-templates"
+        },
+        {
+          "@id": "kt:organization-wide-email-addresses"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:activity-data-model"
         }
       ]
     },
