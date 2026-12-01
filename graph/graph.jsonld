@@ -47479,6 +47479,99 @@
       ]
     },
     {
+      "@id": "kt:cloudhub",
+      "@type": "kto:Product",
+      "skos:prefLabel": "CloudHub",
+      "skos:definition": "MuleSoft's original fully managed iPaaS runtime plane, which runs each Mule application on one or more dedicated, VM-based workers in regional worker clouds, with platform services for load balancing, persistent queues, VPCs and logging.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "CloudHub Architecture",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/cloudhub/cloudhub-architecture",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CloudHub High Availability Features",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-manager/cloudhub-fabric",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CloudHub FAQ",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/cloudhub/cloudhub-faq",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Plan the Migration (Migrate from CloudHub to CloudHub 2.0)",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/cloudhub-2/ch2-migration-plan",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "When to use CloudHub vs. Runtime Fabric",
+          "dcterms:publisher": "Salesforce (MuleSoft)",
+          "schema:url": "https://www.salesforce.com/blog/cloudhub-vs-runtime-fabric/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/cloudhub.md",
+      "skos:altLabel": [
+        "CloudHub 1.0",
+        "MuleSoft CloudHub",
+        "CH1",
+        "Anypoint CloudHub"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        },
+        {
+          "@id": "kt:mule-runtime-engine"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        },
+        {
+          "@id": "kt:anypoint-mq"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:mule-runtime-engine"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:runtime-fabric"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:cloudhub-2"
+        }
+      ]
+    },
+    {
       "@id": "kt:composite-api",
       "@type": "kto:API",
       "skos:prefLabel": "Composite API",
