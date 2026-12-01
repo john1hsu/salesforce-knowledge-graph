@@ -64697,6 +64697,108 @@
       ]
     },
     {
+      "@id": "kt:organization-wide-email-addresses",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Organization-Wide Email Addresses",
+      "skos:definition": "Shared, verified sender addresses (the OrgWideEmailAddress object) that let users, automation and Apex send Salesforce email as a team or department instead of an individual user, with access limited by profile or permission set and one address optionally designated as the org's default no-reply sender.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Organization-Wide Email Addresses",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewHelpDoc?id=orgwide_email.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OrgWideEmailAddress (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_orgwideemailaddress.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SingleEmailMessage Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_classes_email_outbound_single.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Org-Wide Email Addresses in Salesforce – Why Do I Need Them?",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/org-wide-email-addresses-what-are-they-and-why-do-i-need-them/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "How Salesforce Admins Can Override Default System Email Addresses",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/how-salesforce-admins-can-override-default-system-email-addresses/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Salesforce's New Email Domain Verification Explained",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforces-new-email-domain-verification-explained/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/organization-wide-email-addresses.md",
+      "skos:altLabel": [
+        "org-wide email address",
+        "org-wide email addresses",
+        "OWEA",
+        "OrgWideEmailAddress",
+        "default no-reply address"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-administration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:guest-user-record-access"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:email-templates"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:email-alerts"
+        },
+        {
+          "@id": "kt:send-email-action"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:profiles"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:email-domain-verification"
+        },
+        {
+          "@id": "kt:dkim-keys"
+        }
+      ]
+    },
+    {
       "@id": "kt:partner-community-licenses",
       "@type": "kto:Product",
       "skos:prefLabel": "Partner Community Licenses",
