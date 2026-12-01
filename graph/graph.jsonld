@@ -51180,6 +51180,87 @@
       ]
     },
     {
+      "@id": "kt:apex-heap-size-limit",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Apex Heap Size Limit",
+      "skos:definition": "The per-transaction Apex governor on memory held by a transaction's variables and objects: 10 MB synchronous, 25 MB asynchronous and 50 MB for email services in the current Execution Governors table; exceeding it throws an uncatchable System.LimitException.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_gov_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Running Apex within Governor Execution Limits (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_limits_tips.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Working with Very Large SOQL Queries (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_SOQL_VLSQ.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tune Transactions (Trailhead module: App Development Without Limits)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-transactions",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/apex-heap-size-limit.md",
+      "skos:altLabel": [
+        "total heap size",
+        "Apex heap size too large",
+        "heap size limit exceeded",
+        "Apex heap limit"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-cpu-time-limit"
+        },
+        {
+          "@id": "kt:asynchronous-apex"
+        },
+        {
+          "@id": "kt:batch-apex"
+        },
+        {
+          "@id": "kt:soql-for-loops"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:apex-email-services"
+        },
+        {
+          "@id": "kt:limit-exception"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:limits-class"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multitenancy"
+        }
+      ]
+    },
+    {
       "@id": "kt:apexguru",
       "@type": "kto:Feature",
       "skos:prefLabel": "ApexGuru",

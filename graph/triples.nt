@@ -1283,6 +1283,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-hammer-test> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-hammer-test> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-hammer-test> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Heap Size Limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex heap limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex heap size too large" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#altLabel> "heap size limit exceeded" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#altLabel> "total heap size" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#definition> "The per-transaction Apex governor on memory held by a transaction's variables and objects: 10 MB synchronous, 25 MB asynchronous and 50 MB for email services in the current Execution Governors table; exceeding it throws an uncatchable System.LimitException." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex Heap Size Limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/asynchronous-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limit-exception> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multitenancy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limits-class> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-interfaces> <http://purl.org/dc/terms/created> "2026-11-27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-interfaces> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-interfaces> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Interfaces" .
@@ -19753,6 +19779,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-hammer-test/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-hammer-test/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-hammer-test/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/advanced-salesforce-release-readiness-strategies/test-new-features-before-a-release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s1> <http://purl.org/dc/terms/title> "Execution Governors and Limits (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_gov_limits.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s2> <http://purl.org/dc/terms/title> "Running Apex within Governor Execution Limits (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_limits_tips.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s3> <http://purl.org/dc/terms/title> "Working with Very Large SOQL Queries (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_SOQL_VLSQ.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s4> <http://purl.org/dc/terms/title> "Tune Transactions (Trailhead module: App Development Without Limits)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-heap-size-limit/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-transactions" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-interfaces/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-interfaces/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Interfaces (Winter '27, API version 68.0)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-interfaces/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
