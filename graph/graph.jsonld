@@ -25965,6 +25965,97 @@
       ]
     },
     {
+      "@id": "kt:field-usage-analysis",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Field Usage Analysis",
+      "skos:definition": "The practice of measuring, for each field on an object, whether it is populated and where its metadata is referenced (layouts, formulas, code, automation, reports), so admins can classify fields as active, unused or abandoned and retire them safely without breaking dependencies.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Clean Up Unused Fields and Field Configuration — Data Cleanup Fundamentals (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cleanup-fundamentals/clean-up-unused-fields-and-field-configuration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "MetadataComponentDependency — Tooling API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_api_objects_metadatacomponentdependency.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Where Is This Field Used With Vladimir Gerasimov — Salesforce Admins podcast",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2019/where-is-this-field-used-with-vladimir-gerasimov",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Run a Scan and Review the Findings — Salesforce Optimizer (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-optimizer/run-a-report-and-review-the-findings",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Where Is This Field Used? The Whereused Button in Salesforce",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/where-is-this-field-used-the-new-whereused-button-in-salesforce/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/data-model/field-usage-analysis.md",
+      "skos:altLabel": [
+        "unused field analysis",
+        "unused fields cleanup",
+        "field utilization analysis",
+        "abandoned fields",
+        "Where is this used? button",
+        "WhereUsed button"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:technical-debt-in-salesforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:custom-fields"
+        },
+        {
+          "@id": "kt:data-dictionary"
+        },
+        {
+          "@id": "kt:deleted-fields-and-field-undelete"
+        },
+        {
+          "@id": "kt:org-check"
+        },
+        {
+          "@id": "kt:salesforce-optimizer"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:dependency-api"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:object-limits-and-allocations"
+        }
+      ]
+    },
+    {
       "@id": "kt:formula-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Formula Fields",

@@ -7955,6 +7955,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-type-conversion> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-type-conversion> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-type-conversion> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2000/01/rdf-schema#label> "Field Usage Analysis" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#altLabel> "Where is this used? button" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#altLabel> "WhereUsed button" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#altLabel> "abandoned fields" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#altLabel> "field utilization analysis" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#altLabel> "unused field analysis" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#altLabel> "unused fields cleanup" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-quality> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/technical-debt-in-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#definition> "The practice of measuring, for each field on an object, whether it is populated and where its metadata is referenced (layouts, formulas, code, automation, reports), so admins can classify fields as active, unused or abandoned and retire them safely without breaking dependencies." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#prefLabel> "Field Usage Analysis" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-dictionary> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deleted-fields-and-field-undelete> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-check> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-optimizer> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dependency-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-limits-and-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/field-usage-analysis> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/financial-services-cloud> <http://purl.org/dc/terms/created> "2026-11-12" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/financial-services-cloud> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/financial-services-cloud> <http://www.w3.org/2000/01/rdf-schema#label> "Financial Services Cloud" .
@@ -26502,6 +26531,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-type-conversion/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-type-conversion/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-type-conversion/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_field_conversion_no_events.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s1> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s1> <http://purl.org/dc/terms/title> "Clean Up Unused Fields and Field Configuration — Data Cleanup Fundamentals (Trailhead)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/data-cleanup-fundamentals/clean-up-unused-fields-and-field-configuration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s2> <http://purl.org/dc/terms/title> "MetadataComponentDependency — Tooling API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_api_objects_metadatacomponentdependency.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s3> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s3> <http://purl.org/dc/terms/title> "Where Is This Field Used With Vladimir Gerasimov — Salesforce Admins podcast" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s3> <https://schema.org/url> "https://admin.salesforce.com/blog/2019/where-is-this-field-used-with-vladimir-gerasimov" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s4> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s4> <http://purl.org/dc/terms/title> "Run a Scan and Review the Findings — Salesforce Optimizer (Trailhead)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/salesforce-optimizer/run-a-report-and-review-the-findings" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s5> <http://purl.org/dc/terms/publisher> "Salesforce Ben" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s5> <http://purl.org/dc/terms/title> "Where Is This Field Used? The Whereused Button in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/field-usage-analysis/s5> <https://schema.org/url> "https://www.salesforceben.com/where-is-this-field-used-the-new-whereused-button-in-salesforce/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/financial-services-cloud/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/financial-services-cloud/s1> <http://purl.org/dc/terms/title> "Meet Financial Services Cloud (Financial Services Cloud Basics)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/financial-services-cloud/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
