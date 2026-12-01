@@ -18980,6 +18980,90 @@
       ]
     },
     {
+      "@id": "kt:data-360-tagging-and-classification",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Data 360 Tagging and Classification",
+      "skos:definition": "The Data 360 governance capability that labels objects, fields and unstructured content with metadata tags arranged in a hierarchical taxonomy, applied manually or suggested by AI and propagated downstream, so that attribute-based access, masking and purpose policies can target categories of data instead of named fields.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Design Your Governance Strategy (Data 360 Data Governance Strategies)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-data-governance-strategies/design-your-governance-strategy",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Data 360 Governance (Data 360 Governance: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-governance-quick-look/get-to-know-data-cloud-governance",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Data Cloud Governance is Generally Available",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-data-cloud-governance-ga/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Data Cloud Governance: Protecting Your Data in the Agentic Landscape",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2025/data-cloud-governance-protecting-your-data-agentforce",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+      "skos:altLabel": [
+        "Data 360 tags",
+        "Data Cloud tagging and classification",
+        "AI tagging and classification",
+        "Data 360 AI tagging",
+        "Data 360 tag taxonomy",
+        "Data 360 tag propagation",
+        "Suggest Tags"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:unstructured-data-in-data-cloud"
+        },
+        {
+          "@id": "kt:identity-resolution"
+        },
+        {
+          "@id": "kt:zero-copy-data-federation"
+        },
+        {
+          "@id": "kt:data-spaces"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:data-360-access-policies"
+        },
+        {
+          "@id": "kt:dynamic-data-masking-in-data-360"
+        },
+        {
+          "@id": "kt:attribute-based-access-control"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:data-classification"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-actions",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data Actions",
