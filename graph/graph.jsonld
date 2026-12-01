@@ -60730,6 +60730,101 @@
       ]
     },
     {
+      "@id": "kt:separation-of-duties",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Separation of Duties",
+      "skos:definition": "The internal-control and access-control principle that no single person holds enough privileges to initiate, approve, record and reconcile the same activity alone; it is NIST SP 800-53 control AC-5 and a staple of Sarbanes-Oxley audits, and in Salesforce it is designed through job-function permission sets rather than all-powerful profiles.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Separation of Duty (SOD) - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/separation_of_duty",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Information Technology (IT) Access Control (AC) Standard, Version 5.5",
+          "dcterms:publisher": "U.S. Department of Education, Office of the Chief Information Officer",
+          "schema:url": "https://www.ed.gov/media/document/2025-access-control-standards-109732.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Segregation of Duties",
+          "dcterms:publisher": "Cornell University Division of Financial Services",
+          "schema:url": "https://finance.cornell.edu/node/904268",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "A Layperson's Guide to Internal Control Over Financial Reporting (ICFR)",
+          "dcterms:publisher": "Public Company Accounting Oversight Board",
+          "schema:url": "https://pcaobus.org/news-events/speeches/speech-detail/a-layperson-s-guide-to-internal-control-over-financial-reporting-(icfr)_112",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Essential Habits for Salesforce Admins: Get the Scoop on Security (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/essential-habits-for-salesforce-admins/get-the-scoop-on-security",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Admin's Guide to Profiles and Permissions",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2026/the-salesforce-admins-guide-to-profiles-and-permissions",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/separation-of-duties.md",
+      "skos:altLabel": [
+        "segregation of duties",
+        "SoD",
+        "separation of duty",
+        "NIST AC-5",
+        "incompatible duties",
+        "maker-checker"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:access-control-models"
+        },
+        {
+          "@id": "kt:coso-internal-control-framework"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:role-based-access-control"
+        },
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:permission-set-groups"
+        },
+        {
+          "@id": "kt:sarbanes-oxley-act"
+        },
+        {
+          "@id": "kt:governance-risk-and-compliance"
+        },
+        {
+          "@id": "kt:security-health-check"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:nist-sp-800-53"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ]
+    },
+    {
       "@id": "kt:shared-responsibility-model",
       "@type": "kto:Concept",
       "skos:prefLabel": "Shared Responsibility Model",
