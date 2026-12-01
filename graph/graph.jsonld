@@ -26645,6 +26645,9 @@
         },
         {
           "@id": "kt:external-objects"
+        },
+        {
+          "@id": "kt:self-relationships"
         }
       ],
       "kto:hasPart": [
@@ -27882,6 +27885,91 @@
       "kto:alternativeTo": [
         {
           "@id": "kt:object-manager"
+        }
+      ]
+    },
+    {
+      "@id": "kt:self-relationships",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Self-Relationships",
+      "skos:definition": "A lookup relationship from an object to itself, so that one record points at another record of the same object (Parent Account on Account, Parent Campaign on Campaign, a custom Related Position on Position); it is the standard way to model hierarchies and peer links among records of one type outside the User object.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Data Modeling: Create Object Relationships (unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data_modeling/object_relationships",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Build a Data Model for a Recruiting App: Create Self Relationship with Position (Japanese edition)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ja/content/learn/projects/build-a-data-model-for-a-recruiting-app/self-relationship-positions-object",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Campaign Basics: Organize Marketing Campaigns (unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/campaign_basics/campaigns_basics_unit_2",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Field Reference Guide: Account (API v228 edition)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.228.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_Account.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Relationship Query Limitations (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_relationships_query_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Relationships Among Standard Objects and Fields (Object Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/relationships_among_objects.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/self-relationships.md",
+      "skos:altLabel": [
+        "self-relationship",
+        "self relationship",
+        "self-lookup",
+        "self-referencing lookup",
+        "recursive lookup relationship"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:object-relationships"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        },
+        {
+          "@id": "kt:lookup-filters"
+        },
+        {
+          "@id": "kt:junction-object"
+        },
+        {
+          "@id": "kt:account-hierarchy"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:hierarchical-relationships"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
         }
       ]
     },

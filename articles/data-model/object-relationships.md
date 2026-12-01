@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-architecture]
-related: [kt:salesforce-sharing-model, kt:external-objects]
+related: [kt:salesforce-sharing-model, kt:external-objects, kt:self-relationships]
 relations:
   - {predicate: hasPart, object: kt:lookup-vs-master-detail}
   - {predicate: hasPart, object: kt:junction-object}
