@@ -11918,6 +11918,97 @@
       ]
     },
     {
+      "@id": "kt:business-manager",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Business Manager",
+      "skos:definition": "The browser-based administration and merchandising console that every B2C Commerce (now Agentforce Commerce for B2C) instance hosts, split into Merchant Tools for site-level work such as catalogs, content, search and promotions, and Administration for organization-wide settings, sites, cartridge paths, code versions, replication and roles.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with Agentforce Commerce Business Manager (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cc-digital-for-developers/cc-business-manager",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Manage Your Storefront Effectively with Business Manager (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cc-digital/learn-about-digital-features",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Configuring B2C Commerce Sites (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/architecture-of-commerce-cloud-digital/cc-digital-configuration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create and Manage Sites for Development",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-managing-sites-for-dev.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Code Deployment",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-code-deployment.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Customize Business Manager",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-customize-business-manager.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/business-manager.md",
+      "skos:altLabel": [
+        "B2C Commerce Business Manager",
+        "Agentforce Commerce for B2C Business Manager",
+        "Commerce Cloud Business Manager"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:storefront-reference-architecture"
+        },
+        {
+          "@id": "kt:composable-storefront"
+        },
+        {
+          "@id": "kt:salesforce-commerce-api"
+        },
+        {
+          "@id": "kt:page-designer"
+        },
+        {
+          "@id": "kt:b2c-commerce-architect-certification"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:role-based-access-control"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:page-designer"
+        }
+      ]
+    },
+    {
       "@id": "kt:collaborative-forecasts",
       "@type": "kto:Feature",
       "skos:prefLabel": "Collaborative Forecasts",
