@@ -50146,6 +50146,99 @@
       ]
     },
     {
+      "@id": "kt:runtime-manager-agent",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Runtime Manager Agent",
+      "skos:definition": "A plugin installed inside a customer-hosted Mule runtime that connects it to Anypoint Runtime Manager, letting the cloud (or Private Cloud Edition) console register the server and deploy, control and monitor its applications.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Runtime Manager Agent",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-manager/runtime-manager-agent",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Runtime Manager Agent Architecture",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-manager/runtime-manager-agent-architecture",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Install or Update the Runtime Manager Agent",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/runtime-manager/installing-and-configuring-runtime-manager-agent",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Hybrid Standalone Runtimes Overview",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/hybrid-standalone/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Creating Servers",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/hybrid-standalone/creating-servers",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Explore Deployment Models for Mule Applications Effectively",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/anypoint-platform-deployment-and-management-of-apis/learn-deployment-models-for-mule-applications",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/runtime-manager-agent.md",
+      "skos:altLabel": [
+        "Mule agent",
+        "Mule Runtime Manager agent",
+        "amc_setup agent"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        },
+        {
+          "@id": "kt:runtime-fabric"
+        },
+        {
+          "@id": "kt:cloudhub-2"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:mule-runtime-engine"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:runtime-fabric"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-monitoring"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-apis",
       "@type": "kto:Concept",
       "skos:prefLabel": "Salesforce APIs",
