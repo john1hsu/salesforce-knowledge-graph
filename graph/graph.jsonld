@@ -30391,6 +30391,87 @@
       ]
     },
     {
+      "@id": "kt:b2c-commerce-developer-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "B2C Commerce Developer Certification",
+      "skos:definition": "Salesforce's credential for full-stack developers on B2C Commerce: a proctored 60-question, 105-minute exam with a 65% passing score and no prerequisite, weighted heavily toward application development (cartridges, ISML, controllers, hooks, jobs, OCAPI); Trailhead lists B2C Commerce Architect as its related next credential.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Certified B2C Commerce Developer Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298941&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Certification - Salesforce Certified B2C Commerce Developer",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/credentials/b2ccommercedeveloper",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certified B2C Commerce Developer Certification Exam Guide (Winter '19)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/resources2/certification-site/files/SGCertifiedB2CCommerceDeveloper.pdf",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Cartridges (B2C Commerce Storefront Reference Architecture)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-cartridges.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "B2C Commerce Cartridges: Get to Know B2C Commerce Cartridges",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2c-cartridges/b2c-cartridges-explore",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "B2C Commerce Developer Certification Maintenance (Spring '26)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2c-commerce-cloud-developer-certification-maintenance-spring-26",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/development/b2c-commerce-developer-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified B2C Commerce Developer",
+        "B2C Commerce Cloud Developer certification",
+        "Comm-Dev-101"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:storefront-reference-architecture"
+        },
+        {
+          "@id": "kt:business-manager"
+        },
+        {
+          "@id": "kt:composable-storefront"
+        },
+        {
+          "@id": "kt:javascript-developer-certification"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:b2c-commerce-architect-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:batch-apex-error-event",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "BatchApexErrorEvent",
