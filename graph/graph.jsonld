@@ -17960,6 +17960,100 @@
       ]
     },
     {
+      "@id": "kt:agentforce-mobile-sdk",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Agentforce Mobile SDK",
+      "skos:definition": "Salesforce's SDK for embedding Agentforce agents in native iOS and Android (and React Native) apps, either through a prebuilt, brandable chat UI or headlessly behind the app's own UI, connecting to an employee agent with the user's Salesforce credentials or to a service agent through an Enhanced Chat embedded service deployment.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Overview (Agentforce Mobile SDK Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce-mobile-sdk/guide/agentforce-mobile-sdk-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Before You Begin (Agentforce Mobile SDK Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce-mobile-sdk/guide/agentforce-mobile-sdk-before-you-begin.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integrate Agentforce SDK (Android, Agentforce Mobile SDK Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce-mobile-sdk/guide/agentforce-mobile-sdk-android-integration.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Requirements (React Native, Agentforce Mobile SDK Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce-mobile-sdk/guide/agentforce-mobile-sdk-react-native-requirements.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Unlock the Power of AI with Agentforce Mobile SDK (Agentforce Mobile SDK: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-mobile-sdk-quick-look/discover-the-agentforce-mobile-sdk",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Agentforce Mobile SDK - Integration Guide (AgentforceMobileSDK-Android)",
+          "dcterms:publisher": "Salesforce Open Source",
+          "schema:url": "https://opensource.salesforce.com/AgentforceMobileSDK-Android/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/agentforce-mobile-sdk.md",
+      "skos:altLabel": [
+        "Agentforce SDK for mobile",
+        "AgentforceMobileSDK",
+        "Agentforce Mobile SDK for iOS and Android"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mobile-sdk"
+        },
+        {
+          "@id": "kt:agentforce-employee-agents"
+        },
+        {
+          "@id": "kt:agent-api"
+        },
+        {
+          "@id": "kt:messaging-for-in-app-and-web"
+        },
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-generative-ai-setup"
+        },
+        {
+          "@id": "kt:oauth-2-flows-in-salesforce"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:agent-api"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:messaging-for-in-app-and-web"
+        }
+      ]
+    },
+    {
       "@id": "kt:agentforce-observability",
       "@type": "kto:Feature",
       "skos:prefLabel": "Agentforce Observability",
