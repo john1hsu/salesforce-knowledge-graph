@@ -11,7 +11,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:business-manager` | `kt:b2c-commerce`, `kt:storefront-reference-architecture` |
 | `kt:business-architecture` | `kt:capability-maps`, `kt:togaf` |
-| `kt:smartstore` | `kt:mobile-sdk`, `kt:mobile-sync` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
@@ -83,16 +82,16 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:isv-customer-debugger` | `kt:subscriber-support-console` |
 | `kt:xacml` | `kt:attribute-based-access-control` |
-| `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
+| `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:organization-wide-email-addresses` | `kt:email-alerts` |
-| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:business-administration` | `kt:management` |
+| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:user-provisioning` | `kt:scim` |
-| `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:einstein-prediction-builder` | `kt:einstein-next-best-action` |
+| `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:security-assessment-report` | `kt:system-security-plan` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
@@ -116,11 +115,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:wcag` | `kt:section-508-accessibility` |
+| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:app-manager` | `kt:app-launcher` |
 | `kt:lightning-apps` | `kt:app-launcher` |
-| `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:json` | `kt:apex-json-serialization` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -131,7 +130,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:apex-dml` | `kt:recycle-bin` |
 | `kt:apex-heap-size-limit` | `kt:apex-cpu-time-limit` |
 | `kt:dora` | `kt:nis2-directive` |
-| `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
@@ -139,6 +137,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:aws-privatelink` | `kt:private-connect-for-data-360` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
+| `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |

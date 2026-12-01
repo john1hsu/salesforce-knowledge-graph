@@ -32566,6 +32566,97 @@
       ]
     },
     {
+      "@id": "kt:smartstore",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "SmartStore",
+      "skos:definition": "The encrypted on-device database of the Salesforce Mobile SDK, built on SQLite, that stores JSON records in indexed \"soups\" inside user or global stores and lets custom mobile apps query them offline with query specs or Smart SQL.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SmartStore Soups",
+          "dcterms:publisher": "Salesforce Developers (Mobile SDK Development Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/offline-smartstore-soups.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SmartStore Stores",
+          "dcterms:publisher": "Salesforce Developers (Mobile SDK Development Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.mobile_sdk.meta/chatterapi/offline_store_types.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Using Global SmartStore",
+          "dcterms:publisher": "Salesforce Developers (Mobile SDK Development Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/offline-global-smartstore.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Retrieving Data from a Soup",
+          "dcterms:publisher": "Salesforce Developers (Mobile SDK Development Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/offline-query.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Smart SQL Queries",
+          "dcterms:publisher": "Salesforce Developers (Mobile SDK Development Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/offline-smart-sql.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Implement Secure Offline Storage with SmartStore",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/mobile_sdk_offline/mobilesdk_offline_smartstore",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/development/smartstore.md",
+      "skos:altLabel": [
+        "Mobile SDK SmartStore",
+        "SmartStore offline database",
+        "SmartStore soups"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mobile-sdk"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mobile-sync"
+        },
+        {
+          "@id": "kt:salesforce-mobile-app"
+        },
+        {
+          "@id": "kt:briefcase-builder"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:mobile-app-security-policies"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:mobile-sdk"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:mobile-sync"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ]
+    },
+    {
       "@id": "kt:soql-injection",
       "@type": "kto:Concept",
       "skos:prefLabel": "SOQL Injection",
