@@ -15814,6 +15814,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#API> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2000/01/rdf-schema#label> "Salesforce Commerce API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#altLabel> "B2C Commerce API (SCAPI)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#altLabel> "B2C Commerce API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#altLabel> "Commerce API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#altLabel> "SCAPI" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-commerce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#definition> "The stateless REST API layer of B2C Commerce (SCAPI), split into SLAS-authenticated Shopper APIs for storefronts and Account Manager-authenticated Admin APIs for merchant data, and the successor to the older session-based OCAPI." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#prefLabel> "Salesforce Commerce API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/composable-storefront> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/omnichannel-inventory> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/storefront-reference-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/composable-storefront> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shopper-login-and-api-access-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "clouds-and-products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#implements> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-commerce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#replaces> <https://github.com/john1hsu/salesforce-knowledge-graph/id/open-commerce-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://purl.org/dc/terms/created> "2026-11-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/2000/01/rdf-schema#label> "Salesforce Connect" .
@@ -34003,6 +34031,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-cli/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-cli/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-cli/s6> <https://schema.org/url> "https://trailhead.salesforce.com/en/content/learn/projects/quickstart-vscode-salesforce/vscode-salesforce-ready" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s1> <http://purl.org/dc/terms/title> "Get Started with the B2C Commerce API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/scapi-get-started.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s2> <http://purl.org/dc/terms/title> "The Advantages of SCAPI" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-api/guide/why-use-scapi.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s3> <http://purl.org/dc/terms/title> "Use the SCAPI Admin APIs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/use-admin-api.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s4> <http://purl.org/dc/terms/title> "Load Shedding and Rate Limiting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-api/guide/throttle-rates.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> <http://purl.org/dc/terms/title> "Timeouts and Limits (SCAPI)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/timeouts-limits.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect/s1> <http://purl.org/dc/terms/title> "Salesforce Connect — Access External Data with the OData 2.0, 4.0, or 4.01 Adapter" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

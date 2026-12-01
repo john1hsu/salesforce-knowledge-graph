@@ -15231,6 +15231,102 @@
       ]
     },
     {
+      "@id": "kt:salesforce-commerce-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Salesforce Commerce API",
+      "skos:definition": "The stateless REST API layer of B2C Commerce (SCAPI), split into SLAS-authenticated Shopper APIs for storefronts and Account Manager-authenticated Admin APIs for merchant data, and the successor to the older session-based OCAPI.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with the B2C Commerce API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/scapi-get-started.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "The Advantages of SCAPI",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/why-use-scapi.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use the SCAPI Admin APIs",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/use-admin-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Load Shedding and Rate Limiting",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/throttle-rates.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Timeouts and Limits (SCAPI)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/timeouts-limits.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/salesforce-commerce-api.md",
+      "skos:altLabel": [
+        "SCAPI",
+        "B2C Commerce API",
+        "Commerce API",
+        "B2C Commerce API (SCAPI)"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:composable-storefront"
+        },
+        {
+          "@id": "kt:storefront-reference-architecture"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:omnichannel-inventory"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:composable-storefront"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shopper-login-and-api-access-service"
+        }
+      ],
+      "kto:replaces": [
+        {
+          "@id": "kt:open-commerce-api"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-cpq",
       "@type": "kto:Product",
       "skos:prefLabel": "Salesforce CPQ",
