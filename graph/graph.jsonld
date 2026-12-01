@@ -5293,6 +5293,101 @@
       ]
     },
     {
+      "@id": "kt:user-stories",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "User Stories",
+      "skos:definition": "Short, user-centred descriptions of a feature in the form \"As a <who>, I want <what> so that <why>\", paired with pass/fail acceptance criteria; on Salesforce projects they are the unit of work that links discovery to build, testing and sign-off.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn About User Stories (Effective User Story Writing for Analysts)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/user-story-creation/learn-about-user-stories",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Construct a User Story (User Story Creation Tips & Techniques)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/user-story-creation/construct-a-user-story",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Refresh Your User Story Skills (Salesforce Business Analyst Certification Prep)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-business-analyst-certification-prep/refresh-your-user-story-skills",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "FAS-IT Playbook - Agile Resources - Quick Tips",
+          "dcterms:publisher": "U.S. General Services Administration (FAS-IT Playbook)",
+          "schema:url": "https://fas.itplaybook.gsa.gov/standards-alignment/agile-delivery/quick-tips/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "The Three C's (Agile Glossary)",
+          "dcterms:publisher": "Agile Alliance",
+          "schema:url": "https://agilealliance.org/glossary/three-cs",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Create and Assign a Work Item (Lifecycle Center Setup)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/devops-center-setup/create-and-assign-a-work-item",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/user-stories.md",
+      "skos:altLabel": [
+        "user story",
+        "agile user stories",
+        "story card",
+        "As a, I want, so that"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:requirements-gathering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-personas"
+        },
+        {
+          "@id": "kt:fit-gap-analysis"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:business-analyst"
+        },
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:user-acceptance-testing"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ]
+    },
+    {
       "@id": "kt:value-stream-mapping",
       "@type": "kto:Concept",
       "skos:prefLabel": "Value Stream Mapping",
