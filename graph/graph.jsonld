@@ -54626,6 +54626,96 @@
       ]
     },
     {
+      "@id": "kt:iso-iec-25010",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "ISO/IEC 25010",
+      "skos:definition": "The international standard in the SQuaRE (Systems and software Quality Requirements and Evaluation) series that defines a product quality model of nine characteristics, each split into subcharacteristics, used as a shared vocabulary for specifying, measuring and evaluating the quality of software and ICT products, including Salesforce solutions.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ISO/IEC 25010:2023 Systems and software engineering — SQuaRE — Product quality model",
+          "dcterms:publisher": "International Organization for Standardization",
+          "schema:url": "https://www.iso.org/standard/78176.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ISO/IEC 25010:2023",
+          "dcterms:publisher": "IEC Webstore",
+          "schema:url": "https://webstore.iec.ch/en/publication/90024",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ISO/IEC 25010:2023 preview (foreword and introduction)",
+          "dcterms:publisher": "ANSI Webstore",
+          "schema:url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+IEC+25010-2023.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ISO/IEC 25019:2023 Systems and software engineering — SQuaRE — Quality-in-use model",
+          "dcterms:publisher": "International Organization for Standardization",
+          "schema:url": "https://www.iso.org/standard/78177.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Salesforce Well-Architected Framework",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/well-architected/guide/framework.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ISO/IEC 25010 explained",
+          "dcterms:publisher": "Sonar",
+          "schema:url": "https://www.sonarsource.com/resources/library/iso-iec-25010-explained/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/iso-iec-25010.md",
+      "skos:altLabel": [
+        "ISO 25010",
+        "ISO/IEC 25010:2023",
+        "SQuaRE product quality model",
+        "software product quality model"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:software-engineering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:non-functional-requirements"
+        },
+        {
+          "@id": "kt:well-architected-framework"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:section-508-accessibility"
+        },
+        {
+          "@id": "kt:iso-iec-25019"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:iso-iec-27001"
+        }
+      ]
+    },
+    {
       "@id": "kt:kubernetes",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Kubernetes",
