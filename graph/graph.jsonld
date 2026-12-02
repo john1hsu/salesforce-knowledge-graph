@@ -35552,6 +35552,82 @@
       ]
     },
     {
+      "@id": "kt:apex-replay-debugger",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Apex Replay Debugger",
+      "skos:definition": "A free debugger in the Salesforce Extensions for VS Code that replays a captured Apex debug log so a developer can step through breakpoints, inspect variables and view heap dumps after the fact, instead of debugging live in the org.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Replay Debugger (Salesforce Extensions for Visual Studio Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/replay-debugger.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Find and Fix Bugs with Apex Replay Debugger: Debug Your Code",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/find-and-fix-bugs-with-apex-replay-debugger/apex-replay-debugger-debug-your-code",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use the Apex Replay Debugger to Streamline Your Debugging Workflow",
+          "dcterms:publisher": "Salesforce Developers Blog (Jeff Beeghly, 2022-04-21)",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/04/use-the-apex-replay-debugger-to-streamline-your-debugging-workflow",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Apex Interactive Debugger (Salesforce Extensions for Visual Studio Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/interactive-debugger.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/apex-replay-debugger.md",
+      "skos:altLabel": [
+        "Replay Debugger",
+        "Apex Replay Debugging",
+        "SFDX Launch Apex Replay Debugger"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-interactive-debugger"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:isv-customer-debugger"
+        },
+        {
+          "@id": "kt:scheduled-apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:appexchange-security-review",
       "@type": "kto:Concept",
       "skos:prefLabel": "AgentExchange Security Review",
