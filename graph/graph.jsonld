@@ -69514,6 +69514,86 @@
           "@id": "kt:profiles"
         }
       ]
+    },
+    {
+      "@id": "kt:xacml",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "XACML",
+      "skos:definition": "The OASIS standard for expressing and evaluating attribute-based authorization policies, made up of an XML policy language, a request/response protocol and a reference architecture of policy administration, decision, enforcement and information points.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "eXtensible Access Control Markup Language (XACML) Version 3.0 Plus Errata 01",
+          "dcterms:publisher": "OASIS",
+          "schema:url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-en.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "JSON Profile of XACML 3.0 Version 1.1",
+          "dcterms:publisher": "OASIS",
+          "schema:url": "https://docs.oasis-open.org/xacml/xacml-json-http/v1.1/xacml-json-http-v1.1.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST SP 800-178: A Comparison of Attribute Based Access Control (ABAC) Standards for Data Service Applications",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-178.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "SP 800-178 (final) publication page",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/178/final",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "OASIS ACAL [XACML] Technical Committee",
+          "dcterms:publisher": "OASIS",
+          "schema:url": "https://www.oasis-open.org/committees/xacml",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Data 360 Data Governance Strategies: Set Up Your Policy Frameworks (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-data-governance-strategies/set-up-your-policy-frameworks",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/xacml.md",
+      "skos:altLabel": [
+        "eXtensible Access Control Markup Language",
+        "XACML 3.0",
+        "OASIS XACML"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:access-control-models"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:role-based-access-control"
+        },
+        {
+          "@id": "kt:data-360-access-policies"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:attribute-based-access-control"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:next-generation-access-control"
+        }
+      ]
     }
   ]
 }
