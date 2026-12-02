@@ -26,6 +26,38 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/access-control-models> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/role-based-access-control> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/access-control-models> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/access-control-models> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2000/01/rdf-schema#label> "Account Hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "Account.ParentId" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "account hierarchies" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "parent account hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "parent account" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "view account hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/self-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#definition> "The standard way to model corporate family trees in Salesforce: each Account's Parent Account (ParentId) lookup points to another account, and the View Account Hierarchy action renders the resulting tree with admin-configurable columns." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Account Hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/divisions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-account-hierarchies> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-manager> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/page-layouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/role-hierarchy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sharing-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://purl.org/dc/terms/created> "2026-11-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://www.w3.org/2000/01/rdf-schema#label> "Account Takeover" .
@@ -18923,6 +18955,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/access-control-models/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/access-control-models/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/access-control-models/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/data_security/data_security_records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s1> <http://purl.org/dc/terms/title> "Considerations for Using Account Hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sales.account_parent.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s2> <http://purl.org/dc/terms/title> "Set Up Account Hierarchy in Lightning Experience" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sales.account_hierarchy_setup_lex.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s3> <http://purl.org/dc/terms/title> "Set Up Account Hierarchy in Salesforce Classic" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=sf.account_hierarchy_setup_aloha.htm&language=en_US" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s4> <http://purl.org/dc/terms/title> "Accounts and Contacts: Establish Contact and Account Relationships (unit)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/accounts_contacts_lightning_experience/understand-account-and-contact-relationships-lightning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s5> <http://purl.org/dc/terms/title> "Salesforce Field Reference Guide: Account" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/field-reference/references/field-reference/salesforce-field-reference-account.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> <http://purl.org/dc/terms/title> "Understanding Relationship Query Limitations (SOQL and SOSL Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-query-limits.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://purl.org/dc/terms/title> "Multi-Factor Authentication (Identity Implementation Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

@@ -23377,6 +23377,113 @@
       ]
     },
     {
+      "@id": "kt:account-hierarchy",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Account Hierarchy",
+      "skos:definition": "The standard way to model corporate family trees in Salesforce: each Account's Parent Account (ParentId) lookup points to another account, and the View Account Hierarchy action renders the resulting tree with admin-configurable columns.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Considerations for Using Account Hierarchy",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.account_parent.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Account Hierarchy in Lightning Experience",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.account_hierarchy_setup_lex.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Account Hierarchy in Salesforce Classic",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=sf.account_hierarchy_setup_aloha.htm&language=en_US",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Accounts and Contacts: Establish Contact and Account Relationships (unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/accounts_contacts_lightning_experience/understand-account-and-contact-relationships-lightning",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Field Reference Guide: Account",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/field-reference/references/field-reference/salesforce-field-reference-account.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Relationship Query Limitations (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-query-limits.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/account-hierarchy.md",
+      "skos:altLabel": [
+        "account hierarchies",
+        "parent account hierarchy",
+        "view account hierarchy",
+        "parent account",
+        "Account.ParentId"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:self-relationships"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:account-teams"
+        },
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        },
+        {
+          "@id": "kt:divisions"
+        },
+        {
+          "@id": "kt:contact-hierarchy"
+        },
+        {
+          "@id": "kt:external-account-hierarchies"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:object-manager"
+        },
+        {
+          "@id": "kt:page-layouts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:role-hierarchy"
+        },
+        {
+          "@id": "kt:person-accounts"
+        }
+      ]
+    },
+    {
       "@id": "kt:activity-data-model",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "Activity Data Model",
