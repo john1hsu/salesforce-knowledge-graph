@@ -8828,6 +8828,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-run-context> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-run-context> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-run-context> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2000/01/rdf-schema#label> "Flow Stages" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#altLabel> "$Flow.ActiveStages" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#altLabel> "$Flow.CurrentStage" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#altLabel> "flow progress stages" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#altLabel> "flow stage resource" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#altLabel> "stage resource" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#definition> "Flow Builder resources that name the major phases of a flow; the $Flow.ActiveStages and $Flow.CurrentStage global variables expose them at runtime so screens or a wrapping component can show users their progress." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#prefLabel> "Flow Stages" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-flow-screen-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-assignment-element> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-orchestrator> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/path> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/paused-flow-interviews> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/aura-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-assignment-element> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-app-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-stages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-templates> <http://purl.org/dc/terms/created> "2026-11-22" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-templates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-templates> <http://www.w3.org/2000/01/rdf-schema#label> "Flow Templates" .
@@ -27873,6 +27901,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-run-context/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-run-context/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-run-context/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/communities-dev/guide/communities-dev-security-guest-users-flows.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s1> <http://purl.org/dc/terms/title> "Display Flow Stages with a Progress Indicator on the Flow Screen (Lightning Aura Components Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/aura-platform/guide/components-config-for-flow-screens-stages.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s2> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s2> <http://purl.org/dc/terms/title> "Display Flow Stages by Wrapping a Progress Indicator (Lightning Aura Components Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/aura-platform/guide/components-using-flow-stages-wrapper.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s3> <http://purl.org/dc/terms/title> "FlowStageRelation (Salesforce Field Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.226.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_FlowStageRelation.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s4> <http://purl.org/dc/terms/publisher> "Salesforce Ben" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s4> <http://purl.org/dc/terms/title> "Your Guide to Visualizing Progress on Salesforce Screen Flows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-stages/s4> <https://schema.org/url> "https://www.salesforceben.com/your-guide-to-visualizing-progress-on-salesforce-screen-flows/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-templates/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-templates/s1> <http://purl.org/dc/terms/title> "Flow | Tooling API Objects" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-templates/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

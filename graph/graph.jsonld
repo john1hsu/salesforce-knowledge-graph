@@ -8971,6 +8971,93 @@
       ]
     },
     {
+      "@id": "kt:flow-stages",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Stages",
+      "skos:definition": "Flow Builder resources that name the major phases of a flow; the $Flow.ActiveStages and $Flow.CurrentStage global variables expose them at runtime so screens or a wrapping component can show users their progress.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Display Flow Stages with a Progress Indicator on the Flow Screen (Lightning Aura Components Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/platform/aura-platform/guide/components-config-for-flow-screens-stages.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Display Flow Stages by Wrapping a Progress Indicator (Lightning Aura Components Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/platform/aura-platform/guide/components-using-flow-stages-wrapper.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FlowStageRelation (Salesforce Field Reference Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.226.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_FlowStageRelation.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Your Guide to Visualizing Progress on Salesforce Screen Flows",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/your-guide-to-visualizing-progress-on-salesforce-screen-flows/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/flow-stages.md",
+      "skos:altLabel": [
+        "flow stage resource",
+        "stage resource",
+        "$Flow.CurrentStage",
+        "$Flow.ActiveStages",
+        "flow progress stages"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-assignment-element"
+        },
+        {
+          "@id": "kt:custom-flow-screen-components"
+        },
+        {
+          "@id": "kt:flow-variables"
+        },
+        {
+          "@id": "kt:path"
+        },
+        {
+          "@id": "kt:flow-orchestrator"
+        },
+        {
+          "@id": "kt:paused-flow-interviews"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:flow-assignment-element"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:aura-components"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-templates",
       "@type": "kto:Feature",
       "skos:prefLabel": "Flow Templates",
