@@ -1269,6 +1269,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Email Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex email service" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#altLabel> "InboundEmailHandler" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#altLabel> "Messaging.InboundEmailHandler" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#altLabel> "email service address" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#altLabel> "email services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#altLabel> "inbound email Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#definition> "The Salesforce feature that receives email at Salesforce-generated addresses and hands each message, as a Messaging.InboundEmail object, to an Apex class implementing Messaging.InboundEmailHandler for processing." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex Email Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-interfaces> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-user-mode> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enterprise-patterns> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enterprise-patterns> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enterprise-patterns> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Enterprise Patterns" .
@@ -20195,6 +20223,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s7> <https://schema.org/url> "https://unofficialsf.com/part-2-manipulate-complex-internet-data-in-flow-without-code/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> <http://purl.org/dc/terms/title> "Apex Email Service (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_email_inbound_what_is.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s2> <http://purl.org/dc/terms/title> "Using the InboundEmail Object (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_email_inbound_using.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s3> <http://purl.org/dc/terms/title> "InboundEmail Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_email_inbound_inbound.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s4> <http://purl.org/dc/terms/title> "Execution Governors and Limits (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s5> <http://purl.org/dc/terms/title> "Inbound Email (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_classes_email_inbound.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enterprise-patterns/s1> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enterprise-patterns/s1> <http://purl.org/dc/terms/title> "Trailhead: Apex Enterprise Patterns: Service Layer — Learn About Separation of Concerns" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enterprise-patterns/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

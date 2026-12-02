@@ -29728,6 +29728,94 @@
       ]
     },
     {
+      "@id": "kt:apex-email-services",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Email Services",
+      "skos:definition": "The Salesforce feature that receives email at Salesforce-generated addresses and hands each message, as a Messaging.InboundEmail object, to an Apex class implementing Messaging.InboundEmailHandler for processing.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Email Service (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_email_inbound_what_is.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Using the InboundEmail Object (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_email_inbound_using.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "InboundEmail Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_email_inbound_inbound.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Inbound Email (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_classes_email_inbound.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/apex-email-services.md",
+      "skos:altLabel": [
+        "Apex email service",
+        "email services",
+        "InboundEmailHandler",
+        "Messaging.InboundEmailHandler",
+        "inbound email Apex",
+        "email service address"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-rest-services"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:apex-interfaces"
+        },
+        {
+          "@id": "kt:email-to-case"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:apex-heap-size-limit"
+        },
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-user-mode"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-rest-services"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-enterprise-patterns",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Apex Enterprise Patterns",
