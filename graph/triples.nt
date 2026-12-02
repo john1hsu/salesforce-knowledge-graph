@@ -58,6 +58,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2000/01/rdf-schema#label> "Account Manager" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#altLabel> "Account Manager API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#altLabel> "B2C Commerce Account Manager" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#altLabel> "Commerce Cloud Account Manager" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#altLabel> "account.demandware.com" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-commerce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#definition> "The central identity and access console of B2C Commerce, hosted at account.demandware.com, where account administrators manage users, roles, organizations and instances and register the API clients that authenticate to the Admin APIs of the Salesforce Commerce API, OCAPI and the On-Demand Sandbox API." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#prefLabel> "Account Manager" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/business-manager> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/client-credentials-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-token> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/principle-of-least-privilege> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/open-commerce-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/role-based-access-control> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#implements> <https://github.com/john1hsu/salesforce-knowledge-graph/id/client-credentials-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#implements> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-commerce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://purl.org/dc/terms/created> "2026-11-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://www.w3.org/2000/01/rdf-schema#label> "Account Takeover" .
@@ -19261,6 +19291,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-hierarchy/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-query-limits.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s1> <http://purl.org/dc/terms/title> "Account Manager API Reference" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/account-manager/references/about-account-manager-api/about.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s2> <http://purl.org/dc/terms/title> "Get Started with the Account Manager API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/sfra/guide/account-manager-get-started.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s3> <http://purl.org/dc/terms/title> "Authorization for SCAPI Admin APIs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization-for-admin-apis.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s4> <http://purl.org/dc/terms/title> "Use the API Clients API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/sfra/guide/api-clients.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> <http://purl.org/dc/terms/title> "Control Center Roles for B2C Commerce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c_cc_roles.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://purl.org/dc/terms/title> "Multi-Factor Authentication (Identity Implementation Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

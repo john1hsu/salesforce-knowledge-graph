@@ -41112,6 +41112,106 @@
       ]
     },
     {
+      "@id": "kt:account-manager",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Account Manager",
+      "skos:definition": "The central identity and access console of B2C Commerce, hosted at account.demandware.com, where account administrators manage users, roles, organizations and instances and register the API clients that authenticate to the Admin APIs of the Salesforce Commerce API, OCAPI and the On-Demand Sandbox API.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Account Manager API Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/account-manager/references/about-account-manager-api/about.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with the Account Manager API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/sfra/guide/account-manager-get-started.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Authorization for SCAPI Admin APIs",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization-for-admin-apis.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use the API Clients API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/sfra/guide/api-clients.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Control Center Roles for B2C Commerce",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c_cc_roles.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/account-manager.md",
+      "skos:altLabel": [
+        "B2C Commerce Account Manager",
+        "Commerce Cloud Account Manager",
+        "Account Manager API",
+        "account.demandware.com"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:business-manager"
+        },
+        {
+          "@id": "kt:client-credentials-flow"
+        },
+        {
+          "@id": "kt:json-web-token"
+        },
+        {
+          "@id": "kt:openid-connect"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:client-credentials-flow"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:role-based-access-control"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-commerce-api"
+        },
+        {
+          "@id": "kt:open-commerce-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:account-takeover",
       "@type": "kto:Concept",
       "skos:prefLabel": "Account Takeover",
