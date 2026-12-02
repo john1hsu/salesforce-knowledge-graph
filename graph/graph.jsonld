@@ -54695,6 +54695,108 @@
       ]
     },
     {
+      "@id": "kt:daily-asynchronous-apex-execution-limit",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Daily Asynchronous Apex Execution Limit",
+      "skos:definition": "The org-wide allocation of asynchronous Apex method executions (batch, Queueable, scheduled and future) per rolling 24-hour period: 250,000 or 200 times the applicable user licenses, whichever is greater.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Future Methods (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-invoking-future-methods.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Elastic Limits for Asynchronous Apex Jobs (Beta) (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_limits_elastic_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limits (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Design a Resilient Async Architecture That Scales With Demand",
+          "dcterms:publisher": "Salesforce Architects Blog",
+          "schema:url": "https://www.salesforce.com/blog/resilient-async-architecture/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Learn About Daily Rate Limits (Trailhead module: App Development Without Limits)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-rate",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+      "skos:altLabel": [
+        "DailyAsyncApexExecutions",
+        "AsyncApexExecutions Limit exceeded",
+        "24-hour asynchronous Apex limit",
+        "async Apex daily limit",
+        "asynchronous Apex method executions per 24 hours"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        },
+        {
+          "@id": "kt:asynchronous-apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:batch-apex"
+        },
+        {
+          "@id": "kt:queueable-apex"
+        },
+        {
+          "@id": "kt:future-methods"
+        },
+        {
+          "@id": "kt:scheduled-apex"
+        },
+        {
+          "@id": "kt:apex-flex-queue"
+        },
+        {
+          "@id": "kt:concurrent-long-running-apex-limit"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:orglimits-class"
+        },
+        {
+          "@id": "kt:rest-api"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:elastic-limits-for-asynchronous-apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-and-file-storage-allocations",
       "@type": "kto:Limit",
       "skos:prefLabel": "Data and File Storage Allocations",
