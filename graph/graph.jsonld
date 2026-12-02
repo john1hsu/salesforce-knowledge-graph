@@ -48972,6 +48972,109 @@
       ]
     },
     {
+      "@id": "kt:event-relay",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Event Relay",
+      "skos:definition": "A Salesforce-managed subscription that streams platform events and Change Data Capture events from a channel on the Salesforce event bus to Amazon EventBridge as a partner event source, without custom middleware.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Event Relay (Salesforce Developers)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/event-relay/overview",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "EventRelayConfig (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-eventrelayconfig.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Event Relay is Generally Available",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/10/salesforce-event-relay-is-generally-available",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Event Relay's New Declarative Tools & Hyperforce Support",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/11/event-relays-new-declarative-tools-hyperforce-support",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Default Platform Event Allocations for Event Publishing and Delivery (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-limits-default.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Receiving events from Salesforce in Amazon EventBridge",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-saas-salesforce.html",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/integration/event-relay.md",
+      "skos:altLabel": [
+        "Salesforce Event Relay",
+        "Event Relay for AWS",
+        "Event Bus Relay",
+        "Salesforce Event Bus Relay",
+        "EventRelayConfig"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:pub-sub-api"
+        },
+        {
+          "@id": "kt:platform-event-channel-member"
+        },
+        {
+          "@id": "kt:hyperforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:named-credentials"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:amazon-eventbridge"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:platform-event-allocations"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:pub-sub-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:external-services",
       "@type": "kto:Feature",
       "skos:prefLabel": "External Services",

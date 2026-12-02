@@ -47,8 +47,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:information-management` | `kt:data-management` |
 | `kt:product-backlog-management` | `kt:user-stories` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
-| `kt:change-order-process` | `kt:statement-of-work` |
 | `kt:opportunity-products` | `kt:price-books` |
+| `kt:change-order-process` | `kt:statement-of-work` |
 | `kt:page-designer` | `kt:business-manager` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
@@ -73,9 +73,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:slds-linter` | `kt:salesforce-lightning-design-system` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:ldap` | `kt:delegated-authentication` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
@@ -91,9 +91,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:user-provisioning` | `kt:scim` |
 | `kt:digital-accessibility` | `kt:section-508-accessibility` |
 | `kt:wcag` | `kt:section-508-accessibility` |
+| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:security-assessment-report` | `kt:system-security-plan` |
-| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:einstein-prediction-builder` | `kt:einstein-next-best-action` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
@@ -104,8 +104,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:email-administration` | `kt:organization-wide-email-addresses` |
 | `kt:email-domain-verification` | `kt:organization-wide-email-addresses` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
-| `kt:hl7-v2` | `kt:fhir` |
 | `kt:account-manager` | `kt:shopper-login-and-api-access-service` |
+| `kt:hl7-v2` | `kt:fhir` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
@@ -117,13 +117,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
-| `kt:web-to-case` | `kt:auto-response-rules` |
-| `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:app-manager` | `kt:app-launcher` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:lightning-apps` | `kt:app-launcher` |
-| `kt:json` | `kt:apex-json-serialization` |
+| `kt:web-to-case` | `kt:auto-response-rules` |
+| `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:json` | `kt:apex-json-serialization` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:success-metrics-and-kpis` | `kt:v2mom` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
@@ -132,6 +132,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:dora` | `kt:nis2-directive` |
+| `kt:amazon-eventbridge` | `kt:event-relay` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:apex-dml` | `kt:recycle-bin` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
