@@ -14977,6 +14977,82 @@
       ]
     },
     {
+      "@id": "kt:omnichannel-inventory",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Omnichannel Inventory",
+      "skos:definition": "Salesforce's multitenant, headless inventory service that keeps near real-time, location-level availability and reservations for B2C Commerce and Salesforce Order Management, organised into locations and location groups.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with Omnichannel Inventory (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnichannel-inventory/get-started-with-omnichannel-inventory",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Omnichannel Inventory APIs (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnichannel-inventory/explore-omnichannel-inventory-apis",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Load Shedding and Rate Limiting (B2C Commerce API guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/throttle-rates.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "LocationGroup (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/sfdx_cli_reference/sforce_api_objects_locationgroup.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/omnichannel-inventory.md",
+      "skos:altLabel": [
+        "OCI",
+        "Salesforce Omnichannel Inventory",
+        "Omnichannel Inventory service"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:commerce-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:b2b-commerce"
+        },
+        {
+          "@id": "kt:composable-storefront"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:salesforce-order-management"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:salesforce-commerce-api"
+        },
+        {
+          "@id": "kt:connect-api"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:location-groups"
+        }
+      ]
+    },
+    {
       "@id": "kt:omnistudio-consultant-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Omnistudio Consultant Certification",
