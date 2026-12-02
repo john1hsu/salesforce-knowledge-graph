@@ -2539,6 +2539,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/automation-studio> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-sql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/automation-studio> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/automation-studio> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2000/01/rdf-schema#label> "AWS Lambda" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#altLabel> "Amazon Lambda" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#altLabel> "Lambda functions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Voice Lambda functions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/cloud-computing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/serverless-computing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#definition> "Amazon Web Services' serverless, pay-per-use compute service that runs event-driven functions without server management; in the Salesforce ecosystem it powers Salesforce Voice's Amazon Connect call handling and is a common AWS-side consumer of Salesforce events delivered through Event Relay and Amazon EventBridge." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#prefLabel> "AWS Lambda" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-driven-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-relay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-functions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/telephony-integration-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-voice> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-eventbridge> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2b-commerce> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2b-commerce> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2b-commerce> <http://www.w3.org/2000/01/rdf-schema#label> "B2B Commerce" .
@@ -21820,6 +21847,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/automation-studio/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/automation-studio/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/automation-studio/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/automation-studio-activities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s1> <http://purl.org/dc/terms/title> "What is AWS Lambda? (AWS Lambda Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s1> <https://schema.org/url> "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s2> <http://purl.org/dc/terms/title> "Lambda quotas (AWS Lambda Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s2> <https://schema.org/url> "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s3> <http://purl.org/dc/terms/title> "Using the Salesforce Voice Lambda Functions for Amazon Connect (Salesforce Voice with Telephony Providers Implementation Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.voice_developer_guide.meta/voice_developer_guide/voice_lambda_overview.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s4> <http://purl.org/dc/terms/title> "InvokeTelephonyIntegrationApiFunction Lambda Function (Salesforce Voice with Telephony Providers Implementation Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.voice_developer_guide.meta/voice_developer_guide/voice_lambda_invoketelephonyintegration.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s5> <http://purl.org/dc/terms/title> "Salesforce Event Relay is Generally Available" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s5> <https://schema.org/url> "https://developer.salesforce.com/blogs/2022/10/salesforce-event-relay-is-generally-available" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s6> <http://purl.org/dc/terms/publisher> "University of California, Berkeley, EECS Department" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s6> <http://purl.org/dc/terms/title> "Cloud Programming Simplified: A Berkeley View on Serverless Computing (UCB/EECS-2019-3)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/aws-lambda/s6> <https://schema.org/url> "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/b2b-commerce/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/b2b-commerce/s1> <http://purl.org/dc/terms/title> "Get Started with B2B Commerce (B2B Commerce Basics, Trailhead unit)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/b2b-commerce/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

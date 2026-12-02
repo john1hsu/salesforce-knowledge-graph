@@ -48414,6 +48414,98 @@
       ]
     },
     {
+      "@id": "kt:aws-lambda",
+      "@type": "kto:Product",
+      "skos:prefLabel": "AWS Lambda",
+      "skos:definition": "Amazon Web Services' serverless, pay-per-use compute service that runs event-driven functions without server management; in the Salesforce ecosystem it powers Salesforce Voice's Amazon Connect call handling and is a common AWS-side consumer of Salesforce events delivered through Event Relay and Amazon EventBridge.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What is AWS Lambda? (AWS Lambda Developer Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Lambda quotas (AWS Lambda Developer Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Using the Salesforce Voice Lambda Functions for Amazon Connect (Salesforce Voice with Telephony Providers Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.voice_developer_guide.meta/voice_developer_guide/voice_lambda_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "InvokeTelephonyIntegrationApiFunction Lambda Function (Salesforce Voice with Telephony Providers Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.voice_developer_guide.meta/voice_developer_guide/voice_lambda_invoketelephonyintegration.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Event Relay is Generally Available",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/10/salesforce-event-relay-is-generally-available",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Cloud Programming Simplified: A Berkeley View on Serverless Computing (UCB/EECS-2019-3)",
+          "dcterms:publisher": "University of California, Berkeley, EECS Department",
+          "schema:url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/integration/aws-lambda.md",
+      "skos:altLabel": [
+        "Amazon Lambda",
+        "Lambda functions",
+        "Salesforce Voice Lambda functions"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:serverless-computing"
+        },
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:event-relay"
+        },
+        {
+          "@id": "kt:telephony-integration-api"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:salesforce-functions"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:amazon-connect"
+        },
+        {
+          "@id": "kt:amazon-eventbridge"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-voice"
+        }
+      ]
+    },
+    {
       "@id": "kt:batch-data-synchronization",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Batch Data Synchronization",
