@@ -2985,6 +2985,91 @@
       ]
     },
     {
+      "@id": "kt:product-backlog-management",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Product Backlog Management",
+      "skos:definition": "The ongoing practice of capturing, ordering, refining and selecting the work items (epics, stories, fixes, release updates) that improve a product; on Salesforce teams it is the single ordered queue that turns requests into sprint and release scope under governance.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The 2020 Scrum Guide",
+          "dcterms:publisher": "Ken Schwaber and Jeff Sutherland (Scrum Guides)",
+          "schema:url": "https://www.scrumguides.org/scrum-guide.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "FAS-IT Playbook - Epics and Stories (Issue Types)",
+          "dcterms:publisher": "U.S. General Services Administration (FAS-IT Playbook)",
+          "schema:url": "https://fas.itplaybook.gsa.gov/standards-alignment/agile-delivery/epics-and-stories/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FAS-IT Playbook - Roadmaps, PIs, and Sprints",
+          "dcterms:publisher": "U.S. General Services Administration (FAS-IT Playbook)",
+          "schema:url": "https://fas.itplaybook.gsa.gov/standards-alignment/agile-delivery/roadmaps-pis-sprints/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FAS-IT Playbook - Agile Resources - Terms & Definitions",
+          "dcterms:publisher": "U.S. General Services Administration (FAS-IT Playbook)",
+          "schema:url": "https://fas.itplaybook.gsa.gov/standards-alignment/agile-delivery/agile-terms-definitions",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "How Can Agentforce Help Manage a Salesforce Backlog?",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2026/how-can-agentforce-help-manage-a-salesforce-backlog-podcast",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Explore Product Management (Essential Habits for Salesforce Admins)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/essential-habits-for-salesforce-admins/explore-product-management",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/product-backlog-management.md",
+      "skos:altLabel": [
+        "backlog management",
+        "product backlog",
+        "backlog prioritization",
+        "backlog refinement",
+        "backlog grooming",
+        "Salesforce backlog"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agile-delivery"
+        },
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        },
+        {
+          "@id": "kt:salesforce-center-of-excellence"
+        },
+        {
+          "@id": "kt:release-updates"
+        },
+        {
+          "@id": "kt:org-check"
+        },
+        {
+          "@id": "kt:technical-debt-in-salesforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:proof-of-concept",
       "@type": "kto:Concept",
       "skos:prefLabel": "Proof of Concept",
