@@ -22085,6 +22085,97 @@
       ]
     },
     {
+      "@id": "kt:einstein-prediction-builder",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Prediction Builder",
+      "skos:definition": "A point-and-click Setup tool that trains a machine-learning model on the records of one standard or custom Salesforce object to answer a yes/no or numeric question, then writes each record's score to an AI prediction field that list views, reports, automation and Next Best Action can use.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Einstein Prediction Builder",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.custom_ai_prediction_builder_setup.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Upgrade to the Paid Version of Einstein Prediction Builder",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.custom_ai_prediction_builder_upgrade.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for AI Prediction Fields",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.custom_field_set_prediction_ai.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Einstein Prediction Builder: How to Turn Your Idea Into a Prediction",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2020/einstein-prediction-builder-how-to-turn-your-idea-into-a-prediction",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Einstein Prediction Builder: Understanding Your Scorecard Metrics and Prediction Quality",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2020/einstein-prediction-builder-understanding-your-scorecard-metrics-and-prediction-quality",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "AI for Admins: How to Choose the Right Einstein Builder for Your Business Needs",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2022/how-to-choose-the-right-einstein-builder-for-your-business-needs",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-prediction-builder.md",
+      "skos:altLabel": [
+        "EPB",
+        "Prediction Builder",
+        "Try Einstein Prediction Builder"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-builder"
+        },
+        {
+          "@id": "kt:process-builder"
+        },
+        {
+          "@id": "kt:validation-rules"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:custom-fields"
+        },
+        {
+          "@id": "kt:field-level-security"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:einstein-next-best-action"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:einstein-discovery"
+        },
+        {
+          "@id": "kt:ai-models"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-trust-layer",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Einstein Trust Layer",
