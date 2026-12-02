@@ -8437,6 +8437,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-decision-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-decision-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-decision-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2000/01/rdf-schema#label> "Flow Distribution" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#altLabel> "distribute a flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#altLabel> "flow URL" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#altLabel> "flow distribution methods" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#altLabel> "flow launch points" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#altLabel> "launching flows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#altLabel> "screen flow distribution" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#definition> "The set of ways an active flow is exposed to the people who run it: the Flow component on Lightning and Experience Builder pages, flow actions, the utility bar, custom buttons and links that call a flow URL, and custom Lightning web components that embed lightning-flow." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Flow Distribution" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/autolaunched-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-actions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-app-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/quick-actions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-variables> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-out> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-web-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-entry-conditions> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-entry-conditions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-entry-conditions> <http://www.w3.org/2000/01/rdf-schema#label> "Flow Entry Conditions" .
@@ -17607,6 +17637,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-flow-screen-components> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-table-screen-component> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-distribution> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-orchestrator> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-triggered-flow> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/repeater-screen-component> .
@@ -27187,6 +27218,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-decision-element/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-decision-element/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-decision-element/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/record-triggered-flows/build-a-record-triggered-flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s1> <http://purl.org/dc/terms/title> "Screen Flow Distribution: Get Started with Flow Distribution" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/screen_flow_distribution/screen_flow_distribution_intro" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s2> <http://purl.org/dc/terms/title> "Screen Flow Distribution: Add a Flow as an Action on a Record" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/screen_flow_distribution/screen_flow_distribution_action" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s3> <http://purl.org/dc/terms/title> "Screen Flow Distribution: Display a Flow on Every Page in Your Salesforce Org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/screen_flow_distribution/screen_flow_distribution_everypage" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s4> <http://purl.org/dc/terms/title> "Screen Flow Distribution: Display a Flow on a Page Outside Your Salesforce Org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s4> <https://schema.org/url> "https://trailhead.salesforce.com/en/content/learn/modules/screen_flow_distribution/screen_flow_distribution_external" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s5> <http://purl.org/dc/terms/title> "Create and Start a Flow in a Custom Lightning Web Component" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/lwc/guide/use-flow-embed-create-start.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s6> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s6> <http://purl.org/dc/terms/title> "Run an Autolaunched Flow from a Custom Button" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-distribution/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/autolaunched-scheduled-flows/run-autolaunched-flow-from-custom-button" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-entry-conditions/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-entry-conditions/s1> <http://purl.org/dc/terms/title> "Build a Record-Triggered Flow (Record-Triggered Flows module)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-entry-conditions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

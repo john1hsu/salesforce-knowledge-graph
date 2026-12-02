@@ -8050,6 +8050,101 @@
       ]
     },
     {
+      "@id": "kt:flow-distribution",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Flow Distribution",
+      "skos:definition": "The set of ways an active flow is exposed to the people who run it: the Flow component on Lightning and Experience Builder pages, flow actions, the utility bar, custom buttons and links that call a flow URL, and custom Lightning web components that embed lightning-flow.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Screen Flow Distribution: Get Started with Flow Distribution",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/screen_flow_distribution/screen_flow_distribution_intro",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Screen Flow Distribution: Add a Flow as an Action on a Record",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/screen_flow_distribution/screen_flow_distribution_action",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Screen Flow Distribution: Display a Flow on Every Page in Your Salesforce Org",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/screen_flow_distribution/screen_flow_distribution_everypage",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Screen Flow Distribution: Display a Flow on a Page Outside Your Salesforce Org",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/content/learn/modules/screen_flow_distribution/screen_flow_distribution_external",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create and Start a Flow in a Custom Lightning Web Component",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/use-flow-embed-create-start.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run an Autolaunched Flow from a Custom Button",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/autolaunched-scheduled-flows/run-autolaunched-flow-from-custom-button",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/flow-distribution.md",
+      "skos:altLabel": [
+        "distribute a flow",
+        "flow distribution methods",
+        "launching flows",
+        "screen flow distribution",
+        "flow URL",
+        "flow launch points"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:quick-actions"
+        },
+        {
+          "@id": "kt:lightning-app-builder"
+        },
+        {
+          "@id": "kt:experience-builder"
+        },
+        {
+          "@id": "kt:dynamic-actions"
+        },
+        {
+          "@id": "kt:autolaunched-flow"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:lightning-out"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:flow-variables"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-entry-conditions",
       "@type": "kto:Feature",
       "skos:prefLabel": "Flow Entry Conditions",
@@ -10774,6 +10869,9 @@
         },
         {
           "@id": "kt:autolaunched-flow"
+        },
+        {
+          "@id": "kt:flow-distribution"
         },
         {
           "@id": "kt:flow-orchestrator"
