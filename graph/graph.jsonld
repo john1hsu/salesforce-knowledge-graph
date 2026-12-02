@@ -60629,6 +60629,92 @@
       ]
     },
     {
+      "@id": "kt:fips-140-3",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "FIPS 140-3",
+      "skos:definition": "Federal Information Processing Standard 140-3, the NIST standard (superseding FIPS 140-2) that sets security requirements for cryptographic modules at four levels, tested by accredited labs and certified by the joint NIST and Canadian Cryptographic Module Validation Program; FedRAMP relies on these validations, and MuleSoft Government Cloud runs Mule in a FIPS 140-3 mode with only fips-140-3-verified connectors.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "FIPS 140-3, Security Requirements for Cryptographic Modules",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/publications/detail/fips/140/3/final",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Cryptographic Module Validation Program",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "FIPS 140-3 Transition Effort",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/Projects/fips-140-3-transition-effort",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Using Cryptographic Modules Policy",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/docs/using-cryptographic-modules",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Will FedRAMP provide guidance on the sunsetting of FIPS 140-2? What do I do if our planned 140-3 Module is not yet approved",
+          "dcterms:publisher": "FedRAMP Help Center (GSA)",
+          "schema:url": "https://help.fedramp.gov/hc/en-us/articles/53386638354843-Q-Will-FedRAMP-provide-guidance-on-the-sunsetting-of-FIPS-140-2-What-do-I-do-if-our-planned-140-3-Module-is-not-yet-approved",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FIPS 140-3 Compliance Support in Government Cloud",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/gov-cloud/gov-cloud-fips-140-3-support",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/fips-140-3.md",
+      "skos:altLabel": [
+        "FIPS PUB 140-3",
+        "Security Requirements for Cryptographic Modules",
+        "FIPS 140",
+        "FIPS 140 validation",
+        "FIPS 140-3 validated cryptography"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fedramp-high"
+        },
+        {
+          "@id": "kt:government-cloud-plus"
+        },
+        {
+          "@id": "kt:shield-platform-encryption"
+        },
+        {
+          "@id": "kt:nist-sp-800-53"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:fedramp-20x"
+        },
+        {
+          "@id": "kt:mulesoft-government-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:fips-199",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "FIPS 199",
