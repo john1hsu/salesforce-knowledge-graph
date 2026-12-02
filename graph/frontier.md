@@ -9,6 +9,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:business-architecture` | `kt:capability-maps`, `kt:togaf` |
+| `kt:open-commerce-api` | `kt:salesforce-commerce-api`, `kt:shopper-login-and-api-access-service` |
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
@@ -27,14 +28,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-ecosystem` | `kt:salesforce-inc` |
 | `kt:heroku-postgres` | `kt:heroku-connect` |
 | `kt:revenue-intelligence` | `kt:collaborative-forecasts` |
-| `kt:backup-and-recover-next` | `kt:backup-and-recover` |
-| `kt:dynamic-revenue-orchestrator` | `kt:revenue-cloud` |
-| `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
-| `kt:actionable-relationship-center` | `kt:financial-services-cloud` |
 | `kt:headless-commerce` | `kt:composable-storefront` |
 | `kt:managed-runtime` | `kt:composable-storefront` |
 | `kt:pwa-kit` | `kt:composable-storefront` |
 | `kt:storefront-next` | `kt:composable-storefront` |
+| `kt:backup-and-recover-next` | `kt:backup-and-recover` |
+| `kt:dynamic-revenue-orchestrator` | `kt:revenue-cloud` |
+| `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
+| `kt:actionable-relationship-center` | `kt:financial-services-cloud` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:reports-and-dashboards` | `kt:salesforce-analytics` |
@@ -46,10 +47,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:information-management` | `kt:data-management` |
 | `kt:product-backlog-management` | `kt:user-stories` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
-| `kt:open-commerce-api` | `kt:salesforce-commerce-api` |
-| `kt:shopper-login-and-api-access-service` | `kt:salesforce-commerce-api` |
-| `kt:opportunity-products` | `kt:price-books` |
 | `kt:change-order-process` | `kt:statement-of-work` |
+| `kt:opportunity-products` | `kt:price-books` |
 | `kt:page-designer` | `kt:business-manager` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
@@ -74,11 +73,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:slds-linter` | `kt:salesforce-lightning-design-system` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:ldap` | `kt:delegated-authentication` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:ldap` | `kt:delegated-authentication` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:anypoint-mq` | `kt:cloudhub` |
@@ -87,18 +86,18 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:api-community-manager` | `kt:api-experience-hub` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:application-containers` | `kt:kubernetes` |
-| `kt:user-provisioning` | `kt:scim` |
-| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:business-administration` | `kt:management` |
+| `kt:currency-type-object` | `kt:multiple-currencies` |
+| `kt:user-provisioning` | `kt:scim` |
 | `kt:digital-accessibility` | `kt:section-508-accessibility` |
 | `kt:wcag` | `kt:section-508-accessibility` |
 | `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:security-assessment-report` | `kt:system-security-plan` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
-| `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:einstein-prediction-builder` | `kt:einstein-next-best-action` |
+| `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
+| `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:iso-iec-25019` | `kt:iso-iec-25010` |
 | `kt:signup-request-api` | `kt:trialforce` |
 | `kt:dkim-keys` | `kt:organization-wide-email-addresses` |
@@ -106,6 +105,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:email-domain-verification` | `kt:organization-wide-email-addresses` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:hl7-v2` | `kt:fhir` |
+| `kt:account-manager` | `kt:shopper-login-and-api-access-service` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
@@ -120,13 +120,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:app-manager` | `kt:app-launcher` |
-| `kt:lightning-apps` | `kt:app-launcher` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:lightning-apps` | `kt:app-launcher` |
 | `kt:json` | `kt:apex-json-serialization` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
-| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:success-metrics-and-kpis` | `kt:v2mom` |
+| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:salesforce-maps` | `kt:geolocation-fields` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |

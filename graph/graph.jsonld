@@ -45875,6 +45875,112 @@
       ]
     },
     {
+      "@id": "kt:shopper-login-and-api-access-service",
+      "@type": "kto:API",
+      "skos:prefLabel": "Shopper Login and API Access Service (SLAS)",
+      "skos:definition": "The OAuth 2.1-based authorization service of B2C Commerce that logs in guest and registered shoppers (natively, through a third-party identity provider, or on their behalf) and issues the short-lived JWTs that Shopper APIs in the Salesforce Commerce API and OCAPI accept.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Shopper Login and API Access Service (SLAS) Overview",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/slas.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SLAS Best Practices",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/sfnext/guide/slas-best-practices.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Private SLAS Client Use Cases",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/slas-private-client.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Public SLAS Client Use Cases",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/slas-public-client.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SLAS Trusted System on Behalf Authorization",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/slas-trusted-system.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Authorization for Shopper APIs",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization-for-shopper-apis.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/shopper-login-and-api-access-service.md",
+      "skos:altLabel": [
+        "SLAS",
+        "Shopper Login",
+        "SLAS Admin API",
+        "Shopper Login API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:passkeys"
+        },
+        {
+          "@id": "kt:headless-identity"
+        },
+        {
+          "@id": "kt:composable-storefront"
+        },
+        {
+          "@id": "kt:json-web-token"
+        },
+        {
+          "@id": "kt:refresh-token-policies"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:proof-key-for-code-exchange"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-commerce-api"
+        },
+        {
+          "@id": "kt:open-commerce-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:account-manager"
+        }
+      ]
+    },
+    {
       "@id": "kt:single-logout",
       "@type": "kto:Feature",
       "skos:prefLabel": "Single Logout",
