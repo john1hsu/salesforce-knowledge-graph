@@ -44,8 +44,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-processing-engine` | `kt:loyalty-management` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:information-management` | `kt:data-management` |
-| `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
+| `kt:developer-console` | `kt:apex-logging-and-debug-logs` |
 | `kt:change-order-process` | `kt:statement-of-work` |
 | `kt:opportunity-products` | `kt:price-books` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -71,9 +71,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:ldap` | `kt:delegated-authentication` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
@@ -82,9 +82,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
 | `kt:application-containers` | `kt:kubernetes` |
-| `kt:user-provisioning` | `kt:scim` |
 | `kt:business-administration` | `kt:management` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
+| `kt:user-provisioning` | `kt:scim` |
 | `kt:digital-accessibility` | `kt:section-508-accessibility` |
 | `kt:wcag` | `kt:section-508-accessibility` |
 | `kt:translation-workbench` | `kt:custom-labels` |
@@ -97,14 +97,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dkim-keys` | `kt:organization-wide-email-addresses` |
 | `kt:email-administration` | `kt:organization-wide-email-addresses` |
 | `kt:email-domain-verification` | `kt:organization-wide-email-addresses` |
-| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
+| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
-| `kt:salesforce-classic` | `kt:lightning-experience` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:agile-delivery` | `kt:product-backlog-management` |
+| `kt:salesforce-classic` | `kt:lightning-experience` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
@@ -120,8 +120,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:json` | `kt:apex-json-serialization` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
-| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:success-metrics-and-kpis` | `kt:v2mom` |
+| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:salesforce-maps` | `kt:geolocation-fields` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
@@ -137,6 +137,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |

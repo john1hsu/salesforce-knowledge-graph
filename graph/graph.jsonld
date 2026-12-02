@@ -30096,6 +30096,76 @@
       ]
     },
     {
+      "@id": "kt:apex-crypto-class",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Crypto Class",
+      "skos:definition": "The Apex System.Crypto class: built-in methods for hashing, HMACs, digital signatures, AES encryption and decryption, key and random-number generation, and JWE handling, used to protect data in transit and sign requests to external services.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Reference Guide: Crypto Class",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Securing Your Data",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_crypto.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Encryption and Signature Techniques in Apex",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2021/12/encryption-and-signature-techniques-in-apex.html",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/development/apex-crypto-class.md",
+      "skos:altLabel": [
+        "Apex Crypto class",
+        "System.Crypto",
+        "Apex cryptography methods"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:json-web-token"
+        },
+        {
+          "@id": "kt:custom-metadata-types"
+        },
+        {
+          "@id": "kt:json-web-encryption"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:certificate-and-key-management"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:shield-platform-encryption"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-defined-types",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex-Defined Types",

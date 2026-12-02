@@ -1242,6 +1242,28 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limits-class> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://purl.org/dc/terms/created> "2026-12-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2000/01/rdf-schema#label> "Crypto Class" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex Crypto class" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex cryptography methods" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#altLabel> "System.Crypto" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#definition> "The Apex System.Crypto class: built-in methods for hashing, HMACs, digital signatures, AES encryption and decryption, key and random-number generation, and JWE handling, used to protect data in transit and sign requests to external services." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#prefLabel> "Crypto Class" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-metadata-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-encryption> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-token> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shield-platform-encryption> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <http://purl.org/dc/terms/created> "2026-11-17" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Cursors" .
@@ -20528,6 +20550,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cpu-time-limit/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/apexguru/meet-apexguru" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s1> <http://purl.org/dc/terms/title> "Apex Reference Guide: Crypto Class" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s2> <http://purl.org/dc/terms/title> "Apex Developer Guide: Securing Your Data" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_crypto.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s3> <http://purl.org/dc/terms/title> "Encryption and Signature Techniques in Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-crypto-class/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2021/12/encryption-and-signature-techniques-in-apex.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Apex Cursors" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
