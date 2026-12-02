@@ -26584,6 +26584,108 @@
       ]
     },
     {
+      "@id": "kt:field-level-help",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Field-Level Help",
+      "skos:definition": "Optional per-field help text an admin writes for a standard or custom field, shown to users in a popover when they hover over or focus the info icon beside the field; stored in metadata as the CustomField inlineHelpText value.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "CustomField (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-customfield.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Helptext (Lightning Component Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-helptext.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DescribeFieldResult Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_fields_describe.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Work with Standard and Custom Fields (Customize a Salesforce Object project)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/customize-a-salesforce-object/standard-custom-fields",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Importance of Salesforce Help Text",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2014/importance-salesforce-help-text",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "How to Document Inside Your Salesforce Instance",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/how-to-document-inside-your-salesforce-instance/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Visualforce: Displaying help text on input areas",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2012/02/visualforce-displaying-help-text-on-input-areas",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-model/field-level-help.md",
+      "skos:altLabel": [
+        "field help text",
+        "help text",
+        "inline help text",
+        "inlineHelpText",
+        "field-level help text"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:custom-fields"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:standard-fields"
+        },
+        {
+          "@id": "kt:field-level-security"
+        },
+        {
+          "@id": "kt:data-dictionary"
+        },
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:apex-schema-describe-methods"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:visualforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:field-sets",
       "@type": "kto:Feature",
       "skos:prefLabel": "Field Sets",
