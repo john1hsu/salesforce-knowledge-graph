@@ -62807,6 +62807,88 @@
       ]
     },
     {
+      "@id": "kt:security-assessment-report",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Security Assessment Report (SAR)",
+      "skos:definition": "The report in which an independent assessor documents the results of testing a system's security controls, its findings and residual risks, and its recommendations for correcting deficiencies; in FedRAMP it is written by a 3PAO, carries the Risk Exposure Table and test evidence, feeds the POA&M, and is what an authorizing official reviews before granting an Authority to Operate to a cloud service.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "security assessment report (SAR) - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/security_assessment_report",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "control assessment report - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/control_assessment_report",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Security Assessment Report (SAR) - FedRAMP Legacy Documentation",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://fedramp.gov/legacy/playbook/csp/authorization/sar/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Agency Authorization SAR Debrief Guidance",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/assets/resources/templates/FedRAMP-Agency-Authorization-SAR-Debrief-Guidance.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Assessment Results Model (OSCAL Assessment Layer)",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://pages.nist.gov/OSCAL/learn/concepts/layer/assessment/assessment-results",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/security-assessment-report.md",
+      "skos:altLabel": [
+        "SAR",
+        "security assessment report",
+        "control assessment report",
+        "FedRAMP SAR",
+        "assessment report"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:nist-risk-management-framework"
+        },
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:system-security-plan"
+        },
+        {
+          "@id": "kt:plan-of-action-and-milestones"
+        },
+        {
+          "@id": "kt:oscal"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:nist-sp-800-53"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:authority-to-operate"
+        }
+      ]
+    },
+    {
       "@id": "kt:security-compliance-frameworks",
       "@type": "kto:Concept",
       "skos:prefLabel": "Security Compliance Frameworks",
