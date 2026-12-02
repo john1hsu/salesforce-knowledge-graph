@@ -36019,6 +36019,94 @@
       ]
     },
     {
+      "@id": "kt:apex-interactive-debugger",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Apex Interactive Debugger",
+      "skos:definition": "A licensed, real-time Apex debugger in the Salesforce Extensions for VS Code (and Agentforce Vibes IDE) that pauses live requests in a sandbox or scratch org at breakpoints so a developer can step through code and inspect variables and the call stack.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Interactive Debugger (Salesforce Extensions for Visual Studio Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/interactive-debugger.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Interactive Debugger (Agentforce Vibes IDE)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/code-builder/guide/interactive-debugger.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Debug Apex (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_develop_apex_debugger.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Debug Apex Code",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/apex-debugging.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/apex-interactive-debugger.md",
+      "skos:altLabel": [
+        "Apex Debugger",
+        "Interactive Apex Debugger",
+        "salesforcedx-vscode-apex-debugger",
+        "Launch Apex Debugger"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:scratch-orgs"
+        },
+        {
+          "@id": "kt:asynchronous-apex"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:isv-customer-debugger"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-replay-debugger"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:dev-hub"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-replay-debugger",
       "@type": "kto:Tool",
       "skos:prefLabel": "Apex Replay Debugger",
