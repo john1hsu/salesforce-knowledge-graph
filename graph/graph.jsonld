@@ -21548,6 +21548,97 @@
       ]
     },
     {
+      "@id": "kt:einstein-conversation-insights",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Conversation Intelligence",
+      "skos:definition": "Salesforce's AI feature, formerly Einstein Conversation Insights, that transcribes and analyzes recorded sales and service calls and video meetings from connected voice and video providers, surfacing keyword insights, next steps, call summaries and coaching dashboards on CRM records.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Review Conversation Intelligence Setup Requirements (Set Up Einstein Conversation Insights)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/set-up-einstein-conversation-insights/review-einstein-conversation-insights-requirements",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Conversation Intelligence for Sales (Set Up Einstein Conversation Insights)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/set-up-einstein-conversation-insights/set-up-einstein-conversation-insights-for-sales",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understanding How Conversation Intelligence Enhances Sales (Einstein Call Coaching)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-call-coaching/optimize-sales-performance-with-einstein-call-coaching",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Einstein Conversation Insights (Call Coaching) — Salesforce Voice with Partner Telephony Developer Guide",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.voice_pt_developer_guide.meta/voice_pt_developer_guide/voice_pt_einstein_conversation_insights.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Explore Key Features of Conversation Intelligence for Sales (Einstein Call Coaching)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-call-coaching/set-up-einstein-call-coaching",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-conversation-insights.md",
+      "skos:altLabel": [
+        "Einstein Conversation Insights",
+        "ECI",
+        "Einstein Call Coaching",
+        "Conversation Intelligence for Sales"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:generative-ai"
+        },
+        {
+          "@id": "kt:role-hierarchy"
+        },
+        {
+          "@id": "kt:sales-engagement"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-voice"
+        },
+        {
+          "@id": "kt:amazon-connect"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-generative-ai-setup"
+        },
+        {
+          "@id": "kt:named-credentials"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-discovery",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Discovery",
