@@ -679,6 +679,9 @@
         },
         {
           "@id": "kt:agentexchange"
+        },
+        {
+          "@id": "kt:v2mom"
         }
       ],
       "kto:dependsOn": [
@@ -5384,6 +5387,80 @@
       "kto:consumedBy": [
         {
           "@id": "kt:devops-center"
+        }
+      ]
+    },
+    {
+      "@id": "kt:v2mom",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "V2MOM",
+      "skos:definition": "Salesforce's planning and alignment framework, Vision, Values, Methods, Obstacles and Measures, written first by the company and then cascaded to every function, team and employee so that priorities and success measures line up.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create Organizational Alignment Through the V2MOM",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/manage_the_sfdc_organizational_alignment_v2mom/msfw_oav2m_creating_org_alignment_v2mom",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Write a V2MOM",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/manage_the_sfdc_organizational_alignment_v2mom/msfw_oav2m_writing_a_v2mom",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create Strategic Company Alignment With a V2MOM",
+          "dcterms:publisher": "Salesforce (Marc Benioff)",
+          "schema:url": "https://www.salesforce.com/blog/how-to-create-alignment-within-your-company/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Get Focused with Your Personal V2MOM",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/selfmotivation/get-focused-with-your-personal-v2mom",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/v2mom.md",
+      "skos:altLabel": [
+        "Vision Values Methods Obstacles Measures",
+        "V2MOM framework",
+        "personal V2MOM"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-inc"
+        },
+        {
+          "@id": "kt:success-metrics-and-kpis"
+        },
+        {
+          "@id": "kt:salesforce-center-of-excellence"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        },
+        {
+          "@id": "kt:agentexchange"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:benefits-realization"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:business-case"
         }
       ]
     },

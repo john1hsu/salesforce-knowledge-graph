@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:salesforce-governance]
-related: [kt:change-management-and-adoption, kt:hypercare, kt:salesforce-center-of-excellence, kt:total-cost-of-ownership, kt:digital-wallet, kt:agentexchange]
+related: [kt:change-management-and-adoption, kt:hypercare, kt:salesforce-center-of-excellence, kt:total-cost-of-ownership, kt:digital-wallet, kt:agentexchange, kt:v2mom]
 relations:
   - {predicate: dependsOn, object: kt:business-case}
   - {predicate: contrastsWith, object: kt:lessons-learned-retrospective}
