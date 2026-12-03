@@ -49190,6 +49190,113 @@
       ]
     },
     {
+      "@id": "kt:apex-soap-web-services",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex SOAP Web Services",
+      "skos:definition": "The Apex capability for exposing static methods of a global class as custom SOAP web service operations using the webservice keyword, with a class-specific WSDL generated from Setup that external clients consume to call the code.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Exposing Apex Methods as SOAP Web Services (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-web-services.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Webservice Methods (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-web-services-methods.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Using the webservice Keyword (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-web-services-methods-considerations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Exposing Data with Webservice Methods (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-web-services-methods-exposing.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Overloading Web Service Methods (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-web-services-methods-overloading.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Web Services (Apex Integration Services)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/apex_integration_services/apex_integration_webservices",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/apex-soap-web-services.md",
+      "skos:altLabel": [
+        "Apex SOAP API",
+        "webservice keyword",
+        "webservice methods",
+        "Apex web service methods",
+        "custom SOAP web service in Apex"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:remote-call-in"
+        },
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:apex-enums"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-rest-services"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-security-with-sharing"
+        },
+        {
+          "@id": "kt:apex-schema-describe-methods"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:apex-user-mode"
+        }
+      ]
+    },
+    {
       "@id": "kt:api-experience-hub",
       "@type": "kto:Product",
       "skos:prefLabel": "API Experience Hub",
