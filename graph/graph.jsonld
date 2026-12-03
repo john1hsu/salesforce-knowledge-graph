@@ -29198,6 +29198,104 @@
       ]
     },
     {
+      "@id": "kt:record-ownership",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Record Ownership",
+      "skos:definition": "The rule that almost every Salesforce record has a single designated owner (a user, or a queue for supported objects) who receives full access to it and anchors role-hierarchy access, ownership-based sharing and transfers.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understanding Sharing (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_bulk_sharing_understanding.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Ownership Data Skew (Designing Record Access for Enterprise Scale)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.draes.meta/draes/draes_group_membership_data_skew.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Change a Record's Owner",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewHelpDoc?id=account_owner.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Control Access to Records (Data Security module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data_security/data_security_records",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Design Your Data Model (Large Data Volumes module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/large-data-volumes/design-your-data-model",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Behind the Scenes of Record Ownership in Salesforce",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2013/10/behind-the-scenes-of-record-ownership-in-salesforce",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-model/record-ownership.md",
+      "skos:altLabel": [
+        "record owner",
+        "Owner field",
+        "change record owner",
+        "transfer record ownership",
+        "Transfer Record permission"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:role-hierarchy"
+        },
+        {
+          "@id": "kt:organization-wide-defaults"
+        },
+        {
+          "@id": "kt:manual-sharing"
+        },
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:sharing-rules"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:data-skew"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:sharing-recalculation"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:apex-managed-sharing"
+        }
+      ]
+    },
+    {
       "@id": "kt:record-types",
       "@type": "kto:Feature",
       "skos:prefLabel": "Record Types",
