@@ -15333,6 +15333,109 @@
       ]
     },
     {
+      "@id": "kt:messaging-for-in-app-and-web",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Enhanced Chat",
+      "skos:definition": "Service Cloud's asynchronous, persistent web and mobile-app messaging channel (formerly Messaging for In-App and Web), delivered through an Embedded Service deployment and routed by an Omni-Channel flow to reps or AI agents; it replaced legacy Chat.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore Enhanced Chat (Migrating from Legacy Chat to Enhanced Chat)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/migrating-from-legacy-chat-to-enhanced-chat/explore-enhanced-chat",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Your Salesforce Org | Enhanced In-App Chat",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/messaging-in-app/guide/org-setup-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started With APIs for Enhanced Web Chat",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/messaging-web/guide/api-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started | Enhanced Chat API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/messaging-api/guide",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Enhanced Web Chat",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/messaging-web/guide/introduction.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "User Verification in Enhanced Web Chat",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/messaging-web/guide/user-verification.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/messaging-for-in-app-and-web.md",
+      "skos:altLabel": [
+        "Messaging for In-App and Web",
+        "MIAW",
+        "Enhanced Web Chat",
+        "Enhanced In-App Chat",
+        "Enhanced Chat API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-bots"
+        },
+        {
+          "@id": "kt:salesforce-voice"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:json-web-token"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:omni-channel"
+        }
+      ],
+      "kto:replaces": [
+        {
+          "@id": "kt:legacy-chat"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce-mobile-sdk"
+        }
+      ]
+    },
+    {
       "@id": "kt:net-zero-cloud",
       "@type": "kto:Product",
       "skos:prefLabel": "Agentforce Net Zero",
