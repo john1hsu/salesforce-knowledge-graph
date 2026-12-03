@@ -37810,6 +37810,103 @@
       ]
     },
     {
+      "@id": "kt:developer-console",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Developer Console",
+      "skos:definition": "Salesforce's legacy browser-based IDE, opened from inside an org, for editing Apex and other code, running Execute Anonymous scripts and SOQL queries, and inspecting debug logs and checkpoints; Web Console is now its recommended in-browser successor.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Platform: Developer Console Access with API Access Control Enabled",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005132451&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Debug and Run Diagnostics (Apex & .NET Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/apex_basics_dotnet/debugging_diagnostics",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Working with Logs in the Developer Console (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-debugging-system-log-console.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Debug Log (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-debugging-debug-log.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Announcing General Availability: Web Console – Your Modern In-Browser IDE",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/09/announcing-general-availability-web-console-your-modern-in-browser-ide",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Introduction to Web Console",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/webconsole/guide/what-is-web-console.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/developer-console.md",
+      "skos:altLabel": [
+        "Salesforce Developer Console",
+        "Dev Console",
+        "Force.com Developer Console"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:query-optimizer-selectivity"
+        },
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:web-console"
+        },
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:apex-interactive-debugger"
+        },
+        {
+          "@id": "kt:apex-replay-debugger"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:api-access-control"
+        }
+      ]
+    },
+    {
       "@id": "kt:devops-center",
       "@type": "kto:Tool",
       "skos:prefLabel": "DevOps Center",
