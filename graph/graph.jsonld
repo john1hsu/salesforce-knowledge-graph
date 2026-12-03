@@ -48093,6 +48093,105 @@
       ]
     },
     {
+      "@id": "kt:amazon-eventbridge",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Amazon EventBridge",
+      "skos:definition": "Amazon Web Services' serverless event router: event buses receive JSON events from AWS services, custom applications and SaaS partners, and rules match them to targets. In the Salesforce ecosystem it is the AWS end of Event Relay, receiving platform events and Change Data Capture events as a partner event source and sending events back to Salesforce through API destinations.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Event bus concepts in Amazon EventBridge",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is-how-it-works-concepts.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Event bus targets in Amazon EventBridge",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-targets.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Amazon EventBridge quotas",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-quota.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Receiving events from Salesforce in Amazon EventBridge",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-saas-salesforce.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Event Relay",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/event-relay/overview",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Event Relay is Generally Available",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/10/salesforce-event-relay-is-generally-available",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Event Relay's New Declarative Tools & Hyperforce Support",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/11/event-relays-new-declarative-tools-hyperforce-support",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/amazon-eventbridge.md",
+      "skos:altLabel": [
+        "AWS EventBridge",
+        "EventBridge",
+        "EventBridge partner event bus"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:named-credentials"
+        },
+        {
+          "@id": "kt:connected-apps"
+        },
+        {
+          "@id": "kt:platform-event-allocations"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:event-relay"
+        },
+        {
+          "@id": "kt:aws-lambda"
+        },
+        {
+          "@id": "kt:amazon-appflow"
+        }
+      ]
+    },
+    {
       "@id": "kt:anypoint-monitoring",
       "@type": "kto:Tool",
       "skos:prefLabel": "Anypoint Monitoring",
