@@ -11369,6 +11369,30 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-data-volumes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-2> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-data-volumes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-data-volumes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://purl.org/dc/terms/created> "2026-12-03" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2000/01/rdf-schema#label> "Lightweight Directory Access Protocol (LDAP)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#altLabel> "LDAP directory" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#altLabel> "LDAP" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#altLabel> "LDAPv3" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#altLabel> "Lightweight Directory Access Protocol" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#definition> "The IETF standards-track protocol (LDAPv3, RFC 4510–4519, June 2006) that clients use to bind to, search and update X.500-style directory services such as Active Directory; in the Salesforce ecosystem it is the language of the corporate directory that Identity Connect reads users and groups from and that custom password-validation services may consult." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#prefLabel> "Lightweight Directory Access Protocol (LDAP)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/user-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/identity-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/scim> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> <http://www.w3.org/2000/01/rdf-schema#label> "Lead Conversion" .
@@ -30940,6 +30964,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/large-data-volumes/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/large-data-volumes/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/large-data-volumes/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/large-data-volumes/conduct-data-queries-and-searches" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s1> <http://purl.org/dc/terms/title> "RFC 4510: Lightweight Directory Access Protocol (LDAP): Technical Specification Road Map" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc4510.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s2> <http://purl.org/dc/terms/title> "RFC 4511: Lightweight Directory Access Protocol (LDAP): The Protocol" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s2> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc4511.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s3> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s3> <http://purl.org/dc/terms/title> "RFC 4513: LDAP: Authentication Methods and Security Mechanisms" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s3> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc4513" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s4> <http://purl.org/dc/terms/title> "Identity Connect: Get to Know Identity Connect" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s4> <https://schema.org/url> "https://trailhead.salesforce.com/modules/identity_connect/units/identity_connect_intro" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s5> <http://purl.org/dc/terms/title> "Identity Connect: Map Your Data" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s5> <https://schema.org/url> "https://trailhead.salesforce.com/modules/identity_connect/units/identity_connect_mapping" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-conversion/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-conversion/s1> <http://purl.org/dc/terms/title> "Convert Leads" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-conversion/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

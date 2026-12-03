@@ -44652,6 +44652,84 @@
       ]
     },
     {
+      "@id": "kt:ldap",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Lightweight Directory Access Protocol (LDAP)",
+      "skos:definition": "The IETF standards-track protocol (LDAPv3, RFC 4510–4519, June 2006) that clients use to bind to, search and update X.500-style directory services such as Active Directory; in the Salesforce ecosystem it is the language of the corporate directory that Identity Connect reads users and groups from and that custom password-validation services may consult.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 4510: Lightweight Directory Access Protocol (LDAP): Technical Specification Road Map",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc4510.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 4511: Lightweight Directory Access Protocol (LDAP): The Protocol",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc4511.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 4513: LDAP: Authentication Methods and Security Mechanisms",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc4513",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Identity Connect: Get to Know Identity Connect",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/identity_connect/units/identity_connect_intro",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Identity Connect: Map Your Data",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/identity_connect/units/identity_connect_mapping",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/identity/ldap.md",
+      "skos:altLabel": [
+        "LDAP",
+        "LDAPv3",
+        "Lightweight Directory Access Protocol",
+        "LDAP directory"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:user-management"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:identity-connect"
+        },
+        {
+          "@id": "kt:delegated-authentication"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:scim"
+        },
+        {
+          "@id": "kt:saml-2-0"
+        }
+      ]
+    },
+    {
       "@id": "kt:lightning-login",
       "@type": "kto:Feature",
       "skos:prefLabel": "Lightning Login",
