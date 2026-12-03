@@ -57181,6 +57181,103 @@
       ]
     },
     {
+      "@id": "kt:lightning-usage-app",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Lightning Usage App",
+      "skos:definition": "A free, built-in Lightning Experience app that shows how an org uses Lightning Experience and the Salesforce mobile app: active users, switches back to Salesforce Classic, most-viewed pages, browsers, and aggregated page and browser performance, backed by Lightning usage metric objects that admins can report on or query.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Drive Lightning Experience Adoption",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/lex_migration_rollout/lex_migration_rollout_enabling",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Measure Lightning Experience Performance and Experienced Page Time (EPT)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-experience-performance-optimization/measure-lightning-experience-performance-and-experience-page-time-ept",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Lightning Usage by Page (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/object_reference/resources_lightning_usagebypagemetrics.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Usage by App Type (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_lightning_usagebyapptypemetrics.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Lightning Experience Adoption Insights with the Lightning Usage App",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2018/lightning-usage-app",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Use Custom Report Types to Analyze Lightning Usage",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2018/use-custom-report-types-to-analyze-lightning-usage",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/lightning-usage-app.md",
+      "skos:altLabel": [
+        "Lightning Usage",
+        "Lightning Experience Usage App",
+        "Lightning usage metrics"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-experience-performance"
+        },
+        {
+          "@id": "kt:change-management-and-adoption"
+        },
+        {
+          "@id": "kt:salesforce-mobile-app"
+        },
+        {
+          "@id": "kt:salesforce-optimizer"
+        },
+        {
+          "@id": "kt:in-app-guidance"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:reports-and-dashboards"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:event-monitoring"
+        },
+        {
+          "@id": "kt:salesforce-classic"
+        }
+      ]
+    },
+    {
       "@id": "kt:metadata-driven-architecture",
       "@type": "kto:Concept",
       "skos:prefLabel": "Metadata-Driven Architecture",
