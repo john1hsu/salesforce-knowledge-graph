@@ -42019,6 +42019,95 @@
       ]
     },
     {
+      "@id": "kt:slds-linter",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "SLDS Linter",
+      "skos:definition": "Salesforce's npm-distributed linting tool that checks Lightning Web Component and Aura markup and CSS against Salesforce Lightning Design System 2 (SLDS 2) rules, reports violations as SARIF or CSV, bulk-fixes many of them, and ships its rules inside Salesforce Code Analyzer.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with SLDS Linter",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-linter/guide/get-started-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Release Notes for SLDS Linter",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-linter/guide/get-started-release-notes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SLDS Linter Reference: Commands",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-linter/guide/reference-commands.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SLDS Linter Reference: Rules",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-linter/guide/reference-rules.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use SLDS Linter Rules with Salesforce Code Analyzer",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-linter/guide/use-work-with-code-analyzer.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SLDS Linter FAQ",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-linter/guide/support-faq.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/slds-linter.md",
+      "skos:altLabel": [
+        "@salesforce-ux/slds-linter",
+        "Salesforce Lightning Design System Linter",
+        "eslint-plugin-slds"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        },
+        {
+          "@id": "kt:salesforce-lightning-design-system"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:aura-components"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:technical-debt-in-salesforce"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:slds-validator"
+        }
+      ]
+    },
+    {
       "@id": "kt:source-tracking",
       "@type": "kto:Feature",
       "skos:prefLabel": "Source Tracking",
