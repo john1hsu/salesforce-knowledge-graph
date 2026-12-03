@@ -66662,6 +66662,108 @@
       ]
     },
     {
+      "@id": "kt:email-administration",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Email Administration",
+      "skos:definition": "The group of org-wide Setup pages (Deliverability, Email Relays, DKIM Keys, Organization-Wide Addresses, Compliance BCC and related settings) that control whether and how Salesforce sends outbound email, stored in metadata as the EmailAdministrationSettings settings type.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Guidelines for Configuring Deliverability Settings for Emails Sent from Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.emailadmin_deliverability.htm&type=5&language=en_US",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Email Relay",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "EmailAdministrationSettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_emailadministrationsettings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SPF and DKIM Alignment Fails in Salesforce Email Delivery",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000381292",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Why Emails Sent from Salesforce Are Rejected or Marked as Spam and How SPF and DKIM Fix It",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005224850",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Remove noreply@salesforce.com or 'Sent on Behalf of' from Salesforce Outgoing Emails",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000167022",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/email-administration.md",
+      "skos:altLabel": [
+        "Email Administration settings",
+        "EmailAdministrationSettings",
+        "EmailAdministration.settings",
+        "Salesforce email deliverability settings",
+        "Deliverability page"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:email-alerts"
+        },
+        {
+          "@id": "kt:email-templates"
+        },
+        {
+          "@id": "kt:send-email-action"
+        },
+        {
+          "@id": "kt:apex-email-services"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:organization-wide-email-addresses"
+        },
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:email-relay"
+        },
+        {
+          "@id": "kt:email-domain-verification"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:sender-policy-framework"
+        }
+      ]
+    },
+    {
       "@id": "kt:enterprise-territory-management",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sales Territories",

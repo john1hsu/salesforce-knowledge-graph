@@ -6,6 +6,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 |---|---|
 | `kt:requirements-engineering` | `kt:non-functional-requirements`, `kt:requirements-gathering`, `kt:software-engineering` |
 | `kt:business-process-mapping` | `kt:current-state-assessment`, `kt:requirements-gathering`, `kt:value-stream-mapping` |
+| `kt:email-domain-verification` | `kt:dkim-keys`, `kt:email-administration`, `kt:organization-wide-email-addresses` |
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:business-architecture` | `kt:capability-maps`, `kt:togaf` |
@@ -13,8 +14,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:email-to-case` | `kt:apex-email-services`, `kt:send-email-action` |
-| `kt:email-administration` | `kt:dkim-keys`, `kt:organization-wide-email-addresses` |
-| `kt:email-domain-verification` | `kt:dkim-keys`, `kt:organization-wide-email-addresses` |
+| `kt:sender-policy-framework` | `kt:dkim-keys`, `kt:email-administration` |
 | `kt:amazon-eventbridge` | `kt:aws-lambda`, `kt:event-relay` |
 | `kt:agile-delivery` | `kt:kanban`, `kt:product-backlog-management` |
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr`, `kt:sales-engagement` |
@@ -55,6 +55,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:opportunity-products` | `kt:price-books` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:science` | `kt:computer-science` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:mulesoft-for-flow-integration` | `kt:mulesoft-composer` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:artificial-intelligence` | `kt:generative-ai` |
@@ -63,13 +64,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:shared-activities` | `kt:activity-data-model` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:apex-stub-api` | `kt:apex-mocks` |
 | `kt:apex-soap-web-services` | `kt:apex-rest-services` |
-| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
+| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
@@ -86,50 +86,50 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
 | `kt:application-containers` | `kt:kubernetes` |
-| `kt:translation-workbench` | `kt:custom-labels` |
-| `kt:business-administration` | `kt:management` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
+| `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:user-provisioning` | `kt:scim` |
+| `kt:business-administration` | `kt:management` |
 | `kt:digital-accessibility` | `kt:section-508-accessibility` |
 | `kt:wcag` | `kt:section-508-accessibility` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
+| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:iso-iec-25019` | `kt:iso-iec-25010` |
 | `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:signup-request-api` | `kt:trialforce` |
-| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
-| `kt:salesforce-classic` | `kt:lightning-experience` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
+| `kt:email-relay` | `kt:email-administration` |
+| `kt:salesforce-classic` | `kt:lightning-experience` |
+| `kt:domainkeys-identified-mail` | `kt:dkim-keys` |
+| `kt:email-spoofing` | `kt:dkim-keys` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:app-manager` | `kt:app-launcher` |
 | `kt:lightning-apps` | `kt:app-launcher` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:json` | `kt:apex-json-serialization` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:json` | `kt:apex-json-serialization` |
+| `kt:push-notification-limits` | `kt:custom-notifications` |
+| `kt:einstein-lead-scoring` | `kt:sales-engagement` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
-| `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:success-metrics-and-kpis` | `kt:v2mom` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
-| `kt:einstein-lead-scoring` | `kt:sales-engagement` |
-| `kt:domainkeys-identified-mail` | `kt:dkim-keys` |
-| `kt:email-spoofing` | `kt:dkim-keys` |
 | `kt:salesforce-maps` | `kt:geolocation-fields` |
-| `kt:sender-policy-framework` | `kt:dkim-keys` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
