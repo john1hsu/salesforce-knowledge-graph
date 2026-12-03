@@ -31533,6 +31533,83 @@
       ]
     },
     {
+      "@id": "kt:apex-inheritance-and-virtual-classes",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Apex Inheritance and Virtual Classes",
+      "skos:definition": "Apex's single-inheritance class model: a class marked virtual or abstract can be extended with the extends keyword, and the subclass replaces virtual or abstract methods using override and reaches parent members through super.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Apex Class Definition (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_defining.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Extending a Class (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_extending.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Using the super Keyword (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_keywords_super.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Extended Class Example",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/connectapi/apex_classes_example.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/apex-inheritance-and-virtual-classes.md",
+      "skos:altLabel": [
+        "Apex inheritance",
+        "virtual class",
+        "abstract class in Apex",
+        "Apex override keyword",
+        "Apex super keyword",
+        "extends keyword in Apex"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-interfaces"
+        },
+        {
+          "@id": "kt:apex-enterprise-patterns"
+        },
+        {
+          "@id": "kt:custom-exceptions"
+        },
+        {
+          "@id": "kt:apex-security-with-sharing"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:apex-mocks"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:api-version-lifecycle"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-interfaces",
       "@type": "kto:Concept",
       "skos:prefLabel": "Apex Interfaces",
