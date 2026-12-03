@@ -43944,6 +43944,95 @@
       ]
     },
     {
+      "@id": "kt:embedded-login",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Embedded Login",
+      "skos:definition": "A Salesforce Customer Identity feature that drops an Experience Cloud site's login form into an external web page through a JavaScript widget configured with meta tags, signing visitors in with OAuth and handing the page an access token and user info; it depends on third-party cookies and has been disabled by default since Summer '24 in favour of redirect-based OAuth flows.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Implement Embedded Login",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.external_identity_login_all_steps.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Embedded Login",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.external_identity_embedded_login_use_cases.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Customer Identity",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.identity_about_customers_partners.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce External Identity Implementation Guide (Winter '19), chapter: Embedded Login",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/216/latest/en-us/sfdc/pdf/salesforce_external_identity_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Prepare for the Google Chrome Privacy Sandbox Initiative",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/05/prepare-for-the-google-chrome-privacy-sandbox-initiative",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/identity/embedded-login.md",
+      "skos:altLabel": [
+        "Salesforce Embedded Login",
+        "External Identity Embedded Login",
+        "login widget",
+        "servlet.loginwidgetcontroller"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:experience-cloud-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-agent-flow"
+        },
+        {
+          "@id": "kt:external-identity-license"
+        },
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:single-sign-on-saml"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:web-server-flow"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:headless-identity"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:cross-origin-resource-sharing"
+        }
+      ]
+    },
+    {
       "@id": "kt:experience-cloud-identity",
       "@type": "kto:Feature",
       "skos:prefLabel": "Experience Cloud Identity",
