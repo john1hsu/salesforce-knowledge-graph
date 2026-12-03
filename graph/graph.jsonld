@@ -18976,6 +18976,101 @@
       ]
     },
     {
+      "@id": "kt:agentforce-grid",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Agentforce Grid",
+      "skos:definition": "A spreadsheet-style workspace inside Salesforce where each row is a CRM or Data 360 record and each column is a step (a query, a prompt template, an LLM instruction, an agent or an action), so AI workflows can be designed on one row and then run in bulk across many records.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Discover Agentforce Grid (Agentforce Grid module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-grid/discover-agentforce-grid",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Data with Agentforce Grid (Agentforce Grid module, Japanese edition)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ja/content/learn/modules/agentforce-grid/explore-data-with-agentforce-grid",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How Salesforce Admins Can Streamline AI Workflows With Agentforce Grid",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2025/salesforce-admins-streamline-ai-workflows-with-agentforce-grid",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Agentforce Grid: Automating the work between data and action",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/agentforce/grid/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Trying to Scale Beyond 'One-Off' AI Tasks? You're Probably Using the Wrong Interface",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/agentforce-grid/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/agentforce-grid.md",
+      "skos:altLabel": [
+        "Agentforce Grids",
+        "Salesforce Agentforce Grid",
+        "AI-native spreadsheet in Salesforce",
+        "Manage Agentforce Grids"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:generative-ai"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:prompt-builder"
+        },
+        {
+          "@id": "kt:agentforce-testing-center"
+        },
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:digital-wallet"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-trust-layer"
+        },
+        {
+          "@id": "kt:field-level-security"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:prompt-builder"
+        },
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ]
+    },
+    {
       "@id": "kt:agentforce-guardrails",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Agentforce Guardrails",
