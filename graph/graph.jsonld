@@ -67576,6 +67576,97 @@
       ]
     },
     {
+      "@id": "kt:email-domain-verification",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Email Domain Verification",
+      "skos:definition": "Salesforce's requirement, enforced from Spring '26, that the domain of every From address used for Salesforce-sent email be proven to belong to the org, either by an active DKIM key or by a DNS TXT record registered as an Authorized Email Domain; mail from unverified domains is blocked or discarded.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Spring '26 Email-Sending Domain Verification Requirement",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005316090",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AuthorizedEmailDomain (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-authorizedemaildomain.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Winter '27 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce's New Email Domain Verification Explained",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforces-new-email-domain-verification-explained/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/email-domain-verification.md",
+      "skos:altLabel": [
+        "Authorized Email Domains",
+        "AuthorizedEmailDomain",
+        "email-sending domain verification requirement",
+        "Salesforce email domain verification",
+        "verified email domains"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-administration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:organization-wide-email-addresses"
+        },
+        {
+          "@id": "kt:email-alerts"
+        },
+        {
+          "@id": "kt:send-email-action"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:dkim-keys"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:email-spoofing"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:organization-wide-email-addresses"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:sender-policy-framework"
+        }
+      ]
+    },
+    {
       "@id": "kt:enterprise-territory-management",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sales Territories",

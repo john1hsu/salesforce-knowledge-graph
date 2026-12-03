@@ -7546,6 +7546,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/invocable-actions-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://purl.org/dc/terms/created> "2026-12-03" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2000/01/rdf-schema#label> "Email Domain Verification" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#altLabel> "Authorized Email Domains" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#altLabel> "AuthorizedEmailDomain" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce email domain verification" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#altLabel> "email-sending domain verification requirement" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#altLabel> "verified email domains" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#definition> "Salesforce's requirement, enforced from Spring '26, that the domain of every From address used for Salesforce-sent email be proven to belong to the org, either by an active DKIM key or by a DNS TXT record registered as an Authorized Email Domain; mail from unverified domains is blocked or discarded." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#prefLabel> "Email Domain Verification" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/organization-wide-email-addresses> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/organization-wide-email-addresses> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <http://www.w3.org/2000/01/rdf-schema#label> "Email, Phone, and URL Fields" .
@@ -27166,6 +27194,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-alerts/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-alerts/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-alerts/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/isvforce/guide/cma-customize-email-org-wide-address.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> <http://purl.org/dc/terms/title> "Spring '26 Email-Sending Domain Verification Requirement" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=005316090" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s2> <http://purl.org/dc/terms/title> "AuthorizedEmailDomain (Tooling API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-authorizedemaildomain.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s3> <http://purl.org/dc/terms/title> "The Salesforce Developer's Guide to the Winter '27 Release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <http://purl.org/dc/terms/publisher> "Salesforce Ben" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <http://purl.org/dc/terms/title> "Salesforce's New Email Domain Verification Explained" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <https://schema.org/url> "https://www.salesforceben.com/salesforces-new-email-domain-verification-explained/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s1> <http://purl.org/dc/terms/title> "Custom Field Types" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
