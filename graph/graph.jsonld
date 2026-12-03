@@ -9333,6 +9333,89 @@
       ]
     },
     {
+      "@id": "kt:flow-text-templates",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Text Templates",
+      "skos:definition": "A Flow Builder resource that stores a reusable block of rich or plain text with merge fields, used for email bodies, Chatter posts, approval comments and on-screen text.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Text Template Flow Resource",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.flow_ref_resources_texttemplate.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Communicate Using the Action Element",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-and-actions-in-flows/communicate-with-users-flow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Records and Create An Email Template",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/build-a-donor-email-flow-for-nonprofit-success-pack-npsp/get-records-and-create-an-email-template",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understanding and Creating Flow Variables",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-basics/learn-about-flow-variables",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Automate This! — Use Text Templates in Record-Triggered Flows with Nana Gregg",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2022/automate-this-use-text-templates-in-record-triggered-flows-with-nana-gregg",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/automation/flow-text-templates.md",
+      "skos:altLabel": [
+        "text template",
+        "flow text template resource",
+        "text template flow resource"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-variables"
+        },
+        {
+          "@id": "kt:flow-formula-resources"
+        },
+        {
+          "@id": "kt:flow-choice-resources"
+        },
+        {
+          "@id": "kt:subflows"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:send-email-action"
+        },
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:email-templates"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-transaction-boundaries",
       "@type": "kto:Concept",
       "skos:prefLabel": "Flow Transaction Boundaries",
