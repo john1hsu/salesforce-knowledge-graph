@@ -12,8 +12,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
-| `kt:amazon-eventbridge` | `kt:aws-lambda`, `kt:event-relay` |
 | `kt:email-to-case` | `kt:apex-email-services`, `kt:send-email-action` |
+| `kt:email-administration` | `kt:dkim-keys`, `kt:organization-wide-email-addresses` |
+| `kt:email-domain-verification` | `kt:dkim-keys`, `kt:organization-wide-email-addresses` |
+| `kt:amazon-eventbridge` | `kt:aws-lambda`, `kt:event-relay` |
 | `kt:messaging-for-in-app-and-web` | `kt:agentforce-mobile-sdk`, `kt:einstein-bots` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
@@ -62,18 +64,18 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:apex-stub-api` | `kt:apex-mocks` |
+| `kt:apex-soap-web-services` | `kt:apex-rest-services` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
-| `kt:apex-soap-web-services` | `kt:apex-rest-services` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:slds-linter` | `kt:salesforce-lightning-design-system` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:ldap` | `kt:delegated-authentication` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
@@ -82,23 +84,20 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
 | `kt:application-containers` | `kt:kubernetes` |
-| `kt:business-administration` | `kt:management` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:user-provisioning` | `kt:scim` |
+| `kt:business-administration` | `kt:management` |
 | `kt:digital-accessibility` | `kt:section-508-accessibility` |
 | `kt:translation-workbench` | `kt:custom-labels` |
 | `kt:wcag` | `kt:section-508-accessibility` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
-| `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
+| `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:iso-iec-25019` | `kt:iso-iec-25010` |
-| `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:signup-request-api` | `kt:trialforce` |
-| `kt:dkim-keys` | `kt:organization-wide-email-addresses` |
-| `kt:email-administration` | `kt:organization-wide-email-addresses` |
-| `kt:email-domain-verification` | `kt:organization-wide-email-addresses` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
+| `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
@@ -121,10 +120,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:json` | `kt:apex-json-serialization` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
-| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:success-metrics-and-kpis` | `kt:v2mom` |
+| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
+| `kt:domainkeys-identified-mail` | `kt:dkim-keys` |
+| `kt:email-spoofing` | `kt:dkim-keys` |
 | `kt:salesforce-maps` | `kt:geolocation-fields` |
+| `kt:sender-policy-framework` | `kt:dkim-keys` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |

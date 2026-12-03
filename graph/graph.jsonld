@@ -66294,6 +66294,112 @@
       ]
     },
     {
+      "@id": "kt:dkim-keys",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "DKIM Keys",
+      "skos:definition": "Setup records that let Salesforce cryptographically sign outbound email for a customer-owned domain using DomainKeys Identified Mail, published through two Salesforce-generated CNAME records, rotated automatically, and now the recommended way to satisfy Salesforce's email-sending domain verification requirement.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Best practices to setup DKIM",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000381186",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Unable to Activate the DKIM Keys in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000391930",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce SPF and DKIM FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000389240",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Spring '26 Email-Sending Domain Verification Requirement",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005316090",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 6376: DomainKeys Identified Mail (DKIM) Signatures",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc6376",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Salesforce's New Email Domain Verification Explained",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforces-new-email-domain-verification-explained/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/dkim-keys.md",
+      "skos:altLabel": [
+        "DKIM key",
+        "Salesforce DKIM",
+        "DomainKeys Identified Mail keys",
+        "DKIM signing in Salesforce",
+        "EmailDomainKey"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-administration"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:organization-wide-email-addresses"
+        },
+        {
+          "@id": "kt:email-alerts"
+        },
+        {
+          "@id": "kt:send-email-action"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:apex-email-services"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:domainkeys-identified-mail"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:email-domain-verification"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:organization-wide-email-addresses"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:email-spoofing"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:sender-policy-framework"
+        }
+      ]
+    },
+    {
       "@id": "kt:enterprise-territory-management",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sales Territories",
