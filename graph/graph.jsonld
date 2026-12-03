@@ -60082,6 +60082,81 @@
       ]
     },
     {
+      "@id": "kt:business-administration",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Business Administration",
+      "skos:definition": "The practice and academic field of running an organization at the managerial level: planning how work is done and directing resources across functions such as finance, marketing, human resources, operations, information technology and strategy; management is its core process, and university business schools (Wharton from 1881, Harvard's graduate program from 1908) turned it into a taught profession.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What Is Business Administration? Roles, Skills, and Careers",
+          "dcterms:publisher": "Santa Clara University, Leavey School of Business",
+          "schema:url": "https://www.scu.edu/business/blog/business-concepts/what-is-business-administration/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Introduction to Business 2e — 1.1 The Nature of Business",
+          "dcterms:publisher": "OpenStax (Gitman, McDaniel, Shah et al.)",
+          "schema:url": "https://openstax.org/books/introduction-business-2e/pages/1-1-the-nature-of-business",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "History of Wharton",
+          "dcterms:publisher": "The Wharton School, University of Pennsylvania",
+          "schema:url": "https://www.wharton.upenn.edu/history/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Educating Business Administrators (A Concrete Symbol: The Building of Harvard Business School)",
+          "dcterms:publisher": "Harvard Business School, Baker Library",
+          "schema:url": "https://www.library.hbs.edu/hc/buildinghbs/educating-business-administrators.html",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Core Body of Knowledge (A Concrete Symbol: The Building of Harvard Business School)",
+          "dcterms:publisher": "Harvard Business School, Baker Library",
+          "schema:url": "https://www.library.hbs.edu/hc/buildinghbs/core-body-of-knowledge.html",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/business-administration.md",
+      "skos:altLabel": [
+        "business admin",
+        "administration of business",
+        "BBA and MBA discipline"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:science"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:business-analyst"
+        },
+        {
+          "@id": "kt:business-case"
+        },
+        {
+          "@id": "kt:capability-maps"
+        },
+        {
+          "@id": "kt:salesforce-center-of-excellence"
+        },
+        {
+          "@id": "kt:business-architecture"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:management"
+        }
+      ]
+    },
+    {
       "@id": "kt:ccpa-and-cpra",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "CCPA and CPRA",
