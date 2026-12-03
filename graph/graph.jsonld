@@ -30899,6 +30899,72 @@
       ]
     },
     {
+      "@id": "kt:apex-enums",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Apex Enums",
+      "skos:definition": "Apex abstract data types whose values are drawn from a fixed, developer-specified set of identifiers; declaring an enum creates a new type, and every enum shares the built-in values, valueOf, name and ordinal methods.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Enums (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_enums.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: Enum Methods",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_methods_system_enum.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Switch Statements (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/langCon_apex_switch.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/apex-enums.md",
+      "skos:altLabel": [
+        "Apex enum",
+        "enum keyword in Apex",
+        "Apex enumeration",
+        "System enums in Apex"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-interfaces"
+        },
+        {
+          "@id": "kt:apex-schema-describe-methods"
+        },
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        },
+        {
+          "@id": "kt:apex-json-serialization"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-soap-web-services"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-flex-queue",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex Flex Queue",

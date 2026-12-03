@@ -1433,6 +1433,28 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enterprise-patterns> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enterprise-patterns> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enterprise-patterns> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://purl.org/dc/terms/created> "2026-12-03" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Enums" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex enum" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex enumeration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#altLabel> "System enums in Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#altLabel> "enum keyword in Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#definition> "Apex abstract data types whose values are drawn from a fixed, developer-specified set of identifiers; declaring an enum creates a new type, and every enum shares the built-in values, valueOf, name and ordinal methods." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex Enums" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-interfaces> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-json-serialization> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-logging-and-debug-logs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-schema-describe-methods> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-soap-web-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/second-generation-managed-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-enums> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-flex-queue> <http://purl.org/dc/terms/created> "2026-11-15" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-flex-queue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-flex-queue> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Flex Queue" .
@@ -21078,6 +21100,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enterprise-patterns/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enterprise-patterns/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enterprise-patterns/s5> <https://schema.org/url> "https://github.com/apex-enterprise-patterns/fflib-apex-common" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Enums (Winter '27, API version 68.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_enums.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s2> <http://purl.org/dc/terms/title> "Apex Reference Guide: Enum Methods" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_methods_system_enum.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s3> <http://purl.org/dc/terms/title> "Apex Developer Guide: Switch Statements (Winter '27, API version 68.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-enums/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/langCon_apex_switch.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-flex-queue/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-flex-queue/s1> <http://purl.org/dc/terms/title> "Apex Reference Guide: FlexQueue Class" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-flex-queue/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
