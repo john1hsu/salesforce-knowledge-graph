@@ -2538,6 +2538,93 @@
       ]
     },
     {
+      "@id": "kt:kanban",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Kanban",
+      "skos:definition": "A flow-based agile method that makes work visible on a board, caps work in progress per workflow stage and lets the team pull the next item as capacity frees up; Salesforce uses it for interruption-driven teams such as operations, platform support and architecture.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn About Kanban (Scrum and Kanban at Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scrum-and-kanban-at-salesforce/learn-about-kanban",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Choose the Best Workflow (Scrum and Kanban at Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scrum-and-kanban-at-salesforce/choose-the-best-workflow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Introduction to Kanban Part 1",
+          "dcterms:publisher": "18F, U.S. General Services Administration (digital.gov)",
+          "schema:url": "https://digital.gov/s3/files/m-files/IntroToKanbanPartI.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Popular Approaches to Agile Adoption",
+          "dcterms:publisher": "U.S. General Services Administration (GSA IT)",
+          "schema:url": "https://tech.gsa.gov/guides/popular_approaches/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Use Kanban to Work with Graphical Views of Your Records",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=kanban.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Visualize Success with Path and Kanban",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/visualize-success-with-path-and-kanban",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/kanban.md",
+      "skos:altLabel": [
+        "Kanban method",
+        "Kanban workflow",
+        "Kanban board",
+        "Scrumban",
+        "WIP limits",
+        "work-in-progress limits"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:value-stream-mapping"
+        },
+        {
+          "@id": "kt:lessons-learned-retrospective"
+        },
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:path"
+        },
+        {
+          "@id": "kt:hypercare"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:scrum"
+        }
+      ]
+    },
+    {
       "@id": "kt:lessons-learned-retrospective",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Lessons Learned Retrospective",
