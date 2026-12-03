@@ -9604,6 +9604,98 @@
       ]
     },
     {
+      "@id": "kt:flow-translation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Translation",
+      "skos:definition": "Localizing the user-facing labels of a flow (definition and version names, screens, screen fields, choices, stages) through Translation Workbench and the Translations metadata type, with custom labels via $Label as the fallback for screen components the workbench can't translate.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Considerations for Translating Flows",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=workbench_flow_considerations.htm&type=0",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Translate Flow Screen Components",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.flow_translate.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Translations (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-translations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Translate Your Survey (Salesforce Surveys for Admins, Trailhead)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-surveys-for-admins/translate-your-surveys",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/flow-translation.md",
+      "skos:altLabel": [
+        "translating flows",
+        "flow translations",
+        "multilingual flows",
+        "FlowTranslation",
+        "FlowDefinitionTranslation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        },
+        {
+          "@id": "kt:translation-workbench"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:custom-labels"
+        },
+        {
+          "@id": "kt:flow-choice-resources"
+        },
+        {
+          "@id": "kt:flow-stages"
+        },
+        {
+          "@id": "kt:data-table-screen-component"
+        },
+        {
+          "@id": "kt:flow-orchestrator"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:translation-workbench"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:custom-labels"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:flow-text-templates"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-trigger-explorer",
       "@type": "kto:Tool",
       "skos:prefLabel": "Flow Trigger Explorer",
