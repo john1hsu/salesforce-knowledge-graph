@@ -16117,6 +16117,98 @@
       ]
     },
     {
+      "@id": "kt:sales-engagement",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Sales Engagement",
+      "skos:definition": "Sales Cloud add-on for structured outreach: managers build cadences (multi-step playbooks of emails, calls, texts and custom steps), reps work the resulting tasks from a Work Queue or To Do List, and dashboards track cadence performance.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Standard Cadences (Standard Cadences for Sales Engagement)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/standard-cadences-for-sales-engagement/get-to-know-standard-cadences",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Manage Cadences for Your Organization (Standard Cadences for Sales Engagement)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/standard-cadences-for-sales-engagement/manage-cadences-for-your-organization",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Improve Cadence Strategy with Advanced Options (Standard Cadences for Sales Engagement)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/standard-cadences-for-sales-engagement/improve-cadence-strategy-with-advanced-options",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know the Console and Cadences (Sales Engagement Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/high-velocity-sales/get-to-know-the-console-and-cadences",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore the Workspace (Sales Engagement for Sales Reps)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/high-velocity-sales-for-sales-reps/explore-the-workspace",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/sales-engagement.md",
+      "skos:altLabel": [
+        "High Velocity Sales",
+        "HVS",
+        "Sales Cadences",
+        "Salesforce Sales Engagement"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-conversation-insights"
+        },
+        {
+          "@id": "kt:email-templates"
+        },
+        {
+          "@id": "kt:lead-conversion"
+        },
+        {
+          "@id": "kt:einstein-lead-scoring"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:einstein-activity-capture"
+        },
+        {
+          "@id": "kt:autolaunched-flow"
+        },
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:crm-analytics"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-analytics",
       "@type": "kto:Concept",
       "skos:prefLabel": "Salesforce Analytics",
