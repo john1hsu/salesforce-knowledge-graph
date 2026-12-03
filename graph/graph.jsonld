@@ -59177,6 +59177,97 @@
       ]
     },
     {
+      "@id": "kt:salesforce-classic",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Salesforce Classic",
+      "skos:definition": "Salesforce's original desktop user interface, whose pages are generated on the server and optimised for data entry and record keeping; it is still supported but has received no new features since Lightning Experience became the strategic UI, and admins migrate users off it with switching controls and adoption tooling.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Compare Lightning Experience to Salesforce Classic (Lightning Experience Performance Optimization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-experience-performance-optimization/compare-lightning-experience-to-salesforce-classic",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Your Bearings (Lightning Experience for Salesforce Classic Users)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-experience-for-salesforce-classic-users/get-your-bearings",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Drive Lightning Experience Adoption",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/lex_migration_rollout/lex_migration_rollout_enabling",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Classic vs. Lightning Experience Issues (Visualforce Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.pages.meta/pages/vf_dev_best_practices_known_issues_lightning.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Make the Move to Lightning Experience in 60 Days",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2019/make-the-move-to-lightning-experience-in-60-days",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Classic nearing end of life, but not dead yet",
+          "dcterms:publisher": "TechTarget",
+          "schema:url": "https://www.techtarget.com/searchcustomerexperience/news/252461198/Salesforce-Classic-nearing-end-of-life-but-not-dead-yet",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/salesforce-classic.md",
+      "skos:altLabel": [
+        "Classic UI",
+        "Salesforce Classic UI",
+        "Classic user interface"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-usage-app"
+        },
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:lightning-experience-transition-assistant"
+        },
+        {
+          "@id": "kt:change-management-and-adoption"
+        },
+        {
+          "@id": "kt:in-app-guidance"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-edge-network",
       "@type": "kto:Feature",
       "skos:prefLabel": "Salesforce Edge Network",
