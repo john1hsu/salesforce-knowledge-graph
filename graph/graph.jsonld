@@ -3922,6 +3922,9 @@
         },
         {
           "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:steering-committee"
         }
       ],
       "kto:mitigates": [
@@ -4687,6 +4690,105 @@
       "kto:contrastsWith": [
         {
           "@id": "kt:performance-work-statement"
+        }
+      ]
+    },
+    {
+      "@id": "kt:steering-committee",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Steering Committee",
+      "skos:definition": "The senior governance body that gives a Salesforce program or Center of Excellence its direction, funding backing and decision authority: it sets priorities and the roadmap, approves business cases and out-of-tolerance changes, and resolves issues the delivery team cannot settle on its own.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-03",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Define Your Salesforce CoE (Build a Center of Excellence for Your Salesforce Platform)",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-governance-with-a-center-of-excellence/define-your-salesforce-coe",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Started with a Salesforce CoE (Start and Scale a Salesforce Center of Excellence)",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-governance-with-a-center-of-excellence/get-started-with-a-salesforce-coe",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Build a Salesforce Center of Excellence That Keeps Pace with AI",
+          "dcterms:publisher": "Salesforce Architect blog (Allison Park, 2026-08-11)",
+          "schema:url": "https://www.salesforce.com/blog/center-of-excellence-ai-governance/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Steering Committee guidance (PGO SteerCo guidance document)",
+          "dcterms:publisher": "University of Queensland, Project Governance Office",
+          "schema:url": "https://governance-risk.uq.edu.au/files/10764/PGO%20SteerCo%20guidance%20document.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Project Board",
+          "dcterms:publisher": "Imperial College London, Property Division",
+          "schema:url": "https://www.imperial.ac.uk/admin-services/property/contractor-portal/project-process/task-breakdowns/project-management/project-board/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "III: Structuring and Managing the Project (Table 6: Overall project structure and responsibilities)",
+          "dcterms:publisher": "EDUCAUSE",
+          "schema:url": "https://www.educause.edu/ir/library/html/pub5003/ch3/3a2.html",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/steering-committee.md",
+      "skos:altLabel": [
+        "SteerCo",
+        "executive steering committee",
+        "project board",
+        "program steering committee",
+        "operating steering committee"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        },
+        {
+          "@id": "kt:salesforce-center-of-excellence"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:design-authority"
+        },
+        {
+          "@id": "kt:business-case"
+        },
+        {
+          "@id": "kt:raci-matrix"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        },
+        {
+          "@id": "kt:benefits-realization"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:salesforce-center-of-excellence"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:design-authority"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:technical-debt-in-salesforce"
         }
       ]
     },

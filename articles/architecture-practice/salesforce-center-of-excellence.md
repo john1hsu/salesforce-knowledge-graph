@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:salesforce-governance]
-related: [kt:architecture-decision-records, kt:application-lifecycle-management, kt:org-strategy, kt:environment-strategy, kt:agentforce]
+related: [kt:architecture-decision-records, kt:application-lifecycle-management, kt:org-strategy, kt:environment-strategy, kt:agentforce, kt:steering-committee]
 relations:
   - {predicate: mitigates, object: kt:technical-debt-in-salesforce}
   - {predicate: dependsOn, object: kt:salesforce-architect}
