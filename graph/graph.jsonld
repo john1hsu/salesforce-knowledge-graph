@@ -31567,6 +31567,96 @@
       ]
     },
     {
+      "@id": "kt:apex-custom-iterators",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Apex Custom Iterators",
+      "skos:definition": "Apex classes that implement the system Iterator interface (hasNext and next) and the Iterable interface (iterator) to define their own traversal over a set of items, most often to feed a Batch Apex start method or a for loop.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Custom Iterators (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_iterable.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Use Batch Apex (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_batch_interface.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Platform Developer I Certification Maintenance (Winter '25): Get Hands-On with an Iterable Variable in For Loops",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/platform-developer-i-certification-maintenance-winter-25/get-hands-on-with-iterable-variable-in-for-loops",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Winter '25 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/09/winter25-developers",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: For Loops (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/langCon_apex_loops_for.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/apex-custom-iterators.md",
+      "skos:altLabel": [
+        "Apex Iterator interface",
+        "Apex Iterable interface",
+        "custom iterator in Apex",
+        "Iterable<T> in Apex",
+        "Iterator<T> hasNext next"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-interfaces"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-collections"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:custom-exceptions"
+        },
+        {
+          "@id": "kt:apex-user-mode"
+        },
+        {
+          "@id": "kt:apex-cursors"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:batch-apex"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:database-querylocator"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-defined-types",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex-Defined Types",

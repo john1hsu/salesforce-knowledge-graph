@@ -1379,6 +1379,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://purl.org/dc/terms/created> "2026-12-04" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Custom Iterators" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex Iterable interface" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex Iterator interface" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#altLabel> "Iterable<T> in Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#altLabel> "Iterator<T> hasNext next" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#altLabel> "custom iterator in Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-interfaces> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#definition> "Apex classes that implement the system Iterator interface (hasNext and next) and the Iterable interface (iterator) to define their own traversal over a set of items, most often to feed a Batch Apex start method or a for loop." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex Custom Iterators" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-collections> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-user-mode> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-exceptions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/database-querylocator> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-custom-iterators> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <http://purl.org/dc/terms/created> "2026-11-19" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <http://www.w3.org/2000/01/rdf-schema#label> "Apex-Defined Types" .
@@ -21591,6 +21619,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-cursors/s4> <https://schema.org/url> "https://architect.salesforce.com/docs/architect/fundamentals/guide/step-based-async-framework" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Custom Iterators (Winter '27, API version 68.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_iterable.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s2> <http://purl.org/dc/terms/title> "Apex Developer Guide: Use Batch Apex (Winter '27, API version 68.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_batch_interface.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s3> <http://purl.org/dc/terms/title> "Platform Developer I Certification Maintenance (Winter '25): Get Hands-On with an Iterable Variable in For Loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/platform-developer-i-certification-maintenance-winter-25/get-hands-on-with-iterable-variable-in-for-loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s4> <http://purl.org/dc/terms/title> "The Salesforce Developer's Guide to the Winter '25 Release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/09/winter25-developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s5> <http://purl.org/dc/terms/title> "Apex Developer Guide: For Loops (Winter '27, API version 68.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-custom-iterators/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/langCon_apex_loops_for.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s1> <http://purl.org/dc/terms/title> "Supported Data Types in Flows (Lightning Web Components Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
