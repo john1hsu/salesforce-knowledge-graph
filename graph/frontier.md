@@ -16,8 +16,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:email-to-case` | `kt:apex-email-services`, `kt:send-email-action` |
 | `kt:domainkeys-identified-mail` | `kt:dkim-keys`, `kt:sender-policy-framework` |
 | `kt:dmarc` | `kt:email-spoofing`, `kt:sender-policy-framework` |
-| `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
+| `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:translation-workbench` | `kt:custom-labels`, `kt:flow-translation` |
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr`, `kt:sales-engagement` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
@@ -31,11 +31,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:salesforce-ecosystem` | `kt:salesforce-inc` |
 | `kt:heroku-postgres` | `kt:heroku-connect` |
+| `kt:backup-and-recover-next` | `kt:backup-and-recover` |
 | `kt:headless-commerce` | `kt:composable-storefront` |
 | `kt:managed-runtime` | `kt:composable-storefront` |
 | `kt:pwa-kit` | `kt:composable-storefront` |
 | `kt:storefront-next` | `kt:composable-storefront` |
-| `kt:backup-and-recover-next` | `kt:backup-and-recover` |
 | `kt:revenue-intelligence` | `kt:collaborative-forecasts` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:dynamic-revenue-orchestrator` | `kt:revenue-cloud` |
@@ -46,9 +46,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:product-catalog-management` | `kt:product-configurator` |
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
-| `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:page-designer` | `kt:business-manager` |
-| `kt:information-management` | `kt:data-management` |
+| `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:data-processing-engine` | `kt:loyalty-management` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:change-order-process` | `kt:statement-of-work` |
@@ -73,8 +72,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lookalike-domains` | `kt:email-spoofing` |
 | `kt:phishing` | `kt:email-spoofing` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
+| `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:lightning-experience-transition-assistant` | `kt:salesforce-classic` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
@@ -100,9 +99,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:signup-request-api` | `kt:trialforce` |
+| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
-| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:amazon-appflow` | `kt:amazon-eventbridge` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
@@ -112,12 +111,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-console` | `kt:developer-console` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
+| `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
@@ -127,15 +127,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:einstein-lead-scoring` | `kt:sales-engagement` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
-| `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
+| `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
-| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:dora` | `kt:nis2-directive` |
 | `kt:mulesoft-government-cloud` | `kt:fips-140-3` |
-| `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:aws-privatelink` | `kt:private-connect-for-data-360` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
@@ -144,6 +143,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
+| `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-private-connect` | `kt:private-connect-for-data-360` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

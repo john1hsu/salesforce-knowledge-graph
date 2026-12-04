@@ -28803,6 +28803,88 @@
       ]
     },
     {
+      "@id": "kt:information-management",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Information Management",
+      "skos:definition": "The management discipline that plans, controls and governs an organization's information assets, from creation or collection through use, storage and final disposition, so they serve the mission; it is the wider practice that contains data management and records management.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "information resources management (IRM) - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/information_resources_management",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "information life cycle - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/information_life_cycle",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Information Management Policy - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/information_management_policy",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "data management - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/data_management",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Frequently Asked Questions about Records Management in General",
+          "dcterms:publisher": "U.S. National Archives and Records Administration",
+          "schema:url": "https://www.archives.gov/records-mgmt/faqs/general.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "36 CFR Part 1220 -- Federal Records; General",
+          "dcterms:publisher": "eCFR, Office of the Federal Register (NARA regulations)",
+          "schema:url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1220",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/data-model/information-management.md",
+      "skos:altLabel": [
+        "information resources management",
+        "IRM",
+        "enterprise information management",
+        "information lifecycle management"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:data-classification"
+        },
+        {
+          "@id": "kt:archiving-strategy"
+        },
+        {
+          "@id": "kt:nist-risk-management-framework"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:data-management"
+        },
+        {
+          "@id": "kt:records-management"
+        }
+      ]
+    },
+    {
       "@id": "kt:junction-object",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Junction Object",
