@@ -64008,6 +64008,96 @@
       ]
     },
     {
+      "@id": "kt:european-accessibility-act",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "European Accessibility Act",
+      "skos:definition": "Directive (EU) 2019/882, the EU law that sets common accessibility requirements for listed consumer products and services, including e-commerce, consumer banking, electronic communications, e-books and passenger transport websites and apps; it applies from 28 June 2025, exempts microenterprises providing services, and reaches any Salesforce customer that delivers those services to consumers in the EU through Experience Cloud, Commerce Cloud, marketing email or agent channels.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Accessibility of goods and services",
+          "dcterms:publisher": "Council of the European Union",
+          "schema:url": "https://www.consilium.europa.eu/en/policies/accessibility-goods-services/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Directive (EU) 2019/882, Chapter I: General provisions (Articles 1–3)",
+          "dcterms:publisher": "legislation.gov.uk (The National Archives)",
+          "schema:url": "https://www.legislation.gov.uk/eudr/2019/882/chapter/I/data.htm",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Directive (EU) 2019/882, Chapter II: Accessibility requirements and free movement (Articles 4–6)",
+          "dcterms:publisher": "legislation.gov.uk (The National Archives)",
+          "schema:url": "https://www.legislation.gov.uk/eudr/2019/882/chapter/II/data.htm",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "European accessibility act (EAA)",
+          "dcterms:publisher": "European Commission",
+          "schema:url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en?prefLang=en",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "EN 301 549 V3: the harmonized European Standard for ICT Accessibility",
+          "dcterms:publisher": "ETSI",
+          "schema:url": "https://www.etsi.org/human-factors-accessibility/en-301-549-v3-the-harmonized-european-standard-for-ict-accessibility",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Product Accessibility Status",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/company/legal/508_accessibility/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/european-accessibility-act.md",
+      "skos:altLabel": [
+        "EAA",
+        "Directive (EU) 2019/882",
+        "EU Accessibility Act",
+        "European Accessibility Act 2025"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:digital-accessibility"
+        },
+        {
+          "@id": "kt:governance-risk-and-compliance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:wcag"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:commerce-cloud"
+        },
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        },
+        {
+          "@id": "kt:nis2-directive"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:section-508-accessibility"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:en-301-549"
+        }
+      ]
+    },
+    {
       "@id": "kt:fedramp-20x",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "FedRAMP 20x",
