@@ -11149,6 +11149,87 @@
       ]
     },
     {
+      "@id": "kt:quick-text",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Quick Text",
+      "skos:definition": "Reusable, predefined message snippets, such as greetings, closings or answers to common questions, that service users insert into emails, chats, call logs and other fields with a button or keyboard shortcut; each message can hold merge fields and is tied to one or more channels that decide where it can be used.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn About Service Console Productivity Tools",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service-cloud-agent-productivity/learn-about-service-console-productivity-tools",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Service Console Productivity Tools",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service-cloud-agent-productivity/set-up-the-productivity-tools",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create Macros and Quick Text to Reduce Clicks",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service-cloud-agent-productivity/create-a-macro-and-quick-text",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/quick-text.md",
+      "skos:altLabel": [
+        "Salesforce Quick Text",
+        "quick text messages",
+        "QuickText object"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:process-automation"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:macros"
+        },
+        {
+          "@id": "kt:lightning-service-console"
+        },
+        {
+          "@id": "kt:email-templates"
+        },
+        {
+          "@id": "kt:flow-text-templates"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:macros"
+        },
+        {
+          "@id": "kt:quick-actions"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:app-manager"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:email-templates"
+        }
+      ]
+    },
+    {
       "@id": "kt:record-triggered-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "Record-Triggered Flow",
