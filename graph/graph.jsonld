@@ -4343,6 +4343,86 @@
       ]
     },
     {
+      "@id": "kt:scaled-agile-framework",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Scaled Agile Framework",
+      "skos:definition": "Scaled Agile, Inc.'s framework for running Lean and Agile practices across many teams, built around Agile Release Trains of 50-125 people that plan together each Planning Interval; Salesforce programs meet it when the customer's delivery organization runs on SAFe.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Posters (SAFe Big Picture configurations)",
+          "dcterms:publisher": "Scaled Agile, Inc.",
+          "schema:url": "https://framework.scaledagile.com/posters",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Team and Technical Agility Discipline",
+          "dcterms:publisher": "Scaled Agile, Inc.",
+          "schema:url": "https://framework.scaledagile.com/team-and-technical-agility-discipline",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "PI Planning",
+          "dcterms:publisher": "Scaled Agile, Inc.",
+          "schema:url": "https://framework.scaledagile.com/pi-planning/",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Comparing Methods for Large-Scale Agile Software Development: A Systematic Literature Review (IEEE Transactions on Software Engineering 48(8), 2022)",
+          "dcterms:publisher": "University of Galway Research",
+          "schema:url": "https://research.universityofgalway.ie/en/publications/comparing-methods-for-large-scale-agile-software-development-a-sy-4/",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Do Agile Scaling Approaches Make A Difference? An Empirical Comparison of Team Effectiveness Across Popular Scaling Approaches",
+          "dcterms:publisher": "arXiv (Verwijs and Russo, Aalborg University)",
+          "schema:url": "https://arxiv.org/pdf/2310.06599",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Understand Why Salesforce Adopted Agile (Salesforce Agile Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-agile-basics/understand-why-salesforce-adopted-agile",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/scaled-agile-framework.md",
+      "skos:altLabel": [
+        "SAFe",
+        "SAFe 6.0"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:scrum"
+        },
+        {
+          "@id": "kt:kanban"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:value-stream-mapping"
+        },
+        {
+          "@id": "kt:salesforce-seasonal-releases"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:togaf"
+        }
+      ]
+    },
+    {
       "@id": "kt:solution-design-document",
       "@type": "kto:Concept",
       "skos:prefLabel": "Solution Design Document",
