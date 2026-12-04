@@ -16306,6 +16306,107 @@
       ]
     },
     {
+      "@id": "kt:reports-and-dashboards",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Reports and Dashboards",
+      "skos:definition": "The analytics tooling built into every Salesforce org: reports list, filter, group and summarize records through a report type, and dashboards turn saved reports into widgets whose visible data is set by a running user or, for dynamic dashboards, by the viewer.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Lightning Reports and Dashboards (Reports & Dashboards for Lightning Experience)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_reports_dashboards/lex_implementation_reports_dashboards_overview",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Format Your Report (Reports & Dashboards for Lightning Experience)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_reports_dashboards/lex_implementation_reports_dashboards_report_formats",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Visualize Your Data with the Lightning Dashboard Builder (Reports & Dashboards for Lightning Experience)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_reports_dashboards/lex_implementation_reports_dashboards_visualizing_data",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Requirements and Limitations (Salesforce Reports and Dashboards REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_analytics.meta/api_analytics/sforce_analytics_rest_api_limits_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Requirements and Limitations (Apex Reference Guide, Reports namespace)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_analytics_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Jen's Top Winter '27 Release Features For Admins",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2026/jens-top-winter-27-release-features-for-admins",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/reports-and-dashboards.md",
+      "skos:altLabel": [
+        "Salesforce Reports and Dashboards",
+        "Lightning Reports and Dashboards",
+        "Lightning Report Builder",
+        "Lightning Dashboard Builder",
+        "Salesforce reports"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-analytics"
+        },
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-experience"
+        },
+        {
+          "@id": "kt:lightning-usage-app"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:report-types"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        },
+        {
+          "@id": "kt:field-level-security"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:reports-and-dashboards-rest-api"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:crm-analytics"
+        }
+      ]
+    },
+    {
       "@id": "kt:revenue-cloud",
       "@type": "kto:Product",
       "skos:prefLabel": "Agentforce Revenue Management",
