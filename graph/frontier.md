@@ -10,7 +10,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:business-architecture` | `kt:business-administration`, `kt:capability-maps`, `kt:togaf` |
 | `kt:scrum` | `kt:definition-of-done`, `kt:kanban`, `kt:scaled-agile-framework` |
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
-| `kt:apex-stub-api` | `kt:apex-mocks`, `kt:runrelevanttests-test-level` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
@@ -49,6 +48,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:page-designer` | `kt:business-manager` |
+| `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:information-management` | `kt:data-management` |
 | `kt:data-processing-engine` | `kt:loyalty-management` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -58,7 +58,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
-| `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:email-relay` | `kt:email-administration` |
 | `kt:shared-activities` | `kt:activity-data-model` |
@@ -66,23 +65,23 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:ui-api` | `kt:field-dependencies` |
-| `kt:email-authentication` | `kt:sender-policy-framework` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
+| `kt:email-authentication` | `kt:sender-policy-framework` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
 | `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
 | `kt:lookalike-domains` | `kt:email-spoofing` |
 | `kt:phishing` | `kt:email-spoofing` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
-| `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
+| `kt:sql-for-crm-analytics` | `kt:saql` |
+| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:european-accessibility-act` | `kt:digital-accessibility` |
-| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:anypoint-mq` | `kt:cloudhub` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
@@ -91,20 +90,20 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lightning-experience-transition-assistant` | `kt:salesforce-classic` |
 | `kt:report-types` | `kt:reports-and-dashboards` |
 | `kt:reports-and-dashboards-rest-api` | `kt:reports-and-dashboards` |
+| `kt:application-containers` | `kt:kubernetes` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
-| `kt:application-containers` | `kt:kubernetes` |
-| `kt:json` | `kt:apex-json-serialization` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
+| `kt:json` | `kt:apex-json-serialization` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:iso-iec-25019` | `kt:iso-iec-25010` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:signup-request-api` | `kt:trialforce` |
+| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
-| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:amazon-appflow` | `kt:amazon-eventbridge` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
@@ -113,8 +112,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:web-console` | `kt:developer-console` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
-| `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
@@ -122,8 +121,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:apex-dml` | `kt:recycle-bin` |
 | `kt:success-metrics-and-kpis` | `kt:v2mom` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -138,15 +137,15 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:aws-privatelink` | `kt:private-connect-for-data-360` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
-| `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dora` | `kt:nis2-directive` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:mulesoft-government-cloud` | `kt:fips-140-3` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-private-connect` | `kt:private-connect-for-data-360` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:database-querylocator` | `kt:apex-custom-iterators` |
+| `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

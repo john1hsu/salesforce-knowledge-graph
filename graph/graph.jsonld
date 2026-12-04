@@ -32824,6 +32824,82 @@
       ]
     },
     {
+      "@id": "kt:apex-stub-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Apex Stub API",
+      "skos:definition": "The Apex testing API, made up of the System.StubProvider callback interface and the Test.createStub() method, that creates stub objects at run time as anonymous subclasses of an Apex class so unit tests can replace a dependency's methods with programmed behavior.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Build a Mocking Framework with the Stub API (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_testing_stub_api.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: StubProvider Interface",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_interface_System_StubProvider.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: Test Class (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexre/apex_methods_system_test.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Testing: Write Unit Tests — Use Mock and Stub Objects",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/apex-testing-write-unit-tests/use-mock-and-stub-objects",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Winter '27 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/development/apex-stub-api.md",
+      "skos:altLabel": [
+        "Stub API",
+        "StubProvider interface",
+        "System.StubProvider",
+        "Test.createStub",
+        "Apex StubProvider"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:apex-enterprise-patterns"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-mocks"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-inheritance-and-virtual-classes"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-testing",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex Testing",
