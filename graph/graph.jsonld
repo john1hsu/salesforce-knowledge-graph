@@ -44752,6 +44752,99 @@
       ]
     },
     {
+      "@id": "kt:contactless-users",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Contactless Users",
+      "skos:definition": "Customer or partner users created with the External Identity license but without a Contact record, so an Experience Cloud site can sign people up and log them in without keeping user and contact data in sync; a contact can be added later when the user is upgraded to a community license.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create Lightweight Contactless Users",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.external_identity_manage_create_contactless_users.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Contactless Users",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.users_contactless_users_manage_users.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Downgrade Users with Community Licenses to Contactless Users",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.external_identity_manage_downgrade_contactless_users.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use the Configurable Self-Reg Page for Easy Sign-Up",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=external_identity_login_discovery_create_config_self.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Mobile-First Identity Experience (Identity for Mobile-Centric Customers module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/identity-for-mobile-centric-customers/identity_mfi_basics",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "UserManagement Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_System_UserManagement.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/contactless-users.md",
+      "skos:altLabel": [
+        "contactless user",
+        "lightweight contactless users",
+        "contactless external users",
+        "contactless External Identity users"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:experience-cloud-identity"
+        },
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:headless-identity"
+        },
+        {
+          "@id": "kt:customer-community-licenses"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:delegated-administration"
+        },
+        {
+          "@id": "kt:grant-login-access"
+        },
+        {
+          "@id": "kt:configurable-self-registration"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:external-identity-license"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:user-licenses"
+        }
+      ]
+    },
+    {
       "@id": "kt:custom-authentication-providers",
       "@type": "kto:Feature",
       "skos:prefLabel": "Custom Authentication Providers",
