@@ -53504,6 +53504,88 @@
       ]
     },
     {
+      "@id": "kt:mulesoft-for-flow-integration",
+      "@type": "kto:Product",
+      "skos:prefLabel": "MuleSoft for Flow: Integration",
+      "skos:definition": "A separately licensed MuleSoft add-on that puts prebuilt third-party connectors directly into Salesforce Flow, so admins can trigger flows from changes in external systems and read or write their data as Flow actions, without building APIs or writing code.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Reimagine Connectivity With MuleSoft's New Low-Code Integration Solution",
+          "dcterms:publisher": "MuleSoft Blog (Salesforce)",
+          "schema:url": "https://blogs.mulesoft.com/news/mulesoft-for-flow-integration/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "MuleSoft for Flow: Integration Connectors Directory",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://www.mulesoft.com/platform/flow-integration/connectors",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Explore New Integration Features for Winter '26 Release (Salesforce Architect Certification Maintenance)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-architect-certification-maintenance-winter-26/discover-whats-new-with-integration-for-winter-26",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understanding Connectors for IT Automation and Integration (IT Service Cloud Integrations)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/fr/content/learn/modules/agentforce-it-service-integrations/get-to-know-mulesoft-for-flow-connectors",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/mulesoft-for-flow-integration.md",
+      "skos:altLabel": [
+        "MuleSoft for Flow",
+        "MuleSoft Flow connectors",
+        "third-party connectors for Flow"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-integration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-builder"
+        },
+        {
+          "@id": "kt:mulesoft-composer"
+        },
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        },
+        {
+          "@id": "kt:point-to-point-integration"
+        },
+        {
+          "@id": "kt:external-system-change-triggered-flow"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:flow-builder"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:mulesoft-composer"
+        }
+      ]
+    },
+    {
       "@id": "kt:mulesoft-platform-integration-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "MuleSoft Platform Integration Architect Certification",
