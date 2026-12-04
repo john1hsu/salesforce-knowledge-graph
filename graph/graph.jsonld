@@ -1828,6 +1828,79 @@
       ]
     },
     {
+      "@id": "kt:definition-of-done",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Definition of Done",
+      "skos:definition": "A team-wide, written set of quality standards that every backlog item must meet before it counts as finished and releasable; in Scrum it is the commitment attached to the Increment, and on Salesforce teams it typically bundles tests, coverage, scans and acceptance criteria into one gate.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The 2020 Scrum Guide",
+          "dcterms:publisher": "Ken Schwaber and Jeff Sutherland (Scrum Guides)",
+          "schema:url": "https://www.scrumguides.org/scrum-guide.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "What is a Definition of Done?",
+          "dcterms:publisher": "Scrum.org",
+          "schema:url": "https://www.scrum.org/resources/what-definition-done",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "FAS-IT Playbook - Requirements & Criteria",
+          "dcterms:publisher": "U.S. General Services Administration (GSA FAS)",
+          "schema:url": "https://fas.itplaybook.gsa.gov/standards-alignment/agile-delivery/requirements-criteria/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Agile lexicon",
+          "dcterms:publisher": "18F, U.S. General Services Administration",
+          "schema:url": "https://guides.18f.org/agile/agile-lexicon",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Learn the Elements of the Scrum Workflow (Scrum and Kanban at Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/modules/scrum-and-kanban-at-salesforce/units/learn-the-elements-of-the-scrum-workflow",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/definition-of-done.md",
+      "skos:altLabel": [
+        "DoD",
+        "Done criteria",
+        "team definition of done"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:scrum"
+        },
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:non-functional-requirements"
+        },
+        {
+          "@id": "kt:code-analyzer"
+        }
+      ]
+    },
+    {
       "@id": "kt:design-authority",
       "@type": "kto:Concept",
       "skos:prefLabel": "Design Authority",
