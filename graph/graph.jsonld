@@ -59078,6 +59078,95 @@
       ]
     },
     {
+      "@id": "kt:lightning-apps",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Lightning Apps",
+      "skos:definition": "The Lightning Experience form of a Salesforce app: a named, branded collection of navigation items, utilities and page overrides, with standard or console navigation, stored as CustomApplication metadata.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "CustomApplication (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_customapplication.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Navigate Around (Lightning Experience for Salesforce Classic Users)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-experience-for-salesforce-classic-users/navigate-around",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Lightning Console (Salesforce Console Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_console.meta/api_console/sforce_api_console_js_lex_intro.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Apps (User Interface API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.260.0.uiapi.meta/uiapi/ui_api_features_apps.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/lightning-apps.md",
+      "skos:altLabel": [
+        "Lightning app",
+        "Lightning console app",
+        "CustomApplication",
+        "CustomApplication metadata type",
+        "standard navigation app"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-experience"
+        },
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:app-manager"
+        },
+        {
+          "@id": "kt:app-launcher"
+        },
+        {
+          "@id": "kt:lightning-service-console"
+        },
+        {
+          "@id": "kt:lightning-app-builder"
+        },
+        {
+          "@id": "kt:salesforce-classic"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:user-interface-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:profiles"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-mobile-app"
+        }
+      ]
+    },
+    {
       "@id": "kt:lightning-experience-performance",
       "@type": "kto:Concept",
       "skos:prefLabel": "Lightning Experience Performance",
