@@ -7,7 +7,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:requirements-engineering` | `kt:non-functional-requirements`, `kt:requirements-gathering`, `kt:software-engineering` |
 | `kt:business-process-mapping` | `kt:current-state-assessment`, `kt:requirements-gathering`, `kt:value-stream-mapping` |
 | `kt:business-architecture` | `kt:business-administration`, `kt:capability-maps`, `kt:togaf` |
-| `kt:sender-policy-framework` | `kt:dkim-keys`, `kt:email-administration`, `kt:email-domain-verification` |
+| `kt:email-spoofing` | `kt:dkim-keys`, `kt:email-domain-verification`, `kt:sender-policy-framework` |
 | `kt:agile-delivery` | `kt:kanban`, `kt:product-backlog-management`, `kt:scaled-agile-framework` |
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
@@ -17,7 +17,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:email-to-case` | `kt:apex-email-services`, `kt:send-email-action` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
-| `kt:email-spoofing` | `kt:dkim-keys`, `kt:email-domain-verification` |
+| `kt:domainkeys-identified-mail` | `kt:dkim-keys`, `kt:sender-policy-framework` |
 | `kt:wcag` | `kt:digital-accessibility`, `kt:section-508-accessibility` |
 | `kt:translation-workbench` | `kt:custom-labels`, `kt:flow-translation` |
 | `kt:scrum` | `kt:kanban`, `kt:scaled-agile-framework` |
@@ -69,23 +69,24 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
+| `kt:email-relay` | `kt:email-administration` |
 | `kt:decision-matrices` | `kt:decision-tables` |
-| `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
+| `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:user-provisioning` | `kt:scim` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
+| `kt:dmarc` | `kt:sender-policy-framework` |
+| `kt:email-authentication` | `kt:sender-policy-framework` |
 | `kt:anypoint-mq` | `kt:cloudhub` |
-| `kt:email-relay` | `kt:email-administration` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
-| `kt:domainkeys-identified-mail` | `kt:dkim-keys` |
 | `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
@@ -109,10 +110,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
-| `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
-| `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
+| `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:app-manager` | `kt:app-launcher` |
 | `kt:european-accessibility-act` | `kt:digital-accessibility` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
@@ -124,9 +125,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:success-metrics-and-kpis` | `kt:v2mom` |
-| `kt:einstein-lead-scoring` | `kt:sales-engagement` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
+| `kt:einstein-lead-scoring` | `kt:sales-engagement` |
 | `kt:salesforce-maps` | `kt:geolocation-fields` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |

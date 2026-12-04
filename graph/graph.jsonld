@@ -71679,6 +71679,97 @@
       ]
     },
     {
+      "@id": "kt:sender-policy-framework",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Sender Policy Framework (SPF)",
+      "skos:definition": "The IETF email-authentication standard (RFC 7208) in which a domain publishes a DNS TXT policy listing the hosts allowed to use it in the SMTP HELO and MAIL FROM identities; Salesforce customers authorize Salesforce mail servers by adding include:_spf.salesforce.com to their domain's SPF record.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 7208: Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc7208.txt",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Sender Policy Framework and Salesforce SPF Records",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000382664",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce SPF and DKIM FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000389240",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SPF (Sender Policy Framework) and DKIM (DomainKeys Identified Mail) Alignment Fails in Salesforce Email Delivery",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000381292",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Email Deliverability and DKIM Support",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005316950",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/sender-policy-framework.md",
+      "skos:altLabel": [
+        "SPF",
+        "SPF record",
+        "RFC 7208",
+        "Salesforce SPF record",
+        "_spf.salesforce.com",
+        "v=spf1"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-authentication"
+        },
+        {
+          "@id": "kt:email-administration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:email-domain-verification"
+        },
+        {
+          "@id": "kt:apex-email-services"
+        },
+        {
+          "@id": "kt:government-cloud"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:email-spoofing"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:domainkeys-identified-mail"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:dmarc"
+        }
+      ]
+    },
+    {
       "@id": "kt:session-settings",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Session Settings",

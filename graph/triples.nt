@@ -19115,6 +19115,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/invocable-actions-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://purl.org/dc/terms/created> "2026-12-04" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2000/01/rdf-schema#label> "Sender Policy Framework (SPF)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 7208" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#altLabel> "SPF record" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#altLabel> "SPF" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce SPF record" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#altLabel> "_spf.salesforce.com" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#altLabel> "v=spf1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#definition> "The IETF email-authentication standard (RFC 7208) in which a domain publishes a DNS TXT policy listing the hosts allowed to use it in the SMTP HELO and MAIL FROM identities; Salesforce customers authorize Salesforce mail servers by adding include:_spf.salesforce.com to their domain's SPF record." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sender Policy Framework (SPF)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/government-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/separation-of-duties> <http://purl.org/dc/terms/created> "2026-12-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/separation-of-duties> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/separation-of-duties> <http://www.w3.org/2000/01/rdf-schema#label> "Separation of Duties" .
@@ -39028,6 +39057,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/send-email-action/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/send-email-action/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/send-email-action/s4> <https://schema.org/url> "https://www.salesforceben.com/how-to-effectively-use-the-send-email-action-in-salesforce-flow-a-deep-dive/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s1> <http://purl.org/dc/terms/title> "RFC 7208: Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc7208.txt" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s2> <http://purl.org/dc/terms/title> "Sender Policy Framework and Salesforce SPF Records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s2> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000382664" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s3> <http://purl.org/dc/terms/title> "Salesforce SPF and DKIM FAQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000389240" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s4> <http://purl.org/dc/terms/title> "SPF (Sender Policy Framework) and DKIM (DomainKeys Identified Mail) Alignment Fails in Salesforce Email Delivery" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000381292" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s5> <http://purl.org/dc/terms/title> "Email Deliverability and DKIM Support" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sender-policy-framework/s5> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=005316950" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/separation-of-duties/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/separation-of-duties/s1> <http://purl.org/dc/terms/title> "Separation of Duty (SOD) - Glossary" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/separation-of-duties/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
