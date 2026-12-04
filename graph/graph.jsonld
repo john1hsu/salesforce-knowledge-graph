@@ -17365,6 +17365,103 @@
       ]
     },
     {
+      "@id": "kt:salesforce-maps",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Salesforce Maps",
+      "skos:definition": "Salesforce's location-intelligence add-on, installed as a managed package, that plots Salesforce records as map layers and adds territory planning, route and schedule optimization, and (as an add-on) live tracking of vehicles and assets.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Salesforce Maps — Salesforce Maps Basics",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-maps-basics/get-to-know-salesforce-maps",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Mapping Solutions for Teams — Salesforce Maps Basics",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-maps-basics/explore-mapping-solutions-for-teams",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Started with Salesforce Maps Permissions",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/configuring-your-salesforce-maps-environment/getting-started-with-salesforce-maps-permissions",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Salesforce Maps on Desktop",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-maps-user-experience/explore-salesforce-maps-on-desktop",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get the Geographical Coordinates of Addresses in Batch — Salesforce Maps Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/sales/maps-dev-guide/guide/maps-apex-batchgeocode.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Overview — Salesforce Maps Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/sales/maps-dev-guide/guide/maps-overview.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/salesforce-maps.md",
+      "skos:altLabel": [
+        "Salesforce Maps Advanced",
+        "Maps Live Tracking",
+        "Salesforce Maps Territory Planning"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:geolocation-fields"
+        },
+        {
+          "@id": "kt:field-service"
+        },
+        {
+          "@id": "kt:enterprise-territory-management"
+        },
+        {
+          "@id": "kt:queueable-apex"
+        },
+        {
+          "@id": "kt:future-methods"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-set-licenses"
+        },
+        {
+          "@id": "kt:geolocation-fields"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:lead-conversion"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-marketing-solutions",
       "@type": "kto:Product",
       "skos:prefLabel": "Salesforce Marketing Solutions",
