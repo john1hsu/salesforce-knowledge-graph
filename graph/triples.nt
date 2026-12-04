@@ -6038,6 +6038,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-dictionary> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-dictionary> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-dictionary> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://purl.org/dc/terms/created> "2026-12-04" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2000/01/rdf-schema#label> "Data Export Service" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#altLabel> "Data Export" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#altLabel> "Export Backup Data" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#altLabel> "Monthly Export" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#altLabel> "Weekly Data Export" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#altLabel> "Weekly Export" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#definition> "The Setup tool that packages an org's record data into zipped CSV files on demand or on a weekly or monthly schedule; a point-in-time snapshot with no restore tooling, no metadata and a 48-hour download window." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#prefLabel> "Data Export Service" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/formula-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/read-only-mode> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-responsibility-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/backup-and-recover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-loader> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-extensions> <http://purl.org/dc/terms/created> "2026-11-26" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-extensions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-extensions> <http://www.w3.org/2000/01/rdf-schema#label> "Data Extensions" .
@@ -6275,6 +6301,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> <http://www.w3.org/2004/02/skos/core#prefLabel> "Data Management" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/archiving-strategy> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-classification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-migration-strategy> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/identity-resolution> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-center-of-excellence> .
@@ -26129,6 +26156,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-dictionary/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-dictionary/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-dictionary/s6> <https://schema.org/url> "https://usgs.gov/data-management/data-dictionaries" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s1> <http://purl.org/dc/terms/title> "Export Backup Data from Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.admin_exportdata.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s2> <http://purl.org/dc/terms/title> "Salesforce Data Export FAQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000383962&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s3> <http://purl.org/dc/terms/title> "Export Data — Data Management (Trailhead)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_data_management/lex_implementation_data_export" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s4> <http://purl.org/dc/terms/title> "Back Up Data for Recovery" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=xcloud.availability_back_up_data_for_recovery.htm&amp=&language=en_US&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s5> <http://purl.org/dc/terms/title> "Get Started with Backup & Recover" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-export-service/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/backup-recover-basics/get-started-with-backup-recover" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-extensions/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-extensions/s1> <http://purl.org/dc/terms/title> "Learn About Data Extensions (Marketing Cloud Engagement Contact Management)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-extensions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

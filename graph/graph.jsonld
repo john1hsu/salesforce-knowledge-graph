@@ -26036,6 +26036,86 @@
       ]
     },
     {
+      "@id": "kt:data-export-service",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Data Export Service",
+      "skos:definition": "The Setup tool that packages an org's record data into zipped CSV files on demand or on a weekly or monthly schedule; a point-in-time snapshot with no restore tooling, no metadata and a 48-hour download window.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Export Backup Data from Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.admin_exportdata.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Data Export FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000383962&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Export Data — Data Management (Trailhead)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_data_management/lex_implementation_data_export",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Back Up Data for Recovery",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.availability_back_up_data_for_recovery.htm&amp=&language=en_US&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Backup & Recover",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/backup-recover-basics/get-started-with-backup-recover",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/data-export-service.md",
+      "skos:altLabel": [
+        "Data Export",
+        "Weekly Export",
+        "Weekly Data Export",
+        "Monthly Export",
+        "Export Backup Data"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:recycle-bin"
+        },
+        {
+          "@id": "kt:read-only-mode"
+        },
+        {
+          "@id": "kt:shared-responsibility-model"
+        },
+        {
+          "@id": "kt:formula-fields"
+        },
+        {
+          "@id": "kt:salesforce-files"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:data-loader"
+        },
+        {
+          "@id": "kt:backup-and-recover"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-governance",
       "@type": "kto:Concept",
       "skos:prefLabel": "Data Governance",
@@ -26388,6 +26468,9 @@
         },
         {
           "@id": "kt:salesforce-center-of-excellence"
+        },
+        {
+          "@id": "kt:data-export-service"
         }
       ],
       "kto:hasPart": [

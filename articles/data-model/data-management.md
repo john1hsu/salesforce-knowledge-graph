@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:information-management]
-related: [kt:identity-resolution, kt:archiving-strategy, kt:data-migration-strategy, kt:data-classification, kt:salesforce-center-of-excellence]
+related: [kt:identity-resolution, kt:archiving-strategy, kt:data-migration-strategy, kt:data-classification, kt:salesforce-center-of-excellence, kt:data-export-service]
 relations:
   - {predicate: hasPart, object: kt:data-governance}
   - {predicate: hasPart, object: kt:data-quality}
