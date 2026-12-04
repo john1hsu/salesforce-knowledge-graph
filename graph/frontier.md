@@ -10,6 +10,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:email-spoofing` | `kt:dkim-keys`, `kt:email-domain-verification`, `kt:sender-policy-framework` |
 | `kt:agile-delivery` | `kt:kanban`, `kt:product-backlog-management`, `kt:scaled-agile-framework` |
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
+| `kt:apex-stub-api` | `kt:apex-mocks`, `kt:runrelevanttests-test-level` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
@@ -58,7 +59,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
-| `kt:apex-stub-api` | `kt:apex-mocks` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:lightning-web-runtime` | `kt:lightning-out` |
 | `kt:shared-activities` | `kt:activity-data-model` |
@@ -109,10 +109,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-to-case` | `kt:auto-response-rules` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
-| `kt:slds-validator` | `kt:slds-linter` |
-| `kt:web-console` | `kt:developer-console` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
+| `kt:slds-validator` | `kt:slds-linter` |
+| `kt:web-console` | `kt:developer-console` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
@@ -135,7 +135,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:aws-privatelink` | `kt:private-connect-for-data-360` |
@@ -149,5 +148,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:mulesoft-government-cloud` | `kt:fips-140-3` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-private-connect` | `kt:private-connect-for-data-360` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

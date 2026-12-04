@@ -1930,6 +1930,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/asynchronous-apex> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/testing-strategy> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-testing/s1> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-testing/s2> .
@@ -17067,6 +17068,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/rough-order-of-magnitude-estimate> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/build-vs-buy-decisions> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/rough-order-of-magnitude-estimate> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/rough-order-of-magnitude-estimate> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://purl.org/dc/terms/created> "2026-12-04" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2000/01/rdf-schema#label> "RunRelevantTests Test Level" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#altLabel> "Run Relevant Tests" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#altLabel> "RunRelevantTests deployment" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#altLabel> "RunRelevantTests" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#altLabel> "TestLevel.RunRelevantTests" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#altLabel> "run relevant Apex tests" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#definition> "A beta deployment test level, introduced in Spring '26, that has Salesforce analyze a deployment's payload and its dependencies and run only the Apex tests relevant to it, with @IsTest critical and testFor annotations to force tests in." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#prefLabel> "RunRelevantTests Test Level" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-integration-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-validation-and-quick-deploy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/testing-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-validation-and-quick-deploy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-integration-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-stub-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "beta" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runtime-fabric> <http://purl.org/dc/terms/created> "2026-11-30" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runtime-fabric> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runtime-fabric> <http://www.w3.org/2000/01/rdf-schema#label> "Anypoint Runtime Fabric" .
@@ -37194,6 +37222,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/rough-order-of-magnitude-estimate/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/rough-order-of-magnitude-estimate/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/rough-order-of-magnitude-estimate/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/pro-bono-project-management/define-a-feasible-scope-for-your-pro-bono-project" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> <http://purl.org/dc/terms/title> "Run Relevant Apex Tests in a Deployment (Beta)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-deploy-run-relevant-tests.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s2> <http://purl.org/dc/terms/title> "IsTest Annotation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_classes_annotation_isTest.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s3> <http://purl.org/dc/terms/publisher> "Salesforce (Avrom Roy-Faderman, 2026-06-08)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s3> <http://purl.org/dc/terms/title> "Tame the Deployment Tax: Faster, Smarter Test Runs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s3> <https://schema.org/url> "https://www.salesforce.com/blog/faster-deployment-test-runs/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s4> <http://purl.org/dc/terms/title> "project deploy start" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_deploy_start.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s5> <http://purl.org/dc/terms/title> "Running a Subset of Tests in a Deployment (Using the Ant Migration Tool)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.daas.meta/daas/forcemigrationtool_deploy_run_specific_tests.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runtime-fabric/s1> <http://purl.org/dc/terms/publisher> "MuleSoft (Salesforce)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runtime-fabric/s1> <http://purl.org/dc/terms/title> "Anypoint Runtime Fabric Overview" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runtime-fabric/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
