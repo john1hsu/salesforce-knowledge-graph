@@ -62206,6 +62206,93 @@
       ]
     },
     {
+      "@id": "kt:digital-accessibility",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Digital Accessibility",
+      "skos:definition": "The practice of designing and building websites, apps and other digital tools so that people with disabilities can perceive, understand, navigate and interact with them; it is measured against W3C's WCAG and is a legal requirement for many public-sector and commercial Salesforce implementations.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Introduction to Web Accessibility",
+          "dcterms:publisher": "W3C Web Accessibility Initiative (WAI)",
+          "schema:url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/?a=WVGE6EWG",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Accessibility Basics: Learn About Accessibility",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/accessibility-basics/learn-about-accessibility",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Accessible Salesforce Customizations: Explore Digital Accessibility Business Value and Technical Basics",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/accessible-salesforce-customizations/explore-digital-accessibility-business-value-and-technical-basics",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Fact Sheet: New Rule on the Accessibility of Web Content and Mobile Apps Provided by State and Local Governments",
+          "dcterms:publisher": "U.S. Department of Justice (ADA.gov)",
+          "schema:url": "https://www.ada.gov/resources/2024-03-08-web-rule/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Extension of Compliance Dates for Nondiscrimination on the Basis of Disability; Accessibility of Web Information and Services of State and Local Government Entities (Interim Final Rule)",
+          "dcterms:publisher": "U.S. Department of Justice, Federal Register Vol. 91 No. 75",
+          "schema:url": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "The EAA comes into effect in June 2025. Are you ready?",
+          "dcterms:publisher": "AccessibleEU (European Commission, DG Justice and Consumers)",
+          "schema:url": "https://accessible-eu-centre.ec.europa.eu/content-corner/news/eaa-comes-effect-june-2025-are-you-ready-2025-01-31_en",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/digital-accessibility.md",
+      "skos:altLabel": [
+        "web accessibility",
+        "a11y",
+        "accessible design",
+        "ICT accessibility"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governance-risk-and-compliance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:section-508-accessibility"
+        },
+        {
+          "@id": "kt:european-accessibility-act"
+        },
+        {
+          "@id": "kt:salesforce-lightning-design-system"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:wcag"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:section-508-accessibility"
+        }
+      ]
+    },
+    {
       "@id": "kt:dod-cloud-computing-srg",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "DoD Cloud Computing Security Requirements Guide",
