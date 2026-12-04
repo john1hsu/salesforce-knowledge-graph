@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-identity]
-related: [kt:oauth-2-flows-in-salesforce, kt:single-sign-on-saml, kt:external-client-apps, kt:metadata-api]
+related: [kt:oauth-2-flows-in-salesforce, kt:single-sign-on-saml, kt:external-client-apps, kt:metadata-api, kt:user-provisioning]
 relations:
   - {predicate: replacedBy, object: kt:external-client-apps}
   - {predicate: implements, object: kt:oauth-2-0}
