@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:service-cloud]
-related: [kt:salesforce-voice, kt:dispatcher-console, kt:workspace-api, kt:lightning-web-components]
+related: [kt:salesforce-voice, kt:dispatcher-console, kt:workspace-api, kt:lightning-web-components, kt:macros]
 relations:
   - {predicate: partOf, object: kt:service-cloud}
   - {predicate: integratesWith, object: kt:omni-channel}

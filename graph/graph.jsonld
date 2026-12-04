@@ -10392,6 +10392,81 @@
       ]
     },
     {
+      "@id": "kt:macros",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Macros",
+      "skos:definition": "Saved sets of instructions that a user runs from the Macros utility to perform a repetitive sequence of record actions, such as inserting an email template, updating fields and sending, on the open record in one click; built with the point-and-click Macro Builder and widely used by Service Cloud reps.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Drive Automation with Macros",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/macros-for-admins-quick-look/drive-automation-with-macros",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use Macros to Save Time",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/macros-quick-look-for-agents/use-macros-to-save-time",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create Macros and Quick Text to Reduce Clicks",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service-cloud-agent-productivity/create-a-macro-and-quick-text",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/macros.md",
+      "skos:altLabel": [
+        "Salesforce macros",
+        "Service Cloud macros",
+        "Macro Builder",
+        "bulk macros",
+        "irreversible macros"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:process-automation"
+        },
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-service-console"
+        },
+        {
+          "@id": "kt:quick-text"
+        },
+        {
+          "@id": "kt:email-templates"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:quick-actions"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:app-manager"
+        }
+      ]
+    },
+    {
       "@id": "kt:migrate-to-flow-tool",
       "@type": "kto:Tool",
       "skos:prefLabel": "Migrate to Flow Tool",
@@ -14907,6 +14982,9 @@
         },
         {
           "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:macros"
         }
       ],
       "kto:partOf": [
