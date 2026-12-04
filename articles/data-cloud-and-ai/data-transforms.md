@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-cloud]
-related: [kt:data-streams, kt:data-model-objects, kt:calculated-insights, kt:transform-element]
+related: [kt:data-streams, kt:data-model-objects, kt:calculated-insights, kt:transform-element, kt:data-360-code-extension]
 relations:
   - {predicate: dependsOn, object: kt:data-lake-objects}
   - {predicate: enables, object: kt:identity-resolution}

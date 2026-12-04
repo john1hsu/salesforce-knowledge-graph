@@ -20889,6 +20889,108 @@
       ]
     },
     {
+      "@id": "kt:data-360-code-extension",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Data 360 Code Extension",
+      "skos:definition": "A Data 360 feature that runs custom Python (PySpark) code in isolated compute inside Data 360: scripts power batch data transforms over data lake and data model objects, and functions customize search index processing such as chunking. Code is built locally with a Salesforce CLI plugin and Python SDK, tested in a sandbox and promoted with data kits.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Code Extension in Data 360 (Data 360 Code Extension Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use Custom Scripts in Data 360",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-custom-script.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deploy a Custom Script to Data 360 Sandbox by Using UI",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/deploy-custom-code.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Code Extension (Code Extension in Data 360)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/code-extension-in-data-360/get-to-know-code-extension",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Advanced Code Extension PySpark Examples for Batch Data Transforms",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/advanced-code-extension-pyspark-examples-for-batch-data-transforms",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Extend Data 360 with the Power of Code: Introducing Code Extension",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/extend-data-360-with-the-power-of-code-introducing-code-extension/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-code-extension.md",
+      "skos:altLabel": [
+        "Code Extension",
+        "Data Cloud Code Extension",
+        "Code Extension Script",
+        "Code Extension Function",
+        "Data Custom Code",
+        "datacustomcode"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-lake-objects"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:vector-search-in-data-cloud"
+        },
+        {
+          "@id": "kt:data-360-tagging-and-classification"
+        },
+        {
+          "@id": "kt:data-spaces"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-transforms"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-kits"
+        },
+        {
+          "@id": "kt:named-credentials"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:shield-platform-encryption"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-enrichments",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data 360 Enrichments",
@@ -22523,6 +22625,9 @@
         },
         {
           "@id": "kt:transform-element"
+        },
+        {
+          "@id": "kt:data-360-code-extension"
         }
       ],
       "kto:dependsOn": [
