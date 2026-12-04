@@ -19932,6 +19932,111 @@
       ]
     },
     {
+      "@id": "kt:agentforce-sales-coach",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Agentforce Sales Coach",
+      "skos:definition": "A prebuilt Agentforce for Sales agent that coaches sellers on a specific opportunity: it runs AI role-plays in which it plays the buyer, reviews pitch practice, and returns stage-specific feedback grounded in the deal's CRM data.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Agentforce Sales Coach (Agentforce Sales Coach Setup and Customization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-for-sales-coaching-setup-and-customization/get-to-know-agentforce-sales-coach",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enable and Set Up Agentforce Sales Coach (Agentforce Sales Coach Setup and Customization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-for-sales-coaching-setup-and-customization/enable-and-set-up-sales-coach",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Customize Agentforce Sales Coach (Agentforce Sales Coach Setup and Customization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-for-sales-coaching-setup-and-customization/customize-your-sales-coach-agent",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover Agentforce for Sales (Agentforce for Sales: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-sales-agents-quick-look/discover-agentforce-sales-agents",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce AI Sales Playbook: Better Conversations, Bigger Deals",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/?p=142491",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "AI Sales Coaching: A Complete Guide",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/sales/ai-sales-agent/ai-sales-coaching/?sa=cl",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+      "skos:altLabel": [
+        "Sales Coach",
+        "Agentforce for Sales Coaching",
+        "Sales Coach Agent",
+        "Agentforce Sales Coaching",
+        "Sales Cloud Coach"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentforce-sdr"
+        },
+        {
+          "@id": "kt:einstein-conversation-insights"
+        },
+        {
+          "@id": "kt:agentforce-subagents"
+        },
+        {
+          "@id": "kt:lightning-app-builder"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:agentforce-studio"
+        },
+        {
+          "@id": "kt:prompt-builder"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:einstein-generative-ai-setup"
+        },
+        {
+          "@id": "kt:retrieval-augmented-generation-in-salesforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:agentforce-sdr",
       "@type": "kto:Feature",
       "skos:prefLabel": "Agentforce SDR",
