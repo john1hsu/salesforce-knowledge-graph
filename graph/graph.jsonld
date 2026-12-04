@@ -69665,6 +69665,92 @@
       ]
     },
     {
+      "@id": "kt:email-spoofing",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Email Spoofing",
+      "skos:definition": "The forging of an email's sender identity so a message appears to come from a domain or person it did not come from, usually to support phishing; SPF, DKIM and DMARC are the standard DNS-based countermeasures, and Salesforce enforces sending-domain verification so orgs cannot send as domains they have not proven they control.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 7489: Domain-based Message Authentication, Reporting, and Conformance (DMARC)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc7489.txt",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST SP 800-177 Rev. 1: Trustworthy Email",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Spring '26 Email-Sending Domain Verification Requirement",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005316090",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Why Emails Sent from Salesforce Are Rejected or Marked as Spam and How SPF and DKIM Fix It",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005224850",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Remove noreply@salesforce.com or 'Sent on Behalf of' from Salesforce Outgoing Emails",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000383125",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Protect Your Brand and Reputation (Cyber Hygiene)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cyber-hygiene/protect-your-brand",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/email-spoofing.md",
+      "skos:altLabel": [
+        "spoofed email",
+        "sender spoofing",
+        "address spoofing",
+        "forged sender",
+        "From header spoofing"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:phishing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sender-policy-framework"
+        },
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:email-domain-verification"
+        },
+        {
+          "@id": "kt:email-administration"
+        },
+        {
+          "@id": "kt:account-takeover"
+        },
+        {
+          "@id": "kt:dmarc"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:lookalike-domains"
+        }
+      ]
+    },
+    {
       "@id": "kt:enterprise-territory-management",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sales Territories",

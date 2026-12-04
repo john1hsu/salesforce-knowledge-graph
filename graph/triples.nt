@@ -7859,6 +7859,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://purl.org/dc/terms/created> "2026-12-04" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2000/01/rdf-schema#label> "Email Spoofing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#altLabel> "From header spoofing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#altLabel> "address spoofing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#altLabel> "forged sender" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#altLabel> "sender spoofing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#altLabel> "spoofed email" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/phishing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#definition> "The forging of an email's sender identity so a message appears to come from a domain or person it did not come from, usually to support phishing; SPF, DKIM and DMARC are the standard DNS-based countermeasures, and Salesforce enforces sending-domain verification so orgs cannot send as domains they have not proven they control." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#prefLabel> "Email Spoofing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lookalike-domains> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-templates> <http://purl.org/dc/terms/created> "2026-11-22" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-templates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-templates> <http://www.w3.org/2000/01/rdf-schema#label> "Email Templates" .
@@ -28036,6 +28063,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s7> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-formatted-url" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://purl.org/dc/terms/title> "RFC 7489: Domain-based Message Authentication, Reporting, and Conformance (DMARC)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc7489.txt" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s2> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s2> <http://purl.org/dc/terms/title> "NIST SP 800-177 Rev. 1: Trustworthy Email" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s2> <https://schema.org/url> "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s3> <http://purl.org/dc/terms/title> "Spring '26 Email-Sending Domain Verification Requirement" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=005316090" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s4> <http://purl.org/dc/terms/title> "Why Emails Sent from Salesforce Are Rejected or Marked as Spam and How SPF and DKIM Fix It" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=005224850" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s5> <http://purl.org/dc/terms/title> "Remove noreply@salesforce.com or 'Sent on Behalf of' from Salesforce Outgoing Emails" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s5> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000383125" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s6> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s6> <http://purl.org/dc/terms/title> "Protect Your Brand and Reputation (Cyber Hygiene)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/cyber-hygiene/protect-your-brand" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-templates/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-templates/s1> <http://purl.org/dc/terms/title> "Create a Visualforce Email Template (Visualforce Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-templates/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
