@@ -55929,6 +55929,101 @@
       ]
     },
     {
+      "@id": "kt:app-manager",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "App Manager",
+      "skos:definition": "The Setup page in Lightning Experience that lists an org's Salesforce apps (Classic and Lightning) and connected apps in one table, and is where admins create, edit, upgrade and assign Lightning apps or start a new connected app.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create and Customize Lightning Apps (Lightning Experience Customization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_customization/lex_customization_apps",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Pro Tip: Upgrade Your Salesforce Apps for Lightning Experience",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/pro-tip-upgrade-salesforce-apps-lightning-experience",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Optimize Salesforce Navigation & Setup",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_migration_whatsnew/lex_migration_whatsnew_nav_setup",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Manage Your App and Grant User Access (Salesforce Multi-Framework)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-manage.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Connected App (Build a Connected App for API Integration)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/build-a-connected-app-for-api-integration/create-a-connected-app",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/app-manager.md",
+      "skos:altLabel": [
+        "Lightning Experience App Manager",
+        "Setup App Manager",
+        "Lightning App Wizard",
+        "New Lightning App wizard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-experience"
+        },
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:app-launcher"
+        },
+        {
+          "@id": "kt:lightning-app-builder"
+        },
+        {
+          "@id": "kt:connected-apps"
+        },
+        {
+          "@id": "kt:lightning-service-console"
+        },
+        {
+          "@id": "kt:macros"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:profiles"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:lightning-apps"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:briefcase-builder",
       "@type": "kto:Tool",
       "skos:prefLabel": "Briefcase Builder",
