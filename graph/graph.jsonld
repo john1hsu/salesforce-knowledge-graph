@@ -67248,6 +67248,86 @@
       ]
     },
     {
+      "@id": "kt:wcag",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Web Content Accessibility Guidelines (WCAG)",
+      "skos:definition": "W3C's technical standard for accessible web content, organized under four principles with testable success criteria at levels A, AA and AAA; WCAG 2.2 is the latest version, Salesforce targets WCAG 2.2 AA for its products, and customers remain responsible for the accessibility of their own customizations.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-04",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "WCAG 2 Overview",
+          "dcterms:publisher": "W3C Web Accessibility Initiative (WAI)",
+          "schema:url": "https://www.w3.org/wai/standards-guidelines/wcag/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "What's New in WCAG 2.2",
+          "dcterms:publisher": "W3C Web Accessibility Initiative (WAI)",
+          "schema:url": "https://w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Explainer for W3C Accessibility Guidelines (WCAG) 3.0 (Group Note Draft, 10 September 2026)",
+          "dcterms:publisher": "W3C Accessibility Guidelines Working Group",
+          "schema:url": "https://www.w3.org/TR/2026/DNOTE-wcag-3.0-explainer-20260910/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Product Accessibility Status",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/company/legal/508_accessibility",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Base Components Accessibility (Lightning Web Components Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/base-components-accessibility.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Component Accessibility (Lightning Web Components Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-components-accessibility.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/wcag.md",
+      "skos:altLabel": [
+        "WCAG",
+        "WCAG 2.2",
+        "WCAG 2.1",
+        "ISO/IEC 40500"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:digital-accessibility"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:section-508-accessibility"
+        },
+        {
+          "@id": "kt:salesforce-lightning-design-system"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:non-functional-requirements"
+        }
+      ]
+    },
+    {
       "@id": "kt:zero-trust-architecture",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Zero Trust Architecture",
