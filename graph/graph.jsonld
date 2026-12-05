@@ -37618,6 +37618,95 @@
       ]
     },
     {
+      "@id": "kt:translation-workbench",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Translation Workbench",
+      "skos:definition": "The Salesforce Setup feature for localizing an org's customizations: admins pick the languages to support, assign translators, and maintain translated labels for metadata such as custom labels, fields, picklists, flows and reports, either one by one or in bulk via export and import.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Enable or Disable Translation Workbench",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=customize_wbench.htm&type=0",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Metadata API Developer Guide: Translations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_translations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Translate Your Survey (Salesforce Surveys for Admins)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-surveys-for-admins/translate-your-surveys",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Connect REST API Developer Guide: Translation Workbench Resources (Beta)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.262.0.chatterapi.meta/chatterapi/connect_resources_translation_workbench_resources.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enable Translation Workbench (B2B Commerce)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.comm_translation_workbench.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/translation-workbench.md",
+      "skos:altLabel": [
+        "Translation Language Settings",
+        "Salesforce Translation Workbench",
+        "translation workbench",
+        "Translations metadata type"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:custom-labels"
+        },
+        {
+          "@id": "kt:flow-translation"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        },
+        {
+          "@id": "kt:b2b-commerce"
+        },
+        {
+          "@id": "kt:web-to-case"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:connect-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-surveys"
+        }
+      ]
+    },
+    {
       "@id": "kt:trigger-framework-pattern",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Trigger Framework Pattern",
