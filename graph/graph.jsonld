@@ -21952,6 +21952,9 @@
         },
         {
           "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:data-360-query-editor"
         }
       ],
       "kto:dependsOn": [
@@ -22161,6 +22164,106 @@
       "kto:contrastsWith": [
         {
           "@id": "kt:ingestion-api"
+        }
+      ]
+    },
+    {
+      "@id": "kt:data-360-query-editor",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Data 360 Query Editor",
+      "skos:definition": "The SQL workbench inside Data 360 (formerly Data Cloud) for writing, running and saving Data 360 SQL against data lake objects, data model objects, calculated insight objects and data graphs, organized into workspaces that are each bound to one data space.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Unlock Data Insights with Query Editor Capabilities (Data 360 Query Editor Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-360-query-editor-fundamentals/explore-data-360-query-editor",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create Workspaces and Execute Your Initial SQL Queries",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-360-query-editor-fundamentals/create-a-workspace-and-run-your-first-query",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Write Simple Data 360 SQL Queries",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-exploration-with-data-360-sql-queries/write-simple-data-360-sql-queries",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Query Data in Data 360 (Data 360 Query Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/guide/query-guide-get-started.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data 360 SQL and Tableau Hyper API (Data 360 SQL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/data-cloud-sql-context.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limit and Order Your Query Results",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/dc-query-guide/guide/limit-order-query-results.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Query Code Extension Logs by Using Query Editor",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/query-logs-queryeditor.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-query-editor.md",
+      "skos:altLabel": [
+        "Query Editor (Data 360)",
+        "Data Cloud Query Editor",
+        "Query Editor workspaces"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-360-data-explorer"
+        },
+        {
+          "@id": "kt:data-lake-objects"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:data-graphs"
+        },
+        {
+          "@id": "kt:data-360-code-extension"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-spaces"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:data-360-sql"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:data-360-query-api"
         }
       ]
     },

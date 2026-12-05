@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-cloud]
-related: [kt:data-lake-objects, kt:data-model-objects, kt:calculated-insights, kt:data-graphs, kt:data-cloud-segmentation]
+related: [kt:data-lake-objects, kt:data-model-objects, kt:calculated-insights, kt:data-graphs, kt:data-cloud-segmentation, kt:data-360-query-editor]
 relations:
   - {predicate: dependsOn, object: kt:data-spaces}
   - {predicate: dependsOn, object: kt:permission-sets}
