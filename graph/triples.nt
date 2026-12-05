@@ -5679,6 +5679,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-code-extension> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-code-extension> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-code-extension> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2000/01/rdf-schema#label> "Data Explorer (Data 360)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#altLabel> "Data 360 Data Explorer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#altLabel> "Data Cloud Data Explorer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#altLabel> "Data Explorer tab" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#definition> "The Data 360 (formerly Data Cloud) record viewer for browsing data lake objects, data model objects, calculated insight objects and data graphs inside a data space, with column, filter, chart and Copy SOQL options." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#prefLabel> "Data Explorer (Data 360)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud-segmentation> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-graphs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-lake-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-model-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-query-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-spaces> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-data-explorer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-enrichments> <http://purl.org/dc/terms/created> "2026-11-22" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-enrichments> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-enrichments> <http://www.w3.org/2000/01/rdf-schema#label> "Data 360 Enrichments" .
@@ -26313,6 +26339,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-code-extension/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-code-extension/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "news" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-code-extension/s6> <https://schema.org/url> "https://www.salesforce.com/blog/extend-data-360-with-the-power-of-code-introducing-code-extension/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s1> <http://purl.org/dc/terms/title> "View Your Data in Data Explorer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.c360_a_view_your_data.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s2> <http://purl.org/dc/terms/title> "Query Data using SOQL" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.c360_a_membership_data_soql.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s3> <http://purl.org/dc/terms/title> "Data 360 Glossary of Terms" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=data.c360_a_glossary_guide.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s4> <http://purl.org/dc/terms/title> "Create an Insight (Explore Data Cloud Core Functionality)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/create-an-insight" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s5> <http://purl.org/dc/terms/title> "Use Insights in Data 360" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-data-explorer/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/customer-data-platform-insights/use-insights-in-customer-data-platform" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-enrichments/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-enrichments/s1> <http://purl.org/dc/terms/title> "Enrichment Considerations" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-enrichments/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

@@ -21614,6 +21614,94 @@
       ]
     },
     {
+      "@id": "kt:data-360-data-explorer",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Data Explorer (Data 360)",
+      "skos:definition": "The Data 360 (formerly Data Cloud) record viewer for browsing data lake objects, data model objects, calculated insight objects and data graphs inside a data space, with column, filter, chart and Copy SOQL options.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "View Your Data in Data Explorer",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_view_your_data.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Query Data using SOQL",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_membership_data_soql.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data 360 Glossary of Terms",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=data.c360_a_glossary_guide.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create an Insight (Explore Data Cloud Core Functionality)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/create-an-insight",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use Insights in Data 360",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/customer-data-platform-insights/use-insights-in-customer-data-platform",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-data-explorer.md",
+      "skos:altLabel": [
+        "Data 360 Data Explorer",
+        "Data Cloud Data Explorer",
+        "Data Explorer tab"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-lake-objects"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:data-graphs"
+        },
+        {
+          "@id": "kt:data-cloud-segmentation"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-spaces"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:data-360-query-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-enrichments",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data 360 Enrichments",
