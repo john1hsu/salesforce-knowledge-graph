@@ -7579,6 +7579,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2000/01/rdf-schema#label> "DMARC (Domain-Based Message Authentication, Reporting, and Conformance)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#altLabel> "DMARC policy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#altLabel> "DMARC record" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#altLabel> "DMARC" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#altLabel> "DMARCbis" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 7489" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 9989" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#altLabel> "_dmarc record" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#definition> "The IETF email-authentication standard (RFC 9989, May 2026, which obsoletes RFC 7489) that lets the owner of the domain in a message's From header publish a policy in DNS at _dmarc.<domain>, telling receivers how to treat mail that lacks an SPF or DKIM pass aligned with that domain, and where to send reports." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#prefLabel> "DMARC (Domain-Based Message Authentication, Reporting, and Conformance)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <http://purl.org/dc/terms/created> "2026-11-03" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <http://www.w3.org/2000/01/rdf-schema#label> "DoD Cloud Computing Security Requirements Guide" .
@@ -28410,6 +28437,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dkim-keys/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dkim-keys/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dkim-keys/s6> <https://schema.org/url> "https://www.salesforceben.com/salesforces-new-email-domain-verification-explained/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s1> <http://purl.org/dc/terms/title> "RFC 9989: Domain-Based Message Authentication, Reporting, and Conformance (DMARC)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc9989.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s2> <http://purl.org/dc/terms/title> "SPF (Sender Policy Framework) and DKIM (DomainKeys Identified Mail) Alignment Fails in Salesforce Email Delivery" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s2> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000381292" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s3> <http://purl.org/dc/terms/title> "Salesforce SPF and DKIM FAQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000389240" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s4> <http://purl.org/dc/terms/title> "Salesforce Email Delivery: Emails to Gmail and Outlook Fail When the Sending Domain Doesn't Meet the Required Authentication Level (SPF, DKIM, DMARC)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=005131276" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> <http://purl.org/dc/terms/title> "Email Deliverability and DKIM Support" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=005316950" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s1> <http://purl.org/dc/terms/publisher> "Defense Information Systems Agency (copy hosted by RMF.org)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s1> <http://purl.org/dc/terms/title> "Cloud Service Provider Security Requirements Guide, Version 1, Release 2 (30 January 2025)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

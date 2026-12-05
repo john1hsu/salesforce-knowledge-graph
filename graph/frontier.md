@@ -7,15 +7,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agile-delivery` | `kt:architectural-runway`, `kt:definition-of-done`, `kt:kanban`, `kt:minimum-viable-product`, `kt:product-backlog-management`, `kt:scaled-agile-framework` |
 | `kt:requirements-engineering` | `kt:non-functional-requirements`, `kt:requirements-gathering`, `kt:software-engineering` |
 | `kt:business-process-mapping` | `kt:current-state-assessment`, `kt:requirements-gathering`, `kt:value-stream-mapping` |
+| `kt:email-authentication` | `kt:dmarc`, `kt:domainkeys-identified-mail`, `kt:sender-policy-framework` |
 | `kt:business-architecture` | `kt:business-administration`, `kt:capability-maps`, `kt:togaf` |
-| `kt:dmarc` | `kt:domainkeys-identified-mail`, `kt:email-spoofing`, `kt:sender-policy-framework` |
 | `kt:web-to-case` | `kt:auto-response-rules`, `kt:email-to-case`, `kt:translation-workbench` |
 | `kt:scrum` | `kt:definition-of-done`, `kt:kanban`, `kt:scaled-agile-framework` |
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
-| `kt:email-authentication` | `kt:domainkeys-identified-mail`, `kt:sender-policy-framework` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:apex-dml` | `kt:merge-records`, `kt:recycle-bin` |
@@ -44,15 +43,17 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
 | `kt:actionable-relationship-center` | `kt:financial-services-cloud` |
 | `kt:link-cartridges` | `kt:storefront-reference-architecture` |
+| `kt:email-relay` | `kt:email-administration` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:page-designer` | `kt:business-manager` |
 | `kt:data-processing-engine` | `kt:loyalty-management` |
 | `kt:utilization-management` | `kt:health-cloud` |
-| `kt:email-relay` | `kt:email-administration` |
+| `kt:lookalike-domains` | `kt:email-spoofing` |
+| `kt:phishing` | `kt:email-spoofing` |
 | `kt:change-order-process` | `kt:statement-of-work` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
@@ -64,8 +65,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lightning-web-runtime` | `kt:lightning-out` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
-| `kt:lookalike-domains` | `kt:email-spoofing` |
-| `kt:phishing` | `kt:email-spoofing` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
@@ -85,42 +84,42 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:serverless-computing` | `kt:aws-lambda` |
-| `kt:application-containers` | `kt:kubernetes` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
+| `kt:application-containers` | `kt:kubernetes` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:json` | `kt:apex-json-serialization` |
+| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:iso-iec-25019` | `kt:iso-iec-25010` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:signup-request-api` | `kt:trialforce` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:amazon-appflow` | `kt:amazon-eventbridge` |
-| `kt:hl7-v2` | `kt:fhir` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:web-console` | `kt:developer-console` |
+| `kt:hl7-v2` | `kt:fhir` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:en-301-549` | `kt:european-accessibility-act` |
 | `kt:anypoint-api-manager` | `kt:api-community-manager` |
 | `kt:anypoint-exchange` | `kt:api-community-manager` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
+| `kt:en-301-549` | `kt:european-accessibility-act` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
+| `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
-| `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:dora` | `kt:nis2-directive` |

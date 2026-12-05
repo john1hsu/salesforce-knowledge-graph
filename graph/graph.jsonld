@@ -71449,6 +71449,87 @@
       ]
     },
     {
+      "@id": "kt:dmarc",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "DMARC (Domain-Based Message Authentication, Reporting, and Conformance)",
+      "skos:definition": "The IETF email-authentication standard (RFC 9989, May 2026, which obsoletes RFC 7489) that lets the owner of the domain in a message's From header publish a policy in DNS at _dmarc.<domain>, telling receivers how to treat mail that lacks an SPF or DKIM pass aligned with that domain, and where to send reports.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 9989: Domain-Based Message Authentication, Reporting, and Conformance (DMARC)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc9989.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "SPF (Sender Policy Framework) and DKIM (DomainKeys Identified Mail) Alignment Fails in Salesforce Email Delivery",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000381292",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce SPF and DKIM FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000389240",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Email Delivery: Emails to Gmail and Outlook Fail When the Sending Domain Doesn't Meet the Required Authentication Level (SPF, DKIM, DMARC)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005131276",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Email Deliverability and DKIM Support",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005316950",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/dmarc.md",
+      "skos:altLabel": [
+        "DMARC",
+        "RFC 9989",
+        "RFC 7489",
+        "DMARCbis",
+        "DMARC policy",
+        "DMARC record",
+        "_dmarc record"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-authentication"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:email-administration"
+        },
+        {
+          "@id": "kt:email-domain-verification"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:sender-policy-framework"
+        },
+        {
+          "@id": "kt:domainkeys-identified-mail"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:email-spoofing"
+        }
+      ]
+    },
+    {
       "@id": "kt:domainkeys-identified-mail",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "DomainKeys Identified Mail (DKIM)",
