@@ -8024,6 +8024,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-templates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/visualforce> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-templates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-templates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2000/01/rdf-schema#label> "Email-to-Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#altLabel> "E2C" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#altLabel> "Email to Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#altLabel> "Email-to-Case routing addresses" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#altLabel> "On-Demand Email-to-Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#definition> "Service Cloud channel that turns emails sent to a company's support addresses into Case records, filling case fields from per-address routing settings and storing each message as an EmailMessage on the case." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#prefLabel> "Email-to-Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/entitlement-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/escalation-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/queues> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/validation-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/web-to-case> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "clouds-and-products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/assignment-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/auto-response-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/omni-channel> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/embedded-login> <http://purl.org/dc/terms/created> "2026-12-03" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/embedded-login> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/embedded-login> <http://www.w3.org/2000/01/rdf-schema#label> "Embedded Login" .
@@ -28539,6 +28569,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-templates/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-templates/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-templates/s6> <https://schema.org/url> "https://admin.salesforce.com/blog/2020/learn-moar-in-winter-21-with-lightning-email-templates" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s1> <http://purl.org/dc/terms/title> "Set Up Email-to-Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=service.setting_up_email-to-case.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s2> <http://purl.org/dc/terms/title> "Email-to-Case Limits and Limitations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=service.email_to_case_limits_and_limitations.htm&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s3> <http://purl.org/dc/terms/title> "Add Routing Addresses for Email-to-Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=customizesupport_configuring_routing_addresses.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s4> <http://purl.org/dc/terms/title> "Email-to-Case Agent End Of Life (EOL) — How to Migrate to On-Demand Email-to-Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000389548&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s5> <http://purl.org/dc/terms/title> "Set Up Email and Web Case Channels for Support (Create Basic Service Channels)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/service_lex/service_lex_channels" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> <http://purl.org/dc/terms/title> "Troubleshooting On-Demand Email-to-Case When Cases Are Not Created in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000384980&language=en_US&type=1" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/embedded-login/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/embedded-login/s1> <http://purl.org/dc/terms/title> "Implement Embedded Login" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/embedded-login/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

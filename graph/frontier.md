@@ -13,11 +13,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
-| `kt:email-to-case` | `kt:apex-email-services`, `kt:send-email-action` |
 | `kt:domainkeys-identified-mail` | `kt:dkim-keys`, `kt:sender-policy-framework` |
 | `kt:dmarc` | `kt:email-spoofing`, `kt:sender-policy-framework` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
+| `kt:web-to-case` | `kt:auto-response-rules`, `kt:email-to-case` |
 | `kt:translation-workbench` | `kt:custom-labels`, `kt:flow-translation` |
 | `kt:mulesoft-government-cloud` | `kt:anypoint-mq`, `kt:fips-140-3` |
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr`, `kt:sales-engagement` |
@@ -59,9 +59,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
-| `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:shared-activities` | `kt:activity-data-model` |
 | `kt:email-relay` | `kt:email-administration` |
+| `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:lightning-web-runtime` | `kt:lightning-out` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
@@ -76,9 +76,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:phishing` | `kt:email-spoofing` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:lightning-experience-transition-assistant` | `kt:salesforce-classic` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
@@ -86,41 +86,40 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:api-community-manager` | `kt:api-experience-hub` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:serverless-computing` | `kt:aws-lambda` |
+| `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
-| `kt:application-containers` | `kt:kubernetes` |
 | `kt:report-types` | `kt:reports-and-dashboards` |
 | `kt:reports-and-dashboards-rest-api` | `kt:reports-and-dashboards` |
+| `kt:application-containers` | `kt:kubernetes` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:json` | `kt:apex-json-serialization` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:iso-iec-25019` | `kt:iso-iec-25010` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
+| `kt:iso-iec-25019` | `kt:iso-iec-25010` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:signup-request-api` | `kt:trialforce` |
-| `kt:web-to-case` | `kt:auto-response-rules` |
-| `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:amazon-appflow` | `kt:amazon-eventbridge` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:hl7-v2` | `kt:fhir` |
+| `kt:slds-validator` | `kt:slds-linter` |
+| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
-| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:web-console` | `kt:developer-console` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
-| `kt:en-301-549` | `kt:european-accessibility-act` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
+| `kt:en-301-549` | `kt:european-accessibility-act` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
-| `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
+| `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
@@ -140,11 +139,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-private-connect` | `kt:private-connect-for-data-360` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

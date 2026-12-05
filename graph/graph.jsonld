@@ -13952,6 +13952,107 @@
       ]
     },
     {
+      "@id": "kt:email-to-case",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Email-to-Case",
+      "skos:definition": "Service Cloud channel that turns emails sent to a company's support addresses into Case records, filling case fields from per-address routing settings and storing each message as an EmailMessage on the case.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Email-to-Case",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=service.setting_up_email-to-case.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Email-to-Case Limits and Limitations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=service.email_to_case_limits_and_limitations.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Add Routing Addresses for Email-to-Case",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=customizesupport_configuring_routing_addresses.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Email-to-Case Agent End Of Life (EOL) — How to Migrate to On-Demand Email-to-Case",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000389548&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Email and Web Case Channels for Support (Create Basic Service Channels)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service_lex/service_lex_channels",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Troubleshooting On-Demand Email-to-Case When Cases Are Not Created in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000384980&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/email-to-case.md",
+      "skos:altLabel": [
+        "On-Demand Email-to-Case",
+        "Email to Case",
+        "E2C",
+        "Email-to-Case routing addresses"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:escalation-rules"
+        },
+        {
+          "@id": "kt:entitlement-management"
+        },
+        {
+          "@id": "kt:send-email-action"
+        },
+        {
+          "@id": "kt:validation-rules"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:apex-email-services"
+        },
+        {
+          "@id": "kt:web-to-case"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:omni-channel"
+        },
+        {
+          "@id": "kt:assignment-rules"
+        },
+        {
+          "@id": "kt:auto-response-rules"
+        }
+      ]
+    },
+    {
       "@id": "kt:enhanced-scheduling-and-optimization",
       "@type": "kto:Feature",
       "skos:prefLabel": "Enhanced Scheduling and Optimization",
