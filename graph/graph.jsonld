@@ -60379,6 +60379,106 @@
       ]
     },
     {
+      "@id": "kt:lightning-experience-transition-assistant",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Lightning Experience Transition Assistant",
+      "skos:definition": "A guided Setup tool that walks admins through moving an org from Salesforce Classic to Lightning Experience in three phases (Discover, Roll Out, Optimize), bundling the Readiness Check, the Configuration Converter, user-switching controls and the switch that makes Lightning Experience the org's only interface.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "How to Transition to Lightning Experience (Spring '24)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/lex.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Prepare for the Transition to Lightning Experience",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/lex_migration_rollout/lex_migration_rollout_educating",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Drive Lightning Experience Adoption",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/lex_migration_rollout/lex_migration_rollout_enabling",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The One-Stop Shop for Your Lightning Experience Transition",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2019/the-one-stop-shop-for-your-lightning-experience-transition",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Make the Move to Lightning Experience in 60 Days",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/make-the-move-to-lightning-experience-in-60-days",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Redesigned Lightning Experience Migration Assistant in Summer '17",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/redesigned-lightning-migration-assistant-summer-17",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/lightning-experience-transition-assistant.md",
+      "skos:altLabel": [
+        "Transition Assistant",
+        "LEX Transition Assistant",
+        "Lightning Experience Migration Assistant",
+        "Lightning Migration Assistant"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-classic"
+        },
+        {
+          "@id": "kt:lightning-usage-app"
+        },
+        {
+          "@id": "kt:change-management-and-adoption"
+        },
+        {
+          "@id": "kt:salesforce-optimizer"
+        },
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:in-app-guidance"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:lightning-experience-configuration-converter"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:lightning-usage-app"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:change-management-and-adoption"
+        }
+      ]
+    },
+    {
       "@id": "kt:lightning-experience",
       "@type": "kto:Feature",
       "skos:prefLabel": "Lightning Experience",
