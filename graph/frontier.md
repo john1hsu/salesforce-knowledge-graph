@@ -19,7 +19,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:apex-dml` | `kt:merge-records`, `kt:recycle-bin` |
-| `kt:mulesoft-government-cloud` | `kt:anypoint-mq`, `kt:fips-140-3` |
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr`, `kt:sales-engagement` |
 | `kt:success-metrics-and-kpis` | `kt:minimum-viable-product`, `kt:v2mom` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
@@ -63,10 +62,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:shared-activities` | `kt:activity-data-model` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:lightning-web-runtime` | `kt:lightning-out` |
-| `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
-| `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:lookalike-domains` | `kt:email-spoofing` |
+| `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:phishing` | `kt:email-spoofing` |
+| `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
@@ -79,9 +78,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
+| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:report-types` | `kt:reports-and-dashboards` |
 | `kt:reports-and-dashboards-rest-api` | `kt:reports-and-dashboards` |
-| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
@@ -92,9 +91,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:application-containers` | `kt:kubernetes` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
+| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:json` | `kt:apex-json-serialization` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
-| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:iso-iec-25019` | `kt:iso-iec-25010` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
@@ -105,9 +104,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:web-console` | `kt:developer-console` |
-| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
+| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
@@ -116,9 +115,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
-| `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
+| `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:document-checklist-items` | `kt:action-plans` |

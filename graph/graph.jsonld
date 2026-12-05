@@ -66885,6 +66885,99 @@
       ]
     },
     {
+      "@id": "kt:mulesoft-government-cloud",
+      "@type": "kto:Product",
+      "skos:prefLabel": "MuleSoft Government Cloud",
+      "skos:definition": "A FedRAMP Moderate-authorized deployment of the MuleSoft Anypoint Platform control plane, hosted in AWS GovCloud for US public-sector customers, with a narrower feature set than commercial Anypoint and a separate authorization boundary from the newer MuleSoft Government Cloud Plus.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Government Cloud Overview",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/gov-cloud/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Security in MuleSoft Government Cloud",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/gov-cloud/gov-cloud-security",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Secure Configuration for FedRAMP (Rev 5)",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/gov-cloud/gov-cloud-secure-configuration-fedramp",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MuleSoft Government Cloud (Salesforce Compliance Site)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://compliance.salesforce.com/services/mulesoft-government-cloud",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MuleSoft Unveils Government Cloud - FedRAMP Authorized Solution that Brings Together iPaaS and Full Lifecycle API Management",
+          "dcterms:publisher": "Salesforce Investor Relations",
+          "schema:url": "https://investor.salesforce.com/press-releases/press-release-details/2019/MuleSoft-Unveils-Government-Cloud---FedRAMP-Authorized-Solution-that-Brings-Together-iPaaS-and-Full-Lifecycle-API-Management-with-a-Single-Unified-Platform/default.aspx",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Security and Compliance in MuleSoft Government Cloud Plus",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/govcloud-plus/gov-cloud-plus-compliance",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/mulesoft-government-cloud.md",
+      "skos:altLabel": [
+        "MuleSoft GovCloud",
+        "Anypoint Platform Government Cloud",
+        "MuleSoft Gov Cloud"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:government-cloud"
+        },
+        {
+          "@id": "kt:nist-sp-800-53"
+        },
+        {
+          "@id": "kt:mule-runtime-engine"
+        },
+        {
+          "@id": "kt:cloudhub"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:fedramp"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:fips-140-3"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:government-cloud-plus"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-mq"
+        }
+      ]
+    },
+    {
       "@id": "kt:nis2-directive",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "NIS2 Directive",
