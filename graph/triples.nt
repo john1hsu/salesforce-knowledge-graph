@@ -7509,6 +7509,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/il4-and-il5> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2000/01/rdf-schema#label> "DomainKeys Identified Mail (DKIM)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#altLabel> "DKIM signature" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#altLabel> "DKIM standard" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#altLabel> "DKIM" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#altLabel> "DKIM-Signature" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 6376" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#definition> "The IETF email-authentication standard (RFC 6376, updated by RFC 8301) in which a signing domain attaches a DKIM-Signature header that receivers verify with a public key published in DNS under selector._domainkey, proving the domain took responsibility for the message and that the signed content was not altered in transit." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#prefLabel> "DomainKeys Identified Mail (DKIM)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> <http://www.w3.org/2000/01/rdf-schema#label> "Duplicate Management" .
@@ -28101,6 +28128,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s6> <https://schema.org/url> "https://compliance.salesforce.com/en/documents/a005A00000rU71SQAS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s1> <http://purl.org/dc/terms/title> "RFC 6376: DomainKeys Identified Mail (DKIM) Signatures" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc6376.txt" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s2> <http://purl.org/dc/terms/title> "RFC 8301: Cryptographic Algorithm and Key Usage Update to DomainKeys Identified Mail (DKIM)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s2> <https://schema.org/url> "https://rfc-editor.org/rfc/rfc8301.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s3> <http://purl.org/dc/terms/title> "Best practices to setup DKIM" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000381186" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s4> <http://purl.org/dc/terms/title> "Unable to Activate the DKIM Keys in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000391930" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s5> <http://purl.org/dc/terms/title> "Salesforce SPF and DKIM FAQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s5> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000389240" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s6> <http://purl.org/dc/terms/title> "SPF (Sender Policy Framework) and DKIM (DomainKeys Identified Mail) Alignment Fails in Salesforce Email Delivery" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/domainkeys-identified-mail/s6> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000381292" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-management/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-management/s1> <http://purl.org/dc/terms/title> "Resolve and Prevent Duplicate Data in Salesforce — Duplicate Management module" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

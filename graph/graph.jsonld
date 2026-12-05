@@ -70655,6 +70655,96 @@
       ]
     },
     {
+      "@id": "kt:domainkeys-identified-mail",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "DomainKeys Identified Mail (DKIM)",
+      "skos:definition": "The IETF email-authentication standard (RFC 6376, updated by RFC 8301) in which a signing domain attaches a DKIM-Signature header that receivers verify with a public key published in DNS under selector._domainkey, proving the domain took responsibility for the message and that the signed content was not altered in transit.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 6376: DomainKeys Identified Mail (DKIM) Signatures",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc6376.txt",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 8301: Cryptographic Algorithm and Key Usage Update to DomainKeys Identified Mail (DKIM)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc8301.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Best practices to setup DKIM",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000381186",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Unable to Activate the DKIM Keys in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000391930",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce SPF and DKIM FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000389240",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SPF (Sender Policy Framework) and DKIM (DomainKeys Identified Mail) Alignment Fails in Salesforce Email Delivery",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000381292",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/domainkeys-identified-mail.md",
+      "skos:altLabel": [
+        "DKIM",
+        "RFC 6376",
+        "DKIM-Signature",
+        "DKIM signature",
+        "DKIM standard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-authentication"
+        },
+        {
+          "@id": "kt:email-administration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:email-domain-verification"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:email-spoofing"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:sender-policy-framework"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:dmarc"
+        }
+      ]
+    },
+    {
       "@id": "kt:email-administration",
       "@type": "kto:Feature",
       "skos:prefLabel": "Email Administration",
