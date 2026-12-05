@@ -13101,6 +13101,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-sql> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "clouds-and-products" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-sql> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-sql> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2000/01/rdf-schema#label> "Merge Records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex merge statement" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#altLabel> "Database.merge" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#altLabel> "merge duplicate accounts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#altLabel> "merge duplicate contacts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#altLabel> "merge duplicate leads" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#altLabel> "merge duplicate records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#altLabel> "record merge" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-quality> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#definition> "Salesforce's operation for consolidating up to three duplicate leads, contacts, cases or accounts into one master record: the duplicates are deleted, their related records are reparented, and the master's field values win." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#prefLabel> "Merge Records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-id-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-user-mode> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/order-of-execution> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/messaging-for-in-app-and-web> <http://purl.org/dc/terms/created> "2026-12-03" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/messaging-for-in-app-and-web> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/messaging-for-in-app-and-web> <http://www.w3.org/2000/01/rdf-schema#label> "Enhanced Chat" .
@@ -33769,6 +33800,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/marketing-cloud-sql/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/marketing-cloud-sql/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/marketing-cloud-sql/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2023/02/automation-studio-and-sql-in-marketing-cloud" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://purl.org/dc/terms/title> "Merging Records — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/langCon_apex_dml_examples_merge.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s2> <http://purl.org/dc/terms/title> "Triggers and Merge Statements — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_triggers_merge_statements.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s3> <http://purl.org/dc/terms/title> "MergeResult Class — Apex Reference Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexcode/apex_class_database_mergeresult.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s4> <http://purl.org/dc/terms/title> "Manage Duplicate Contacts and Accounts — Contact and Account Settings in Nonprofit Success Pack" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/contact-and-account-settings-in-nonprofit-success-pack/merge-duplicate-contacts-and-accounts-npsp" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s5> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s5> <http://purl.org/dc/terms/title> "Deal with Duplicates: Two Tactics to Use Today" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s5> <https://schema.org/url> "https://admin.salesforce.com/deal-duplicates-two-tactics-use-today" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/messaging-for-in-app-and-web/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/messaging-for-in-app-and-web/s1> <http://purl.org/dc/terms/title> "Explore Enhanced Chat (Migrating from Legacy Chat to Enhanced Chat)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/messaging-for-in-app-and-web/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

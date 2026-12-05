@@ -29498,6 +29498,101 @@
       ]
     },
     {
+      "@id": "kt:merge-records",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Merge Records",
+      "skos:definition": "Salesforce's operation for consolidating up to three duplicate leads, contacts, cases or accounts into one master record: the duplicates are deleted, their related records are reparented, and the master's field values win.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Merging Records — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/langCon_apex_dml_examples_merge.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Triggers and Merge Statements — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_triggers_merge_statements.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MergeResult Class — Apex Reference Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexcode/apex_class_database_mergeresult.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Duplicate Contacts and Accounts — Contact and Account Settings in Nonprofit Success Pack",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/contact-and-account-settings-in-nonprofit-success-pack/merge-duplicate-contacts-and-accounts-npsp",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Deal with Duplicates: Two Tactics to Use Today",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/deal-duplicates-two-tactics-use-today",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-model/merge-records.md",
+      "skos:altLabel": [
+        "merge duplicate records",
+        "record merge",
+        "merge duplicate accounts",
+        "merge duplicate contacts",
+        "merge duplicate leads",
+        "Apex merge statement",
+        "Database.merge"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:duplicate-management"
+        },
+        {
+          "@id": "kt:data-quality"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:recycle-bin"
+        },
+        {
+          "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:order-of-execution"
+        },
+        {
+          "@id": "kt:apex-user-mode"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-dml"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:external-id-fields"
+        }
+      ]
+    },
+    {
       "@id": "kt:multi-select-picklists",
       "@type": "kto:Feature",
       "skos:prefLabel": "Multi-Select Picklists",
