@@ -49410,6 +49410,9 @@
         },
         {
           "@id": "kt:custom-authentication-providers"
+        },
+        {
+          "@id": "kt:registration-handler"
         }
       ],
       "kto:implements": [
@@ -49901,6 +49904,97 @@
       "kto:mitigates": [
         {
           "@id": "kt:account-takeover"
+        }
+      ]
+    },
+    {
+      "@id": "kt:registration-handler",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Registration Handler",
+      "skos:definition": "The Apex class, implementing the Auth.RegistrationHandler interface, that an authentication provider calls on every external single sign-on login to create a new Salesforce user or update an existing one from the identity data the third-party provider returns.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RegistrationHandler Interface | Apex Reference Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_auth_plugin.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create an Authentication Provider Registration Handler | Headless Identity Implementation Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-auth-provider-registration-handler.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Headless Registration Handler | Headless Identity Implementation Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-create-headless-registration-handler.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Social Sign-On | External Identity Basics",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/identity/identity_external/identity_external_social",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/identity/registration-handler.md",
+      "skos:altLabel": [
+        "Auth.RegistrationHandler",
+        "RegistrationHandler interface",
+        "auth provider registration handler",
+        "Apex registration handler"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:apex-interfaces"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:headless-identity"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        },
+        {
+          "@id": "kt:just-in-time-provisioning"
+        },
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:social-sign-on"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:openid-connect-authentication-providers"
+        },
+        {
+          "@id": "kt:custom-authentication-providers"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:just-in-time-provisioning"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:json-web-token"
         }
       ]
     },
