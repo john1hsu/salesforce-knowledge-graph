@@ -44901,6 +44901,89 @@
       ]
     },
     {
+      "@id": "kt:asset-token-flow",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "OAuth 2.0 Asset Token Flow",
+      "skos:definition": "Salesforce's OAuth flow for connected (IoT) devices: a client exchanges a Salesforce access token, plus an optional actor token describing the device, for a signed JWT asset token that identifies the device to backend services and registers it against an Asset record.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "OAuth 2.0 Asset Token Flow for Securing Connected Devices",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.remoteaccess_oauth_asset_token_flow.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Using and Validating Asset Tokens",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.remoteaccess_asset_token_using_validating.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AssetTokenEvent — Platform Events Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_assettokenevent.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 8693: OAuth 2.0 Token Exchange",
+          "dcterms:publisher": "IETF",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc8693",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "OAuth Authorization Flows",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&amp=&id=remoteaccess_authenticate_overview.htm&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/asset-token-flow.md",
+      "skos:altLabel": [
+        "asset token flow",
+        "asset tokens",
+        "OAuth 2.0 Asset Token Flow for Securing Connected Devices",
+        "Salesforce asset token",
+        "IoT asset token"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:oauth-2-flows-in-salesforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:token-exchange-flow"
+        },
+        {
+          "@id": "kt:device-flow"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:json-web-token"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:external-client-apps"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:platform-events"
+        }
+      ]
+    },
+    {
       "@id": "kt:certificate-and-key-management",
       "@type": "kto:Feature",
       "skos:prefLabel": "Certificate and Key Management",

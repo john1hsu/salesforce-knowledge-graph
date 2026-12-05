@@ -2580,6 +2580,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/archiving-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "architecture-practice" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/archiving-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/archiving-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2000/01/rdf-schema#label> "OAuth 2.0 Asset Token Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "IoT asset token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "OAuth 2.0 Asset Token Flow for Securing Connected Devices" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce asset token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "asset token flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#altLabel> "asset tokens" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-flows-in-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#definition> "Salesforce's OAuth flow for connected (IoT) devices: a client exchanges a Salesforce access token, plus an optional actor token describing the device, for a signed JWT asset token that identifies the device to backend services and registers it against an Asset record." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#prefLabel> "OAuth 2.0 Asset Token Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/device-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/token-exchange-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-client-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-token> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#implements> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/assignment-rules> <http://purl.org/dc/terms/created> "2026-11-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/assignment-rules> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/assignment-rules> <http://www.w3.org/2000/01/rdf-schema#label> "Assignment Rules" .
@@ -23393,6 +23418,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/archiving-strategy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/archiving-strategy/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/archiving-strategy/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_archivepolicydefinition.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> <http://purl.org/dc/terms/title> "OAuth 2.0 Asset Token Flow for Securing Connected Devices" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.remoteaccess_oauth_asset_token_flow.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s2> <http://purl.org/dc/terms/title> "Using and Validating Asset Tokens" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=platform.remoteaccess_asset_token_using_validating.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s3> <http://purl.org/dc/terms/title> "AssetTokenEvent — Platform Events Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_assettokenevent.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s4> <http://purl.org/dc/terms/publisher> "IETF" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s4> <http://purl.org/dc/terms/title> "RFC 8693: OAuth 2.0 Token Exchange" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s4> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc8693" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s5> <http://purl.org/dc/terms/title> "OAuth Authorization Flows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&amp=&id=remoteaccess_authenticate_overview.htm&type=5" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/assignment-rules/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/assignment-rules/s1> <http://purl.org/dc/terms/title> "Set Up Assignment Rules" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/assignment-rules/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
