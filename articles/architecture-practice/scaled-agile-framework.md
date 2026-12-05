@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:agile-delivery]
-related: [kt:scrum, kt:kanban, kt:product-backlog-management, kt:value-stream-mapping, kt:salesforce-seasonal-releases]
+related: [kt:scrum, kt:kanban, kt:product-backlog-management, kt:value-stream-mapping, kt:salesforce-seasonal-releases, kt:architectural-runway]
 relations:
   - {predicate: contrastsWith, object: kt:togaf}
 sources:

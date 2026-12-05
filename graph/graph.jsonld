@@ -262,6 +262,82 @@
       ]
     },
     {
+      "@id": "kt:architectural-runway",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Architectural Runway",
+      "skos:definition": "The existing technical foundation (platforms, shared services, frameworks and infrastructure) that lets teams build the next increment of high-priority features without disruptive redesign; a Scaled Agile Framework term that Salesforce programs use for the platform groundwork laid ahead of feature delivery.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Architectural Runway",
+          "dcterms:publisher": "Scaled Agile, Inc.",
+          "schema:url": "https://www.scaledagileframework.com/architectural-runway",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "10 Recommended Practices for Achieving Agile at Scale",
+          "dcterms:publisher": "Carnegie Mellon University Software Engineering Institute (Ozkaya, Nord)",
+          "schema:url": "https://www.sei.cmu.edu/blog/10-recommended-practices-for-achieving-agile-at-scale/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Agile and Architecture Practices for Rapid Delivery",
+          "dcterms:publisher": "Carnegie Mellon University Software Engineering Institute (Bellomo, Ozkaya, Nord)",
+          "schema:url": "https://sei.cmu.edu/blog/agile-and-architecture-practices-for-rapid-delivery",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Make Solutions Adaptable (Salesforce Well-Architected)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-well-architected/make-solutions-adaptable",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/architectural-runway.md",
+      "skos:altLabel": [
+        "architecture runway",
+        "runway (SAFe)"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agile-delivery"
+        },
+        {
+          "@id": "kt:scaled-agile-framework"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:architecture-roadmaps"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:proof-of-concept"
+        },
+        {
+          "@id": "kt:salesforce-architect"
+        },
+        {
+          "@id": "kt:well-architected-framework"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:technical-debt-in-salesforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:non-functional-requirements"
+        }
+      ]
+    },
+    {
       "@id": "kt:architecture-decision-records",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Architecture Decision Records",
@@ -4567,6 +4643,9 @@
         },
         {
           "@id": "kt:salesforce-seasonal-releases"
+        },
+        {
+          "@id": "kt:architectural-runway"
         }
       ],
       "kto:contrastsWith": [

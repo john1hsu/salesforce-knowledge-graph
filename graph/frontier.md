@@ -4,7 +4,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:agile-delivery` | `kt:definition-of-done`, `kt:kanban`, `kt:minimum-viable-product`, `kt:product-backlog-management`, `kt:scaled-agile-framework` |
+| `kt:agile-delivery` | `kt:architectural-runway`, `kt:definition-of-done`, `kt:kanban`, `kt:minimum-viable-product`, `kt:product-backlog-management`, `kt:scaled-agile-framework` |
 | `kt:requirements-engineering` | `kt:non-functional-requirements`, `kt:requirements-gathering`, `kt:software-engineering` |
 | `kt:business-process-mapping` | `kt:current-state-assessment`, `kt:requirements-gathering`, `kt:value-stream-mapping` |
 | `kt:business-architecture` | `kt:business-administration`, `kt:capability-maps`, `kt:togaf` |
@@ -85,8 +85,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:serverless-computing` | `kt:aws-lambda` |
-| `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:application-containers` | `kt:kubernetes` |
+| `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:json` | `kt:apex-json-serialization` |
@@ -116,10 +116,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
-| `kt:records-management` | `kt:information-management` |
-| `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
+| `kt:records-management` | `kt:information-management` |
+| `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
@@ -135,7 +135,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:aws-privatelink` | `kt:private-connect-for-data-360` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
-| `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
@@ -145,5 +144,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-private-connect` | `kt:private-connect-for-data-360` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
