@@ -51905,6 +51905,90 @@
       ]
     },
     {
+      "@id": "kt:api-community-manager",
+      "@type": "kto:Product",
+      "skos:prefLabel": "API Community Manager",
+      "skos:definition": "MuleSoft's original developer-community product: a MuleSoft-provisioned Salesforce org running Experience Cloud and a managed package that publishes Anypoint Exchange APIs to developers and partners, with self-service access requests, client-app management and forums; the predecessor of API Experience Hub.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "API Community Manager",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/api-community-manager/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint API Community Manager Release Notes",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/release-notes/api-community-manager/api-community-manager-release-notes",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Install and Configure",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/api-community-manager/install",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Licensing Overview",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/api-community-manager/licensing-overview",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Publish APIs",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/api-community-manager/publish-apis",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Client Applications and Contracts",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/api-community-manager/client-apps-contracts",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/api-community-manager.md",
+      "skos:altLabel": [
+        "Anypoint API Community Manager",
+        "MuleSoft API Community Manager"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:customer-community-licenses"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-exchange"
+        },
+        {
+          "@id": "kt:anypoint-api-manager"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:api-experience-hub"
+        }
+      ]
+    },
+    {
       "@id": "kt:api-experience-hub",
       "@type": "kto:Product",
       "skos:prefLabel": "API Experience Hub",
