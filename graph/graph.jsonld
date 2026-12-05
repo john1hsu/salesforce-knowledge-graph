@@ -9125,6 +9125,92 @@
       ]
     },
     {
+      "@id": "kt:flow-logging",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Logging",
+      "skos:definition": "A flow monitoring capability that persists run data for selected flows (completion time, status and errors) in Data 360, set up from the Flow Logs tab of the Automation Lightning app and surfaced through reports and dashboards.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Monitor Flow Performance with Flow Logs",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.automate_ala_flow_logs_tab.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Flow Run DMO (Data Cloud Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.250.0.c360a_api.meta/c360a_api/c360dm_flow_run_dmo.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Find and Fix Flow Errors With Flow Logging | Kate Clicks Through It",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2025/find-and-fix-flow-errors-with-flow-logging-kate-clicks-through-it",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Managing and Monitoring Flows",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.flow_monitor.htm&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/automation/flow-logging.md",
+      "skos:altLabel": [
+        "flow logs",
+        "persistent flow logging",
+        "Flow Logs tab",
+        "persistent logging for flows",
+        "log flow data to Data 360"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-debugging"
+        },
+        {
+          "@id": "kt:flow-fault-handling"
+        },
+        {
+          "@id": "kt:reports-and-dashboards"
+        },
+        {
+          "@id": "kt:process-automation-settings"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:automation-lightning-app"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-model-objects"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-loop-element",
       "@type": "kto:Feature",
       "skos:prefLabel": "Loop Element",
