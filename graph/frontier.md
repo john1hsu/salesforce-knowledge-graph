@@ -4,23 +4,24 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:agile-delivery` | `kt:definition-of-done`, `kt:kanban`, `kt:product-backlog-management`, `kt:scaled-agile-framework` |
+| `kt:agile-delivery` | `kt:definition-of-done`, `kt:kanban`, `kt:minimum-viable-product`, `kt:product-backlog-management`, `kt:scaled-agile-framework` |
 | `kt:requirements-engineering` | `kt:non-functional-requirements`, `kt:requirements-gathering`, `kt:software-engineering` |
 | `kt:business-process-mapping` | `kt:current-state-assessment`, `kt:requirements-gathering`, `kt:value-stream-mapping` |
 | `kt:business-architecture` | `kt:business-administration`, `kt:capability-maps`, `kt:togaf` |
 | `kt:scrum` | `kt:definition-of-done`, `kt:kanban`, `kt:scaled-agile-framework` |
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
-| `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:togaf` |
+| `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:email-to-case` | `kt:apex-email-services`, `kt:send-email-action` |
 | `kt:domainkeys-identified-mail` | `kt:dkim-keys`, `kt:sender-policy-framework` |
 | `kt:dmarc` | `kt:email-spoofing`, `kt:sender-policy-framework` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:translation-workbench` | `kt:custom-labels`, `kt:flow-translation` |
-| `kt:einstein-activity-capture` | `kt:agentforce-sdr`, `kt:sales-engagement` |
 | `kt:mulesoft-government-cloud` | `kt:anypoint-mq`, `kt:fips-140-3` |
+| `kt:einstein-activity-capture` | `kt:agentforce-sdr`, `kt:sales-engagement` |
+| `kt:success-metrics-and-kpis` | `kt:minimum-viable-product`, `kt:v2mom` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-archive` | `kt:archiving-strategy` |
@@ -75,12 +76,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:phishing` | `kt:email-spoofing` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:lightning-experience-transition-assistant` | `kt:salesforce-classic` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
-| `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
+| `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
@@ -103,8 +104,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-to-lead` | `kt:auto-response-rules` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:amazon-appflow` | `kt:amazon-eventbridge` |
-| `kt:hl7-v2` | `kt:fhir` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:hl7-v2` | `kt:fhir` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
@@ -124,7 +125,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:apex-dml` | `kt:recycle-bin` |
-| `kt:success-metrics-and-kpis` | `kt:v2mom` |
 | `kt:dora` | `kt:nis2-directive` |
 | `kt:einstein-lead-scoring` | `kt:sales-engagement` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -136,7 +136,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:aws-privatelink` | `kt:private-connect-for-data-360` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
-| `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
@@ -146,5 +145,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-private-connect` | `kt:private-connect-for-data-360` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

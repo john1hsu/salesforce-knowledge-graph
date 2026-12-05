@@ -2886,6 +2886,86 @@
       ]
     },
     {
+      "@id": "kt:minimum-viable-product",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Minimum Viable Product",
+      "skos:definition": "The smallest usable release of a product or feature that lets a team test, with real users, whether an idea delivers value before committing to a full build; on Salesforce programs it frames the first, deliberately narrow release scope, with the \"minimum lovable product\" variant raising the quality bar for that first release.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Agile lexicon",
+          "dcterms:publisher": "18F, U.S. General Services Administration",
+          "schema:url": "https://guides.18f.org/agile/agile-lexicon",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Build the product (18F Product Guide)",
+          "dcterms:publisher": "18F, U.S. General Services Administration",
+          "schema:url": "https://guides.18f.org/product/deliver/build/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Minimum Viable Product (MVP): Definition",
+          "dcterms:publisher": "Nielsen Norman Group",
+          "schema:url": "https://nngroup.com/articles/mvp-definition",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Minimum Viable Product: How to Set Up Your MVP",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/minimum-viable-to-minimum-valuable-product/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Consider the Scope of Your Implementation (Implementation of Marketing Cloud Personalization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/implementation-of-marketing-cloud-personalization/consider-the-scope-of-your-implementation",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Minimum Lovable Product",
+          "dcterms:publisher": "Aha!",
+          "schema:url": "https://www.aha.io/blog/the-minimum-lovable-product",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/minimum-viable-product.md",
+      "skos:altLabel": [
+        "MVP",
+        "minimum lovable product",
+        "MLP",
+        "minimum valuable product"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:proof-of-concept"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:user-personas"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        },
+        {
+          "@id": "kt:success-metrics-and-kpis"
+        }
+      ]
+    },
+    {
       "@id": "kt:mulesoft-platform-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "MuleSoft Platform Architect Certification",
