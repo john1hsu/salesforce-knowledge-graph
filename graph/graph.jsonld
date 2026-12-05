@@ -62783,6 +62783,100 @@
       ]
     },
     {
+      "@id": "kt:requirements-engineering",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Requirements Engineering",
+      "skos:definition": "The software engineering discipline that identifies, analyses, specifies, validates and manages what a software-intensive system must do and how well, bridging stakeholders' real-world needs and what technology can deliver; standardized in ISO/IEC/IEEE 29148 and in SWEBOK's requirements knowledge area, and practised on Salesforce projects through elicitation, user stories, acceptance criteria and non-functional requirements.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What is Requirements Engineering? (Fundamentals of Requirements Engineering, chapter 1)",
+          "dcterms:publisher": "Steve Easterbrook, University of Toronto",
+          "schema:url": "https://www.cs.toronto.edu/~sme/papers/2004/FoRE-chapter01-v7.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "SWEBOK Guide V4.0 Topics",
+          "dcterms:publisher": "IEEE Computer Society",
+          "schema:url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "ISO/IEC/IEEE 29148:2018 Systems and software engineering — Life cycle processes — Requirements engineering",
+          "dcterms:publisher": "ISO",
+          "schema:url": "https://www.iso.org/standard/72089.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ISO/IEC/IEEE CD 29148 (Edition 3) Systems and software engineering — Life cycle processes — Requirements engineering",
+          "dcterms:publisher": "ISO",
+          "schema:url": "https://www.iso.org/standard/94091.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Construct a User Story (User Story Creation Tips & Techniques)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/user-story-creation/construct-a-user-story",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Business Analyst Requirements & Topics (Cert Prep: Salesforce Business Analyst)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-business-analyst-certification-prep/review-requirements",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/requirements-engineering.md",
+      "skos:altLabel": [
+        "RE",
+        "software requirements engineering",
+        "requirements management discipline"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:software-engineering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:fit-gap-analysis"
+        },
+        {
+          "@id": "kt:iso-iec-25010"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:software-engineering"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:requirements-gathering"
+        },
+        {
+          "@id": "kt:non-functional-requirements"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:business-analyst"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-classic",
       "@type": "kto:Feature",
       "skos:prefLabel": "Salesforce Classic",
