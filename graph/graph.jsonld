@@ -43271,6 +43271,89 @@
       ]
     },
     {
+      "@id": "kt:sandbox-cloning",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sandbox Cloning",
+      "skos:definition": "Creating a new sandbox by copying the data and metadata of an existing sandbox instead of production; the clone uses a licence of its source's type and later refreshes from that source sandbox.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create, Clone, or Refresh a Sandbox (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-create-clone-sandboxes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "org create sandbox (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_org_create_sandbox.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SandboxInfo (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-sandboxinfo.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sandboxes: Staging Environments for Customizing and Testing (Summer '23 PDF)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/deploy_sandboxes.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/sandbox-cloning.md",
+      "skos:altLabel": [
+        "clone a sandbox",
+        "sandbox clone",
+        "cloned sandbox",
+        "sandbox-to-sandbox copy",
+        "Create From sandbox",
+        "Quick Clone"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:environment-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sandboxpostcopy-interface"
+        },
+        {
+          "@id": "kt:sandbox-templates"
+        },
+        {
+          "@id": "kt:data-mask-and-seed"
+        },
+        {
+          "@id": "kt:sandbox-preview"
+        },
+        {
+          "@id": "kt:hyperforce"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
+        },
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ]
+    },
+    {
       "@id": "kt:sandbox-templates",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sandbox Templates",

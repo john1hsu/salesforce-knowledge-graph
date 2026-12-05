@@ -18962,6 +18962,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#implements> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2000/01/rdf-schema#label> "Sandbox Cloning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#altLabel> "Create From sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#altLabel> "Quick Clone" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#altLabel> "clone a sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#altLabel> "cloned sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#altLabel> "sandbox clone" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#altLabel> "sandbox-to-sandbox copy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/environment-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#definition> "Creating a new sandbox by copying the data and metadata of an existing sandbox instead of production; the clone uses a licence of its source's type and later refreshes from that source sandbox." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sandbox Cloning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-mask-and-seed> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hyperforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-templates> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandboxpostcopy-interface> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <http://purl.org/dc/terms/created> "2026-11-21" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <http://www.w3.org/2000/01/rdf-schema#label> "Sandbox Preview" .
@@ -39651,6 +39679,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/isv/2015/04/integrating-multi-orgs-using-oauth" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s1> <http://purl.org/dc/terms/title> "Create, Clone, or Refresh a Sandbox (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-create-clone-sandboxes.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s2> <http://purl.org/dc/terms/title> "org create sandbox (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_org_create_sandbox.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s3> <http://purl.org/dc/terms/title> "SandboxInfo (Tooling API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-sandboxinfo.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s4> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s4> <http://purl.org/dc/terms/title> "Sandboxes: Staging Environments for Customizing and Testing (Summer '23 PDF)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-cloning/s4> <https://schema.org/url> "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/deploy_sandboxes.pdf" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s1> <http://purl.org/dc/terms/title> "Access Sandbox Preview for New Features (Salesforce Releases)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
