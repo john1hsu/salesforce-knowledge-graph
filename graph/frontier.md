@@ -20,6 +20,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:translation-workbench` | `kt:custom-labels`, `kt:flow-translation` |
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr`, `kt:sales-engagement` |
+| `kt:mulesoft-government-cloud` | `kt:anypoint-mq`, `kt:fips-140-3` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-archive` | `kt:archiving-strategy` |
@@ -81,16 +82,15 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
-| `kt:anypoint-mq` | `kt:cloudhub` |
 | `kt:api-community-manager` | `kt:api-experience-hub` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
+| `kt:application-containers` | `kt:kubernetes` |
 | `kt:report-types` | `kt:reports-and-dashboards` |
 | `kt:reports-and-dashboards-rest-api` | `kt:reports-and-dashboards` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
-| `kt:application-containers` | `kt:kubernetes` |
 | `kt:json` | `kt:apex-json-serialization` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -121,8 +121,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:apex-dml` | `kt:recycle-bin` |
 | `kt:success-metrics-and-kpis` | `kt:v2mom` |
 | `kt:dora` | `kt:nis2-directive` |
@@ -143,7 +143,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
-| `kt:mulesoft-government-cloud` | `kt:fips-140-3` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-private-connect` | `kt:private-connect-for-data-360` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |

@@ -50823,6 +50823,98 @@
       ]
     },
     {
+      "@id": "kt:anypoint-mq",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Anypoint MQ",
+      "skos:definition": "MuleSoft's multi-tenant, cloud-hosted message queuing service on Anypoint Platform, offering managed standard and FIFO queues, dead-letter queues and publish/subscribe message exchanges for asynchronous messaging between Mule and non-Mule applications.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Anypoint MQ Overview",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/mq/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configuring and Using Queues",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/mq/mq-queues",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sending Messages to Multiple Queues Using Message Exchanges",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/anypoint-mq/mq-exchanges",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FAQ: Anypoint MQ",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/mq/mq-faq",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint MQ Release Notes",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/release-notes/mq/mq-release-notes",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint MQ REST APIs",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/mq/mq-apis",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/anypoint-mq.md",
+      "skos:altLabel": [
+        "MuleSoft Anypoint MQ",
+        "Anypoint Message Queue"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:cloudhub"
+        },
+        {
+          "@id": "kt:cloudhub-2"
+        },
+        {
+          "@id": "kt:mule-runtime-engine"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:mulesoft-government-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:anypoint-runtime-manager",
       "@type": "kto:Tool",
       "skos:prefLabel": "Anypoint Runtime Manager",
