@@ -33019,6 +33019,95 @@
       ]
     },
     {
+      "@id": "kt:apex-dml",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex DML",
+      "skos:definition": "Apex's Data Manipulation Language: the insert, update, upsert, delete, undelete and merge statements and their Database class method equivalents, which write sObject records to the database inside a transaction, either all-or-none or with partial success.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "DML Statements vs. Database Class Methods — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_dml_database.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DML Operations — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_dml_operations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex DML Operations — Apex Reference Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_dml_section.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manipulate Records with DML — Apex Basics & Database",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/apex_database/apex_database_dml",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Winter '27 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/development/apex-dml.md",
+      "skos:altLabel": [
+        "Data Manipulation Language in Apex",
+        "DML statements",
+        "Database class DML methods",
+        "Database.insert",
+        "Database.SaveResult",
+        "DmlException"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:upsert"
+        },
+        {
+          "@id": "kt:merge-records"
+        },
+        {
+          "@id": "kt:recycle-bin"
+        },
+        {
+          "@id": "kt:lead-conversion"
+        },
+        {
+          "@id": "kt:mixed-dml-error"
+        },
+        {
+          "@id": "kt:bulkification"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transaction-control"
+        },
+        {
+          "@id": "kt:apex-user-mode"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-email-services",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex Email Services",

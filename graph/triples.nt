@@ -1493,6 +1493,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-defined-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2000/01/rdf-schema#label> "Apex DML" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#altLabel> "DML statements" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#altLabel> "Data Manipulation Language in Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#altLabel> "Database class DML methods" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#altLabel> "Database.SaveResult" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#altLabel> "Database.insert" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#altLabel> "DmlException" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#definition> "Apex's Data Manipulation Language: the insert, update, upsert, delete, undelete and merge statements and their Database class method equivalents, which write sObject records to the database inside a transaction, either all-or-none or with partial success." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex DML" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulkification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mixed-dml-error> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/upsert> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-user-mode> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transaction-control> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://purl.org/dc/terms/created> "2026-12-02" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-email-services> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Email Services" .
@@ -22525,6 +22554,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-defined-types/s7> <https://schema.org/url> "https://unofficialsf.com/part-2-manipulate-complex-internet-data-in-flow-without-code/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s1> <http://purl.org/dc/terms/title> "DML Statements vs. Database Class Methods — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_dml_database.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s2> <http://purl.org/dc/terms/title> "DML Operations — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_dml_operations.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s3> <http://purl.org/dc/terms/title> "Apex DML Operations — Apex Reference Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_dml_section.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s4> <http://purl.org/dc/terms/title> "Manipulate Records with DML — Apex Basics & Database" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/apex_database/apex_database_dml" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s5> <http://purl.org/dc/terms/title> "The Salesforce Developer's Guide to the Winter '27 Release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-dml/s5> <https://schema.org/url> "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> <http://purl.org/dc/terms/title> "Apex Email Service (Apex Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-email-services/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
