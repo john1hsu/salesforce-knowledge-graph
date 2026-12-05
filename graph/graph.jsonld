@@ -19058,6 +19058,101 @@
       ]
     },
     {
+      "@id": "kt:web-to-case",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Web-to-Case",
+      "skos:definition": "Service Cloud feature that generates an HTML form for a company website; each submission is posted to Salesforce and becomes a Case record, subject to a daily creation limit and a pending queue shared with Web-to-Lead.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Provide Web Forms with Web-to-Case",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=customize_casecapture.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Web-to-Case Guidelines and Limits",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=customizesupport_web_to_case_notes.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Web-to-Case and Web-to-Lead Daily Limits Exceeded Due to Spam: Pending Queue and Resolution Steps",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000382807&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Email and Web Case Channels for Support (Create Basic Service Channels)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service_lex/service_lex_channels",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prep for Service and Support Applications",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/administrator-certification-prep-applications-activities-and-mobile/prep-for-service-and-support-applications",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/web-to-case.md",
+      "skos:altLabel": [
+        "Web to Case",
+        "W2C",
+        "Web-to-Case form"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:email-to-case"
+        },
+        {
+          "@id": "kt:record-types"
+        },
+        {
+          "@id": "kt:auto-response-rules"
+        },
+        {
+          "@id": "kt:web-to-lead"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:email-to-case"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:assignment-rules"
+        },
+        {
+          "@id": "kt:auto-response-rules"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:validation-rules"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-go"
+        }
+      ]
+    },
+    {
       "@id": "kt:work-orders",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "Work Orders",
