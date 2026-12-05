@@ -41525,6 +41525,97 @@
       ]
     },
     {
+      "@id": "kt:lwc-local-development-server",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "LWC Local Development Server",
+      "skos:definition": "Retired beta Salesforce CLI plugin (@salesforce/lwc-dev-server) that ran Lightning web components on a localhost server and proxied Lightning Data Service and Apex calls to a scratch org; scheduled for retirement on September 5, 2025, with developers pointed to the newer Local Dev experience (Live Preview).",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "retired",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up LWC Local Development (Salesforce Extensions for Visual Studio Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/set-up-lwc-local-dev.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Announcing LWC Local Development Beta",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2019/10/announcing-lwc-local-development-beta",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "@salesforce/lwc-dev-server (npm package README)",
+          "dcterms:publisher": "npm",
+          "schema:url": "https://www.npmjs.com/package/@salesforce/lwc-dev-server",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Supported and Unsupported Modules, Components, and Features (LWC Local Development)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/lwc-localdev-supported-modules.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "LWC Local Development (Beta) (Salesforce Extensions for VS Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/tools/vscode/en/localdev/lwclocaldev",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/lwc-local-development-server.md",
+      "skos:altLabel": [
+        "lwc-dev-server",
+        "@salesforce/lwc-dev-server",
+        "LWC Local Development",
+        "LWC Local Development (Beta)",
+        "force:lightning:lwc:start"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-dx"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        },
+        {
+          "@id": "kt:dev-hub"
+        },
+        {
+          "@id": "kt:lwc-jest-testing"
+        },
+        {
+          "@id": "kt:static-resources"
+        },
+        {
+          "@id": "kt:custom-labels"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:live-preview"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-cli"
+        },
+        {
+          "@id": "kt:lightning-data-service"
+        }
+      ]
+    },
+    {
       "@id": "kt:metadata-api",
       "@type": "kto:API",
       "skos:prefLabel": "Metadata API",
