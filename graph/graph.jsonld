@@ -6873,6 +6873,104 @@
       ]
     },
     {
+      "@id": "kt:automation-lightning-app",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Automation Lightning App",
+      "skos:definition": "A standard Lightning app, introduced in Summer '24 and turned on from Process Automation Settings, that gives admins one place outside Setup to create, find, monitor and troubleshoot flows and orchestrations, track failed and paused flow interviews, and set up Flow Logging.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Monitor Flow Performance with Flow Logs",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.automate_ala_flow_logs_tab.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FlowSettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-flowsettings.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Flow Enhancements | Summer '24 Be Release Ready",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2024/flow-enhancements-summer-24-be-release-ready",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Unlock New Automation Possibilities With Spring '25 Flow Features | Be Release Ready",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2025/unlock-new-automation-possibilities-with-spring-25-flow-features-be-release-ready",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Accelerate Automation With Summer '25 Flow Features | Be Release Ready",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2025/accelerate-automation-with-summer-25-flow-features-be-release-ready",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Spring '25 Release Notes (PDF)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/254/latest/en-us/sfdc/pdf/salesforce_spring25_release_notes.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/automation/automation-lightning-app.md",
+      "skos:altLabel": [
+        "Automation app",
+        "Automation App Home",
+        "Enable the Automation Lightning App",
+        "enableFlowsLightningApp"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        },
+        {
+          "@id": "kt:lightning-apps"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-logging"
+        },
+        {
+          "@id": "kt:wait-elements"
+        },
+        {
+          "@id": "kt:flow-debugging"
+        },
+        {
+          "@id": "kt:flow-orchestrator"
+        },
+        {
+          "@id": "kt:approval-processes"
+        },
+        {
+          "@id": "kt:flow-templates"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:process-automation-settings"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:process-automation"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:business-hours",
       "@type": "kto:Feature",
       "skos:prefLabel": "Business Hours",
