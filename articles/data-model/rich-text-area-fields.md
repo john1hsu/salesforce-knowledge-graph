@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:custom-fields]
-related: [kt:external-objects, kt:field-type-conversion]
+related: [kt:external-objects, kt:field-type-conversion, kt:text-and-long-text-area-fields]
 relations:
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: consumedBy, object: kt:lightning-web-components}

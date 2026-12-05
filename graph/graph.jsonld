@@ -31640,6 +31640,9 @@
         },
         {
           "@id": "kt:field-type-conversion"
+        },
+        {
+          "@id": "kt:text-and-long-text-area-fields"
         }
       ],
       "kto:queriedWith": [
@@ -32185,6 +32188,98 @@
       "kto:enables": [
         {
           "@id": "kt:custom-address-fields"
+        }
+      ]
+    },
+    {
+      "@id": "kt:text-and-long-text-area-fields",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Text and Long Text Area Fields",
+      "skos:definition": "The plain-text custom field data types on the Salesforce platform: Text (single line, up to 255 characters), Text Area (multi-line, up to 255 characters) and Text Area (Long) (multi-line, 256 to 131,072 characters, default 32,768), which differ sharply in whether they can be filtered in SOQL, shown in full in reports and used on every object.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-05",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Custom Field Types",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.custom_field_types.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Field Types — Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/field_types.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "WHERE — SOQL and SOSL Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/api/sforce_api_calls_soql_select_conditionexpression.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How to Resize Long Text Area Fields in Salesforce Using Mozilla Firefox or Google Chrome",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385903&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Change the Data Type of a Custom Field",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=customize_fieldtype.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Custom Fields — Build an App to Track Your Trailblazer Journey",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/build-an-app-to-track-your-trailblazer-journey/create-trailblazer-journey-custom-fields",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/text-and-long-text-area-fields.md",
+      "skos:altLabel": [
+        "long text area field",
+        "LongTextArea",
+        "textarea field type",
+        "plain text custom field"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:custom-fields"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:rich-text-area-fields"
+        },
+        {
+          "@id": "kt:email-phone-and-url-fields"
+        },
+        {
+          "@id": "kt:field-type-conversion"
+        },
+        {
+          "@id": "kt:classic-encryption"
+        },
+        {
+          "@id": "kt:reports-and-dashboards"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shield-platform-encryption"
         }
       ]
     },
