@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-cloud]
-related: [kt:data-lake-objects, kt:data-model-objects, kt:agentforce-data-library, kt:data-streams, kt:knowledge-base]
+related: [kt:data-lake-objects, kt:data-model-objects, kt:agentforce-data-library, kt:data-streams, kt:knowledge-base, kt:data-360-document-ai]
 relations:
   - {predicate: consumedBy, object: kt:vector-search-in-data-cloud}
   - {predicate: consumedBy, object: kt:retrieval-augmented-generation-in-salesforce}

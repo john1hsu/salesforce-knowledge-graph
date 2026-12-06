@@ -22252,6 +22252,104 @@
       ]
     },
     {
+      "@id": "kt:data-360-document-ai",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Document AI (Data 360)",
+      "skos:definition": "The intelligent document processing capability of Data 360 (formerly Data Cloud). It uses LLMs and OCR to extract fields defined in a schema configuration from PDFs and images, either in batch into data lake objects or on demand through a REST API that Flow, Apex and Agentforce can call.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Data 360 Document AI",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/fundamentals/guide/data360-document-ai",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Document AI in Data 360",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/document-ai-in-data-360/get-started-document-ai",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Process Unstructured Data with Document AI",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/08/process-unstructured-data-with-document-ai",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Integrate Data Cloud's Document AI with Agentforce",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/09/integrate-data-clouds-document-ai-with-agentforce",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Step 1 - Create a Document AI Schema Config (Build a Loan Prequalification Agent with Document AI)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/loan-agent/guide/aes-create-document-ai-schema-config.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-document-ai.md",
+      "skos:altLabel": [
+        "Data 360 Document AI",
+        "Data Cloud Document AI",
+        "Document AI in Data 360",
+        "Salesforce intelligent document processing",
+        "Document AI schema configuration"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:unstructured-data-in-data-cloud"
+        },
+        {
+          "@id": "kt:data-lake-objects"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-trust-layer"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:digital-wallet"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agent-actions"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:agentforce-data-library"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-enrichments",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data 360 Enrichments",
@@ -25913,6 +26011,9 @@
         },
         {
           "@id": "kt:knowledge-base"
+        },
+        {
+          "@id": "kt:data-360-document-ai"
         }
       ],
       "kto:consumedBy": [
