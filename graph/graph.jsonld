@@ -66935,6 +66935,90 @@
       ]
     },
     {
+      "@id": "kt:en-301-549",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "EN 301 549",
+      "skos:definition": "The harmonised European standard, produced jointly by CEN, CENELEC and ETSI, that sets functional accessibility requirements and test procedures for ICT products and services; it is the technical benchmark for the Web Accessibility Directive and the European Accessibility Act, and its web, document and software clauses build on WCAG.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "EN 301 549 V3: the harmonized European Standard for ICT Accessibility",
+          "dcterms:publisher": "ETSI",
+          "schema:url": "https://www.etsi.org/human-factors-accessibility/en-301-549-v3-the-harmonized-european-standard-for-ict-accessibility",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "EN 301 549 published",
+          "dcterms:publisher": "National Disability Authority (Ireland)",
+          "schema:url": "https://nda.ie/news/en301549-published",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Draft EN 301 549 V4.1.0 (2025-11)",
+          "dcterms:publisher": "ETSI",
+          "schema:url": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.00_20/en_301549v040100ev.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "EN 301549:2021. Accessibility requirements for ICT products and services",
+          "dcterms:publisher": "European Commission (AccessibleEU)",
+          "schema:url": "https://accessible-eu-centre.ec.europa.eu/content-corner/digital-library/en-3015492021-accessibility-requirements-ict-products-and-services_en",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "CAN/ASC - EN 301 549:2024 Accessibility requirements for ICT products and services, 1. Scope",
+          "dcterms:publisher": "Accessibility Standards Canada",
+          "schema:url": "https://accessible.canada.ca/en-301-549-accessibility-requirements-ict-products-and-services-1-scope",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Product Accessibility Status",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/company/legal/508_accessibility",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/en-301-549.md",
+      "skos:altLabel": [
+        "ETSI EN 301 549",
+        "EN 301 549: Accessibility requirements for ICT products and services",
+        "CAN/ASC-EN 301 549",
+        "European ICT accessibility standard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:digital-accessibility"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:european-accessibility-act"
+        },
+        {
+          "@id": "kt:web-accessibility-directive"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:governance-risk-and-compliance"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:wcag"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:section-508-accessibility"
+        }
+      ]
+    },
+    {
       "@id": "kt:european-accessibility-act",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "European Accessibility Act",
