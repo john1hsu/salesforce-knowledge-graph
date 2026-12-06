@@ -34302,6 +34302,71 @@
       ]
     },
     {
+      "@id": "kt:apex-mockery",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "apex-mockery",
+      "skos:definition": "A lightweight, open-source Apex mocking library published by Salesforce engineers under the salesforce GitHub organization, built on the Apex Stub API, that lets unit tests create mocks with Mock.forType, configure method spies, and assert calls with a fluent Expect.that API.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Build a Mocking Framework with the Stub API (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_testing_stub_api.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introducing apex-mockery, a Unit Test Mocking Library",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/06/introducing-apex-mockery-a-unit-test-mocking-library",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "salesforce/apex-mockery (README)",
+          "dcterms:publisher": "GitHub (salesforce)",
+          "schema:url": "https://github.com/salesforce/apex-mockery",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/development/apex-mockery.md",
+      "skos:altLabel": [
+        "Apex Mockery",
+        "salesforce/apex-mockery",
+        "apex mockery library"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:test-setup-methods"
+        },
+        {
+          "@id": "kt:unlocked-packages"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-stub-api"
+        },
+        {
+          "@id": "kt:apex-interfaces"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-mocks"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-mocks",
       "@type": "kto:Tool",
       "skos:prefLabel": "ApexMocks",
