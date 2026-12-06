@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:service-cloud]
-related: [kt:flow-builder, kt:skills-based-routing, kt:agentforce]
+related: [kt:flow-builder, kt:skills-based-routing, kt:agentforce, kt:omni-channel-flow]
 relations:
   - {predicate: partOf, object: kt:service-cloud}
   - {predicate: dependsOn, object: kt:queues}

@@ -11043,6 +11043,108 @@
       ]
     },
     {
+      "@id": "kt:omni-channel-flow",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Omni-Channel Flow",
+      "skos:definition": "A Flow Builder flow type that brings Omni-Channel routing into Flow: it receives a work item's recordId, can look up data and branch, and ends in a Route Work action that sends the work to a queue, a skill set, a service rep, a bot or an Agentforce agent, with a fallback queue if routing fails.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Advanced Routing with Omni-Channel Flows",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=service.omnichannel_flows.htm&amp=&language=en_US&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How Does an Omni-Channel Flow Work?",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=service.how_does_an_omni_channel_flow_work.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Step 5: Configure Omni-Channel Flow with RouteWork Action (Bring Your Own Bot for Messaging)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/messaging-byob/guide/configure-flow-routework.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Inbound Call Routing (Optimize Call Routing with Omni-Channel Flows for Voice)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/ai-integration-for-agentforce-contact-center/manage-inbound-call-routing",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Improve Work Distribution with Enhanced Omni-Channel",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enhanced-omni-channel/improve-work-distribution-with-enhanced-omni-channel",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/omni-channel-flow.md",
+      "skos:altLabel": [
+        "Omni-Channel flows",
+        "Omni-Channel routing flow",
+        "Omni-Flow",
+        "Omni flow",
+        "routing flow",
+        "Advanced Routing with Omni-Channel Flows"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:omni-channel"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:skills-based-routing"
+        },
+        {
+          "@id": "kt:subflows"
+        },
+        {
+          "@id": "kt:messaging-for-in-app-and-web"
+        },
+        {
+          "@id": "kt:email-to-case"
+        },
+        {
+          "@id": "kt:salesforce-voice"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:omni-channel"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:record-triggered-flow"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:einstein-bots"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:orchestration-work-guide",
       "@type": "kto:Feature",
       "skos:prefLabel": "Orchestration Work Guide",
@@ -16423,6 +16525,9 @@
         },
         {
           "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:omni-channel-flow"
         }
       ],
       "kto:partOf": [
