@@ -13625,6 +13625,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <http://www.w3.org/2004/02/skos/core#prefLabel> "Mass Delete Records" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-import-wizard> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-quality> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-delete-records/s1> .
@@ -13640,6 +13641,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://purl.org/dc/terms/created> "2026-12-06" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2000/01/rdf-schema#label> "Mass Transfer Records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#altLabel> "Mass Transfer Records tool" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#altLabel> "Transfer Accounts wizard" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#altLabel> "Transfer Leads wizard" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#altLabel> "mass transfer tool" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-ownership> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#definition> "The Setup tool that reassigns ownership of many accounts, leads, service contracts or custom object records from one user (or, for leads, a queue) to another in one pass, optionally carrying related records with them; the point-and-click counterpart to list-view Change Owner, Data Import Wizard updates and Data Loader owner changes." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#prefLabel> "Mass Transfer Records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/divisions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-delete-records> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/queues> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-import-wizard> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-loader> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sharing-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://purl.org/dc/terms/created> "2026-12-05" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2000/01/rdf-schema#label> "Merge Records" .
@@ -35128,6 +35159,41 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-delete-records/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-delete-records/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-delete-records/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/dataloader/guide/delete-data.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s1> <http://purl.org/dc/terms/title> "Mass Transfer Records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=platform.admin_transfer.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s2> <http://purl.org/dc/terms/title> "Transfer Records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=xcloud.data_about_transfer.htm&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s3> <http://purl.org/dc/terms/title> "Change the Owner or Status of Multiple Leads at Once (Knowledge Article 000385346)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000385346&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s4> <http://purl.org/dc/terms/title> "OwnerChangeOptions Header (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-header-ownerchangeoptions.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s5> <http://purl.org/dc/terms/title> "Mass Transfer Ownership of Opportunities, Cases, and Activities Using Data Loader (Knowledge Article 000385678)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000385678&type=1&language=en_US" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s6> <http://purl.org/dc/terms/title> "Mass Update Salesforce Account Owner with Data Import Wizard (Knowledge Article 000387231)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000387231&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> <http://purl.org/dc/terms/title> "Transferring Multiple Records Between Divisions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.admin_divisionchange.htm&language=en_US&type=5" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://purl.org/dc/terms/title> "Merging Records — Apex Developer Guide" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

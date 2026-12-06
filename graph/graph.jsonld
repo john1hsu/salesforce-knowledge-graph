@@ -30673,6 +30673,9 @@
         },
         {
           "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:mass-transfer-records"
         }
       ],
       "kto:alternativeTo": [
@@ -30691,6 +30694,108 @@
       "kto:contrastsWith": [
         {
           "@id": "kt:custom-object-truncation"
+        }
+      ]
+    },
+    {
+      "@id": "kt:mass-transfer-records",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Mass Transfer Records",
+      "skos:definition": "The Setup tool that reassigns ownership of many accounts, leads, service contracts or custom object records from one user (or, for leads, a queue) to another in one pass, optionally carrying related records with them; the point-and-click counterpart to list-view Change Owner, Data Import Wizard updates and Data Loader owner changes.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Mass Transfer Records",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.admin_transfer.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Transfer Records",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.data_about_transfer.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Change the Owner or Status of Multiple Leads at Once (Knowledge Article 000385346)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385346&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OwnerChangeOptions Header (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-header-ownerchangeoptions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Mass Transfer Ownership of Opportunities, Cases, and Activities Using Data Loader (Knowledge Article 000385678)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385678&type=1&language=en_US",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Mass Update Salesforce Account Owner with Data Import Wizard (Knowledge Article 000387231)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000387231&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Transferring Multiple Records Between Divisions",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.admin_divisionchange.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/mass-transfer-records.md",
+      "skos:altLabel": [
+        "Mass Transfer Records tool",
+        "mass transfer tool",
+        "Transfer Accounts wizard",
+        "Transfer Leads wizard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-management"
+        },
+        {
+          "@id": "kt:record-ownership"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mass-delete-records"
+        },
+        {
+          "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:account-teams"
+        },
+        {
+          "@id": "kt:opportunity-teams"
+        },
+        {
+          "@id": "kt:divisions"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:data-loader"
+        },
+        {
+          "@id": "kt:data-import-wizard"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:sharing-rules"
         }
       ]
     },

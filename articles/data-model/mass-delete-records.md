@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-management]
-related: [kt:recycle-bin, kt:data-import-wizard, kt:merge-records, kt:data-quality]
+related: [kt:recycle-bin, kt:data-import-wizard, kt:merge-records, kt:data-quality, kt:mass-transfer-records]
 relations:
   - {predicate: alternativeTo, object: kt:data-loader}
   - {predicate: alternativeTo, object: kt:bulk-api-2}
