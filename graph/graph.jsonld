@@ -22706,6 +22706,95 @@
       ]
     },
     {
+      "@id": "kt:data-360-profile-explorer",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Profile Explorer (Data 360)",
+      "skos:definition": "The Data 360 (formerly Data Cloud) viewer for looking up a single unified individual and seeing its consolidated profile, with related records, engagements and calculated-insight measures shown through configurable Lightning apps.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Data 360 Unified Profile Lightning Apps",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=data.c360_a_data_cloud_lightning_apps.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understand Unified Profiles and Their Impacts on Data Strategy",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-and-identity-in-salesforce-cdp/get-to-know-unified-profiles",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create Effective Identity Resolution Rulesets for Data 360",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-and-identity-in-salesforce-cdp/configure-identity-resolution-rules",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Identity Resolution Calculated Insight: Outlier Unified Profiles",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_resolution_troubleshooting_ci_outlier_unified_profiles.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enhance Customer Service with Data Cloud Insights",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service-and-data-cloud-quick-look/enhance-service-with-data-cloud-insights",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Exercise 5: Create Unified Profile",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/workshops/agentforce-workshop/data-cloud/5-create-unified-profile",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-profile-explorer.md",
+      "skos:altLabel": [
+        "Data 360 Profile Explorer",
+        "Data Cloud Profile Explorer",
+        "Salesforce CDP Profile Explorer",
+        "Profile Explorer tab"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:customer-360"
+        },
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:identity-resolution"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:data-360-data-explorer"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-query-api",
       "@type": "kto:API",
       "skos:prefLabel": "Data 360 Query API",
@@ -25332,6 +25421,9 @@
       "skos:related": [
         {
           "@id": "kt:data-architecture"
+        },
+        {
+          "@id": "kt:data-360-profile-explorer"
         }
       ],
       "kto:dependsOn": [

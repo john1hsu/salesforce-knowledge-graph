@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-cloud]
-related: [kt:data-architecture]
+related: [kt:data-architecture, kt:data-360-profile-explorer]
 relations:
   - {predicate: dependsOn, object: kt:data-model-objects}
   - {predicate: enables, object: kt:calculated-insights}
