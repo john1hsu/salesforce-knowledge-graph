@@ -97,6 +97,90 @@
       ]
     },
     {
+      "@id": "kt:agile-delivery",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Agile Delivery",
+      "skos:definition": "A value-based, iterative way of planning and building software in which small cross-functional teams deliver working increments in short cycles and re-prioritize from feedback; it is the umbrella for frameworks such as Scrum, Kanban and SAFe, and the way Salesforce itself has built its product since 2006.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understand Why Salesforce Adopted Agile (Salesforce Agile Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-agile-basics/understand-why-salesforce-adopted-agile",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn About Scrum (Scrum and Kanban at Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scrum-and-kanban-at-salesforce/learn-about-scrum",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Implement Scrum (Scrum and Kanban at Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scrum-and-kanban-at-salesforce/implement-scrum",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "What is Agile? (FAS-IT Playbook)",
+          "dcterms:publisher": "U.S. General Services Administration",
+          "schema:url": "https://fas.itplaybook.gsa.gov/standards-alignment/agile-delivery/what-is-agile/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Agile Values & Principles (FAS-IT Playbook)",
+          "dcterms:publisher": "U.S. General Services Administration",
+          "schema:url": "https://fas.itplaybook.gsa.gov/standards-alignment/agile-delivery/agile-values-principles",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Agile vs. Waterfall - Scope, Schedule and Cost",
+          "dcterms:publisher": "U.S. General Services Administration (GSA IT)",
+          "schema:url": "https://tech.gsa.gov/guides/agilevs.waterfall_scope_schedule_and_cost/",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/agile-delivery.md",
+      "skos:altLabel": [
+        "agile",
+        "agile development",
+        "agile methodology",
+        "agile project delivery",
+        "iterative delivery",
+        "agile at Salesforce"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:scrum"
+        },
+        {
+          "@id": "kt:kanban"
+        },
+        {
+          "@id": "kt:scaled-agile-framework"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:definition-of-done"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:waterfall-delivery"
+        }
+      ]
+    },
+    {
       "@id": "kt:application-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Application Architect Certification",
