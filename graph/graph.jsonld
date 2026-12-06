@@ -51791,6 +51791,101 @@
       ]
     },
     {
+      "@id": "kt:social-sign-on",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Social Sign-On",
+      "skos:definition": "The Salesforce Identity capability that lets users, usually customers on an Experience Cloud site, log in with an existing account from a provider such as Google, Facebook, LinkedIn or X, by configuring an authentication provider that makes Salesforce trust the provider's verification and map the login to a Salesforce user.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Social Sign-On | Identity for Customers",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/identity/identity_external/identity_external_social",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Authentication Provider SSO with Salesforce as the Relying Party | Mobile SDK Development Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/sso-authentication-providers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure a Facebook Authentication Provider | Mobile SDK Development Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/sso-provider-facebook.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Identity Features | Identity Basics",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/identity_basics/identity_basics_product",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up an Authentication Provider for Single Sign-On | Headless Identity Implementation Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.headless_identity.meta/headless_identity/headless_identity_auth_provider.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/social-sign-on.md",
+      "skos:altLabel": [
+        "social login",
+        "social single sign-on",
+        "log in with Facebook or Google",
+        "social SSO"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:openid-connect-authentication-providers"
+        },
+        {
+          "@id": "kt:custom-authentication-providers"
+        },
+        {
+          "@id": "kt:headless-identity"
+        },
+        {
+          "@id": "kt:external-identity-license"
+        },
+        {
+          "@id": "kt:proof-key-for-code-exchange"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:registration-handler"
+        },
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ]
+    },
+    {
       "@id": "kt:time-based-one-time-password",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Time-Based One-Time Password",
