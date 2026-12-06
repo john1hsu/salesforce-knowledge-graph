@@ -41509,6 +41509,111 @@
       ]
     },
     {
+      "@id": "kt:feature-flags",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Feature Flags",
+      "skos:definition": "The practice of shipping code or configuration to an org with its behaviour switched by a runtime check, so a feature can be released, piloted or turned off without a new deployment; on Salesforce the switches are usually custom permissions or custom metadata type records.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Feature Toggles (aka Feature Flags)",
+          "dcterms:publisher": "martinfowler.com (Pete Hodgson)",
+          "schema:url": "https://www.martinfowler.com/articles/feature-toggles.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "FeatureManagement Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/apex_class_System_FeatureManagement.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Check Permissions (Lightning Web Components Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-get-permissions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Custom Metadata Types (Custom Metadata Types Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/custom_metadata_types_dec/cmt_overview",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Why You Should Add Custom Permissions to Your #AwesomeAdmin Tool Belt",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2021/why-you-should-add-custom-permissions-to-your-awesomeadmin-tool-belt",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Selectively Show Components to Users Using Custom Permissions",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2021/selectively-show-components-to-users-using-custom-permissions",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/feature-flags.md",
+      "skos:altLabel": [
+        "feature toggles",
+        "feature flags in Salesforce",
+        "feature switches",
+        "feature flippers",
+        "release toggles",
+        "permissioning toggles"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:rollback-plan"
+        },
+        {
+          "@id": "kt:custom-settings"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:custom-permissions"
+        },
+        {
+          "@id": "kt:custom-metadata-types"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:dynamic-actions"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:feature-management-app"
+        }
+      ]
+    },
+    {
       "@id": "kt:feature-management-app",
       "@type": "kto:Tool",
       "skos:prefLabel": "Feature Management App",
