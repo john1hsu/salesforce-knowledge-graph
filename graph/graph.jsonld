@@ -13620,6 +13620,9 @@
         },
         {
           "@id": "kt:revenue-intelligence"
+        },
+        {
+          "@id": "kt:pipeline-inspection"
         }
       ],
       "kto:partOf": [
@@ -17001,6 +17004,93 @@
       "kto:coveredBy": [
         {
           "@id": "kt:sales-cloud-consultant-certification"
+        }
+      ]
+    },
+    {
+      "@id": "kt:pipeline-inspection",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Pipeline Inspection",
+      "skos:definition": "Sales Cloud workspace, opened from the Opportunities list view, that adds pipeline metrics, change highlighting, waterfall and flow charts and deal insights so reps and managers can review pipeline health in one place.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Pipeline Inspection (Revenue Intelligence Setup)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/set-up-pipeline-inspection",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover Pipeline Inspection (Sell Smarter with Pipeline Inspection)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sell-smarter-with-pipeline-inspection/discover-pipeline-inspection",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Help Sellers Succeed with Sales Cloud Pipeline Inspection",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2024/help-sellers-succeed-with-sales-cloud-pipeline-inspection",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Get to Know Pipeline Inspection (Pipeline Inspection Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/pipeline-inspection-quick-look/get-to-know-pipeline-inspection",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enable and Configure Revenue Intelligence",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/enable-and-configure-revenue-intelligence",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/pipeline-inspection.md",
+      "skos:altLabel": [
+        "Sales Cloud Pipeline Inspection",
+        "Pipeline Inspection view"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:revenue-intelligence"
+        },
+        {
+          "@id": "kt:einstein-opportunity-scoring"
+        },
+        {
+          "@id": "kt:einstein-conversation-insights"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:historical-trending"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:einstein-activity-capture"
         }
       ]
     },

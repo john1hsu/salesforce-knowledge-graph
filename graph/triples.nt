@@ -4395,6 +4395,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> <http://www.w3.org/2004/02/skos/core#definition> "Sales Cloud feature that rolls opportunity, product, split or schedule amounts up a role- or territory-based forecast hierarchy by forecast category and period, with quotas, owner and manager adjustments, and a Forecasts page for review." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> <http://www.w3.org/2004/02/skos/core#prefLabel> "Collaborative Forecasts" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-splits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/revenue-intelligence> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/role-hierarchy> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/collaborative-forecasts/s1> .
@@ -15917,6 +15918,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/picklist-value-sets> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/picklist-value-sets> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/picklist-value-sets> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://purl.org/dc/terms/created> "2026-12-06" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2000/01/rdf-schema#label> "Pipeline Inspection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#altLabel> "Pipeline Inspection view" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#altLabel> "Sales Cloud Pipeline Inspection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#definition> "Sales Cloud workspace, opened from the Opportunities list view, that adds pipeline metrics, change highlighting, waterfall and flow charts and deal insights so reps and managers can review pipeline health in one place." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#prefLabel> "Pipeline Inspection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-conversation-insights> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/revenue-intelligence> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "clouds-and-products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-activity-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/plan-of-action-and-milestones> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/plan-of-action-and-milestones> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/plan-of-action-and-milestones> <http://www.w3.org/2000/01/rdf-schema#label> "Plan of Action and Milestones (POA&M)" .
@@ -37000,6 +37026,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/picklist-value-sets/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/picklist-value-sets/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/picklist-value-sets/s6> <https://schema.org/url> "https://help.heroku.com/S35URKRN/why-does-connect-fail-to-write-a-value-in-my-global-picklist" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s1> <http://purl.org/dc/terms/title> "Set Up Pipeline Inspection (Revenue Intelligence Setup)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/set-up-pipeline-inspection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s2> <http://purl.org/dc/terms/title> "Discover Pipeline Inspection (Sell Smarter with Pipeline Inspection)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/sell-smarter-with-pipeline-inspection/discover-pipeline-inspection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s3> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s3> <http://purl.org/dc/terms/title> "Help Sellers Succeed with Sales Cloud Pipeline Inspection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s3> <https://schema.org/url> "https://admin.salesforce.com/blog/2024/help-sellers-succeed-with-sales-cloud-pipeline-inspection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s4> <http://purl.org/dc/terms/title> "Get to Know Pipeline Inspection (Pipeline Inspection Quick Look)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/pipeline-inspection-quick-look/get-to-know-pipeline-inspection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> <http://purl.org/dc/terms/title> "Enable and Configure Revenue Intelligence" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/enable-and-configure-revenue-intelligence" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/plan-of-action-and-milestones/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/plan-of-action-and-milestones/s1> <http://purl.org/dc/terms/title> "plan of action and milestones - Glossary" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/plan-of-action-and-milestones/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

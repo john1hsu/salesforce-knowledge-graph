@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:sales-cloud]
-related: [kt:role-hierarchy, kt:opportunity-splits, kt:revenue-intelligence]
+related: [kt:role-hierarchy, kt:opportunity-splits, kt:revenue-intelligence, kt:pipeline-inspection]
 relations:
   - {predicate: partOf, object: kt:sales-cloud}
   - {predicate: dependsOn, object: kt:role-hierarchy}
