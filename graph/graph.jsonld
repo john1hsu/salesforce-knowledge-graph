@@ -14577,6 +14577,93 @@
       ]
     },
     {
+      "@id": "kt:einstein-activity-capture",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Activity Capture",
+      "skos:definition": "Sales Cloud feature that connects reps' Google or Microsoft email and calendar accounts to Salesforce, automatically adding sent and received emails and events to the activity timeline of related records and syncing contacts and events.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up the Gmail Integration and Einstein Activity Capture (Salesforce, Gmail, and Google Calendar Integration)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/gmail_integration/gmail_integration_unit_2",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up the Outlook Integration and Einstein Activity Capture (Salesforce and Outlook Integration)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/outlook_integration/outlook_integration_unit_3",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "AI for Admins: A Closer Look at Einstein Activity Capture",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2021/ai-for-admins-a-closer-look-at-einstein-activity-capture",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Automate Sales Activities",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/ai_sales/units/ai_sales_automate",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/einstein-activity-capture.md",
+      "skos:altLabel": [
+        "EAC",
+        "Activity Capture",
+        "Einstein Activity Capture Standard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:activity-data-model"
+        },
+        {
+          "@id": "kt:pipeline-inspection"
+        },
+        {
+          "@id": "kt:sales-engagement"
+        },
+        {
+          "@id": "kt:agentforce-sdr"
+        },
+        {
+          "@id": "kt:einstein-conversation-insights"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:replaces": [
+        {
+          "@id": "kt:lightning-sync"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:sales-engagement"
+        },
+        {
+          "@id": "kt:pipeline-inspection"
+        }
+      ]
+    },
+    {
       "@id": "kt:email-to-case",
       "@type": "kto:Feature",
       "skos:prefLabel": "Email-to-Case",
