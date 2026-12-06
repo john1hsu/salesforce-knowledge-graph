@@ -52001,6 +52001,95 @@
       ]
     },
     {
+      "@id": "kt:amazon-appflow",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Amazon AppFlow",
+      "skos:definition": "Amazon Web Services' fully managed, no-code integration service that moves data between SaaS applications and AWS services in flows run on demand, on a schedule or on events. Its Salesforce connector reads and writes Salesforce records (choosing REST API or Bulk API 2.0 by volume) and subscribes to Change Data Capture and platform events.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with Amazon AppFlow (Trailhead module: Amazon AppFlow)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/amazon-appflow/get-started-with-amazon-appflow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up a Simple Flow (Trailhead module: Amazon AppFlow)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/amazon-appflow/set-up-a-simple-flow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce connector for Amazon AppFlow (Amazon AppFlow User Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/appflow/latest/userguide/salesforce.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "What is Amazon AppFlow? (Amazon AppFlow User Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/appflow/latest/userguide/what-is-appflow.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Amazon AppFlow FAQs",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://aws.amazon.com/appflow/faqs/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/integration/amazon-appflow.md",
+      "skos:altLabel": [
+        "AWS AppFlow",
+        "AppFlow",
+        "Amazon AppFlow Salesforce connector",
+        "Amazon AppFlow Embedded Login App"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-integration"
+        },
+        {
+          "@id": "kt:batch-data-synchronization"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mulesoft-composer"
+        },
+        {
+          "@id": "kt:salesforce-private-connect"
+        },
+        {
+          "@id": "kt:refresh-token-policies"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:connected-apps"
+        },
+        {
+          "@id": "kt:bulk-api-2"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:amazon-eventbridge"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:event-relay"
+        }
+      ]
+    },
+    {
       "@id": "kt:amazon-connect",
       "@type": "kto:Product",
       "skos:prefLabel": "Amazon Connect",
