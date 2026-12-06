@@ -74405,6 +74405,80 @@
       ]
     },
     {
+      "@id": "kt:email-relay",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Email Relay",
+      "skos:definition": "An org-level Setup feature that hands Salesforce-generated outbound email to a company's own SMTP server instead of Salesforce's mail servers, scoped by email domain filters and stored as the EmailRelay and EmailDomainFilter objects.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Email Relay",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "EmailRelay (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_emailrelay.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "EmailDomainFilter (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_emaildomainfilter.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Best Email Setup for Your Salesforce Organization (Gmail, Office 365, Email Relay, and Send through Salesforce)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000382640",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/email-relay.md",
+      "skos:altLabel": [
+        "Email Relays",
+        "EmailRelay",
+        "Salesforce email relaying",
+        "SMTP relay for Salesforce email"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-administration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:email-authentication"
+        },
+        {
+          "@id": "kt:organization-wide-email-addresses"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:email-administration"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ]
+    },
+    {
       "@id": "kt:email-spoofing",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Email Spoofing",

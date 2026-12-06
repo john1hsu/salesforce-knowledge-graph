@@ -8419,6 +8419,29 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://purl.org/dc/terms/created> "2026-12-06" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2000/01/rdf-schema#label> "Email Relay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#altLabel> "Email Relays" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#altLabel> "EmailRelay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#altLabel> "SMTP relay for Salesforce email" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce email relaying" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#definition> "An org-level Setup feature that hands Salesforce-generated outbound email to a company's own SMTP server instead of Salesforce's mail servers, scoped by email domain filters and stored as the EmailRelay and EmailDomainFilter objects." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#prefLabel> "Email Relay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/organization-wide-email-addresses> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://purl.org/dc/terms/created> "2026-12-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2000/01/rdf-schema#label> "Email Spoofing" .
@@ -29889,6 +29912,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s7> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-formatted-url" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s1> <http://purl.org/dc/terms/title> "Set Up Email Relay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s1> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s2> <http://purl.org/dc/terms/title> "EmailRelay (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_emailrelay.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s3> <http://purl.org/dc/terms/title> "EmailDomainFilter (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_emaildomainfilter.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> <http://purl.org/dc/terms/title> "Best Email Setup for Your Salesforce Organization (Gmail, Office 365, Email Relay, and Send through Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000382640" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://purl.org/dc/terms/title> "RFC 7489: Domain-based Message Authentication, Reporting, and Conformance (DMARC)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
