@@ -16,7 +16,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:web-to-lead` | `kt:auto-response-rules`, `kt:web-to-case` |
-| `kt:aws-privatelink` | `kt:private-connect-for-data-360`, `kt:salesforce-private-connect` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-archive` | `kt:archiving-strategy` |
@@ -81,12 +80,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
-| `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:lightning-sync` | `kt:einstein-activity-capture` |
+| `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:application-containers` | `kt:kubernetes` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
+| `kt:amazon-route-53` | `kt:aws-privatelink` |
+| `kt:aws-direct-connect` | `kt:aws-privatelink` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:json` | `kt:apex-json-serialization` |
@@ -99,34 +100,34 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:signup-request-api` | `kt:trialforce` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:slds-validator` | `kt:slds-linter` |
-| `kt:hl7-v2` | `kt:fhir` |
 | `kt:web-console` | `kt:developer-console` |
-| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
-| `kt:microservices-architecture` | `kt:enterprise-service-bus` |
+| `kt:hl7-v2` | `kt:fhir` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
+| `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
+| `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:anypoint-api-manager` | `kt:api-community-manager` |
 | `kt:anypoint-exchange` | `kt:api-community-manager` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
-| `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
+| `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
-| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
+| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:dora` | `kt:nis2-directive` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
+| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
-| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
