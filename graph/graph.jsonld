@@ -58286,6 +58286,106 @@
       ]
     },
     {
+      "@id": "kt:salesforce-private-connect",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Salesforce Private Connect",
+      "skos:definition": "A licensed Salesforce add-on that routes API traffic between a Salesforce org and the customer's AWS virtual private clouds over AWS PrivateLink instead of the public internet, using inbound connections (AWS into Salesforce) and outbound connections (Salesforce callouts into AWS) configured in Setup.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Discover Private Connect with AWS (Trailhead, Private Connect for AWS)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/private-connect-for-aws/discover-private-connect-with-aws",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Differentiate Between Inbound and Outbound Connections (Trailhead)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/private-connect-for-aws/differentiate-between-inbound-and-outbound-connections",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Provision and Use Outbound Connections (Trailhead)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/private-connect-outbound-connections/provision-and-use-outbound-connections",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create an Inbound Connection (Trailhead)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/private-connect-inbound-connections/create-an-inbound-connection",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Private Connect for AWS is Available Worldwide",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/11/salesforce-private-connect-for-aws-is-available-worldwide.html",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Using Private Connect to Securely Connect Salesforce and AWS",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/10/using-private-connect-to-securely-connect-data-between-salesforce-and-aws",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Establish private connectivity between Salesforce and your on-premises network using AWS Direct Connect",
+          "dcterms:publisher": "AWS Networking & Content Delivery Blog",
+          "schema:url": "https://aws.amazon.com/blogs/networking-and-content-delivery/establish-private-connectivity-between-salesforce-and-your-on-premises-network-using-aws-direct-connect",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Private Connect Considerations (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-private-connect-considerations.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/salesforce-private-connect.md",
+      "skos:altLabel": [
+        "Private Connect",
+        "Private Connect with AWS",
+        "Private Connect for AWS",
+        "Salesforce Private Connect for AWS"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hyperforce"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:aws-privatelink"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:named-credentials"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:amazon-appflow"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:private-connect-for-data-360"
+        }
+      ]
+    },
+    {
       "@id": "kt:slack-api-rate-limits",
       "@type": "kto:Limit",
       "skos:prefLabel": "Slack API Rate Limits",
