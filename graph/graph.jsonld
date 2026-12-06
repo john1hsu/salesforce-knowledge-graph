@@ -70332,6 +70332,97 @@
       ]
     },
     {
+      "@id": "kt:third-party-assessment-organization",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Third Party Assessment Organization (3PAO)",
+      "skos:definition": "An independent, A2LA-accredited and FedRAMP-recognized assessment firm that tests a cloud service offering's security controls, writes the readiness and security assessment reports, and gives the authorizing official the independent recommendation that a FedRAMP authorization depends on; its staff must meet A2LA R311 personnel qualifications.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "How does a company become a FedRAMP recognized third party assessment organization (3PAO)? How is the independence and quality of a 3PAO validated?",
+          "dcterms:publisher": "FedRAMP Help Center (GSA)",
+          "schema:url": "https://help.fedramp.gov/hc/en-us/articles/27704465482139-How-does-a-company-become-a-FedRAMP-recognized-third-party-assessment-organization-3PAO-How-is-the-independence-and-quality-of-a-3PAO-validated",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FedRAMP Third-Party Assessment Organizations (3PAO)",
+          "dcterms:publisher": "A2LA (American Association for Laboratory Accreditation)",
+          "schema:url": "https://a2la.org/programs/fedramp/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "assessor - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/assessor",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "3PAO Assessment Teams Must Be Qualified",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/archive/2023-07-20-3pao-assessment-teams-must-be-qualified",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FedRAMP RFC-0002 Proposed Revisions to FedRAMP 3PAO Requirements",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/rfcs/0002/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "What is FedRAMP? The Complete Guide",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/government/cloud/what-is-fedramp/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/third-party-assessment-organization.md",
+      "skos:altLabel": [
+        "3PAO",
+        "FedRAMP 3PAO",
+        "third-party assessment organization",
+        "FedRAMP assessor",
+        "independent assessor"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:security-assessment-report"
+        },
+        {
+          "@id": "kt:system-security-plan"
+        },
+        {
+          "@id": "kt:nist-sp-800-53"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        },
+        {
+          "@id": "kt:government-cloud-plus"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:authority-to-operate"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:iso-iec-17020"
+        }
+      ]
+    },
+    {
       "@id": "kt:trust-services-criteria",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Trust Services Criteria",
