@@ -12452,6 +12452,99 @@
       ]
     },
     {
+      "@id": "kt:slack-actions-in-flow",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Slack Actions in Flow",
+      "skos:definition": "The Slack category of Flow Builder actions that let a flow create, archive and look up Slack channels, invite users, and send, edit or pin messages; Salesforce now offers current Slack Flow Core Actions alongside an older set it labels Slack Legacy Actions.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Provided Flow Core Actions",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.flow_ref_elements_actions_list.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Slack Legacy Actions",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.slack_legacy_actions.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Slack Actions (Actions Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.242.0.api_action.meta/api_action/actions_obj_slack.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Automating Actions in Slack",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=slack.slack_apps_sales_automate_actions_in_slack.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Build No-Code Slack and Salesforce Automations With Flow",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2025/build-no-code-slack-and-salesforce-automations-with-flow",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Introducing Flow in Slack",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2022/introducing-flow-in-slack",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/automation/slack-actions-in-flow.md",
+      "skos:altLabel": [
+        "Slack Flow Core Actions",
+        "Slack actions for Flow",
+        "Flow Slack actions",
+        "Slack Legacy Actions",
+        "Send Slack Message action"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:process-automation"
+        },
+        {
+          "@id": "kt:slack-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:slack-workflow-builder"
+        },
+        {
+          "@id": "kt:custom-notifications"
+        },
+        {
+          "@id": "kt:agentforce-in-slack"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:invocable-actions-api"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:send-email-action"
+        }
+      ]
+    },
+    {
       "@id": "kt:slack-workflow-builder",
       "@type": "kto:Tool",
       "skos:prefLabel": "Slack Workflow Builder",
