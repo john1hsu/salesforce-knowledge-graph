@@ -5105,6 +5105,86 @@
       ]
     },
     {
+      "@id": "kt:success-metrics-and-kpis",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Success Metrics and KPIs",
+      "skos:definition": "The quantified measures a Salesforce programme or team agrees up front to judge whether it is succeeding, from early adoption signals such as login and record-creation rates to business outcomes such as win rate, conversion and retention, each with a definition, a baseline and a target.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Effective Metrics for Measuring Salesforce Usage",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/user-adoption-metrics/measure-salesforce-usage",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Measuring Business Outcomes with Salesforce Dashboards",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/user-adoption-metrics/track-business-outcomes",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Sales Performance Goals",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sales-performance-strategies/set-sales-performance-goals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Choosing the Right FABRIC: A Framework for Performance Information",
+          "dcterms:publisher": "HM Treasury, Cabinet Office, National Audit Office, Audit Commission and Office for National Statistics",
+          "schema:url": "https://www.nao.org.uk/wp-content/uploads/2013/02/fabric.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Performance Measure Guide",
+          "dcterms:publisher": "Washington State Office of Financial Management",
+          "schema:url": "https://ofm.wa.gov/sites/default/files/public/budget/instructions/other/PMGuide.pdf",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/success-metrics-and-kpis.md",
+      "skos:altLabel": [
+        "success metrics",
+        "key performance indicators",
+        "KPIs",
+        "KPI",
+        "performance measures",
+        "adoption metrics"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:v2mom"
+        },
+        {
+          "@id": "kt:minimum-viable-product"
+        },
+        {
+          "@id": "kt:change-management-and-adoption"
+        },
+        {
+          "@id": "kt:reports-and-dashboards"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:benefits-realization"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:objectives-and-key-results"
+        }
+      ]
+    },
+    {
       "@id": "kt:system-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "System Architect Certification",
