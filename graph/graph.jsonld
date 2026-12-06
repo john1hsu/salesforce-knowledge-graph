@@ -30249,6 +30249,96 @@
       ]
     },
     {
+      "@id": "kt:mass-delete-records",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Mass Delete Records",
+      "skos:definition": "The Setup tool that lets an administrator search one standard record type by criteria such as created date and delete the matching records in one pass, sending them to the Recycle Bin; the browser-based counterpart to Data Loader and Bulk API hard deletes for small cleanups such as undoing an import or removing sample data.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Delete preloaded sample data in new Salesforce organizations (Knowledge Article 000385299)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385299&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Using Mass Delete to Undo Imports",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/204/latest/en-us/sfdc/pdf/salesforce_massdelete_undoimport.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Perform Mass Deletes (Data Loader Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.dataLoader.meta/dataLoader/performing_mass_deletes.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Loader Behavior with Bulk API Enabled (Data Loader Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.dataLoader.meta/dataLoader/loader_using_bulk_api.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Perform Data Deletes and Extracts (Optimize Data Management with Bulk API module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/large-data-volumes/perform-data-deletes-and-extracts",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Delete Data in Salesforce (Dataloader from MuleSoft guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/dataloader/guide/delete-data.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/mass-delete-records.md",
+      "skos:altLabel": [
+        "Mass Delete Records tool",
+        "mass delete wizard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:recycle-bin"
+        },
+        {
+          "@id": "kt:data-import-wizard"
+        },
+        {
+          "@id": "kt:merge-records"
+        },
+        {
+          "@id": "kt:data-quality"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:data-loader"
+        },
+        {
+          "@id": "kt:bulk-api-2"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:view-all-data-and-modify-all-data"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:custom-object-truncation"
+        }
+      ]
+    },
+    {
       "@id": "kt:merge-records",
       "@type": "kto:Feature",
       "skos:prefLabel": "Merge Records",
