@@ -35109,6 +35109,87 @@
       ]
     },
     {
+      "@id": "kt:apex-static-and-instance-members",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Apex Static and Instance Members",
+      "skos:definition": "The Apex distinction between members that belong to a class (static variables, methods and initialization blocks, allowed only in outer classes and scoped to a single transaction) and members that belong to each object instance.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Static and Instance Methods, Variables, and Initialization Code (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/apex_classes_static.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Using the final Keyword (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_keywords_final.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Constants (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/langCon_apex_constants.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Using the transient Keyword (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_keywords_transient.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Class Variables (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_declaring_variables.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/apex-static-and-instance-members.md",
+      "skos:altLabel": [
+        "Apex static variables",
+        "Apex static methods",
+        "Apex instance variables",
+        "Apex initialization code",
+        "static initialization block in Apex",
+        "Apex constants"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:trigger-framework-pattern"
+        },
+        {
+          "@id": "kt:recursive-save"
+        },
+        {
+          "@id": "kt:apex-inheritance-and-virtual-classes"
+        },
+        {
+          "@id": "kt:visualforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transaction-control"
+        },
+        {
+          "@id": "kt:namespaceaccessible-annotation"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-stub-api",
       "@type": "kto:API",
       "skos:prefLabel": "Apex Stub API",
