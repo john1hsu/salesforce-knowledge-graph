@@ -72936,6 +72936,93 @@
       ]
     },
     {
+      "@id": "kt:email-authentication",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Email Authentication",
+      "skos:definition": "The family of DNS-based mechanisms (SPF, DKIM and DMARC, plus ARC for forwarded mail) that let a receiving mail server check whether a message really comes from the domain it claims and was not altered in transit; Salesforce orgs and Marketing Cloud Next rely on it for deliverability.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-06",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "NIST SP 800-177 Rev. 1: Trustworthy Email",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "RFC 8617: The Authenticated Received Chain (ARC) Protocol",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc8617.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Salesforce SPF and DKIM FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000389240",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Email Delivery: Why Emails Sent from Salesforce Are Rejected or Marked as Spam and How SPF and DKIM Fix It",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=005224850",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Trusted and Compliant Email Sending (Marketing Cloud Next Email Sending Essentials)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ko/content/learn/modules/marketing-cloud-next-email-sending-essentials/configure-trusted-and-compliant-email-sending",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/email-authentication.md",
+      "skos:altLabel": [
+        "sender authentication",
+        "sending domain authentication",
+        "domain-based email authentication",
+        "SPF DKIM DMARC"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:email-domain-verification"
+        },
+        {
+          "@id": "kt:email-administration"
+        },
+        {
+          "@id": "kt:marketing-cloud-next"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:sender-policy-framework"
+        },
+        {
+          "@id": "kt:domainkeys-identified-mail"
+        },
+        {
+          "@id": "kt:dmarc"
+        },
+        {
+          "@id": "kt:authenticated-received-chain"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:email-spoofing"
+        }
+      ]
+    },
+    {
       "@id": "kt:email-domain-verification",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Email Domain Verification",

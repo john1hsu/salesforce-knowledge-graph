@@ -6,7 +6,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 |---|---|
 | `kt:agile-delivery` | `kt:architectural-runway`, `kt:definition-of-done`, `kt:kanban`, `kt:minimum-viable-product`, `kt:product-backlog-management`, `kt:scaled-agile-framework` |
 | `kt:business-process-mapping` | `kt:current-state-assessment`, `kt:requirements-gathering`, `kt:value-stream-mapping` |
-| `kt:email-authentication` | `kt:dmarc`, `kt:domainkeys-identified-mail`, `kt:sender-policy-framework` |
 | `kt:business-architecture` | `kt:business-administration`, `kt:capability-maps`, `kt:togaf` |
 | `kt:einstein-activity-capture` | `kt:agentforce-sdr`, `kt:pipeline-inspection`, `kt:sales-engagement` |
 | `kt:scrum` | `kt:definition-of-done`, `kt:kanban`, `kt:scaled-agile-framework` |
@@ -39,20 +38,20 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dynamic-revenue-orchestrator` | `kt:revenue-cloud` |
 | `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
 | `kt:actionable-relationship-center` | `kt:financial-services-cloud` |
-| `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:email-relay` | `kt:email-administration` |
+| `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
+| `kt:lookalike-domains` | `kt:email-spoofing` |
+| `kt:phishing` | `kt:email-spoofing` |
 | `kt:apex-mockery` | `kt:apex-mocks` |
 | `kt:page-designer` | `kt:business-manager` |
 | `kt:social-sign-on` | `kt:registration-handler` |
 | `kt:data-processing-engine` | `kt:loyalty-management` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:utilization-management` | `kt:health-cloud` |
-| `kt:lookalike-domains` | `kt:email-spoofing` |
-| `kt:phishing` | `kt:email-spoofing` |
 | `kt:change-order-process` | `kt:statement-of-work` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:opportunity-products` | `kt:price-books` |
@@ -66,6 +65,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:ui-api` | `kt:field-dependencies` |
+| `kt:authenticated-received-chain` | `kt:email-authentication` |
+| `kt:email-security` | `kt:email-authentication` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
@@ -84,11 +85,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:application-containers` | `kt:kubernetes` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
+| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:json` | `kt:apex-json-serialization` |
-| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:einstein-opportunity-scoring` | `kt:pipeline-inspection` |
 | `kt:historical-trending` | `kt:pipeline-inspection` |
@@ -97,19 +98,19 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:signup-request-api` | `kt:trialforce` |
 | `kt:next-generation-access-control` | `kt:xacml` |
-| `kt:web-console` | `kt:developer-console` |
 | `kt:hl7-v2` | `kt:fhir` |
-| `kt:microservices-architecture` | `kt:enterprise-service-bus` |
-| `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:web-console` | `kt:developer-console` |
 | `kt:bearer-token-security` | `kt:frontdoor-jsp-session-bridging` |
+| `kt:microservices-architecture` | `kt:enterprise-service-bus` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
+| `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:en-301-549` | `kt:european-accessibility-act` |
 | `kt:anypoint-api-manager` | `kt:api-community-manager` |
 | `kt:anypoint-exchange` | `kt:api-community-manager` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
-| `kt:en-301-549` | `kt:european-accessibility-act` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
@@ -126,8 +127,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
+| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |

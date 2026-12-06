@@ -8175,6 +8175,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/invocable-actions-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://purl.org/dc/terms/created> "2026-12-06" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2000/01/rdf-schema#label> "Email Authentication" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#altLabel> "SPF DKIM DMARC" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#altLabel> "domain-based email authentication" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#altLabel> "sender authentication" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#altLabel> "sending domain authentication" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#definition> "The family of DNS-based mechanisms (SPF, DKIM and DMARC, plus ARC for forwarded mail) that let a receiving mail server check whether a message really comes from the domain it claims and was not altered in transit; Salesforce orgs and Marketing Cloud Next rely on it for deliverability." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#prefLabel> "Email Authentication" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-next> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/authenticated-received-chain> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/domainkeys-identified-mail> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sender-policy-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://purl.org/dc/terms/created> "2026-12-03" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <http://www.w3.org/2000/01/rdf-schema#label> "Email Domain Verification" .
@@ -29276,6 +29303,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-alerts/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-alerts/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-alerts/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/isvforce/guide/cma-customize-email-org-wide-address.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s1> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s1> <http://purl.org/dc/terms/title> "NIST SP 800-177 Rev. 1: Trustworthy Email" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s1> <https://schema.org/url> "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s2> <http://purl.org/dc/terms/title> "RFC 8617: The Authenticated Received Chain (ARC) Protocol" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s2> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc8617.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s3> <http://purl.org/dc/terms/title> "Salesforce SPF and DKIM FAQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000389240" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s4> <http://purl.org/dc/terms/title> "Salesforce Email Delivery: Why Emails Sent from Salesforce Are Rejected or Marked as Spam and How SPF and DKIM Fix It" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=005224850" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s5> <http://purl.org/dc/terms/title> "Configure Trusted and Compliant Email Sending (Marketing Cloud Next Email Sending Essentials)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-authentication/s5> <https://schema.org/url> "https://trailhead.salesforce.com/ko/content/learn/modules/marketing-cloud-next-email-sending-essentials/configure-trusted-and-compliant-email-sending" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> <http://purl.org/dc/terms/title> "Spring '26 Email-Sending Domain Verification Requirement" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
