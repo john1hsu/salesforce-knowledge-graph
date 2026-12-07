@@ -72521,6 +72521,91 @@
       ]
     },
     {
+      "@id": "kt:security-assessment-plan",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Security Assessment Plan (SAP)",
+      "skos:definition": "The plan an assessor writes before testing a system's security controls, setting out the assessment's scope, methodology, test plan and rules of engagement; in FedRAMP it is prepared by the 3PAO on a FedRAMP template, signed by the cloud provider and the 3PAO, built from the approved System Security Plan, and followed during testing whose results become the Security Assessment Report.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "assessment plan - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/assessment_plan",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Security Assessment Plan (SAP) - FedRAMP Legacy Documentation",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://fedramp.gov/legacy/playbook/csp/authorization/sap/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Security Assessment Plan (SAP) - Rev5 CSP Authorization Playbook",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/docs/rev5/playbook/csp/authorization/sap/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FedRAMP Security Assessment Plan (SAP) Training (200-B)",
+          "dcterms:publisher": "FedRAMP PMO (GSA)",
+          "schema:url": "https://www.fedramp.gov/assets/resources/training/200-B-FedRAMP-Training-Security-Assessment-Plan-SAP.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Assessment Plan Model (OSCAL Assessment Layer)",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://pages.nist.gov/OSCAL/learn/concepts/layer/assessment/assessment-plan",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/security-assessment-plan.md",
+      "skos:altLabel": [
+        "SAP",
+        "security assessment plan",
+        "assessment plan",
+        "control assessment plan",
+        "FedRAMP SAP"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:nist-risk-management-framework"
+        },
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:third-party-assessment-organization"
+        },
+        {
+          "@id": "kt:oscal"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        },
+        {
+          "@id": "kt:penetration-testing"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:system-security-plan"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:security-assessment-report"
+        }
+      ]
+    },
+    {
       "@id": "kt:security-assessment-report",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Security Assessment Report (SAR)",
