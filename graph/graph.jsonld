@@ -26335,6 +26335,111 @@
       ]
     },
     {
+      "@id": "kt:salesforce-interactions-sdk",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Salesforce Interactions SDK",
+      "skos:definition": "Salesforce's JavaScript framework for capturing website interactions, identity and consent and sending them to Data 360 (through a website connector) and Salesforce Personalization, driven by an uploaded event schema and a sitemap.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Capture Web Interactions (Salesforce Interactions SDK Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/data/salesforce-interactions-sdk/guide",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data 360 Module of the Salesforce Interactions SDK",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/data/salesforce-interactions-sdk/guide/c360a-api-salesforce-cdp-module-of-the-salesforce-web-sdk.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sitemap (Salesforce Interactions SDK API Reference)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/data/salesforce-interactions-sdk/guide/c360a-api-sitemap.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up the Salesforce Interactions SDK (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-admin-web-sdk-setup.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding the Data 360 Web SDK: From Website Event to Data Model",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/06/understanding-the-data-360-web-sdk",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Integrate the Salesforce Interactions SDK (Salesforce Personalization)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/marketing/einstein-personalization/guide/integrate-salesforce-interactions-sdk.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integrate Website Engagement Data into Data 360 Effectively",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ko/content/learn/modules/web-engagement-data-in-data-cloud/ingest-web-engagement-data",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/salesforce-interactions-sdk.md",
+      "skos:altLabel": [
+        "Salesforce Interactions Web SDK",
+        "Data 360 Web SDK",
+        "Data Cloud Web SDK",
+        "Unified Web SDK",
+        "Salesforce Web SDK",
+        "SalesforceInteractions"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:data-streams"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:identity-resolution"
+        },
+        {
+          "@id": "kt:data-lake-objects"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:data-cloud-segmentation"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:consent-management-in-data-cloud"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:data-spaces"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:ingestion-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-personalization"
+        }
+      ]
+    },
+    {
       "@id": "kt:streaming-insights",
       "@type": "kto:Feature",
       "skos:prefLabel": "Streaming Insights",
