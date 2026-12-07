@@ -4739,6 +4739,83 @@
       ]
     },
     {
+      "@id": "kt:scrum",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Scrum",
+      "skos:definition": "A lightweight agile framework in which a small, self-managing team delivers value in fixed-length iterations called sprints, guided by a product owner's ordered backlog and regular inspect-and-adapt events; it is the default workflow for most Salesforce product teams and a common delivery model on Salesforce implementations.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn About Scrum (Scrum and Kanban at Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scrum-and-kanban-at-salesforce/learn-about-scrum",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Implement Scrum (Scrum and Kanban at Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scrum-and-kanban-at-salesforce/implement-scrum",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The 2020 Scrum Guide",
+          "dcterms:publisher": "Ken Schwaber and Jeff Sutherland (Scrum Guides)",
+          "schema:url": "https://www.scrumguides.org/scrum-guide.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Popular Approaches to Agile Adoption",
+          "dcterms:publisher": "U.S. General Services Administration (GSA IT)",
+          "schema:url": "https://tech.gsa.gov/guides/popular_approaches/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Ken Schwaber and Dr. Jeff Sutherland Update the Scrum Guide on the 25th Anniversary of the Scrum Framework",
+          "dcterms:publisher": "Scrum.org",
+          "schema:url": "https://www.scrum.org/resources/ken-schwaber-and-dr-jeff-sutherland-update-scrum-guide-25th-anniversary-scrum-framework",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/scrum.md",
+      "skos:altLabel": [
+        "Scrum framework",
+        "Scrum methodology",
+        "sprints",
+        "Scrum Guide",
+        "Scrum at Salesforce"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:definition-of-done"
+        },
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:lessons-learned-retrospective"
+        },
+        {
+          "@id": "kt:scaled-agile-framework"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:kanban"
+        }
+      ]
+    },
+    {
       "@id": "kt:solution-design-document",
       "@type": "kto:Concept",
       "skos:prefLabel": "Solution Design Document",
