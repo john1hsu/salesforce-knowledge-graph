@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:application-lifecycle-management]
-related: [kt:environment-strategy, kt:scratch-orgs, kt:source-tracking, kt:change-sets, kt:continuous-integration-for-salesforce]
+related: [kt:environment-strategy, kt:scratch-orgs, kt:source-tracking, kt:change-sets, kt:continuous-integration-for-salesforce, kt:version-control-for-salesforce]
 relations:
   - {predicate: configuredVia, object: kt:devops-center}
   - {predicate: dependsOn, object: kt:sandbox-types}

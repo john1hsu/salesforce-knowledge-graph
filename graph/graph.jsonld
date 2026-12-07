@@ -40822,6 +40822,9 @@
         },
         {
           "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
         }
       ],
       "kto:configuredVia": [
@@ -46355,6 +46358,81 @@
       "kto:contrastsWith": [
         {
           "@id": "kt:push-upgrades"
+        }
+      ]
+    },
+    {
+      "@id": "kt:version-control-for-salesforce",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Version Control for Salesforce",
+      "skos:definition": "The practice of keeping Salesforce metadata and code in a version control system, usually a Git repository on a host such as GitHub, so that the repository rather than any org becomes the shared source of truth for team development.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn Why Version Control Is Important for Team-Based Development (Git and GitHub Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/git-and-git-hub-basics/learn-why-version-control-is-important-for-team-based-development",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn Where GitHub Fits in the Development Lifecycle (Git and GitHub Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/git-and-git-hub-basics/learn-where-git-hub-fits-in-the-development-lifecycle",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn What's New with Development Lifecycles for Winter '25 (Architect Certification Maintenance)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-architect-certification-maintenance-winter-25/learn-whats-new-with-development-lifecycles-for-winter-25",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "SourceCodeRepository (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_sourcecoderepository.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/version-control-for-salesforce.md",
+      "skos:altLabel": [
+        "source control",
+        "version control system",
+        "VCS",
+        "Git for Salesforce",
+        "source control for Salesforce"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:source-tracking"
+        },
+        {
+          "@id": "kt:salesforce-dx"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:change-sets"
         }
       ]
     },
