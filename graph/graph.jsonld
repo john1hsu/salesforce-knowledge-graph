@@ -23207,6 +23207,101 @@
       ]
     },
     {
+      "@id": "kt:data-360-marketing-cloud-engagement-connector",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Data 360 Marketing Cloud Engagement Connector",
+      "skos:definition": "The native Data 360 (formerly Data Cloud) connection to Marketing Cloud Engagement that ingests channel data through starter data bundles from selected business units and lets Data 360 activate segments back to chosen business units.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Connect Your Data Sources (Customer 360 Audiences / Data 360 for Admins module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/customer-360-audiences-for-admins/connect-your-c360-data-sources",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Marketing Cloud Engagement: Contact Mappings (Data 360 DMO and Mapping Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360dm-mce-contact.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Marketing Cloud Engagement: Campaigns and Journeys Mappings (Data 360 DMO and Mapping Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mce-campaigns.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integrate Data 360 and Marketing Cloud Engagement (Data Cloud-Driven Interactions in Marketing Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-clouddriven-interactions-in-marketing-cloud/integrate-data-cloud-and-marketing-cloud",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn About Connection Steps (Data Cloud Connectors and Integrations)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-connectors-and-integrations/learn-about-connection-steps",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md",
+      "skos:altLabel": [
+        "Marketing Cloud Engagement connector for Data 360",
+        "Data Cloud Marketing Cloud connector",
+        "MCE starter data bundles",
+        "Marketing Cloud Engagement data bundle",
+        "SFMC data bundle"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:data-streams"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        },
+        {
+          "@id": "kt:marketing-cloud-connect"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:automation-studio"
+        },
+        {
+          "@id": "kt:journey-builder"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:data-cloud-activation"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-lake-objects"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-cloud-segmentation"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-profile-explorer",
       "@type": "kto:Tool",
       "skos:prefLabel": "Profile Explorer (Data 360)",
