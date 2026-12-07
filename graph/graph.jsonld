@@ -20007,6 +20007,97 @@
       ]
     },
     {
+      "@id": "kt:trailhead",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Trailhead",
+      "skos:definition": "Salesforce's free online learning platform, organized into modules, projects, superbadges, trails and trailmixes that award badges, points and Trailblazer ranks, with hands-on challenges graded in a Trailhead Playground org.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Navigate Trailhead (Trailhead Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/trailhead_basics/get-started-with-trailhead",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn About Trailblazer Ranks (Improve Salesforce Skills with Trailblazer Learning Ranks)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/trailhead-road-to-ranger/learn-about-trailblazer-ranks",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create a Trailhead Playground (Set Up Your Training Playground for Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/trailhead_playground_management/create-a-trailhead-playground",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "What is Trailhead? All About Salesforce's Free Online Learning Platform",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/what-is-trailhead/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Get Started Using Trailhead in Your Company (Unlock the Benefits of Learning with Trailhead Resources)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/trailhead-for-companies/get-started-using-trailhead-in-your-company",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Available Developer Environments (Get Started with Developer Environments for Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/environments-for-developers/explore-available-developer-environments",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/trailhead.md",
+      "skos:altLabel": [
+        "Salesforce Trailhead",
+        "Trailhead learning platform",
+        "Trailhead GO"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-ecosystem"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        },
+        {
+          "@id": "kt:developer-edition"
+        },
+        {
+          "@id": "kt:trailblazer-community"
+        },
+        {
+          "@id": "kt:change-management-and-adoption"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:trailhead-playground"
+        },
+        {
+          "@id": "kt:superbadges"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentexchange"
+        }
+      ]
+    },
+    {
       "@id": "kt:web-to-case",
       "@type": "kto:Feature",
       "skos:prefLabel": "Web-to-Case",
