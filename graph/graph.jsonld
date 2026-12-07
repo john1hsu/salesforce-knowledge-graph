@@ -71281,6 +71281,96 @@
       ]
     },
     {
+      "@id": "kt:privacy-impact-assessment",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Privacy Impact Assessment (PIA)",
+      "skos:definition": "An analysis, and the published document recording it, of how a system handles identifiable information: whether that handling conforms to privacy law and policy, what risks it creates, and which protections mitigate them; US federal agencies must complete one under Section 208 of the E-Government Act of 2002 before building or buying IT that handles personal data about the public, including Salesforce-based systems.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "privacy impact assessment (PIA) - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/privacy_impact_assessment",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "M-03-22, OMB Guidance for Implementing the Privacy Provisions of the E-Government Act of 2002",
+          "dcterms:publisher": "Office of Management and Budget (archived)",
+          "schema:url": "https://georgewbush-whitehouse.archives.gov/omb/memoranda/m03-22.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "E-Government Act of 2002",
+          "dcterms:publisher": "U.S. Department of Justice, Office of Privacy and Civil Liberties",
+          "schema:url": "https://www.justice.gov/opcl/e-government-act-2002",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Privacy Impact Assessments",
+          "dcterms:publisher": "U.S. National Archives and Records Administration",
+          "schema:url": "https://www.archives.gov/privacy/privacy-impact-assessments",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Salesforce Platform (Cloud Environment) v.2 Privacy Impact Assessment",
+          "dcterms:publisher": "Consumer Financial Protection Bureau",
+          "schema:url": "https://files.consumerfinance.gov/f/documents/cfpb_salesforce-platform-cloud-environment_pia_2025-08.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Data Protection Impact Assessments & Salesforce Services",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/dpia-and-salesforce-services.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/privacy-impact-assessment.md",
+      "skos:altLabel": [
+        "PIA",
+        "privacy impact assessment",
+        "E-Government Act Section 208 PIA",
+        "federal PIA"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:nist-risk-management-framework"
+        },
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fisma"
+        },
+        {
+          "@id": "kt:system-security-plan"
+        },
+        {
+          "@id": "kt:government-cloud-plus"
+        },
+        {
+          "@id": "kt:gdpr-international-transfers"
+        },
+        {
+          "@id": "kt:data-classification"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:e-government-act"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:data-protection-impact-assessment"
+        }
+      ]
+    },
+    {
       "@id": "kt:public-sector-solutions",
       "@type": "kto:Product",
       "skos:prefLabel": "Public Sector Solutions",
