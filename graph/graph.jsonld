@@ -36229,6 +36229,9 @@
         },
         {
           "@id": "kt:runrelevanttests-test-level"
+        },
+        {
+          "@id": "kt:apex-test-suites"
         }
       ],
       "kto:governedBy": [
@@ -41626,6 +41629,110 @@
         },
         {
           "@id": "kt:scheduled-apex"
+        }
+      ]
+    },
+    {
+      "@id": "kt:apex-test-suites",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Test Suites",
+      "skos:definition": "Named, reusable groups of Apex test classes that run together from the Developer Console, VS Code or Salesforce CLI, stored as the ApexTestSuite metadata type and Tooling API object with class links in TestSuiteMembership.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ApexTestSuite (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_apextestsuite.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ApexTestSuite (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_api_objects_apextestsuite.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ApexTestSuite (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_apextestsuite.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run Unit Test Methods (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/apex_testing_unit_tests_running.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "apex run test (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_apex_run_test.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Apex Unit Tests (Apex Testing module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/apex_testing/apex_testing_intro",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/apex-test-suites.md",
+      "skos:altLabel": [
+        "Apex test suite",
+        "ApexTestSuite",
+        "test suite (Apex)",
+        "TestSuiteMembership",
+        ".testSuite"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:runrelevanttests-test-level"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:package-xml-manifest"
+        },
+        {
+          "@id": "kt:flow-tests"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:developer-console"
+        },
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:tooling-api"
         }
       ]
     },

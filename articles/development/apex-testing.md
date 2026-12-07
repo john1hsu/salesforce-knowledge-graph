@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:apex]
-related: [kt:apex-triggers, kt:asynchronous-apex, kt:testing-strategy, kt:metadata-api, kt:runrelevanttests-test-level]
+related: [kt:apex-triggers, kt:asynchronous-apex, kt:testing-strategy, kt:metadata-api, kt:runrelevanttests-test-level, kt:apex-test-suites]
 relations:
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: enables, object: kt:application-lifecycle-management}
