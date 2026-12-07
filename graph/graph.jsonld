@@ -38077,6 +38077,97 @@
       ]
     },
     {
+      "@id": "kt:lightning-web-runtime",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Lightning Web Runtime",
+      "skos:definition": "Salesforce's runtime for serving Lightning Web Components as fast, largely static web apps: components and framework are compiled and frozen at publish or build time and served from cache, while data stays dynamic. It powers LWR sites in Experience Cloud (GA) and Lightning Out 2.0, and is also offered for Node.js as a developer preview.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What Are LWR Sites for Experience Cloud? (LWR Sites for Experience Cloud)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/exp-cloud-lwr/guide/intro-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Differences in Behavior in LWR Sites (LWR Sites for Experience Cloud)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/exp-cloud-lwr/guide/template-differences.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "LWR Template Limitations (LWR Sites for Experience Cloud)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.exp_cloud_lwr.meta/exp_cloud_lwr/template_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Lightning Web Runtime on Node.js",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwr/guide/lwr-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Guide to Lightning Web Runtime: Get Started with Lightning Web Runtime",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-web-runtime-for-experience-cloud/get-started-with-lightning-web-runtime",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/development/lightning-web-runtime.md",
+      "skos:altLabel": [
+        "LWR",
+        "Lightning Web Runtime (LWR)",
+        "LWR on Node.js",
+        "LWR sites runtime"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:experience-builder"
+        },
+        {
+          "@id": "kt:lightning-out"
+        },
+        {
+          "@id": "kt:content-delivery-network"
+        },
+        {
+          "@id": "kt:salesforce-lightning-design-system"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:lightning-web-security"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:aura-components"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:lightning-out"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:user-interface-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:lightning-web-security",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Lightning Web Security",
