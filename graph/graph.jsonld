@@ -11219,6 +11219,93 @@
       ]
     },
     {
+      "@id": "kt:lightning-record-picker",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Lightning Record Picker",
+      "skos:definition": "A Lightning base component (lightning-record-picker) that renders a searchable lookup-style input for finding and selecting one Salesforce record of a given object, using the GraphQL wire adapter, with configurable filter, matching and display fields; it is commonly wrapped as a custom screen component to give screen flows a filterable record lookup.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Record Picker (lightning-record-picker)",
+          "dcterms:publisher": "Salesforce Developers (Lightning Component Reference)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-record-picker.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introducing the Lightning Record Picker Component",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/10/introducing-the-lightning-record-picker-component",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Get Hands-on with Lightning-Record-Picker",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/javascript-developer-i-certification-maintenance-summer-24/get-hands-on-with-lightning-record-picker",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Fact #844 | Screen flow datatable and lightning record picker reactivity combo",
+          "dcterms:publisher": "Salesforce Facts (Abhishek Saha)",
+          "schema:url": "https://sfactsabhishek.blogspot.com/2024/05/salesforce-fact-844-screen-flow.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Enhanced Flow Record Picker for Salesforce Screen Flow",
+          "dcterms:publisher": "Force Trails (Rahul Gawale)",
+          "schema:url": "https://www.forcetrails.com/2024/07/enhanced-record-picker-lookup-for-salesforce-flow.html",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/lightning-record-picker.md",
+      "skos:altLabel": [
+        "lightning-record-picker",
+        "Record Picker component",
+        "record picker screen component",
+        "LWC record picker"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:custom-flow-screen-components"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:data-table-screen-component"
+        },
+        {
+          "@id": "kt:lookup-filters"
+        },
+        {
+          "@id": "kt:briefcase-builder"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:graphql-api"
+        },
+        {
+          "@id": "kt:user-interface-api"
+        },
+        {
+          "@id": "kt:lightning-data-service"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ]
+    },
+    {
       "@id": "kt:macros",
       "@type": "kto:Feature",
       "skos:prefLabel": "Macros",
