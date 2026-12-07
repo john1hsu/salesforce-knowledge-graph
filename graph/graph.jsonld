@@ -27696,6 +27696,102 @@
       ]
     },
     {
+      "@id": "kt:contact-roles",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Contact Roles",
+      "skos:definition": "Records that state which part a contact plays on a specific opportunity, contract, case or (in Salesforce Classic) account, such as decision maker or influencer, stored in per-object junction objects like OpportunityContactRole, with an optional primary flag.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Considerations for Using Contact Roles",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewHelpDoc?id=contactroles.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: OpportunityContactRole",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.ja-jp.api.meta/api/sforce_api_objects_opportunitycontactrole.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Leads and Opportunities for Lightning Experience: Work Your Opportunities",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/work-your-opportunities",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Accounts and Contacts: Establish Contact and Account Relationships",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/accounts_contacts_lightning_experience/understand-account-and-contact-relationships-lightning",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/contact-roles.md",
+      "skos:altLabel": [
+        "OpportunityContactRole",
+        "opportunity contact roles",
+        "ContractContactRole",
+        "CaseContactRole",
+        "AccountContactRole",
+        "primary contact role"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:object-relationships"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        },
+        {
+          "@id": "kt:junction-object"
+        },
+        {
+          "@id": "kt:opportunity-teams"
+        },
+        {
+          "@id": "kt:account-teams"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:sales-cloud"
+        },
+        {
+          "@id": "kt:merge-records"
+        }
+      ]
+    },
+    {
       "@id": "kt:contacts-to-multiple-accounts",
       "@type": "kto:Feature",
       "skos:prefLabel": "Contacts to Multiple Accounts",
@@ -27761,6 +27857,9 @@
         },
         {
           "@id": "kt:agentforce-nonprofit"
+        },
+        {
+          "@id": "kt:contact-roles"
         }
       ],
       "kto:dependsOn": [

@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:standard-objects, kt:object-relationships]
-related: [kt:person-accounts, kt:junction-object, kt:duplicate-management, kt:salesforce-sharing-model, kt:agentforce-nonprofit]
+related: [kt:person-accounts, kt:junction-object, kt:duplicate-management, kt:salesforce-sharing-model, kt:agentforce-nonprofit, kt:contact-roles]
 relations:
   - {predicate: dependsOn, object: kt:salesforce-sharing-model}
   - {predicate: integratesWith, object: kt:change-data-capture}

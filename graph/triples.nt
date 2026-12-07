@@ -4862,6 +4862,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-engagement> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://purl.org/dc/terms/created> "2026-12-07" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2000/01/rdf-schema#label> "Contact Roles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#altLabel> "AccountContactRole" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#altLabel> "CaseContactRole" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#altLabel> "ContractContactRole" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#altLabel> "OpportunityContactRole" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#altLabel> "opportunity contact roles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#altLabel> "primary contact role" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#definition> "Records that state which part a contact plays on a specific opportunity, contract, case or (in Salesforce Classic) account, such as decision maker or influencer, stored in per-object junction objects like OpportunityContactRole, with an optional primary flag." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#prefLabel> "Contact Roles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/junction-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/picklist-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sharing-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contactless-users> <http://purl.org/dc/terms/created> "2026-12-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contactless-users> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contactless-users> <http://www.w3.org/2000/01/rdf-schema#label> "Contactless Users" .
@@ -4903,6 +4934,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> <http://www.w3.org/2004/02/skos/core#definition> "An Account Settings option that lets one contact be related to several accounts: the contact's primary account is a direct relationship and every other link is an indirect relationship stored as an AccountContactRelation record." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> <http://www.w3.org/2004/02/skos/core#prefLabel> "Contacts to Multiple Accounts" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-nonprofit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/junction-object> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
@@ -26673,6 +26705,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-builder/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-builder/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-builder/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-contact-management/manage-contact-data" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://purl.org/dc/terms/title> "Considerations for Using Contact Roles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <https://schema.org/url> "https://help.salesforce.com/HTViewHelpDoc?id=contactroles.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s2> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: OpportunityContactRole" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.ja-jp.api.meta/api/sforce_api_objects_opportunitycontactrole.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s3> <http://purl.org/dc/terms/title> "Leads and Opportunities for Lightning Experience: Work Your Opportunities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/work-your-opportunities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s4> <http://purl.org/dc/terms/title> "Accounts and Contacts: Establish Contact and Account Relationships" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/accounts_contacts_lightning_experience/understand-account-and-contact-relationships-lightning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contactless-users/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contactless-users/s1> <http://purl.org/dc/terms/title> "Create Lightweight Contactless Users" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contactless-users/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
