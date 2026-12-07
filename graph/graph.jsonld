@@ -38247,6 +38247,78 @@
       ]
     },
     {
+      "@id": "kt:namespaceaccessible-annotation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "NamespaceAccessible Annotation",
+      "skos:definition": "The Apex @NamespaceAccessible annotation, which exposes public Apex classes, methods, interfaces and properties in one package to other packages that share the same namespace, without making them global and visible to subscribers.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide (Winter '27): NamespaceAccessible Annotation",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_annotation_NamespaceAccessible.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Second-Generation Managed Packaging Developer Guide: Namespace-Based Visibility for Apex Classes in Second-Generation Managed Packages",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.pkg2_dev.meta/pkg2_dev/sfdx_dev_dev2gp_namespace_visibility.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce DX Developer Guide: Namespace-Based Visibility for Apex Classes in Unlocked Packages",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.sfdx_dev.meta/sfdx_dev/sfdx_dev_unlocked_namespace_visibility.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide (Winter '27): Access Modifiers",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_access_modifiers.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/namespaceaccessible-annotation.md",
+      "skos:altLabel": [
+        "@NamespaceAccessible",
+        "NamespaceAccessible",
+        "@namespaceAccessible",
+        "namespace-accessible Apex"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:package-dependencies"
+        },
+        {
+          "@id": "kt:apex-interfaces"
+        },
+        {
+          "@id": "kt:invocable-apex-actions"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:second-generation-managed-packages"
+        },
+        {
+          "@id": "kt:unlocked-packages"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:namespace-registry"
+        }
+      ]
+    },
+    {
       "@id": "kt:omnistudio-developer-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Omnistudio Developer Certification",
