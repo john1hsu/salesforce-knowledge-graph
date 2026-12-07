@@ -32930,6 +32930,95 @@
       ]
     },
     {
+      "@id": "kt:quotes-and-quote-line-items",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Quotes and Quote Line Items",
+      "skos:definition": "The standard Sales Cloud objects for proposing prices to a customer: a Quote is a child of an opportunity that holds proposed prices, and each QuoteLineItem prices one product from the quote's price book; one quote per opportunity can be synced back to the opportunity's products, and quotes can be emailed as PDFs.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Quote | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_quote.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "QuoteLineItem | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_quotelineitem.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Products, Prices, Quotes, and Orders: Create Multiple Quotes",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-multiple-quotes",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Sync Quotes and Opportunities",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.quotes_synch.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Creating and Managing Quotes and Quote Line Items",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.quotes_considerations_for_creating.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Quotes",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=quotes_enable.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/quotes-and-quote-line-items.md",
+      "skos:altLabel": [
+        "Salesforce Quotes",
+        "Quote object",
+        "QuoteLineItem",
+        "quote line item",
+        "quote syncing",
+        "synced quote"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:opportunity-products"
+        },
+        {
+          "@id": "kt:roll-up-summary-field"
+        },
+        {
+          "@id": "kt:approval-processes"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:price-books"
+        },
+        {
+          "@id": "kt:multiple-currencies"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:salesforce-cpq"
+        }
+      ]
+    },
+    {
       "@id": "kt:record-name-field",
       "@type": "kto:Feature",
       "skos:prefLabel": "Record Name Field",
