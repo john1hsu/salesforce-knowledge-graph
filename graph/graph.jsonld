@@ -77007,6 +77007,93 @@
       ]
     },
     {
+      "@id": "kt:lookalike-domains",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Lookalike Domains",
+      "skos:definition": "Domain names that an attacker really registers to resemble a trusted brand's domain (misspellings, swapped characters, extra words or visually identical Unicode characters), used for phishing sites, fake login pages and business email compromise; because the attacker owns the domain, sender authentication such as DMARC cannot stop them.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 9989: Domain-Based Message Authentication, Reporting, and Conformance (DMARC)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc9989",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Domain Doppelgänger",
+          "dcterms:publisher": "CISA",
+          "schema:url": "https://www.cisa.gov/resources-tools/services/domain-doppelganger",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Keeping the Bad Actors Out: Attack Vectors and Mitigation",
+          "dcterms:publisher": "M3AAWG Brand SIG",
+          "schema:url": "https://www.m3aawg.org/blog/keeping-the-bad-actors-out-attack-vectors-and-mitigation",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "ShamFinder: An Automated Framework for Detecting IDN Homographs (ACM IMC 2019)",
+          "dcterms:publisher": "Suzuki, Chiba, Yoneya, Mori, Goto (arXiv)",
+          "schema:url": "https://arxiv.org/pdf/1909.07539",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Protect Your Brand and Reputation (Cyber Hygiene)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cyber-hygiene/protect-your-brand",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Protecting Salesforce Data After an Identity Compromise",
+          "dcterms:publisher": "Salesforce Security",
+          "schema:url": "https://www.salesforce.com/blog/protecting-salesforce-data-after-an-identity-compromise/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/lookalike-domains.md",
+      "skos:altLabel": [
+        "look-alike domains",
+        "cousin domains",
+        "doppelganger domains",
+        "typosquatting",
+        "typosquatted domains",
+        "IDN homograph domains",
+        "homoglyph domains"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:phishing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dmarc"
+        },
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        },
+        {
+          "@id": "kt:security-keys"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:email-spoofing"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:account-takeover"
+        }
+      ]
+    },
+    {
       "@id": "kt:manual-sharing",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Manual Sharing",
