@@ -62389,6 +62389,90 @@
       ]
     },
     {
+      "@id": "kt:iso-iec-25019",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "ISO/IEC 25019",
+      "skos:definition": "The SQuaRE standard, split out of ISO/IEC 25010 in 2023, that defines a quality-in-use model of three characteristics (beneficialness, freedom from risk and acceptability) describing the effect a system has on its stakeholders when used in a specified context, as opposed to the properties of the product itself.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ISO/IEC 25019:2023 Systems and software engineering — SQuaRE — Quality-in-use model",
+          "dcterms:publisher": "International Organization for Standardization",
+          "schema:url": "https://www.iso.org/standard/78177.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ISO/IEC 25019:2023",
+          "dcterms:publisher": "IEC Webstore",
+          "schema:url": "https://webstore.iec.ch/publication/90105",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "From Standards to Practice: A Position on Challenges in Operationalizing Software Quality-in-Use",
+          "dcterms:publisher": "Montana State University (Hastings and Reinhold)",
+          "schema:url": "https://fdn.montana.edu/cyber/products/From%20Standards%20to%20Practice.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "ISO/IEC 25019 - Quality-in-use model",
+          "dcterms:publisher": "arc42 Quality Model",
+          "schema:url": "https://quality.arc42.org/standards/iso-25019",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Well-Architected Framework",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/well-architected/guide/framework.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Legacy Framework Mapping (Well-Architected)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/well-architected/guide/tea-pillar-mapping.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/iso-iec-25019.md",
+      "skos:altLabel": [
+        "ISO 25019",
+        "ISO/IEC 25019:2023",
+        "SQuaRE quality-in-use model",
+        "quality in use model"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:software-engineering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:non-functional-requirements"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:success-metrics-and-kpis"
+        },
+        {
+          "@id": "kt:well-architected-framework"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:iso-iec-25010"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:kubernetes",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Kubernetes",
