@@ -3372,6 +3372,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://purl.org/dc/terms/created> "2026-12-07" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2000/01/rdf-schema#label> "Bearer Token Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#altLabel> "OAuth bearer token risks" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#altLabel> "bearer token protection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#altLabel> "bearer token threats" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#definition> "The threats and countermeasures that follow from the bearer property of OAuth access tokens (RFC 6750): any party holding the token can use it, so tokens must be kept out of URLs, logs and clear-text cookies, sent only over TLS, kept short-lived and audience-restricted, and, where possible, sender-constrained with DPoP or mutual TLS (RFC 9449, RFC 9700). It applies directly to the access tokens Salesforce issues for its APIs." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#prefLabel> "Bearer Token Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/frontdoor-jsp-session-bridging> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-token> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-token-revocation-and-introspection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/refresh-token-policies> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/demonstrating-proof-of-possession> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mutual-tls-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/benefits-realization> <http://purl.org/dc/terms/created> "2026-11-30" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/benefits-realization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/benefits-realization> <http://www.w3.org/2000/01/rdf-schema#label> "Benefits Realization" .
@@ -25020,6 +25047,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-data-synchronization/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-data-synchronization/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-data-synchronization/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-bulkapi.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> <http://purl.org/dc/terms/title> "RFC 6750: The OAuth 2.0 Authorization Framework: Bearer Token Usage" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> <https://schema.org/url> "https://rfc-editor.org/rfc/rfc6750.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s2> <http://purl.org/dc/terms/publisher> "IETF Datatracker" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s2> <http://purl.org/dc/terms/title> "RFC 9700: Best Current Practice for OAuth 2.0 Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s2> <https://schema.org/url> "https://datatracker.ietf.org/doc/rfc9700/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s3> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s3> <http://purl.org/dc/terms/title> "RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s3> <https://schema.org/url> "https://rfc-editor.org/rfc/rfc9449.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s4> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s4> <http://purl.org/dc/terms/title> "REST Resources and Requests (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-resources.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s5> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s5> <http://purl.org/dc/terms/title> "Step Two: Set Up Authentication (REST API Quick Start)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/quickstart-oauth.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s6> <http://purl.org/dc/terms/title> "JWT-Based Access Tokens" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.jwt_access_tokens.htm&type=5" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/benefits-realization/s1> <http://purl.org/dc/terms/publisher> "Department of Finance (Northern Ireland)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/benefits-realization/s1> <http://purl.org/dc/terms/title> "Introduction to benefits management for programmes and projects" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/benefits-realization/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

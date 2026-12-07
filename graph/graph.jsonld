@@ -46890,6 +46890,98 @@
       ]
     },
     {
+      "@id": "kt:bearer-token-security",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Bearer Token Security",
+      "skos:definition": "The threats and countermeasures that follow from the bearer property of OAuth access tokens (RFC 6750): any party holding the token can use it, so tokens must be kept out of URLs, logs and clear-text cookies, sent only over TLS, kept short-lived and audience-restricted, and, where possible, sender-constrained with DPoP or mutual TLS (RFC 9449, RFC 9700). It applies directly to the access tokens Salesforce issues for its APIs.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 6750: The OAuth 2.0 Authorization Framework: Bearer Token Usage",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc6750.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+          "dcterms:publisher": "IETF Datatracker",
+          "schema:url": "https://datatracker.ietf.org/doc/rfc9700/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc9449.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "REST Resources and Requests (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-resources.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Step Two: Set Up Authentication (REST API Quick Start)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/quickstart-oauth.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "JWT-Based Access Tokens",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.jwt_access_tokens.htm&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/bearer-token-security.md",
+      "skos:altLabel": [
+        "bearer token protection",
+        "bearer token threats",
+        "OAuth bearer token risks"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:json-web-token"
+        },
+        {
+          "@id": "kt:refresh-token-policies"
+        },
+        {
+          "@id": "kt:oauth-token-revocation-and-introspection"
+        },
+        {
+          "@id": "kt:frontdoor-jsp-session-bridging"
+        },
+        {
+          "@id": "kt:account-takeover"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:demonstrating-proof-of-possession"
+        },
+        {
+          "@id": "kt:mutual-tls-authentication"
+        }
+      ]
+    },
+    {
       "@id": "kt:certificate-and-key-management",
       "@type": "kto:Feature",
       "skos:prefLabel": "Certificate and Key Management",
