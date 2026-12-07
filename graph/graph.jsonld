@@ -19398,6 +19398,82 @@
       ]
     },
     {
+      "@id": "kt:skills-based-routing",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Skills-Based Routing",
+      "skos:definition": "An Omni-Channel routing model that sends a work item only to an available service rep who holds every skill the item requires, with skills stored on service resources and attached to work by routing configurations, mapping rules or Omni-Channel flows.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understand Skills-Based Routing",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omni-channel-lex/understand-sbr",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Improve Work Distribution with Enhanced Omni-Channel",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enhanced-omni-channel/improve-work-distribution-with-enhanced-omni-channel",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "PendingServiceRouting | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_pendingservicerouting.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/skills-based-routing.md",
+      "skos:altLabel": [
+        "Omni-Channel skills-based routing",
+        "SBR",
+        "skill-based routing",
+        "Skills-Based Routing Rules"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:omni-channel"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:omni-channel-flow"
+        },
+        {
+          "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:field-service"
+        },
+        {
+          "@id": "kt:presence-configuration"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:queues"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:omni-channel-flow"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:omni-channel"
+        }
+      ]
+    },
+    {
       "@id": "kt:slack-platform",
       "@type": "kto:Product",
       "skos:prefLabel": "Slack Platform",
