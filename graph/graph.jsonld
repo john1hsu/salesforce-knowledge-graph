@@ -8277,6 +8277,86 @@
       ]
     },
     {
+      "@id": "kt:file-upload-screen-component",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "File Upload Screen Component",
+      "skos:definition": "A standard screen flow input component, built on the lightning-file-upload base component, that lets the running user pick one or more files and saves them immediately as Salesforce Files, optionally attached to a related record, and returns the new ContentDocument IDs, ContentVersion IDs and file names to the flow.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "File Upload (lightning-file-upload)",
+          "dcterms:publisher": "Salesforce Developers (Lightning Component Reference)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-file-upload.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enhance User Choices with Screen Options (Screen Flows)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/screen-flows/add-more-options-to-your-screens",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How to Upload Files Using Screen Flow",
+          "dcterms:publisher": "Salesforce Time (Yumi Ibrahimzade)",
+          "schema:url": "https://salesforcetime.com/2023/09/27/how-to-upload-files-using-screen-flow/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "How to Upload Multiple Files in Salesforce Screen Flows",
+          "dcterms:publisher": "Salesforce Ben (Mariel Domingo)",
+          "schema:url": "https://www.salesforceben.com/how-to-upload-multiple-files-in-salesforce-screen-flows/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "From Josh Dayment & Ryan Mercer: Improved File Upload in Flow Screens",
+          "dcterms:publisher": "UnofficialSF",
+          "schema:url": "https://unofficialsf.com/from-josh-dayment-improved-file-upload-in-flow-screens/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/file-upload-screen-component.md",
+      "skos:altLabel": [
+        "Flow File Upload component",
+        "File Upload screen input component",
+        "file upload in screen flow"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:content-document-model"
+        },
+        {
+          "@id": "kt:data-table-screen-component"
+        },
+        {
+          "@id": "kt:repeater-screen-component"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:custom-flow-screen-components"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:guest-user-record-access"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-assignment-element",
       "@type": "kto:Feature",
       "skos:prefLabel": "Assignment Element",
