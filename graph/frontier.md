@@ -14,6 +14,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:value-streams` | `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
+| `kt:report-types` | `kt:reports-and-dashboards`, `kt:reports-and-dashboards-rest-api` |
 | `kt:web-to-lead` | `kt:auto-response-rules`, `kt:web-to-case` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
@@ -39,8 +40,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lookalike-domains` | `kt:email-spoofing` |
 | `kt:phishing` | `kt:email-spoofing` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
+| `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
 | `kt:page-designer` | `kt:business-manager` |
 | `kt:data-processing-engine` | `kt:loyalty-management` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -54,8 +55,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
-| `kt:report-types` | `kt:reports-and-dashboards` |
-| `kt:reports-and-dashboards-rest-api` | `kt:reports-and-dashboards` |
 | `kt:lightning-web-runtime` | `kt:lightning-out` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
@@ -64,26 +63,26 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:einstein-discovery-rest-api` | `kt:einstein-discovery` |
+| `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:einstein-opportunity-scoring` | `kt:pipeline-inspection` |
-| `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:historical-trending` | `kt:pipeline-inspection` |
+| `kt:contact-hierarchy` | `kt:account-hierarchy` |
+| `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:objectives-and-key-results` | `kt:success-metrics-and-kpis` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
-| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
-| `kt:serverless-computing` | `kt:aws-lambda` |
+| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:lightning-sync` | `kt:einstein-activity-capture` |
-| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:application-containers` | `kt:kubernetes` |
+| `kt:serverless-computing` | `kt:aws-lambda` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
+| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
+| `kt:application-containers` | `kt:kubernetes` |
 | `kt:amazon-route-53` | `kt:aws-privatelink` |
 | `kt:aws-direct-connect` | `kt:aws-privatelink` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
@@ -97,8 +96,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:signup-request-api` | `kt:trialforce` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:next-generation-access-control` | `kt:xacml` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:web-console` | `kt:developer-console` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
