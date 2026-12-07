@@ -1096,6 +1096,96 @@
       ]
     },
     {
+      "@id": "kt:business-process-mapping",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Business Process Mapping",
+      "skos:definition": "The business-analysis practice of documenting who does what, when, why and how in a business process as a drill-down hierarchy of diagrams; on Salesforce programs it is usually drawn in Universal Process Notation (UPN) to scope work, elicit requirements and agree a governed future-state process before anything is configured.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understand Universal Process Notation (Business Process Mapping)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/business-process-mapping/understand-universal-process-notation",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Speak the Process Mapping Language (Process Mapping for Business Analysts)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/process-mapping-for-business-analysts/speak-the-process-mapping-language",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Study Up on Business Process Mapping (Cert Prep: Salesforce Business Analyst)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-business-analyst-certification-prep/study-up-on-business-process-mapping",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "About the Business Process Model and Notation Specification Version 2.0.2",
+          "dcterms:publisher": "Object Management Group (OMG)",
+          "schema:url": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/business-process-mapping.md",
+      "skos:altLabel": [
+        "process mapping",
+        "business process map",
+        "process map",
+        "UPN",
+        "Universal Process Notation",
+        "hierarchical process mapping"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:requirements-gathering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:capability-maps"
+        },
+        {
+          "@id": "kt:current-state-assessment"
+        },
+        {
+          "@id": "kt:raci-matrix"
+        },
+        {
+          "@id": "kt:salesforce-diagrams"
+        },
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:stakeholder-mapping"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:business-analyst"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:value-stream-mapping"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:business-processes"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:process-automation"
+        }
+      ]
+    },
+    {
       "@id": "kt:capability-maps",
       "@type": "kto:Concept",
       "skos:prefLabel": "Capability Maps",
