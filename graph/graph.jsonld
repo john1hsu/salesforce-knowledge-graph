@@ -66490,6 +66490,100 @@
       ]
     },
     {
+      "@id": "kt:serverless-computing",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Serverless Computing",
+      "skos:definition": "A cloud computing model in which the provider runs and scales the servers behind an application, so developers ship functions or use managed back-end services and pay only for the resources actually consumed; in the Salesforce ecosystem it shows up as AWS Lambda behind Event Relay and AppFlow and in the retired Salesforce Functions.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Cloud Programming Simplified: A Berkeley View on Serverless Computing (UCB/EECS-2019-3)",
+          "dcterms:publisher": "EECS Department, University of California, Berkeley",
+          "schema:url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Serverless Computing",
+          "dcterms:publisher": "Communications of the ACM",
+          "schema:url": "https://cacm.acm.org/magazines/2023/9/275695-serverless-computing",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Overview and Architecture (Salesforce Functions Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/functions/guide/overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Functions Retirement",
+          "dcterms:publisher": "Heroku Dev Center",
+          "schema:url": "https://devcenter.heroku.com/articles/salesforce-functions-retirement",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Event Relay",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/event-relay/overview",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Building Salesforce integrations with Amazon EventBridge and Amazon AppFlow",
+          "dcterms:publisher": "AWS Compute Blog",
+          "schema:url": "https://aws.amazon.com/blogs/compute/building-salesforce-integrations-with-amazon-eventbridge",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/serverless-computing.md",
+      "skos:altLabel": [
+        "serverless",
+        "function as a service",
+        "FaaS",
+        "serverless cloud computing"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:platform-as-a-service"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:heroku-applink"
+        },
+        {
+          "@id": "kt:kubernetes"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:aws-lambda"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:infrastructure-as-a-service"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-functions"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:event-relay"
+        }
+      ]
+    },
+    {
       "@id": "kt:skinny-tables",
       "@type": "kto:Feature",
       "skos:prefLabel": "Skinny Tables",
