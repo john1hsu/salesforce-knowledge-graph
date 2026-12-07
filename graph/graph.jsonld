@@ -48506,6 +48506,104 @@
       ]
     },
     {
+      "@id": "kt:demonstrating-proof-of-possession",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Demonstrating Proof of Possession (DPoP)",
+      "skos:definition": "An OAuth 2.0 extension (RFC 9449) that binds access and refresh tokens to a key pair held by the client, so every token and API request must carry a fresh signed proof JWT and a stolen token is useless on its own. Salesforce supports it on external client apps and connected apps, and Mobile SDK 14.0 turns it on by default.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc9449.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc9700.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "OAuth 2.0 DPoP Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.remoteaccess_dpop_guide.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OAuth 2.0 Demonstrating Proof of Possession (DPoP) (Mobile SDK Development Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-dpop.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Migrate Existing Sessions to DPoP (Mobile SDK Development Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-dpop-migrate.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/demonstrating-proof-of-possession.md",
+      "skos:altLabel": [
+        "DPoP",
+        "OAuth 2.0 DPoP",
+        "RFC 9449",
+        "DPoP-bound access tokens",
+        "Require DPoP"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:api-access-control"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:bearer-token-security"
+        },
+        {
+          "@id": "kt:proof-key-for-code-exchange"
+        },
+        {
+          "@id": "kt:refresh-token-policies"
+        },
+        {
+          "@id": "kt:json-web-token"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:mutual-tls-authentication"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:json-web-signature"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:mobile-sdk"
+        }
+      ]
+    },
+    {
       "@id": "kt:device-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "OAuth 2.0 Device Flow",
