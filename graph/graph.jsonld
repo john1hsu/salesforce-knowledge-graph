@@ -79243,6 +79243,97 @@
       ]
     },
     {
+      "@id": "kt:transport-layer-security",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Transport Layer Security",
+      "skos:definition": "The IETF protocol that authenticates the server (and optionally the client) and encrypts and integrity-protects traffic between two endpoints. Salesforce services accept TLS 1.2 and 1.3 only, negotiate the strongest version and cipher suite the client offers, and recommend moving off RSA key exchange toward TLS 1.3.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Services and Marketing Cloud Supported TLS Cipher Suites (knowledge article 000380977)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000221207",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Recommends Transitioning from RSA Key Exchanges to TLS 1.3",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/rsa-key-exchange/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Set Up Email Relay",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
+          "dcterms:publisher": "IETF",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc8446",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 8996: Deprecating TLS 1.0 and TLS 1.1",
+          "dcterms:publisher": "IETF",
+          "schema:url": "https://rfc-editor.org/rfc/rfc8996.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST SP 800-52 Rev. 2: Guidelines for the Selection, Configuration, and Use of TLS Implementations",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/52/r2/Final",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/transport-layer-security.md",
+      "skos:altLabel": [
+        "TLS",
+        "TLS 1.2",
+        "TLS 1.3",
+        "SSL/TLS",
+        "encryption in transit"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cryptography"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mutual-tls-authentication"
+        },
+        {
+          "@id": "kt:bearer-token-security"
+        },
+        {
+          "@id": "kt:login-history"
+        },
+        {
+          "@id": "kt:hyperforce"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:email-relay"
+        },
+        {
+          "@id": "kt:salesforce-edge-network"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:man-in-the-middle-attack"
+        }
+      ]
+    },
+    {
       "@id": "kt:user-access-policies",
       "@type": "kto:Feature",
       "skos:prefLabel": "User Access Policies",
