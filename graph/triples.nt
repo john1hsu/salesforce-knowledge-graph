@@ -7546,6 +7546,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dev-hub> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dev-hub> <http://www.w3.org/2004/02/skos/core#definition> "The Salesforce org feature that, once enabled, becomes the control point for Salesforce DX: it creates and tracks scratch orgs, owns second-generation and unlocked packages, and links registered namespaces. It cannot be disabled after it is turned on." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dev-hub> <http://www.w3.org/2004/02/skos/core#prefLabel> "Dev Hub" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dev-hub> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dev-hub> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/environment-strategy> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dev-hub> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-orgs> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dev-hub> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source-tracking> .
@@ -7591,6 +7592,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-console> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-console> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-console> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://purl.org/dc/terms/created> "2026-12-07" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2000/01/rdf-schema#label> "Developer Edition" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#altLabel> "DE org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#altLabel> "Developer Edition org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Developer Edition" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#altLabel> "dev org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#altLabel> "free developer org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/environment-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#definition> "Salesforce's free, standalone org that anyone can sign up for to learn, build and test on the platform; it does not expire while it is used, ships with Agentforce and Data 360, can host a Dev Hub with small allocations, but holds no production metadata or data and has tight storage limits." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#prefLabel> "Developer Edition" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-vibes-ide> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/partner-business-org> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-hosted-mcp-servers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/trailhead> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-orgs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dev-hub> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-org-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-edition> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/development-lifecycle-and-deployment-architect-certification> <http://purl.org/dc/terms/created> "2026-11-11" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/development-lifecycle-and-deployment-architect-certification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Certification> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/development-lifecycle-and-deployment-architect-certification> <http://www.w3.org/2000/01/rdf-schema#label> "Development Lifecycle and Deployment Architect Certification" .
@@ -29411,6 +29441,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-console/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-console/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-console/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/webconsole/guide/what-is-web-console.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s1> <http://purl.org/dc/terms/title> "Explore Available Developer Environments (Get Started with Developer Environments for Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/environments-for-developers/explore-available-developer-environments" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s2> <http://purl.org/dc/terms/title> "Introducing the New Salesforce Developer Edition, Now with Agentforce and Data Cloud" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s2> <https://schema.org/url> "https://developer.salesforce.com/blogs/2025/03/introducing-the-new-salesforce-developer-edition-now-with-agentforce-and-data-cloud.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s3> <http://purl.org/dc/terms/title> "New in Salesforce Developer Edition: Agentforce Vibes IDE, Claude 4.5, MCP" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2026/04/new-developer-edition-agentforce-vibes-claude-mcp" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s4> <http://purl.org/dc/terms/title> "Select and Enable a Dev Hub Org (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-setup-enable-devhub.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s5> <http://purl.org/dc/terms/title> "Step One: Sign up for Salesforce Developer Edition (Connect REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/developer-edition/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/connect-rest-api/guide/quickstart_dev_org" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/development-lifecycle-and-deployment-architect-certification/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/development-lifecycle-and-deployment-architect-certification/s1> <http://purl.org/dc/terms/title> "Salesforce Certified Platform Development Lifecycle and Deployment Architect Exam Guide" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/development-lifecycle-and-deployment-architect-certification/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

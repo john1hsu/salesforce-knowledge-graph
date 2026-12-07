@@ -42157,6 +42157,9 @@
         },
         {
           "@id": "kt:environment-strategy"
+        },
+        {
+          "@id": "kt:developer-edition"
         }
       ],
       "kto:enables": [
@@ -42280,6 +42283,101 @@
       "kto:dependsOn": [
         {
           "@id": "kt:api-access-control"
+        }
+      ]
+    },
+    {
+      "@id": "kt:developer-edition",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Developer Edition",
+      "skos:definition": "Salesforce's free, standalone org that anyone can sign up for to learn, build and test on the platform; it does not expire while it is used, ships with Agentforce and Data 360, can host a Dev Hub with small allocations, but holds no production metadata or data and has tight storage limits.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-07",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore Available Developer Environments (Get Started with Developer Environments for Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/environments-for-developers/explore-available-developer-environments",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Introducing the New Salesforce Developer Edition, Now with Agentforce and Data Cloud",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/03/introducing-the-new-salesforce-developer-edition-now-with-agentforce-and-data-cloud.html",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "New in Salesforce Developer Edition: Agentforce Vibes IDE, Claude 4.5, MCP",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/04/new-developer-edition-agentforce-vibes-claude-mcp",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Select and Enable a Dev Hub Org (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-setup-enable-devhub.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Step One: Sign up for Salesforce Developer Edition (Connect REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/connect-rest-api/guide/quickstart_dev_org",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/developer-edition.md",
+      "skos:altLabel": [
+        "Salesforce Developer Edition",
+        "Developer Edition org",
+        "DE org",
+        "dev org",
+        "free developer org"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:environment-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:trailhead"
+        },
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        },
+        {
+          "@id": "kt:salesforce-hosted-mcp-servers"
+        },
+        {
+          "@id": "kt:partner-business-org"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:dev-hub"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:scratch-org-allocations"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:data-cloud"
         }
       ]
     },

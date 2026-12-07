@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-dx]
-related: [kt:scratch-orgs, kt:source-tracking, kt:environment-strategy]
+related: [kt:scratch-orgs, kt:source-tracking, kt:environment-strategy, kt:developer-edition]
 relations:
   - {predicate: enables, object: kt:scratch-orgs}
   - {predicate: enables, object: kt:unlocked-packages}
