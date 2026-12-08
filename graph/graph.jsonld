@@ -18868,6 +18868,87 @@
       ]
     },
     {
+      "@id": "kt:salesforce-ecosystem",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Salesforce Ecosystem",
+      "skos:definition": "The network of Salesforce, its customers and its partners (consulting firms, ISVs and other service providers), plus the professionals, marketplace and learning community that surround the Salesforce Platform.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Discover the Salesforce Ecosystem (The Salesforce Ecosystem: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/the-salesforce-ecosystem-quick-look/discover-the-salesforce-ecosystem",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn About the Salesforce Ecosystem (Cert Prep: Salesforce Certified Platform Foundations)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cert-prep-salesforce-certified-associate/learn-about-the-salesforce-ecosystem",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn About the Partner Program",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/sf_partner_community/units/sf_partner_community_learn",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "What Is a Salesforce Partner?",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/what-is-a-salesforce-partner/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "New Study Finds Salesforce Economy Will Create 9.3 Million Jobs and $1.6 Trillion in New Business Revenues by 2026",
+          "dcterms:publisher": "Salesforce Investor Relations",
+          "schema:url": "https://investor.salesforce.com/news/news-details/2021/New-Study-Finds-Salesforce-Economy-Will-Create-9.3-Million-Jobs-and-1.6-Trillion-in-New-Business-Revenues-by-2026/default.aspx",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Salesforce Winter '27 Release",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/releases/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/salesforce-ecosystem.md",
+      "skos:altLabel": [
+        "Salesforce Economy",
+        "Salesforce partner ecosystem",
+        "Trailblazer ecosystem"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-ecosystem-roles"
+        },
+        {
+          "@id": "kt:trailblazer-community"
+        },
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:salesforce-inc"
+        },
+        {
+          "@id": "kt:agentexchange"
+        },
+        {
+          "@id": "kt:trailhead"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-inc",
       "@type": "kto:Organization",
       "skos:prefLabel": "Salesforce, Inc.",

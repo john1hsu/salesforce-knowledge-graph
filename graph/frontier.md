@@ -4,12 +4,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
+| `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect`, `kt:salesforce-ecosystem` |
 | `kt:value-streams` | `kt:business-architecture`, `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:business-architecture`, `kt:togaf` |
-| `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
-| `kt:salesforce-ecosystem` | `kt:salesforce-inc`, `kt:trailhead` |
 | `kt:revenue-intelligence` | `kt:collaborative-forecasts`, `kt:pipeline-inspection` |
+| `kt:trailblazer-community` | `kt:salesforce-ecosystem`, `kt:trailhead` |
 | `kt:report-types` | `kt:reports-and-dashboards`, `kt:reports-and-dashboards-rest-api` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:opportunity-products` | `kt:price-books`, `kt:quotes-and-quote-line-items` |
@@ -34,6 +34,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
+| `kt:superbadges` | `kt:trailhead` |
+| `kt:trailhead-playground` | `kt:trailhead` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
 | `kt:waterfall-delivery` | `kt:agile-delivery` |
@@ -41,9 +43,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:page-designer` | `kt:business-manager` |
 | `kt:data-processing-engine` | `kt:loyalty-management` |
-| `kt:superbadges` | `kt:trailhead` |
-| `kt:trailblazer-community` | `kt:trailhead` |
-| `kt:trailhead-playground` | `kt:trailhead` |
 | `kt:change-order-process` | `kt:statement-of-work` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
@@ -86,12 +85,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:cryptography` | `kt:transport-layer-security` |
 | `kt:man-in-the-middle-attack` | `kt:transport-layer-security` |
 | `kt:json` | `kt:apex-json-serialization` |
-| `kt:einstein-lead-scoring` | `kt:sales-engagement` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
+| `kt:einstein-lead-scoring` | `kt:sales-engagement` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:signup-request-api` | `kt:trialforce` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
@@ -117,10 +116,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:dora` | `kt:nis2-directive` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
+| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-personalization` | `kt:salesforce-interactions-sdk` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
@@ -133,11 +132,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:null-coalescing-operator` | `kt:apex-safe-navigation-operator` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
