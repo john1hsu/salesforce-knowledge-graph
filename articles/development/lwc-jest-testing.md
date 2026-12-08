@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:lightning-web-components, kt:testing-strategy]
-related: [kt:wire-service, kt:lightning-data-service, kt:javascript-developer-certification]
+related: [kt:wire-service, kt:lightning-data-service, kt:javascript-developer-certification, kt:ui-test-automation-model]
 relations:
   - {predicate: dependsOn, object: kt:salesforce-cli}
   - {predicate: contrastsWith, object: kt:apex-testing}

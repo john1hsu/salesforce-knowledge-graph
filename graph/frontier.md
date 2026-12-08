@@ -71,10 +71,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:historical-trending` | `kt:pipeline-inspection` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:objectives-and-key-results` | `kt:success-metrics-and-kpis` |
-| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
-| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
+| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
+| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:lightning-sync` | `kt:einstein-activity-capture` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
@@ -95,9 +95,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
-| `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
+| `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:iso-iec-17020` | `kt:third-party-assessment-organization` |
+| `kt:page-object-pattern` | `kt:ui-test-automation-model` |
+| `kt:shadow-dom` | `kt:ui-test-automation-model` |
+| `kt:webdriverio` | `kt:ui-test-automation-model` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:anypoint-api-manager` | `kt:api-community-manager` |
@@ -124,7 +127,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
@@ -137,5 +139,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:null-coalescing-operator` | `kt:apex-safe-navigation-operator` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

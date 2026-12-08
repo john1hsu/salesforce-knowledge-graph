@@ -38981,6 +38981,9 @@
         },
         {
           "@id": "kt:javascript-developer-certification"
+        },
+        {
+          "@id": "kt:ui-test-automation-model"
         }
       ],
       "kto:dependsOn": [
@@ -47924,6 +47927,103 @@
       "kto:hasPart": [
         {
           "@id": "kt:signup-request-api"
+        }
+      ]
+    },
+    {
+      "@id": "kt:ui-test-automation-model",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "UI Test Automation Model",
+      "skos:definition": "Salesforce's open-source framework for end-to-end UI tests, in which page objects are written once in a JSON grammar and compiled into JavaScript or Java, with Salesforce shipping ready-made page objects for Lightning Experience and base components.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What is UTAM?",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/utam/guide/what-is-utam.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Test Salesforce Applications",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/utam/guide/test-sf-applications.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Find Salesforce Page Objects",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/utam/guide/find-sf-page-objects.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Design Page Objects",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/utam/guide/page-objects.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run End-to-End Tests with the UI Test Automation Model (UTAM)",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/05/run-end-to-end-tests-with-the-ui-test-automation-model-utam",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Build End-to-End Tests Fast with the UTAM Chrome Extension",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/01/build-end-to-end-tests-fast-with-the-utam-chrome-extension",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/ui-test-automation-model.md",
+      "skos:altLabel": [
+        "UTAM",
+        "UTAM page objects",
+        "salesforce-pageobjects",
+        "UTAM Chrome extension"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:devops-testing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lwc-jest-testing"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:aura-components"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:page-object-pattern"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:webdriverio"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shadow-dom"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:lwc-jest-testing"
         }
       ]
     },
