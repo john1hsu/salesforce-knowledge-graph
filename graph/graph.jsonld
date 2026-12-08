@@ -8619,6 +8619,84 @@
       ]
     },
     {
+      "@id": "kt:flow-builder-free-form-canvas",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Builder Free-Form Canvas",
+      "skos:definition": "The two canvas layout modes of Flow Builder: Auto-Layout, the default, which places and connects elements in a structured path, and Free-Form, where builders drag elements anywhere and draw connectors by hand.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Add and Edit Elements in Auto-Layout",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.flow_build_elements_autolayout.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Best Practices for Converting Salesforce Flows from Free-Form to Auto-Layout",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005315506&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Meet Flow Builder (Flow Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-basics/meet-flow-builder",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Route and Reorder Flow Elements (Enhance Process Automation with Flow Builder)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-build-logic/route-and-reorder-flow-elements",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn MOAR in Winter '21 with Salesforce Flow",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2020/learn-moar-in-winter-21-with-salesforce-flow",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Learn MOAR in Summer '21 with Salesforce Flow",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2021/learn-moar-in-summer-21-with-salesforce-flow",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/automation/flow-builder-free-form-canvas.md",
+      "skos:altLabel": [
+        "Free-Form mode",
+        "Free-Form layout",
+        "Auto-Layout mode",
+        "Flow Builder Auto-Layout",
+        "Flow canvas layout modes"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-loop-element"
+        },
+        {
+          "@id": "kt:transform-element"
+        },
+        {
+          "@id": "kt:subflows"
+        },
+        {
+          "@id": "kt:flow-debugging"
+        },
+        {
+          "@id": "kt:flow-decision-element"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-builder",
       "@type": "kto:Tool",
       "skos:prefLabel": "Flow Builder",
@@ -8681,6 +8759,9 @@
         },
         {
           "@id": "kt:agentforce-for-flow"
+        },
+        {
+          "@id": "kt:flow-builder-free-form-canvas"
         }
       ],
       "kto:alternativeTo": [
