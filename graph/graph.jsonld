@@ -72920,6 +72920,100 @@
       ]
     },
     {
+      "@id": "kt:penetration-testing",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Penetration Testing",
+      "skos:definition": "Security testing in which assessors mimic real-world attacks to find ways around a system's defenses, exploiting weaknesses to confirm them; NIST SP 800-115 describes its planning, discovery, attack and reporting phases, FedRAMP requires a qualified 3PAO to run it before authorization and at least every 12 months, and Salesforce publishes third-party test attestations while letting customers test their own deployments under its Security Assessment Agreement.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SP 800-115, Technical Guide to Information Security Testing and Assessment",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/115/final",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Technical Guide to Information Security Testing and Assessment (SP 800-115, PDF)",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/legacy/SP/nistspecialpublication800-115.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "FedRAMP Penetration Test Guidance (Version 3)",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://fedramp.gov/assets/resources/documents/CSP_Penetration_Test_Guidance.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Penetration Test Guidance Updates",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/2022-07-05-penetration-test-guidance",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "External Security Assessments",
+          "dcterms:publisher": "Salesforce Compliance",
+          "schema:url": "https://compliance.salesforce.com/en/external-security-assessments",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run Vulnerability Assessment and Penetration Tests (CloudHub 2.0)",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/cloudhub-2/ch2-penetration-testing-policies",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/penetration-testing.md",
+      "skos:altLabel": [
+        "pen testing",
+        "pentest",
+        "penetration test",
+        "FedRAMP penetration test",
+        "security penetration testing"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:security-assessment-plan"
+        },
+        {
+          "@id": "kt:third-party-assessment-organization"
+        },
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:shared-responsibility-model"
+        },
+        {
+          "@id": "kt:multitenancy"
+        },
+        {
+          "@id": "kt:plan-of-action-and-milestones"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:security-assessment-report"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:nist-sp-800-53"
+        }
+      ]
+    },
+    {
       "@id": "kt:performance-work-statement",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Performance Work Statement",

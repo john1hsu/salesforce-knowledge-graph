@@ -16457,6 +16457,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pci-dss> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-breach-risk> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pci-dss> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pci-dss> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2000/01/rdf-schema#label> "Penetration Testing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#altLabel> "FedRAMP penetration test" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#altLabel> "pen testing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#altLabel> "penetration test" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#altLabel> "pentest" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#altLabel> "security penetration testing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-monitoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-compliance-frameworks> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#definition> "Security testing in which assessors mimic real-world attacks to find ways around a system's defenses, exploiting weaknesses to confirm them; NIST SP 800-115 describes its planning, discovery, attack and reporting phases, FedRAMP requires a qualified 3PAO to run it before authorization and at least every 12 months, and Salesforce publishes third-party test attestations while letting customers test their own deployments under its Security Assessment Agreement." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#prefLabel> "Penetration Testing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/fedramp> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multitenancy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/plan-of-action-and-milestones> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-assessment-plan> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-responsibility-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/third-party-assessment-organization> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/nist-sp-800-53> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "public-sector-and-compliance" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-assessment-report> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/performance-work-statement> <http://purl.org/dc/terms/created> "2026-11-22" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/performance-work-statement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/performance-work-statement> <http://www.w3.org/2000/01/rdf-schema#label> "Performance Work Statement" .
@@ -38637,6 +38666,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pci-dss/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pci-dss/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pci-dss/s5> <https://schema.org/url> "https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> <http://purl.org/dc/terms/title> "SP 800-115, Technical Guide to Information Security Testing and Assessment" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> <https://schema.org/url> "https://csrc.nist.gov/pubs/sp/800/115/final" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s2> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s2> <http://purl.org/dc/terms/title> "Technical Guide to Information Security Testing and Assessment (SP 800-115, PDF)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s2> <https://schema.org/url> "https://nvlpubs.nist.gov/nistpubs/legacy/SP/nistspecialpublication800-115.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s3> <http://purl.org/dc/terms/publisher> "FedRAMP (GSA)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s3> <http://purl.org/dc/terms/title> "FedRAMP Penetration Test Guidance (Version 3)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s3> <https://schema.org/url> "https://fedramp.gov/assets/resources/documents/CSP_Penetration_Test_Guidance.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s4> <http://purl.org/dc/terms/publisher> "FedRAMP (GSA)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s4> <http://purl.org/dc/terms/title> "Penetration Test Guidance Updates" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s4> <https://schema.org/url> "https://www.fedramp.gov/2022-07-05-penetration-test-guidance" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s5> <http://purl.org/dc/terms/publisher> "Salesforce Compliance" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s5> <http://purl.org/dc/terms/title> "External Security Assessments" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s5> <https://schema.org/url> "https://compliance.salesforce.com/en/external-security-assessments" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s6> <http://purl.org/dc/terms/publisher> "MuleSoft (Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s6> <http://purl.org/dc/terms/title> "Run Vulnerability Assessment and Penetration Tests (CloudHub 2.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s6> <https://schema.org/url> "https://docs.mulesoft.com/cloudhub-2/ch2-penetration-testing-policies" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/performance-work-statement/s1> <http://purl.org/dc/terms/publisher> "U.S. General Services Administration (Acquisition.gov)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/performance-work-statement/s1> <http://purl.org/dc/terms/title> "FAR 37.602 Performance work statement" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/performance-work-statement/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
