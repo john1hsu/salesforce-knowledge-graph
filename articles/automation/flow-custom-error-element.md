@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:record-triggered-flow, kt:flow-builder]
-related: [kt:flow-fault-handling, kt:flow-transaction-boundaries, kt:order-of-execution]
+related: [kt:flow-fault-handling, kt:flow-transaction-boundaries, kt:order-of-execution, kt:flow-roll-back-records]
 relations:
   - {predicate: alternativeTo, object: kt:validation-rules}
   - {predicate: alternativeTo, object: kt:apex-triggers}

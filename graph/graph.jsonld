@@ -9117,6 +9117,9 @@
         },
         {
           "@id": "kt:order-of-execution"
+        },
+        {
+          "@id": "kt:flow-roll-back-records"
         }
       ],
       "kto:alternativeTo": [
@@ -10241,6 +10244,87 @@
       "kto:hasPart": [
         {
           "@id": "kt:orchestration-work-guide"
+        }
+      ]
+    },
+    {
+      "@id": "kt:flow-roll-back-records",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Roll Back Records Element (Flow)",
+      "skos:definition": "A Flow Builder element, available only in screen flows, that rolls back the current transaction and cancels its pending record changes; usually placed on a fault path before the error screen, it cannot undo work committed before an earlier screen.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Roll Back Changes After an Error (Flow Implementation II)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-implementation-2/roll-back-changes-after-an-error",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Flow (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-flow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Building Forms (Platform Decision Guides)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/decision-guides/guide/build-forms.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learn MOAR in Winter '22 with Flow Enhancements",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2021/learn-moar-in-winter-22-with-flow-enhancements",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/automation/flow-roll-back-records.md",
+      "skos:altLabel": [
+        "Roll Back Records",
+        "Rollback element",
+        "Flow Rollback element",
+        "FlowRecordRollback",
+        "roll back records in screen flows"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-fault-handling"
+        },
+        {
+          "@id": "kt:flow-transaction-boundaries"
+        },
+        {
+          "@id": "kt:flow-data-elements"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:flow-custom-error-element"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transaction-control"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
         }
       ]
     },

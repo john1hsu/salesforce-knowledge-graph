@@ -10390,6 +10390,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-custom-error-element> <http://www.w3.org/2004/02/skos/core#definition> "A Flow Builder element for record-triggered flows that shows a builder-defined error message to the user, rolls back the current transaction and blocks the change that triggered the flow, giving admins a declarative way to stop saves and deletes that validation rules can't cover." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-custom-error-element> <http://www.w3.org/2004/02/skos/core#prefLabel> "Custom Error Element (Flow)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-custom-error-element> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-fault-handling> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-custom-error-element> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-custom-error-element> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-transaction-boundaries> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-custom-error-element> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/order-of-execution> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-custom-error-element> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-custom-error-element/s1> .
@@ -10735,6 +10736,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-orchestrator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mulesoft-anypoint-platform> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-orchestrator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-orchestrator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2000/01/rdf-schema#label> "Roll Back Records Element (Flow)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#altLabel> "Flow Rollback element" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#altLabel> "FlowRecordRollback" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#altLabel> "Roll Back Records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#altLabel> "Rollback element" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#altLabel> "roll back records in screen flows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/screen-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#definition> "A Flow Builder element, available only in screen flows, that rolls back the current transaction and cancels its pending record changes; usually placed on a fault path before the error screen, it cannot undo work committed before an earlier screen." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#prefLabel> "Roll Back Records Element (Flow)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-data-elements> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-fault-handling> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-transaction-boundaries> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-custom-error-element> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transaction-control> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-roll-back-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-run-context> <http://purl.org/dc/terms/created> "2026-11-25" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-run-context> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-run-context> <http://www.w3.org/2000/01/rdf-schema#label> "Flow Run Context" .
@@ -33324,6 +33351,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-orchestrator/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-orchestrator/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-orchestrator/s7> <https://schema.org/url> "https://admin.salesforce.com/blog/2021/introducing-flow-orchestrator-unify-your-complex-business-processes-without-code" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s1> <http://purl.org/dc/terms/title> "Roll Back Changes After an Error (Flow Implementation II)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/flow-implementation-2/roll-back-changes-after-an-error" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s2> <http://purl.org/dc/terms/title> "Flow (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-flow.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s3> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s3> <http://purl.org/dc/terms/title> "Building Forms (Platform Decision Guides)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s3> <https://schema.org/url> "https://architect.salesforce.com/docs/architect/decision-guides/guide/build-forms.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s4> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s4> <http://purl.org/dc/terms/title> "Learn MOAR in Winter '22 with Flow Enhancements" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-roll-back-records/s4> <https://schema.org/url> "https://admin.salesforce.com/blog/2021/learn-moar-in-winter-22-with-flow-enhancements" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-run-context/s1> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-run-context/s1> <http://purl.org/dc/terms/title> "Grant Flow Permissions and Context (Trailhead, Flow Implementation 2)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/flow-run-context/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
