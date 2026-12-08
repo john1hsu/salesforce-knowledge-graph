@@ -33998,6 +33998,96 @@
       ]
     },
     {
+      "@id": "kt:report-types",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Report Types",
+      "skos:definition": "The templates every Salesforce report is built from: a report type fixes a primary object, optional related objects joined through relationships, and the fields users can pick. Standard report types come with the org; custom report types are defined by admins and deployed as ReportType metadata.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Metadata API Developer Guide: ReportType",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_reporttype.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Reports & Dashboards for Lightning Experience: Boost Your Business Insights with Lightning Reports",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_reports_dashboards/lex_implementation_reports_dashboards_overview",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Ultimate Guide to Report Types",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2017/ultimate-guide-report-types",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Ultimate Guide to Report Types Part 2: Flipping Report Types Upside Down",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2017/ultimate-guide-report-types-flipping-report-types-upside",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Force.com Platform Fundamentals: Introducing Custom Report Types (Summer '15)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.196.0.fundamentals.meta/fundamentals/adg_reports_custom_reports.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/report-types.md",
+      "skos:altLabel": [
+        "report type",
+        "custom report type",
+        "custom report types",
+        "CRT",
+        "ReportType metadata"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:reports-and-dashboards"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:object-relationships"
+        },
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        },
+        {
+          "@id": "kt:custom-objects"
+        },
+        {
+          "@id": "kt:external-objects"
+        },
+        {
+          "@id": "kt:polymorphic-relationships"
+        },
+        {
+          "@id": "kt:reports-and-dashboards-rest-api"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:object-relationships"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:reports-and-dashboards"
+        }
+      ]
+    },
+    {
       "@id": "kt:rich-text-area-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Rich Text Area Fields",
