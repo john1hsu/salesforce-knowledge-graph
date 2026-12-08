@@ -7,7 +7,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:value-streams` | `kt:business-architecture`, `kt:capability-maps`, `kt:value-stream-mapping` |
 | `kt:enterprise-architecture` | `kt:architecture-roadmaps`, `kt:business-architecture`, `kt:togaf` |
 | `kt:salesforce-ecosystem-roles` | `kt:business-analyst`, `kt:salesforce-architect` |
-| `kt:presence-configuration` | `kt:omni-channel`, `kt:skills-based-routing` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:salesforce-ecosystem` | `kt:salesforce-inc`, `kt:trailhead` |
 | `kt:revenue-intelligence` | `kt:collaborative-forecasts`, `kt:pipeline-inspection` |
@@ -35,9 +34,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:actionable-relationship-center` | `kt:financial-services-cloud` |
 | `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
-| `kt:waterfall-delivery` | `kt:agile-delivery` |
+| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
+| `kt:waterfall-delivery` | `kt:agile-delivery` |
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
 | `kt:page-designer` | `kt:business-manager` |
 | `kt:data-processing-engine` | `kt:loyalty-management` |
@@ -53,6 +53,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:email-security` | `kt:email-authentication` |
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
+| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:web-console` | `kt:developer-console` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
@@ -61,29 +62,28 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
-| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:einstein-opportunity-scoring` | `kt:pipeline-inspection` |
 | `kt:historical-trending` | `kt:pipeline-inspection` |
-| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
+| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:objectives-and-key-results` | `kt:success-metrics-and-kpis` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
-| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
+| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:lightning-sync` | `kt:einstein-activity-capture` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:amazon-route-53` | `kt:aws-privatelink` |
-| `kt:aws-direct-connect` | `kt:aws-privatelink` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
+| `kt:amazon-route-53` | `kt:aws-privatelink` |
+| `kt:aws-direct-connect` | `kt:aws-privatelink` |
 | `kt:cryptography` | `kt:transport-layer-security` |
 | `kt:man-in-the-middle-attack` | `kt:transport-layer-security` |
 | `kt:json` | `kt:apex-json-serialization` |
@@ -96,21 +96,21 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:microservices-architecture` | `kt:enterprise-service-bus` |
-| `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
+| `kt:service-oriented-architecture` | `kt:enterprise-service-bus` |
 | `kt:iso-iec-17020` | `kt:third-party-assessment-organization` |
-| `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
-| `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:anypoint-api-manager` | `kt:api-community-manager` |
 | `kt:anypoint-exchange` | `kt:api-community-manager` |
+| `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
+| `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
+| `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
-| `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:salesforce-editions` | `kt:object-limits-and-allocations` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:document-checklist-items` | `kt:action-plans` |
@@ -132,10 +132,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:salesforce-personalization` | `kt:salesforce-interactions-sdk` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

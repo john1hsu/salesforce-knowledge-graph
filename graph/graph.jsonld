@@ -17864,6 +17864,97 @@
       ]
     },
     {
+      "@id": "kt:presence-configuration",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Presence Configuration",
+      "skos:definition": "The Omni-Channel setup record that sets a group of service reps' work capacity and how they handle pushed work (auto-accept or decline, decline reasons, status changes on decline or time-out, wrap-up time), assigned to users or profiles and stored as the PresenceUserConfig metadata type.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create Presence Configurations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=service.service_presence_create_presence_configurations.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Service Rep Statuses and Capacity",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.service_set_up_agent_status_and_capacity.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "PresenceUserConfig | Metadata API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_presenceuserconfig.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "PresenceUserConfig | Tooling API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-presenceuserconfig.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Start Routing with Omni-Channel",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omni-channel-lex/start-routing-omnichannel",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/presence-configuration.md",
+      "skos:altLabel": [
+        "Presence Configurations",
+        "Omni-Channel presence configuration",
+        "PresenceUserConfig",
+        "Default Presence Configuration"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:omni-channel"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:skills-based-routing"
+        },
+        {
+          "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:salesforce-voice"
+        },
+        {
+          "@id": "kt:messaging-for-in-app-and-web"
+        },
+        {
+          "@id": "kt:service-presence-statuses"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:service-presence-statuses"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:amazon-connect"
+        }
+      ]
+    },
+    {
       "@id": "kt:product-configurator",
       "@type": "kto:Feature",
       "skos:prefLabel": "Product Configurator",
