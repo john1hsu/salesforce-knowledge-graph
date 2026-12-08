@@ -13744,6 +13744,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2000/01/rdf-schema#label> "Login Hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#altLabel> "ProfileLoginHours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#altLabel> "Restrict Login Hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#altLabel> "login hour restrictions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#altLabel> "profile login hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/profiles> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#definition> "A per-profile login restriction that sets the days and times when users with that profile may log in; logins outside the window are denied, and users already logged in lose the ability to act when it closes." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#prefLabel> "Login Hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-ip-ranges-and-trusted-ip-ranges> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/principle-of-least-privilege> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-settings> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/user-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/profiles> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-ip-ranges-and-trusted-ip-ranges> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-ip-ranges-and-trusted-ip-ranges> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-ip-ranges-and-trusted-ip-ranges> <http://www.w3.org/2000/01/rdf-schema#label> "Login IP Ranges and Trusted IP Ranges" .
@@ -36156,6 +36182,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-history/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-history/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-history/s6> <https://schema.org/url> "https://developer.salesforce.com/workshops/admin-security-workshop/monitoring-and-response/1-audit-trail" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s1> <http://purl.org/dc/terms/title> "View and Edit Login Hours in the Enhanced Profile User Interface (Salesforce Security Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.238.0.securityImplGuide.meta/securityImplGuide/users_profiles_epui_login_hours_edit.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s2> <http://purl.org/dc/terms/title> "Restrict Where and When Users Can Log In to Salesforce (Salesforce Security Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.230.0.securityImplGuide.meta/securityImplGuide/admin_loginrestrict.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s3> <http://purl.org/dc/terms/title> "Profile (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-profile.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s4> <http://purl.org/dc/terms/title> "Restrict Login Hours and IP Ranges (Protect Your Data in Salesforce project)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-hours/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/protect-your-data-in-salesforce/restrict-login-hours-and-ip-ranges" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-ip-ranges-and-trusted-ip-ranges/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-ip-ranges-and-trusted-ip-ranges/s1> <http://purl.org/dc/terms/title> "Set Trusted IP Ranges for Your Org" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-ip-ranges-and-trusted-ip-ranges/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

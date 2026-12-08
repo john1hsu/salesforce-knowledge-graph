@@ -51648,6 +51648,87 @@
       ]
     },
     {
+      "@id": "kt:login-hours",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Login Hours",
+      "skos:definition": "A per-profile login restriction that sets the days and times when users with that profile may log in; logins outside the window are denied, and users already logged in lose the ability to act when it closes.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "View and Edit Login Hours in the Enhanced Profile User Interface (Salesforce Security Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.238.0.securityImplGuide.meta/securityImplGuide/users_profiles_epui_login_hours_edit.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Restrict Where and When Users Can Log In to Salesforce (Salesforce Security Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.230.0.securityImplGuide.meta/securityImplGuide/admin_loginrestrict.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Profile (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-profile.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Restrict Login Hours and IP Ranges (Protect Your Data in Salesforce project)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/protect-your-data-in-salesforce/restrict-login-hours-and-ip-ranges",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/identity/login-hours.md",
+      "skos:altLabel": [
+        "profile login hours",
+        "Restrict Login Hours",
+        "login hour restrictions",
+        "ProfileLoginHours"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:profiles"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:login-ip-ranges-and-trusted-ip-ranges"
+        },
+        {
+          "@id": "kt:session-settings"
+        },
+        {
+          "@id": "kt:login-history"
+        },
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:profiles"
+        },
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:account-takeover"
+        }
+      ]
+    },
+    {
       "@id": "kt:login-ip-ranges-and-trusted-ip-ranges",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Login IP Ranges and Trusted IP Ranges",
