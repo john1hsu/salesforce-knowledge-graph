@@ -27416,6 +27416,105 @@
       ]
     },
     {
+      "@id": "kt:salesforce-personalization",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Salesforce Personalization",
+      "skos:definition": "Salesforce's Data 360-native personalization application, which uses recommenders, personalization points and decisions to return AI-based recommendations and targeted content to web, mobile, email and batch channels in real time.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Overview (Salesforce Personalization Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/marketing/einstein-personalization/guide/overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Salesforce Personalization",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-personalization-quick-look/get-to-know-einstein-personalization",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Recommenders: Build Real-Time Personalized Results",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-personalization-recommenders-with-agentforce-marketing/explore-salesforce-recommenders",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use Recommenders to Deliver Personalized Experiences",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-personalization-recommenders-with-agentforce-marketing/use-recommenders-to-deliver-personalized-experiences",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Decisioning API (Salesforce Personalization)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/marketing/einstein-personalization/guide/decisioning-api-reference.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Personalization Decision Invocable Action",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/marketing/einstein-personalization/guide/invocable-actions.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/salesforce-personalization.md",
+      "skos:altLabel": [
+        "Einstein Personalization",
+        "Personalization as a Service",
+        "Salesforce Personalization in Marketing Cloud Next"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:marketing-cloud-next"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-graphs"
+        },
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:einstein-next-best-action"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-360-real-time-layer"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:data-spaces"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-interactions-sdk"
+        },
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:streaming-insights",
       "@type": "kto:Feature",
       "skos:prefLabel": "Streaming Insights",
