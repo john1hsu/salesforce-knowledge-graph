@@ -57234,6 +57234,86 @@
       ]
     },
     {
+      "@id": "kt:aws-direct-connect",
+      "@type": "kto:Product",
+      "skos:prefLabel": "AWS Direct Connect",
+      "skos:definition": "Amazon Web Services' dedicated private network link from a customer's data center to an AWS Direct Connect location; in Salesforce integrations it carries on-premises traffic into the customer's VPC, where AWS PrivateLink and Salesforce Private Connect take it the rest of the way to the org without crossing the public internet.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What is Direct Connect? (AWS Direct Connect User Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Direct Connect dedicated and hosted connections (AWS Direct Connect User Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/directconnect/latest/UserGuide/WorkingWithConnections.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "AWS Direct Connect (Amazon Virtual Private Cloud Connectivity Options whitepaper)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/aws-direct-connect.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Establish private connectivity between Salesforce and your on-premises network using AWS Direct Connect",
+          "dcterms:publisher": "AWS Networking & Content Delivery Blog",
+          "schema:url": "https://aws.amazon.com/blogs/networking-and-content-delivery/establish-private-connectivity-between-salesforce-and-your-on-premises-network-using-aws-direct-connect",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Discover Private Connect with AWS (Private Connect for AWS)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/private-connect-for-aws/discover-private-connect-with-aws",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Differentiate Between Inbound and Outbound Connections (Private Connect for AWS)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/private-connect-for-aws/differentiate-between-inbound-and-outbound-connections",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/aws-direct-connect.md",
+      "skos:altLabel": [
+        "Direct Connect",
+        "Amazon Direct Connect",
+        "AWS DX"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cloud-computing"
+        },
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:amazon-route-53"
+        },
+        {
+          "@id": "kt:my-domain"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-private-connect"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:aws-privatelink"
+        }
+      ]
+    },
+    {
       "@id": "kt:aws-lambda",
       "@type": "kto:Product",
       "skos:prefLabel": "AWS Lambda",
