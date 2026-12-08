@@ -72025,6 +72025,83 @@
       ]
     },
     {
+      "@id": "kt:iso-iec-17020",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "ISO/IEC 17020",
+      "skos:definition": "The ISO/CASCO conformity-assessment standard setting requirements for the competence, impartiality and consistent operation of inspection bodies; accreditation against it (through A2LA's Cybersecurity Inspection Body Program) is the foundation of FedRAMP recognition for independent assessors (3PAOs).",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ISO/IEC 17020:2026 Conformity assessment — Requirements for bodies performing inspection",
+          "dcterms:publisher": "ISO",
+          "schema:url": "https://www.iso.org/standard/17020",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "2026 Revision of ISO/IEC 17020: What Changes Are Coming and How ANAB Is Preparing Inspection Bodies",
+          "dcterms:publisher": "ANSI National Accreditation Board (ANAB)",
+          "schema:url": "https://blog.ansi.org/anab/iso-iec-17020-2026-revision-changes-inspection/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Adaptation of the accreditation of inspection bodies to the new ISO/IEC 17020:2026 standard",
+          "dcterms:publisher": "State Secretariat for Economic Affairs (SECO), Switzerland",
+          "schema:url": "https://www.seco.admin.ch/en/adaptation-accreditation-inspection-bodies-new-standard-17020-2026",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "A2LA Launches Cybersecurity Inspection Body Program",
+          "dcterms:publisher": "A2LA (American Association for Laboratory Accreditation)",
+          "schema:url": "https://a2la.org/a2la-launches-cybersecurity-inspection-body-program/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "FedRAMP Recognition of Independent Assessment Services (FedRAMP Consolidated Rules for 2026)",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/2026/assessors/rules/fedramp-recognition/",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/iso-iec-17020.md",
+      "skos:altLabel": [
+        "ISO/IEC 17020:2026",
+        "ISO/IEC 17020:2012",
+        "ISO 17020",
+        "requirements for bodies performing inspection",
+        "inspection body standard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:third-party-assessment-organization"
+        },
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:fedramp-20x"
+        },
+        {
+          "@id": "kt:iso-iec-27001"
+        },
+        {
+          "@id": "kt:soc-2"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:fedramp"
+        }
+      ]
+    },
+    {
       "@id": "kt:iso-iec-27001",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "ISO/IEC 27001",
