@@ -62005,6 +62005,76 @@
       ]
     },
     {
+      "@id": "kt:application-containers",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Application Containers",
+      "skos:definition": "A form of operating-system virtualization combined with application packaging that runs software as isolated, portable units; in the Salesforce ecosystem containers are the unit of compute behind Heroku dynos and Kubernetes-based runtimes, standardized by the Open Container Initiative.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Application Container Security Guide (NIST SP 800-190)",
+          "dcterms:publisher": "National Institute of Standards and Technology",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/190/final",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "About the Open Container Initiative",
+          "dcterms:publisher": "Open Container Initiative (Linux Foundation)",
+          "schema:url": "https://opencontainers.org/about/overview/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Dynos (the Heroku Platform)",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/dynos",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Heroku Dynos and Ecosystem (Heroku Enterprise Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/es/content/learn/modules/heroku_enterprise_baiscs/under_the_hood",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/application-containers.md",
+      "skos:altLabel": [
+        "containers",
+        "Linux containers",
+        "OCI containers",
+        "containerization"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:kubernetes"
+        },
+        {
+          "@id": "kt:platform-as-a-service"
+        },
+        {
+          "@id": "kt:infrastructure-as-a-service"
+        },
+        {
+          "@id": "kt:distributed-computing"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:heroku"
+        },
+        {
+          "@id": "kt:kubernetes"
+        }
+      ]
+    },
+    {
       "@id": "kt:briefcase-builder",
       "@type": "kto:Tool",
       "skos:prefLabel": "Briefcase Builder",
