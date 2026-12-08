@@ -57419,6 +57419,92 @@
       ]
     },
     {
+      "@id": "kt:einstein-discovery-rest-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Einstein Discovery REST API",
+      "skos:definition": "The REST API (also called Einstein Prediction Service) under /services/data/vXX.X/smartdatadiscovery/ that returns Einstein Discovery predictions, top factors and suggested improvements for records or raw rows, and manages prediction definitions, models, bulk scoring jobs, model refresh jobs and prediction history.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Predictions (Einstein Discovery REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/einstein-discovery/guide/bi-edd-prediction-service-predict.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Einstein Discovery REST API Examples (Einstein Discovery REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/einstein-discovery/guide/einstein-discovery-examples.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Predictions with REST Requests (Einstein Prediction Service)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-prediction-service/get-predictions-with-rest-requests",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Einstein Prediction Service (Einstein Prediction Service)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-prediction-service/get-to-know-einstein-prediction-service",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/einstein-discovery-rest-api.md",
+      "skos:altLabel": [
+        "Einstein Prediction Service",
+        "Einstein Prediction Service REST API",
+        "Smart Data Discovery REST API",
+        "smartdatadiscovery API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:rest-api"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-discovery"
+        },
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:einstein-prediction-builder"
+        },
+        {
+          "@id": "kt:reports-and-dashboards-rest-api"
+        },
+        {
+          "@id": "kt:connect-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:enterprise-service-bus",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Enterprise Service Bus",
