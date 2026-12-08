@@ -1015,6 +1015,96 @@
       ]
     },
     {
+      "@id": "kt:business-architecture",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Business Architecture",
+      "skos:definition": "The architecture domain that models what an organization does and how it delivers value (capabilities, value streams, information and organization structure) and ties them to business goals; in TOGAF it is ADM Phase B, and on Salesforce programs it is the layer that capability maps and value-stream work anchor product decisions to.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "TOGAF 9: Phase B: Business Architecture",
+          "dcterms:publisher": "The Open Group",
+          "schema:url": "https://pubs.opengroup.org/architecture/togaf9-doc/m/chap07.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "TOGAF 9: Definitions",
+          "dcterms:publisher": "The Open Group",
+          "schema:url": "https://pubs.opengroup.org/architecture/togaf9-doc/arch/chap03.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "TOGAF Series Guide to Business Capabilities",
+          "dcterms:publisher": "The Open Group",
+          "schema:url": "https://pubs.opengroup.org/togaf-standard/business-architecture/business-capabilities.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "TOGAF Series Guide to Value Streams",
+          "dcterms:publisher": "The Open Group",
+          "schema:url": "https://pubs.opengroup.org/togaf-standard/business-architecture/value-streams.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Capability Map (Reference Diagrams)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/reference-diagrams/guide/section-capability-map",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Design a Business Capability Map (Diagramming Essentials)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/diagramming-essentials/design-a-business-capability-map",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/business-architecture.md",
+      "skos:altLabel": [
+        "business architecture domain",
+        "TOGAF Phase B",
+        "Phase B Business Architecture",
+        "business architect discipline"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:enterprise-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:capability-maps"
+        },
+        {
+          "@id": "kt:value-streams"
+        },
+        {
+          "@id": "kt:value-stream-mapping"
+        },
+        {
+          "@id": "kt:business-process-mapping"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:togaf"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        },
+        {
+          "@id": "kt:business-analyst"
+        }
+      ]
+    },
+    {
       "@id": "kt:business-case",
       "@type": "kto:Concept",
       "skos:prefLabel": "Business Case",
