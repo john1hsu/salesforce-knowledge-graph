@@ -21375,6 +21375,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2000/01/rdf-schema#label> "Session Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#altLabel> "Auth.SessionManagement" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#altLabel> "AuthSession object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#altLabel> "AuthSession" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#altLabel> "Session Management page" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#altLabel> "active user sessions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#altLabel> "end user sessions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#definition> "The Setup page and underlying AuthSession object through which Salesforce exposes every active user session in an org, letting admins inspect session type, login type, source IP, parent session and expiry, and end a session so the user has to authenticate again." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#prefLabel> "Session Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-flows> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-token-revocation-and-introspection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-security-levels> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-settings> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-settings> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#instanceOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-security-levels> <http://purl.org/dc/terms/created> "2026-11-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-security-levels> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-security-levels> <http://www.w3.org/2000/01/rdf-schema#label> "Session Security Levels" .
@@ -43446,6 +43475,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/service-cloud/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/service-cloud/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "news" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/service-cloud/s6> <https://schema.org/url> "https://www.salesforce.com/tw/products/service-cloud/overview/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> <http://purl.org/dc/terms/title> "View User Session Information on the Session Management Page" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.security_user_session_info.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s2> <http://purl.org/dc/terms/title> "AuthSession | Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_authsession.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s3> <http://purl.org/dc/terms/title> "SessionManagement Class | Apex Reference Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apex/apex_class_Auth_SessionManagement.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s4> <http://purl.org/dc/terms/title> "Session Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.security_overview_sessions.htm&amp=&type=5" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-security-levels/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-security-levels/s1> <http://purl.org/dc/terms/title> "Session Security" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-security-levels/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

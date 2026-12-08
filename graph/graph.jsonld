@@ -53456,6 +53456,98 @@
       ]
     },
     {
+      "@id": "kt:session-management",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Session Management",
+      "skos:definition": "The Setup page and underlying AuthSession object through which Salesforce exposes every active user session in an org, letting admins inspect session type, login type, source IP, parent session and expiry, and end a session so the user has to authenticate again.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "View User Session Information on the Session Management Page",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.security_user_session_info.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AuthSession | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_authsession.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SessionManagement Class | Apex Reference Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apex/apex_class_Auth_SessionManagement.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Session Security",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.security_overview_sessions.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/session-management.md",
+      "skos:altLabel": [
+        "Session Management page",
+        "AuthSession",
+        "AuthSession object",
+        "active user sessions",
+        "end user sessions",
+        "Auth.SessionManagement"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:session-settings"
+        },
+        {
+          "@id": "kt:session-security-levels"
+        },
+        {
+          "@id": "kt:login-history"
+        },
+        {
+          "@id": "kt:login-flows"
+        },
+        {
+          "@id": "kt:oauth-token-revocation-and-introspection"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:instanceOf": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:account-takeover"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:login-history"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:session-settings"
+        }
+      ]
+    },
+    {
       "@id": "kt:session-security-levels",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Session Security Levels",
