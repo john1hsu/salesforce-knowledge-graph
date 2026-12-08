@@ -1983,6 +1983,28 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Safe Navigation Operator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#altLabel> "?. operator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex null-safe operator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#altLabel> "null-safe navigation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#altLabel> "safe navigation operator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#definition> "The Apex ?. operator, which short-circuits a method, field, relationship or SOQL chain to null when the expression on its left is null, instead of throwing a NullPointerException." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex Safe Navigation Operator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-exceptions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/null-coalescing-operator> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/static-soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-safe-navigation-operator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-schema-describe-methods> <http://purl.org/dc/terms/created> "2026-11-30" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-schema-describe-methods> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-schema-describe-methods> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Schema Describe Methods" .
@@ -24427,6 +24449,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-rest-services/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-rest-services/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-rest-services/s5> <https://schema.org/url> "https://trailhead.salesforce.com/en/content/learn/modules/apex_integration_services/apex_integration_webservices" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Safe Navigation Operator (Winter '27)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_SafeNavigationOperator.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s2> <http://purl.org/dc/terms/title> "Apex Developer Guide: Null Coalescing Operator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_NullCoalescingOperator.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s3> <http://purl.org/dc/terms/title> "Apex Developer Guide: Safe Navigation Operator (Winter '21, API version 50.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.228.0.apexcode.meta/apexcode/langCon_apex_SafeNavigationOperator.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s4> <http://purl.org/dc/terms/publisher> "Salesforce News & Insights" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s4> <http://purl.org/dc/terms/title> "Winter '21 Is Live: See What's Included This Release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "news" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-safe-navigation-operator/s4> <https://schema.org/url> "https://www.salesforce.com/news/?p=41831" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-schema-describe-methods/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-schema-describe-methods/s1> <http://purl.org/dc/terms/title> "Apex Reference Guide: Schema Class" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-schema-describe-methods/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

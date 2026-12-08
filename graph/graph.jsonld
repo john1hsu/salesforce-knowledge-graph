@@ -36219,6 +36219,73 @@
       ]
     },
     {
+      "@id": "kt:apex-safe-navigation-operator",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Safe Navigation Operator",
+      "skos:definition": "The Apex ?. operator, which short-circuits a method, field, relationship or SOQL chain to null when the expression on its left is null, instead of throwing a NullPointerException.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Safe Navigation Operator (Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_SafeNavigationOperator.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Null Coalescing Operator",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_NullCoalescingOperator.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Safe Navigation Operator (Winter '21, API version 50.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.228.0.apexcode.meta/apexcode/langCon_apex_SafeNavigationOperator.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Winter '21 Is Live: See What's Included This Release",
+          "dcterms:publisher": "Salesforce News & Insights",
+          "schema:url": "https://www.salesforce.com/news/?p=41831",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/development/apex-safe-navigation-operator.md",
+      "skos:altLabel": [
+        "safe navigation operator",
+        "?. operator",
+        "Apex null-safe operator",
+        "null-safe navigation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:null-coalescing-operator"
+        },
+        {
+          "@id": "kt:static-soql"
+        },
+        {
+          "@id": "kt:object-relationships"
+        },
+        {
+          "@id": "kt:custom-exceptions"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soql"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-schema-describe-methods",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex Schema Describe Methods",
