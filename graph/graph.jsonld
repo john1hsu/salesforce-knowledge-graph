@@ -55731,6 +55731,90 @@
       ]
     },
     {
+      "@id": "kt:amazon-route-53",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Amazon Route 53",
+      "skos:definition": "Amazon Web Services' managed DNS service for domain registration, DNS routing and health checking; in Salesforce integrations it supplies the private hosted zone that resolves an org's My Domain hostname to a Private Connect endpoint inside the customer's VPC.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What is Amazon Route 53? (Amazon Route 53 Developer Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Amazon Route 53 concepts (Amazon Route 53 Developer Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/route-53-concepts.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Considerations when working with a private hosted zone (Amazon Route 53 Developer Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zone-private-considerations.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "What is Route 53 VPC Resolver? (Amazon Route 53 Developer Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Establish an Inbound Connection with AWS",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=private_connect_inbound_aws.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Provision and Use Inbound Connections (Private Connect Inbound Connections)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/private-connect-inbound-connections/provision-and-use-inbound-connections",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/amazon-route-53.md",
+      "skos:altLabel": [
+        "Route 53",
+        "AWS Route 53",
+        "Route 53 private hosted zone",
+        "Route 53 VPC Resolver"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:aws-direct-connect"
+        },
+        {
+          "@id": "kt:hyperforce"
+        },
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:aws-privatelink"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-private-connect"
+        }
+      ]
+    },
+    {
       "@id": "kt:anypoint-monitoring",
       "@type": "kto:Tool",
       "skos:prefLabel": "Anypoint Monitoring",
