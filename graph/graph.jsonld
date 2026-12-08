@@ -23852,6 +23852,94 @@
       ]
     },
     {
+      "@id": "kt:data-360-real-time-layer",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Data 360 Real-Time Layer",
+      "skos:definition": "The millisecond-latency processing tier of Data 360 (formerly Data Cloud) that ingests web, mobile and streaming Ingestion API events into real-time data graphs and runs real-time identity resolution, calculated insights, segments and data actions on them, alongside the slower batch and streaming lakehouse layer.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore Real-Time Features in Data 360",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/real-time-use-cases-in-data-cloud/explore-real-time-features-in-data-cloud",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Real-Time Ingestion (Data 360 Ingestion API Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360a-real-time-ingestion-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Data Graphs",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-graphs-in-data-cloud/get-to-know-data-graphs-1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How to Power Customer Experiences with AI and Sub-Sec E2E Real-Time Data Sync",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/eu/blog/sub-second-real-time/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Enhancing Customer Experiences with Real-Time Identity Resolution at Salesforce",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/real-time-identity-resolution/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+      "skos:altLabel": [
+        "real-time layer",
+        "Data Cloud real-time layer",
+        "Sub-Second Real-Time",
+        "SSRT",
+        "Data 360 sub-second real-time",
+        "real-time features in Data 360"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:streaming-insights"
+        },
+        {
+          "@id": "kt:salesforce-interactions-sdk"
+        },
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:data-cloud-segmentation"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-graphs"
+        },
+        {
+          "@id": "kt:identity-resolution"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:ingestion-api"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:data-actions"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-tagging-and-classification",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data 360 Tagging and Classification",

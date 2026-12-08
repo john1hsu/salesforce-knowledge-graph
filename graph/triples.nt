@@ -6310,6 +6310,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-query-editor> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-sql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-query-editor> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-query-editor> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2000/01/rdf-schema#label> "Data 360 Real-Time Layer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#altLabel> "Data 360 sub-second real-time" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#altLabel> "Data Cloud real-time layer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#altLabel> "SSRT" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#altLabel> "Sub-Second Real-Time" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#altLabel> "real-time features in Data 360" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#altLabel> "real-time layer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#definition> "The millisecond-latency processing tier of Data 360 (formerly Data Cloud) that ingests web, mobile and streaming Ingestion API events into real-time data graphs and runs real-time identity resolution, calculated insights, segments and data actions on them, alongside the slower batch and streaming lakehouse layer." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#prefLabel> "Data 360 Real-Time Layer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud-segmentation> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-interactions-sdk> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/streaming-insights> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-graphs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/identity-resolution> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-actions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/ingestion-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-real-time-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-tagging-and-classification> <http://purl.org/dc/terms/created> "2026-12-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-tagging-and-classification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-tagging-and-classification> <http://www.w3.org/2000/01/rdf-schema#label> "Data 360 Tagging and Classification" .
@@ -28616,6 +28644,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-query-editor/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-query-editor/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-query-editor/s7> <https://schema.org/url> "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/query-logs-queryeditor.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s1> <http://purl.org/dc/terms/title> "Explore Real-Time Features in Data 360" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/real-time-use-cases-in-data-cloud/explore-real-time-features-in-data-cloud" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s2> <http://purl.org/dc/terms/title> "Real-Time Ingestion (Data 360 Ingestion API Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360a-real-time-ingestion-api.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s3> <http://purl.org/dc/terms/title> "Get to Know Data Graphs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/data-graphs-in-data-cloud/get-to-know-data-graphs-1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s4> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s4> <http://purl.org/dc/terms/title> "How to Power Customer Experiences with AI and Sub-Sec E2E Real-Time Data Sync" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s4> <https://schema.org/url> "https://www.salesforce.com/eu/blog/sub-second-real-time/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s5> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s5> <http://purl.org/dc/terms/title> "Enhancing Customer Experiences with Real-Time Identity Resolution at Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-real-time-layer/s5> <https://schema.org/url> "https://www.salesforce.com/blog/real-time-identity-resolution/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-tagging-and-classification/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-tagging-and-classification/s1> <http://purl.org/dc/terms/title> "Design Your Governance Strategy (Data 360 Data Governance Strategies)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-tagging-and-classification/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
