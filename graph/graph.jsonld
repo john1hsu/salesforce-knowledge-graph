@@ -4020,6 +4020,104 @@
       ]
     },
     {
+      "@id": "kt:requirements-traceability-matrix",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Requirements Traceability Matrix",
+      "skos:definition": "A table that links each requirement, by a unique ID, to the artefacts that realize and verify it (user stories, design elements, metadata changes, test cases and deployments), so a Salesforce team can prove coverage, find orphaned work and assess the impact of a change in either direction.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "traceability matrix - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/traceability_matrix",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "traceability - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/traceability",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "SWE-059 - Bidirectional Traceability Between Software Requirements and Software Design",
+          "dcterms:publisher": "NASA Software Engineering Handbook",
+          "schema:url": "https://swehb.nasa.gov/display/SWEHBVB/SWE-059+-+Bidirectional+Traceability+Between+Software+Requirements+and+Software+Design",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Construct a User Story (User Story Creation)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/user-story-creation/construct-a-user-story",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How DevOps Center Keeps Track of User Changes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.devops_center_dev.meta/devops_center_dev/devops_center_dev_workitem.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create and Assign Work Items to Track Changes (Lifecycle Center Setup)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/devops-center-setup/create-and-assign-a-work-item",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/requirements-traceability-matrix.md",
+      "skos:altLabel": [
+        "RTM",
+        "traceability matrix",
+        "requirements trace matrix",
+        "bidirectional traceability matrix"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:requirements-engineering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:requirements-gathering"
+        },
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:devops-center"
+        },
+        {
+          "@id": "kt:solution-design-document"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:business-analyst"
+        },
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:source-tracking"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:raci-matrix"
+        }
+      ]
+    },
+    {
       "@id": "kt:risk-and-assumption-logs",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Risk and Assumption Logs",
