@@ -2812,6 +2812,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/archiving-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "architecture-practice" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/archiving-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/archiving-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2000/01/rdf-schema#label> "Asset Hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "asset hierarchies" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "child assets" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "parent asset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "root asset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "view asset hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/self-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#definition> "The parent-child structure Salesforce builds among Asset records through the Parent Asset field, with a read-only root asset and calculated asset level, so that a machine and its components can be tracked and serviced as one unit." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Asset Hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/entitlement-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hierarchical-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/work-orders> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/maintenance-plans> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://purl.org/dc/terms/created> "2026-12-05" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-token-flow> <http://www.w3.org/2000/01/rdf-schema#label> "OAuth 2.0 Asset Token Flow" .
@@ -25204,6 +25229,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/archiving-strategy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/archiving-strategy/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/archiving-strategy/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_archivepolicydefinition.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s1> <http://purl.org/dc/terms/title> "Field Service Maintenance: Track Customer Assets (unit)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/field_service_maint/field_service_maint_assets" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s2> <http://purl.org/dc/terms/title> "Consumer Goods Cloud Developer Guide: Asset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.retail_api.meta/retail_api/sforce_api_objects_asset.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s3> <http://purl.org/dc/terms/title> "Salesforce Field Reference Guide: Asset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-hierarchy/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.226.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_Asset.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> <http://purl.org/dc/terms/title> "OAuth 2.0 Asset Token Flow for Securing Connected Devices" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/asset-token-flow/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

@@ -27932,6 +27932,77 @@
       ]
     },
     {
+      "@id": "kt:asset-hierarchy",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Asset Hierarchy",
+      "skos:definition": "The parent-child structure Salesforce builds among Asset records through the Parent Asset field, with a read-only root asset and calculated asset level, so that a machine and its components can be tracked and serviced as one unit.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Field Service Maintenance: Track Customer Assets (unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/field_service_maint/field_service_maint_assets",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Consumer Goods Cloud Developer Guide: Asset",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.retail_api.meta/retail_api/sforce_api_objects_asset.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Field Reference Guide: Asset",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.226.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_Asset.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/asset-hierarchy.md",
+      "skos:altLabel": [
+        "asset hierarchies",
+        "parent asset",
+        "child assets",
+        "view asset hierarchy",
+        "root asset"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:self-relationships"
+        },
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:account-hierarchy"
+        },
+        {
+          "@id": "kt:hierarchical-relationships"
+        },
+        {
+          "@id": "kt:field-service"
+        },
+        {
+          "@id": "kt:work-orders"
+        },
+        {
+          "@id": "kt:entitlement-management"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:field-service"
+        },
+        {
+          "@id": "kt:maintenance-plans"
+        }
+      ]
+    },
+    {
       "@id": "kt:auto-number-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Auto-Number Fields",
