@@ -79012,6 +79012,93 @@
       ]
     },
     {
+      "@id": "kt:phishing",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Phishing",
+      "skos:definition": "A social-engineering attack in which a criminal poses as a trusted party in email, text, voice or web communication to steal credentials or sensitive data or to plant malware; for Salesforce orgs the main defences are user awareness, DMARC-protected mail domains and phishing-resistant MFA, which Salesforce now enforces for privileged users.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-08",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "phishing (Glossary)",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/phishing",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Phishing Guidance: Stopping the Attack Cycle at Phase One",
+          "dcterms:publisher": "CISA, NSA, FBI and MS-ISAC",
+          "schema:url": "https://media.defense.gov/2023/Oct/18/2003322402/-1/-1/1/CSI-PHISHING-GUIDANCE.PDF",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Improving Workplace Cybersecurity Awareness (Security Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/security_basics/security_basics_threats",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Protect Yourself From Sophisticated Email Attacks (Cybersecurity Training for Executives)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/executive-security-awareness/protect-yourself-from-sophisticated-email-attacks",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare Your Org for Salesforce MFA Enforcement",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2026/prepare-your-org-for-salesforce-mfa-enforcement",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Contact Security",
+          "dcterms:publisher": "Salesforce Security",
+          "schema:url": "https://security.salesforce.com/contact/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/phishing.md",
+      "skos:altLabel": [
+        "phishing attack",
+        "credential phishing",
+        "spear phishing",
+        "whaling",
+        "smishing",
+        "vishing"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:social-engineering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:email-spoofing"
+        },
+        {
+          "@id": "kt:lookalike-domains"
+        },
+        {
+          "@id": "kt:dmarc"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        },
+        {
+          "@id": "kt:security-keys"
+        },
+        {
+          "@id": "kt:passkeys"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:account-takeover"
+        }
+      ]
+    },
+    {
       "@id": "kt:principle-of-least-privilege",
       "@type": "kto:Concept",
       "skos:prefLabel": "Principle of Least Privilege",
