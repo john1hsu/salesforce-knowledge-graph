@@ -55354,6 +55354,84 @@
       ]
     },
     {
+      "@id": "kt:third-party-account-links",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Third-Party Account Links",
+      "skos:definition": "The records Salesforce keeps when a user signs in or connects through an external authentication provider, exposed as the read-only ThirdPartyAccountLink object, which admins query to see which external identities are linked to which users and revoke them with the Apex method Auth.AuthToken.revokeAccess().",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ThirdPartyAccountLink | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_thirdpartyaccountlink.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AuthToken Class | Apex Reference Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_class_Auth_AuthToken.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 7009: OAuth 2.0 Token Revocation",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc7009",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/identity/third-party-account-links.md",
+      "skos:altLabel": [
+        "ThirdPartyAccountLink",
+        "ThirdPartyAccountLink object",
+        "third-party account link",
+        "linked social accounts",
+        "auth provider account links"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:social-sign-on"
+        },
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:openid-connect-authentication-providers"
+        },
+        {
+          "@id": "kt:custom-authentication-providers"
+        },
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:oauth-token-revocation-and-introspection"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:registration-handler"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:auth-token-class"
+        }
+      ]
+    },
+    {
       "@id": "kt:time-based-one-time-password",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Time-Based One-Time Password",
