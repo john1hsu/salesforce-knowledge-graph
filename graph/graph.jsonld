@@ -24831,6 +24831,89 @@
       ]
     },
     {
+      "@id": "kt:data-360-sandboxes",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Data 360 Sandboxes",
+      "skos:definition": "Support for running Data 360 (formerly Data Cloud) inside Salesforce sandboxes, where the sandbox receives a copy of the production org's Data 360 configuration but none of its Data 360 data, so teams can build and test before promoting.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "How to Set Up Your Data 360 Sandbox for Success (Data 360 Sandboxes)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-360-sandboxes/set-up-your-data-360-sandbox",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Refresh and Synchronize Your Data 360 Sandbox Effectively (Data 360 Sandboxes, Japanese edition)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ja/content/learn/modules/data-360-sandboxes/refresh-and-synchronize-your-data-360-sandbox",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Data Cloud in Sandbox Environments Is Now GA",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/01/data-cloud-in-sandbox-environments",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+      "skos:altLabel": [
+        "Data 360 sandbox",
+        "Data Cloud sandboxes",
+        "Data Cloud in sandbox environments",
+        "Data 360 in sandboxes"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-kits"
+        },
+        {
+          "@id": "kt:data-streams"
+        },
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:identity-resolution"
+        },
+        {
+          "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:digital-wallet"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-cloud-one"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-tagging-and-classification",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data 360 Tagging and Classification",
