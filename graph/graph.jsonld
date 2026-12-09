@@ -1453,6 +1453,88 @@
       ]
     },
     {
+      "@id": "kt:change-control-board",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Change Control Board",
+      "skos:definition": "The small, chartered group with authority to review, approve, defer or reject proposed changes to a system's baseline. In a Salesforce program it is the gate that weighs each org change's risk and security impact before release, separates who builds a change from who approves it, and records every decision.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Discover the Change Management Lifecycle (Change Management in Agentforce IT Service)",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/change-management-in-agentforce-it-service/discover-the-change-request-management-lifecycle",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore the Release Process (Release Management in Agentforce IT Service)",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/release-management-in-agentforce-it-service/explore-the-release-process",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "configuration control board (Glossary)",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/configuration_control_board",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "SP 800-128: Guide for Security-Focused Configuration Management of Information Systems",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-128.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "SWE-082 - Authorizing Changes (NASA Software Engineering Handbook)",
+          "dcterms:publisher": "NASA",
+          "schema:url": "https://swehb.nasa.gov/display/SWEHBVB/SWE-082+-+Authorizing+Changes",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/change-control-board.md",
+      "skos:altLabel": [
+        "CCB",
+        "configuration control board",
+        "change advisory board",
+        "CAB",
+        "change board"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        },
+        {
+          "@id": "kt:it-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:design-authority"
+        },
+        {
+          "@id": "kt:system-security-plan"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:steering-committee"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:security-impact-analysis"
+        }
+      ]
+    },
+    {
       "@id": "kt:change-management-and-adoption",
       "@type": "kto:Concept",
       "skos:prefLabel": "Change Management and Adoption",
