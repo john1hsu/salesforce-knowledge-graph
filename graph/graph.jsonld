@@ -10671,6 +10671,92 @@
       ]
     },
     {
+      "@id": "kt:flow-screen-sections-and-columns",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Screen Sections and Columns",
+      "skos:definition": "The Section screen component in Flow Builder, which splits a screen flow screen into one to four side-by-side columns sized on a 12-unit grid, can carry a header (and so collapse at runtime), and acts as a container that takes a single visibility rule for everything inside it.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Improve Screens: Buttons, Layouts, and Data Quality",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/screen-flows/improve-the-look-and-feel-of-your-screens",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn MOAR in Summer '21 with Salesforce Flow",
+          "dcterms:publisher": "Salesforce Admins Blog (Sam Reynard)",
+          "schema:url": "https://admin.salesforce.com/blog/2021/learn-moar-in-summer-21-with-salesforce-flow",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Improve Screen Flow Usability and Accessibility for All Users",
+          "dcterms:publisher": "Trailhead (Spanish locale)",
+          "schema:url": "https://trailhead.salesforce.com/es/content/learn/modules/accessible-salesforce-customizations/enhance-screen-flow-structure-and-usability",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Flow (Metadata Types)",
+          "dcterms:publisher": "Salesforce Developers (Metadata API Developer Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-flow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Collapsible Sections in Screen Flow",
+          "dcterms:publisher": "Automation Champion (Rakesh Gupta)",
+          "schema:url": "https://automationchampion.com/2022/04/24/configure-collapsible-sections-in-screen-flow/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/flow-screen-sections-and-columns.md",
+      "skos:altLabel": [
+        "Section screen component",
+        "Flow Section component",
+        "multicolumn flow screens",
+        "collapsible screen flow sections"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:repeater-screen-component"
+        },
+        {
+          "@id": "kt:screen-actions"
+        },
+        {
+          "@id": "kt:custom-flow-screen-components"
+        },
+        {
+          "@id": "kt:dynamic-forms"
+        },
+        {
+          "@id": "kt:digital-accessibility"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-stages",
       "@type": "kto:Feature",
       "skos:prefLabel": "Flow Stages",
