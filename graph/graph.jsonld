@@ -18585,6 +18585,110 @@
       ]
     },
     {
+      "@id": "kt:revenue-intelligence",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Revenue Intelligence",
+      "skos:definition": "Sales Cloud add-on that bundles Revenue Insights dashboards, Pipeline Inspection, forecasting and Einstein deal predictions on top of CRM Analytics, so sales teams can forecast revenue, keep the pipeline healthy and see which deals need attention.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with Revenue Intelligence (Introduction to Revenue Intelligence for Sales Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/introduction-to-revenue-intelligence-for-sales-cloud/get-started-with-revenue-intelligence",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enable and Configure Revenue Intelligence",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/enable-and-configure-revenue-intelligence",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Revenue Intelligence Pricing",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/sales/revenue-intelligence/pricing/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Revenue Intelligence Platform by Sales Cloud",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/sales/revenue-intelligence/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "What Is Revenue Intelligence? A Complete Guide",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://salesforce.com/blog/revenue-intelligence",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Help Sellers Succeed with Sales Cloud Pipeline Inspection",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2024/help-sellers-succeed-with-sales-cloud-pipeline-inspection",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/revenue-intelligence.md",
+      "skos:altLabel": [
+        "Salesforce Revenue Intelligence",
+        "Sales Cloud Revenue Intelligence",
+        "Revenue Intelligence for Sales Cloud"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:pipeline-inspection"
+        },
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:einstein-opportunity-scoring"
+        },
+        {
+          "@id": "kt:einstein-activity-capture"
+        },
+        {
+          "@id": "kt:tableau"
+        },
+        {
+          "@id": "kt:einstein-discovery"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:pipeline-inspection"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:collaborative-forecasts"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:crm-analytics"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:role-hierarchy"
+        }
+      ]
+    },
+    {
       "@id": "kt:sales-cloud-consultant-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Agentforce Sales Consultant Certification",
