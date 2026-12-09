@@ -76646,6 +76646,82 @@
       ]
     },
     {
+      "@id": "kt:authenticated-received-chain",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Authenticated Received Chain (ARC)",
+      "skos:definition": "An experimental IETF protocol (RFC 8617) that lets each mail intermediary, such as a forwarder or mailing list, record and sign the authentication results it saw on arrival, so a later receiver can still judge a message whose SPF, DKIM or DMARC checks broke in transit.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 8617: The Authenticated Received Chain (ARC) Protocol",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc8617",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 7960: Interoperability Issues between DMARC and Indirect Email Flows",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc7960.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Closing a critical gap in email authentication",
+          "dcterms:publisher": "IETF Blog",
+          "schema:url": "https://www.ietf.org/blog/arc/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Configure trusted ARC sealers (Microsoft Defender for Office 365)",
+          "dcterms:publisher": "Microsoft Learn",
+          "schema:url": "https://learn.microsoft.com/en-us/defender-office-365/email-authentication-arc-configure",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Replay Resistant Authenticated Receiver Chain (draft-chuang-replay-resistant-arc-11)",
+          "dcterms:publisher": "IETF Internet-Draft archive",
+          "schema:url": "https://www.ietf.org/archive/id/draft-chuang-replay-resistant-arc-11.html",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/authenticated-received-chain.md",
+      "skos:altLabel": [
+        "ARC",
+        "ARC protocol",
+        "RFC 8617",
+        "ARC sealing",
+        "ARC-Seal"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-authentication"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dmarc"
+        },
+        {
+          "@id": "kt:email-to-case"
+        },
+        {
+          "@id": "kt:email-relay"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:email-authentication"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:domainkeys-identified-mail"
+        }
+      ]
+    },
+    {
       "@id": "kt:classic-encryption",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Classic Encryption",
