@@ -35733,6 +35733,80 @@
       ]
     },
     {
+      "@id": "kt:apex-access-modifiers",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Access Modifiers",
+      "skos:definition": "The Apex keywords private, protected, public and global, which control how far a class, method or variable is visible: within its class, to subclasses and inner classes, within its package or namespace, or to any Apex code anywhere.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Access Modifiers (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_access_modifiers.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Apex Class Definition (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_defining.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Best Practices for Using Global Apex in Managed Packages",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_manpkgs_global_best_practices.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Second-Generation Managed Packaging Developer Guide: Namespace-Based Visibility for Apex Classes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/sfdx-dev-dev2gp-namespace-visibility.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/apex-access-modifiers.md",
+      "skos:altLabel": [
+        "Apex access modifier",
+        "private protected public global",
+        "global access modifier",
+        "Apex visibility modifiers",
+        "public vs global in Apex"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-inheritance-and-virtual-classes"
+        },
+        {
+          "@id": "kt:apex-interfaces"
+        },
+        {
+          "@id": "kt:namespaceaccessible-annotation"
+        },
+        {
+          "@id": "kt:apex-static-and-instance-members"
+        },
+        {
+          "@id": "kt:apex-security-with-sharing"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:second-generation-managed-packages"
+        },
+        {
+          "@id": "kt:apex-soap-web-services"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-callouts",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex Callouts",
