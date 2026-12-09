@@ -23724,6 +23724,105 @@
       ]
     },
     {
+      "@id": "kt:data-360-connect-rest-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Data 360 Connect REST API",
+      "skos:definition": "The family of Connect REST API resources (under the ssot path) for building custom solutions on Data 360: querying data and profiles, configuring data streams, data model objects, identity resolution and transforms, and running segments, activations, calculated insights and data actions through the org's My Domain.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Data 360 Connect REST API (overview)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/connectapi/overview",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Data 360 Connect API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/connectapi/guide",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Custom App Development (Data 360 Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-dev/guide/custom-app-dev.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Cloud Calculated Insight, Run (Connect REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.246.0.chatterapi.meta/chatterapi/connect_resources_calculated_insight_run.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data 360 MCP Server (Hosted MCP Servers)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/data360-mcp.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+      "skos:altLabel": [
+        "Data Cloud Connect REST API",
+        "Data 360 Connect API",
+        "Data Cloud Connect API",
+        "Connect REST API for Data 360",
+        "ssot resources"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:connect-api"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-360-query-api"
+        },
+        {
+          "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:identity-resolution"
+        },
+        {
+          "@id": "kt:data-streams"
+        },
+        {
+          "@id": "kt:data-kits"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:ingestion-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:my-domain"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-hosted-mcp-servers"
+        },
+        {
+          "@id": "kt:data-cloud-activation"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-data-explorer",
       "@type": "kto:Tool",
       "skos:prefLabel": "Data Explorer (Data 360)",
