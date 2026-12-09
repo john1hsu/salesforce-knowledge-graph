@@ -48830,6 +48830,98 @@
       ]
     },
     {
+      "@id": "kt:web-console",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Web Console",
+      "skos:definition": "Salesforce's lightweight in-org IDE, built on VS Code for the Web with the Salesforce extensions, for quick Apex and LWC edits, SOQL queries, Anonymous Apex, tests and debug logs straight from Setup; it succeeds the Developer Console and keeps Apex read-only in production.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Announcing General Availability: Web Console – Your Modern In-Browser IDE",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/09/announcing-general-availability-web-console-your-modern-in-browser-ide",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Introduction to Web Console",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/webconsole/guide/what-is-web-console.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Agentforce Vibes IDE Vs Web Console",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/webconsole/guide/af-vs-web.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Frequently Asked Questions (Web Console)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/webconsole/guide/faq.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Troubleshooting (Web Console)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/webconsole/guide/troubleshooting.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introducing Web Console (Beta): Code Where You Build on Salesforce",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/04/introducing-web-console-beta-code-where-you-build-on-salesforce",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/web-console.md",
+      "skos:altLabel": [
+        "Salesforce Web Console",
+        "Web Console IDE",
+        "Salesforce in-browser IDE"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:developer-console"
+        },
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        },
+        {
+          "@id": "kt:api-access-control"
+        }
+      ]
+    },
+    {
       "@id": "kt:account-manager",
       "@type": "kto:Tool",
       "skos:prefLabel": "Account Manager",
