@@ -9017,6 +9017,28 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://purl.org/dc/terms/created> "2026-12-09" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2000/01/rdf-schema#label> "Email Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2004/02/skos/core#altLabel> "email protection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2004/02/skos/core#altLabel> "securing email" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2004/02/skos/core#altLabel> "trustworthy email" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2004/02/skos/core#definition> "The set of controls that protect email's integrity, confidentiality and availability: sending-domain authentication (SPF, DKIM, DMARC), transport encryption between mail servers (STARTTLS, DANE, MTA-STS) and message-level signing or encryption (S/MIME, OpenPGP); in Salesforce it shows up in sender authentication and in the TLS settings of email relay." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2004/02/skos/core#prefLabel> "Email Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/phishing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://purl.org/dc/terms/created> "2026-12-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> <http://www.w3.org/2000/01/rdf-schema#label> "Email Spoofing" .
@@ -31953,6 +31975,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-relay/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000382640" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s1> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s1> <http://purl.org/dc/terms/title> "NIST SP 800-177 Rev. 1: Trustworthy Email" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s1> <https://schema.org/url> "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s2> <http://purl.org/dc/terms/title> "RFC 8461: SMTP MTA Strict Transport Security (MTA-STS)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s2> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc8461.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s3> <http://purl.org/dc/terms/publisher> "CISA" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s3> <http://purl.org/dc/terms/title> "BOD 18-01: Enhance Email and Web Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s3> <https://schema.org/url> "https://cisa.gov/binding-operational-directive-18-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s4> <http://purl.org/dc/terms/title> "Set Up Email Relay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-security/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://purl.org/dc/terms/title> "RFC 7489: Domain-based Message Authentication, Reporting, and Conformance (DMARC)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-spoofing/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

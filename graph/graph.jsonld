@@ -79584,6 +79584,77 @@
       ]
     },
     {
+      "@id": "kt:email-security",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Email Security",
+      "skos:definition": "The set of controls that protect email's integrity, confidentiality and availability: sending-domain authentication (SPF, DKIM, DMARC), transport encryption between mail servers (STARTTLS, DANE, MTA-STS) and message-level signing or encryption (S/MIME, OpenPGP); in Salesforce it shows up in sender authentication and in the TLS settings of email relay.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "NIST SP 800-177 Rev. 1: Trustworthy Email",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 8461: SMTP MTA Strict Transport Security (MTA-STS)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc8461.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "BOD 18-01: Enhance Email and Web Security",
+          "dcterms:publisher": "CISA",
+          "schema:url": "https://cisa.gov/binding-operational-directive-18-01",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Set Up Email Relay",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/email-security.md",
+      "skos:altLabel": [
+        "trustworthy email",
+        "email protection",
+        "securing email"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:information-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:email-relay"
+        },
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:email-authentication"
+        },
+        {
+          "@id": "kt:mta-sts"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:phishing"
+        },
+        {
+          "@id": "kt:email-spoofing"
+        }
+      ]
+    },
+    {
       "@id": "kt:email-spoofing",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Email Spoofing",
