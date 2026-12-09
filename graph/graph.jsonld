@@ -67559,6 +67559,86 @@
       ]
     },
     {
+      "@id": "kt:microservices-architecture",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Microservices Architecture",
+      "skos:definition": "An architectural style that builds an application as a set of small, loosely coupled services, each owning one business capability and its own data, deployed and scaled independently and talking over lightweight protocols; in the Salesforce ecosystem such services typically run off-platform and connect through MuleSoft APIs and events.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Security Strategies for Microservices-based Application Systems: NIST Publishes SP 800-204",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/news/2019/nist-publishes-sp-800-204",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Security strategies for microservices-based application systems (NIST SP 800-204)",
+          "dcterms:publisher": "National Institute of Standards and Technology",
+          "schema:url": "https://www.nist.gov/publications/security-strategies-microservices-based-application-systems-0",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Towards an Understanding of Microservices",
+          "dcterms:publisher": "Shadija, Rezai (Sheffield Hallam University) and Hill (University of Huddersfield), arXiv:1709.06912",
+          "schema:url": "https://arxiv.org/pdf/1709.06912",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Microservices: Architecture, Design Principles, and Benefits",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/in/blog/microservice-design-principles/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "MuleSoft Announces Anypoint Service Mesh, Extending the Power of Anypoint Platform to Any Microservice",
+          "dcterms:publisher": "Salesforce News",
+          "schema:url": "https://www.salesforce.com/news/?p=21781",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/microservices-architecture.md",
+      "skos:altLabel": [
+        "microservices",
+        "microservice architecture",
+        "microservices-based application"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:distributed-computing"
+        },
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:service-oriented-architecture"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:kubernetes"
+        },
+        {
+          "@id": "kt:domain-driven-design"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:enterprise-service-bus"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ]
+    },
+    {
       "@id": "kt:multitenancy",
       "@type": "kto:Concept",
       "skos:prefLabel": "Multitenancy",
