@@ -72606,6 +72606,90 @@
       ]
     },
     {
+      "@id": "kt:fedramp-marketplace",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "FedRAMP Marketplace",
+      "skos:definition": "GSA's public, searchable database of cloud service offerings that hold or are pursuing a FedRAMP designation, together with the agencies using them and recognized assessors; agencies use it to find reusable authorization packages, such as Salesforce Government Cloud Plus (FR2003061248).",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The FedRAMP Marketplace (Agency Authorization Playbook)",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/docs/rev5/playbook/agency/authorization/marketplace/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "How does a cloud service provider (CSP) get listed on FedRAMP's Marketplace?",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://help.fedramp.gov/hc/en-us/articles/27703689134107-How-does-a-cloud-service-provider-CSP-get-listed-on-FedRAMP-s-Marketplace",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FedRAMP Marketplace Designations (Brand Guidelines)",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/brand/fedramp-marketplace/marketplace-designations/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "RFC-0021 Expanding the FedRAMP Marketplace",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/rfcs/0021",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Salesforce Government Cloud Plus (FR2003061248) Marketplace listing",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/marketplace/products/FR2003061248/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FedRAMP - Salesforce Government Cloud Plus (High)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://compliance.salesforce.com/en/documents/a005A00000t4NpRQAU",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Department of Justice (agency page 22-021-14)",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://www.fedramp.gov/marketplace/agencies/22-021-14",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/fedramp-marketplace.md",
+      "skos:altLabel": [
+        "marketplace.fedramp.gov",
+        "FedRAMP Marketplace listing",
+        "FedRAMP Marketplace designations"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:fedramp"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:government-cloud-plus"
+        },
+        {
+          "@id": "kt:fedramp-high"
+        },
+        {
+          "@id": "kt:fedramp-20x"
+        },
+        {
+          "@id": "kt:third-party-assessment-organization"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:authority-to-operate"
+        }
+      ]
+    },
+    {
       "@id": "kt:fedramp-significant-change-request",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "FedRAMP Significant Change Request (SCR)",
@@ -72764,6 +72848,9 @@
         },
         {
           "@id": "kt:fedramp-20x"
+        },
+        {
+          "@id": "kt:fedramp-marketplace"
         }
       ],
       "kto:hasPart": [
