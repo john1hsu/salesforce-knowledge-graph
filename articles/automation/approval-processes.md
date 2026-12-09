@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:process-automation]
-related: [kt:record-locking, kt:record-triggered-flow, kt:autolaunched-flow, kt:queues]
+related: [kt:record-locking, kt:record-triggered-flow, kt:autolaunched-flow, kt:queues, kt:delegated-approvers]
 relations:
   - {predicate: configuredVia, object: kt:flow-builder}
   - {predicate: alternativeTo, object: kt:flow-orchestrator}

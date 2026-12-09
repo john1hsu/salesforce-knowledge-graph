@@ -7159,6 +7159,9 @@
         },
         {
           "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:delegated-approvers"
         }
       ],
       "kto:configuredVia": [
@@ -8260,6 +8263,95 @@
       "kto:configuredVia": [
         {
           "@id": "kt:tooling-api"
+        }
+      ]
+    },
+    {
+      "@id": "kt:delegated-approvers",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Delegated Approvers",
+      "skos:definition": "Mechanisms that let another user act on approval requests on an approver's behalf: the long-standing Delegated Approver lookup on the User record used by classic approval processes, and the ApprovalDelegation object (API 68.0) that transfers approval responsibilities to a user, group or queue for a date range.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ApprovalDelegation | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-approvaldelegation.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "User | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-user.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Approval Process Checklist",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.salesforce_approvals_cheatsheet.meta/salesforce_approvals_cheatsheet/approvals_checklist.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Delegated Approver cannot see anything in the 'Items to Approve' list",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385979&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "User Fields",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.user_fields.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Winter '27: 3 New Advanced Approvals Features",
+          "dcterms:publisher": "Nebula Consulting",
+          "schema:url": "https://nebulaconsulting.co.uk/insights/salesforce-winter-27-release-whats-new-for-advanced-approvals-in-revenue-cloud/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/automation/delegated-approvers.md",
+      "skos:altLabel": [
+        "delegated approver",
+        "Delegated Approver field",
+        "DelegatedApproverId",
+        "approval delegation",
+        "ApprovalDelegation",
+        "delegate approvals"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:approval-processes"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:public-groups"
+        },
+        {
+          "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:record-locking"
+        },
+        {
+          "@id": "kt:revenue-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:flow-orchestrator"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:user-management"
         }
       ]
     },

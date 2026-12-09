@@ -2713,6 +2713,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> <http://www.w3.org/2004/02/skos/core#definition> "Salesforce automation that routes a record through one or more approval steps, locking it while it is reviewed and running actions on submission, approval, rejection or recall; built either as a classic approval process or as a Flow Approval Process on the orchestration engine." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> <http://www.w3.org/2004/02/skos/core#prefLabel> "Approval Processes" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/autolaunched-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/queues> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-locking> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-triggered-flow> .
@@ -7689,6 +7690,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-administration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-administration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-administration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://purl.org/dc/terms/created> "2026-12-09" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2000/01/rdf-schema#label> "Delegated Approvers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#altLabel> "ApprovalDelegation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#altLabel> "Delegated Approver field" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#altLabel> "DelegatedApproverId" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#altLabel> "approval delegation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#altLabel> "delegate approvals" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#altLabel> "delegated approver" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#definition> "Mechanisms that let another user act on approval requests on an approver's behalf: the long-standing Delegated Approver lookup on the User record used by classic approval processes, and the ApprovalDelegation object (API 68.0) that transfers approval responsibilities to a user, group or queue for a date range." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#prefLabel> "Delegated Approvers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/public-groups> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/queues> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-locking> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/revenue-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/user-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/user-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-orchestrator> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-approvers> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-authentication> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-authentication> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-authentication> <http://www.w3.org/2000/01/rdf-schema#label> "Delegated Authentication" .
@@ -30482,6 +30511,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-administration/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-administration/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-administration/s5> <https://schema.org/url> "https://www.salesforceben.com/how-to-set-up-a-delegate-administrator-in-salesforce/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s1> <http://purl.org/dc/terms/title> "ApprovalDelegation | Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-approvaldelegation.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s2> <http://purl.org/dc/terms/title> "User | Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-user.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s3> <http://purl.org/dc/terms/title> "Approval Process Checklist" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.salesforce_approvals_cheatsheet.meta/salesforce_approvals_cheatsheet/approvals_checklist.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s4> <http://purl.org/dc/terms/title> "Delegated Approver cannot see anything in the 'Items to Approve' list" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000385979&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s5> <http://purl.org/dc/terms/title> "User Fields" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.user_fields.htm&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s6> <http://purl.org/dc/terms/publisher> "Nebula Consulting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s6> <http://purl.org/dc/terms/title> "Salesforce Winter '27: 3 New Advanced Approvals Features" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-approvers/s6> <https://schema.org/url> "https://nebulaconsulting.co.uk/insights/salesforce-winter-27-release-whats-new-for-advanced-approvals-in-revenue-cloud/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-authentication/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-authentication/s1> <http://purl.org/dc/terms/title> "Delegated Authentication" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delegated-authentication/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
