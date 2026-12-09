@@ -60320,6 +60320,92 @@
       ]
     },
     {
+      "@id": "kt:heroku-postgres",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Heroku Postgres",
+      "skos:definition": "Heroku's managed PostgreSQL database service, attached to apps as the heroku-postgresql add-on, offered in Essential, Advanced and classic Standard, Premium, Private and Shield tiers with continuous protection, followers, rollback and high availability on higher tiers; it is the database Heroku Connect syncs Salesforce data into.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Choosing the Right Heroku Postgres Plan",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.Heroku.com/articles/heroku-postgres-plans",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Heroku Postgres Rollback",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/heroku-postgres-rollback",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Heroku Postgres Follower Databases",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/fast-database-changeovers",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "High Availability on Heroku Postgres",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/heroku-postgres-ha",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Heroku Postgres Data Safety and Continuous Protection",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/heroku-postgres-data-safety-and-continuous-protection",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integrate Salesforce with Heroku via Heroku Connect",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce_heroku_integration/integrating_with_heroku_connect",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/heroku-postgres.md",
+      "skos:altLabel": [
+        "heroku-postgresql add-on",
+        "Heroku PostgreSQL"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:heroku"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-integration"
+        },
+        {
+          "@id": "kt:postgresql"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:heroku"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:heroku-connect"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-connect"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:sql"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Integration Architect Certification",
