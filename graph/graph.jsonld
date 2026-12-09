@@ -2410,6 +2410,83 @@
       ]
     },
     {
+      "@id": "kt:enterprise-architecture",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Enterprise Architecture",
+      "skos:definition": "The discipline of describing an organization's business, data, applications and technology as one whole, with a baseline, a target and a transition plan between them; Salesforce programs in large organizations are scoped, sequenced and governed inside it.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The TOGAF Standard: Introduction and Core Concepts, 3. Core Concepts",
+          "dcterms:publisher": "The Open Group",
+          "schema:url": "https://pubs.opengroup.org/togaf-standard/introduction/chap03.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "enterprise architecture (EA) - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/enterprise_architecture",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "GAO-10-846G, Organizational Transformation: A Framework for Assessing and Improving Enterprise Architecture Management (Version 2.0)",
+          "dcterms:publisher": "U.S. Government Accountability Office",
+          "schema:url": "https://www.gao.gov/assets/a77237.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "federal enterprise architecture (FEA) - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/federal_enterprise_architecture",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Get Support from Salesforce Architects",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-architects/get-support-from-salesforce-architects",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/enterprise-architecture.md",
+      "skos:altLabel": [
+        "EA",
+        "enterprise architecture practice",
+        "enterprise architecture management"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:it-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:system-landscape-diagrams"
+        },
+        {
+          "@id": "kt:current-state-assessment"
+        },
+        {
+          "@id": "kt:org-strategy"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:business-architecture"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:environment-strategy",
       "@type": "kto:Concept",
       "skos:prefLabel": "Environment Strategy",
