@@ -68311,6 +68311,98 @@
       ]
     },
     {
+      "@id": "kt:salesforce-editions",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Salesforce Editions",
+      "skos:definition": "The tiered packages (such as Starter, Professional, Enterprise and Unlimited) in which Salesforce sells an org's capabilities; each org runs on exactly one edition, which sets which features, APIs, customizations and limits are available before any add-ons are bought.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Choosing the Right Salesforce Edition for Your App",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/isv_plan/isv_plan_editions",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Architectural Considerations for Group and Professional Editions (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/isvforce/guide/dev-packages-for-pe-ge.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Salesforce Licenses and Their Types",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-licensing/understand-how-licenses-work",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understanding Salesforce Upgrades and Add-ons",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-licensing/keep-up-with-upgrades-and-addons",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/salesforce-editions.md",
+      "skos:altLabel": [
+        "Salesforce edition tiers",
+        "Group Edition",
+        "Professional Edition",
+        "Enterprise Edition",
+        "Unlimited Edition",
+        "Performance Edition",
+        "Starter Edition"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-licensing"
+        },
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:developer-edition"
+        },
+        {
+          "@id": "kt:licensing-strategy"
+        },
+        {
+          "@id": "kt:user-licenses"
+        },
+        {
+          "@id": "kt:agentexchange"
+        },
+        {
+          "@id": "kt:appexchange-security-review"
+        },
+        {
+          "@id": "kt:record-types"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:object-limits-and-allocations"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:user-licenses"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:permission-set-licenses"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-functions",
       "@type": "kto:Product",
       "skos:prefLabel": "Salesforce Functions",
