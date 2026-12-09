@@ -16152,6 +16152,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://purl.org/dc/terms/created> "2026-12-09" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2000/01/rdf-schema#label> "Opportunity Products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#altLabel> "OpportunityLineItem" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#altLabel> "OpportunityLineItemSchedule" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#altLabel> "opportunity line item" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#altLabel> "opportunity line items" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#altLabel> "opportunity product" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#altLabel> "product schedules" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#definition> "The Sales Cloud standard object (OpportunityLineItem) that records which products, in what quantity and at what sales price, make up an opportunity; each line points to a price book entry and rolls its total price up into the opportunity Amount, optionally spread over time with quantity or revenue schedules." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#prefLabel> "Opportunity Products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-splits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/price-books> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/quotes-and-quote-line-items> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/quotes-and-quote-line-items> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cpq> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multiple-currencies> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/price-books> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-splits> <http://purl.org/dc/terms/created> "2026-11-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-splits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-splits> <http://www.w3.org/2000/01/rdf-schema#label> "Opportunity Splits" .
@@ -39026,6 +39056,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/openid-connect/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/openid-connect/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/openid-connect/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.mobile_sdk.meta/mobile_sdk/sso_provider_openid_connect.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> <http://purl.org/dc/terms/title> "OpportunityLineItem | Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_opportunitylineitem.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s2> <http://purl.org/dc/terms/title> "OpportunityLineItemSchedule | SOAP API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_opportunitylineitemschedule.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s3> <http://purl.org/dc/terms/title> "Create an Opportunity and Add Products to It" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-opportunity-add-products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s4> <http://purl.org/dc/terms/title> "Product Schedules | REST API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_res/resources_opportunitylineitemschedules.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-splits/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-splits/s1> <http://purl.org/dc/terms/title> "OpportunitySplit (Object Reference for the Salesforce Platform)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-splits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

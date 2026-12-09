@@ -33397,6 +33397,99 @@
       ]
     },
     {
+      "@id": "kt:opportunity-products",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Opportunity Products",
+      "skos:definition": "The Sales Cloud standard object (OpportunityLineItem) that records which products, in what quantity and at what sales price, make up an opportunity; each line points to a price book entry and rolls its total price up into the opportunity Amount, optionally spread over time with quantity or revenue schedules.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "OpportunityLineItem | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_opportunitylineitem.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OpportunityLineItemSchedule | SOAP API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_opportunitylineitemschedule.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create an Opportunity and Add Products to It",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-opportunity-add-products",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Product Schedules | REST API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_res/resources_opportunitylineitemschedules.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/opportunity-products.md",
+      "skos:altLabel": [
+        "opportunity product",
+        "OpportunityLineItem",
+        "opportunity line item",
+        "opportunity line items",
+        "product schedules",
+        "OpportunityLineItemSchedule"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:price-books"
+        },
+        {
+          "@id": "kt:quotes-and-quote-line-items"
+        },
+        {
+          "@id": "kt:opportunity-splits"
+        },
+        {
+          "@id": "kt:collaborative-forecasts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:price-books"
+        },
+        {
+          "@id": "kt:multiple-currencies"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:quotes-and-quote-line-items"
+        },
+        {
+          "@id": "kt:salesforce-cpq"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ]
+    },
+    {
       "@id": "kt:page-layouts",
       "@type": "kto:Feature",
       "skos:prefLabel": "Page Layouts",
