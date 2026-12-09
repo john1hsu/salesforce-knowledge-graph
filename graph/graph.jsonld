@@ -49937,6 +49937,107 @@
       ]
     },
     {
+      "@id": "kt:apple-authentication-provider",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apple Authentication Provider",
+      "skos:definition": "The predefined Salesforce Auth. Provider type for Apple, which lets users log in to a Salesforce org or Experience Cloud site with their Apple ID and is required for Mobile Publisher apps that offer other third-party logins.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Define an Authentication Provider",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.sso_predefined_authentication_provider_parent.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure an Apple Auth. Provider for Mobile Publisher",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.branded_apps_apple_id.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sign in with Apple for Third-Party Login Services",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.branded_apps_apple_sign_in.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Registration Handler",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.branded_apps_apple_id_handler.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AuthProvider | Metadata API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-authprovider.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Generate and validate tokens | Sign in with Apple REST API",
+          "dcterms:publisher": "Apple Developer",
+          "schema:url": "https://developer.apple.com/documentation/signinwithapplerestapi/generate-and-validate-tokens.md",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Verifying a user | Sign in with Apple",
+          "dcterms:publisher": "Apple Developer",
+          "schema:url": "https://developer.apple.com/documentation/signinwithapple/verifying-a-user.md",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/identity/apple-authentication-provider.md",
+      "skos:altLabel": [
+        "Apple Auth. Provider",
+        "Sign in with Apple for Salesforce",
+        "Apple ID login for Salesforce",
+        "Apple auth provider"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:social-sign-on"
+        },
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:openid-connect-authentication-providers"
+        },
+        {
+          "@id": "kt:custom-authentication-providers"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        },
+        {
+          "@id": "kt:mobile-publisher"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:registration-handler"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:mobile-publisher"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:openid-connect-authentication-providers"
+        }
+      ]
+    },
+    {
       "@id": "kt:asset-token-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "OAuth 2.0 Asset Token Flow",
