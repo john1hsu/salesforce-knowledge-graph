@@ -37530,6 +37530,102 @@
       ]
     },
     {
+      "@id": "kt:auraenabled-annotation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "AuraEnabled Annotation",
+      "skos:definition": "The Apex @AuraEnabled annotation, which exposes a static Apex method to Lightning Web Components and Aura components as a server-side action, with optional cacheable, scope and continuation parameters that control client caching and long-running callouts.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide (Winter '27): AuraEnabled Annotation",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_classes_annotation_AuraEnabled.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Client-Side Caching of Apex Method Results",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/apex-result-caching.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Wire Apex Methods to Lightning Web Components",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/apex-wire-method.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Call Apex Methods Imperatively",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/apex-call-imperative.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Secure Apex Classes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/apex-security.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Aura Components Developer Guide: AuraEnabled Annotation",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.lightning.meta/lightning/controllers_server_apex_auraenabled_annotation.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/auraenabled-annotation.md",
+      "skos:altLabel": [
+        "@AuraEnabled",
+        "AuraEnabled",
+        "@AuraEnabled(cacheable=true)",
+        "cacheable Apex method",
+        "Lightning Apex controller method"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:wire-service"
+        },
+        {
+          "@id": "kt:lightning-data-service"
+        },
+        {
+          "@id": "kt:apex-continuations"
+        },
+        {
+          "@id": "kt:namespaceaccessible-annotation"
+        },
+        {
+          "@id": "kt:apex-security-with-sharing"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:aura-components"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-user-mode"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:b2c-commerce-developer-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "B2C Commerce Developer Certification",
