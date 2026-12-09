@@ -46243,6 +46243,109 @@
       ]
     },
     {
+      "@id": "kt:package-installation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Package Installation",
+      "skos:definition": "Adding a managed, unlocked or unmanaged package version to a Salesforce org, either through an installation URL or AgentExchange listing in the browser or with sf package install, choosing which profiles get access and, for unlocked packages, how removed components are handled on upgrade.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-09",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Installing Packages (Application Installation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/appexchange-install-installation.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Install a Managed Package (First-Generation Managed Packaging Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/packaging-install.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "package install (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_package_install.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Upgrade a Version of an Unlocked Package (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-install-pkg-upgrade.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Install an AgentExchange Solution (Trailhead)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/appexchange-solutions/install-appexchange-solution",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/package-installation.md",
+      "skos:altLabel": [
+        "installing a package",
+        "install a package",
+        "package install",
+        "sf package install",
+        "force:package:install",
+        "installation URL",
+        "Install for Admins Only"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:unlocked-packages"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        },
+        {
+          "@id": "kt:first-generation-managed-packages"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:package-uninstall"
+        },
+        {
+          "@id": "kt:package-installation-keys"
+        },
+        {
+          "@id": "kt:post-install-scripts"
+        },
+        {
+          "@id": "kt:push-upgrades"
+        },
+        {
+          "@id": "kt:license-management-app"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:remote-site-settings"
+        },
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentexchange"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:package-uninstall"
+        }
+      ]
+    },
+    {
       "@id": "kt:package-uninstall",
       "@type": "kto:Feature",
       "skos:prefLabel": "Package Uninstall",
@@ -46297,6 +46400,9 @@
       "skos:related": [
         {
           "@id": "kt:post-install-scripts"
+        },
+        {
+          "@id": "kt:package-installation"
         },
         {
           "@id": "kt:unlocked-packages"

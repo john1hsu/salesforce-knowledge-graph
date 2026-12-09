@@ -16655,6 +16655,39 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://purl.org/dc/terms/created> "2026-12-09" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2000/01/rdf-schema#label> "Package Installation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#altLabel> "Install for Admins Only" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#altLabel> "force:package:install" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#altLabel> "install a package" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#altLabel> "installation URL" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#altLabel> "installing a package" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#altLabel> "package install" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#altLabel> "sf package install" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/first-generation-managed-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/second-generation-managed-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/unlocked-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#definition> "Adding a managed, unlocked or unmanaged package version to a Salesforce org, either through an installation URL or AgentExchange listing in the browser or with sf package install, choosing which profiles get access and, for unlocked packages, how removed components are handled on upgrade." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Package Installation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/license-management-app> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-install-scripts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/push-upgrades> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/remote-site-settings> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentexchange> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://purl.org/dc/terms/created> "2026-11-27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/2000/01/rdf-schema#label> "Package Uninstall" .
@@ -16669,6 +16702,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/2004/02/skos/core#definition> "Removing an installed package from a subscriber org, from Setup's Installed Packages page or (for second-generation packages) with sf package uninstall; it deletes every package component and its data, can save a short-lived export file first, and is blocked while outside components still reference the package." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/2004/02/skos/core#prefLabel> "Package Uninstall" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-installation> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-install-scripts> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-types> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sharing-rules> .
@@ -39599,6 +39633,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation-keys/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation-keys/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation-keys/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.appExchangeInstallGuide.meta/appExchangeInstallGuide/appexchange_install_installation.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s1> <http://purl.org/dc/terms/title> "Installing Packages (Application Installation Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/appexchange-install-installation.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s2> <http://purl.org/dc/terms/title> "Install a Managed Package (First-Generation Managed Packaging Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/packaging-install.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s3> <http://purl.org/dc/terms/title> "package install (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_package_install.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s4> <http://purl.org/dc/terms/title> "Upgrade a Version of an Unlocked Package (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-install-pkg-upgrade.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s5> <http://purl.org/dc/terms/title> "Install an AgentExchange Solution (Trailhead)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-installation/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/appexchange-solutions/install-appexchange-solution" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-uninstall/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Second-Generation Managed Packaging Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-uninstall/s1> <http://purl.org/dc/terms/title> "Uninstall a Second-Generation Managed Package" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-uninstall/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

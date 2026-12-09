@@ -12,7 +12,7 @@ created: 2026-11-27
 release: "Winter '27"
 status: current
 broader: [kt:second-generation-managed-packages, kt:first-generation-managed-packages]
-related: [kt:post-install-scripts, kt:unlocked-packages, kt:custom-objects, kt:record-types, kt:sharing-rules]
+related: [kt:post-install-scripts, kt:package-installation, kt:unlocked-packages, kt:custom-objects, kt:record-types, kt:sharing-rules]
 relations:
   - {predicate: configuredVia, object: kt:salesforce-cli}
   - {predicate: dependsOn, object: kt:roll-up-summary-field}
