@@ -3890,6 +3890,84 @@
       ]
     },
     {
+      "@id": "kt:project-charter",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Project Charter",
+      "skos:definition": "The short initiation document, prepared by the project manager with stakeholders and approved by the sponsor, that formally authorizes a project, states its objectives and high-level scope, and gives the project manager authority to use organizational resources before detailed planning begins.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Project Management Fundamentals (Project Management Essentials)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-essentials/get-to-know-project-management-fundamentals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover Project Management Plan Lite (Project Management Plan Lite)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-plan-lite/discover-pm-plan-lite",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know the Template (Project Management Plan Lite)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-plan-lite/get-to-know-the-template",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Project Charter: How to Authorize the Work and Align It to Strategy",
+          "dcterms:publisher": "Project Management Institute",
+          "schema:url": "https://www.pmi.org/blog/project-charter",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "4.4. Project Charter (Essentials of Project Management)",
+          "dcterms:publisher": "eCampusOntario Pressbooks",
+          "schema:url": "https://ecampusontario.pressbooks.pub/essentialsofprojectmanagement/chapter/4-4-project-charter/",
+          "kto:sourceType": "textbook"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/project-charter.md",
+      "skos:altLabel": [
+        "charter document",
+        "project initiation charter"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:stakeholder-mapping"
+        },
+        {
+          "@id": "kt:raci-matrix"
+        },
+        {
+          "@id": "kt:steering-committee"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:business-case"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:project-management-plan"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:statement-of-work"
+        }
+      ]
+    },
+    {
       "@id": "kt:proof-of-concept",
       "@type": "kto:Concept",
       "skos:prefLabel": "Proof of Concept",
