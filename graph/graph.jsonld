@@ -62375,6 +62375,86 @@
       ]
     },
     {
+      "@id": "kt:json",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "JSON (JavaScript Object Notation)",
+      "skos:definition": "The lightweight, text-based data interchange format standardized by the IETF (RFC 8259) and Ecma (ECMA-404); it is the default payload format of Salesforce's REST API and is read and written in Apex through the JSON, JSONGenerator and JSONParser classes.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 8259: The JavaScript Object Notation (JSON) Data Interchange Format",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "The JSON Data Interchange Syntax (ECMA-404, 3rd edition draft)",
+          "dcterms:publisher": "Ecma International TC39",
+          "schema:url": "https://tc39.es/ecma404/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "REST Resources and Requests (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-resources.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "REST API Architecture (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-architecture.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "JSON Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_System_Json.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/json.md",
+      "skos:altLabel": [
+        "JSON",
+        "JavaScript Object Notation",
+        "RFC 8259",
+        "ECMA-404",
+        "application/json"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-integration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:graphql-api"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:apex-json-serialization"
+        },
+        {
+          "@id": "kt:json-web-token"
+        }
+      ]
+    },
+    {
       "@id": "kt:legacy-named-credentials",
       "@type": "kto:Feature",
       "skos:prefLabel": "Legacy Named Credentials",
