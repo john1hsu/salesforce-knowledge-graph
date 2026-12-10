@@ -7811,6 +7811,116 @@
       ]
     },
     {
+      "@id": "kt:batch-management",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Batch Management",
+      "skos:definition": "A Salesforce Industries automation feature that runs an autolaunched flow (or another supported process) over a high volume of standard or custom object records in sized, retryable batches, defined as a BatchProcessJobDefinition, started by an invocable action and tracked in Monitor Workflow Services.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Batch Management (Industries Common Resources Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.industries_reference.meta/industries_reference/batch_management_dev_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Batch Management (Loyalty Management Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/batch_management_dev_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "BatchProcessJobDefinition (Metadata API type, Loyalty Management Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/meta_batchprocessjobdefinition.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Batch Job Actions (Loyalty Management Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/batch_mgt_actions_batch_job.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Submit Failed Records Batch Job (Loyalty Management Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/actions_obj_submit_failed_records_batchjob.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Monitor Workflow Services (Industries Common Resources Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.industries_reference.meta/industries_reference/monitor_workflow_services_dev_overview.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/automation/batch-management.md",
+      "skos:altLabel": [
+        "Salesforce Batch Management",
+        "Batch Management job",
+        "Batch Management job definition",
+        "BatchProcessJobDefinition"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:process-automation"
+        },
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-processing-engine"
+        },
+        {
+          "@id": "kt:schedule-triggered-flow"
+        },
+        {
+          "@id": "kt:invocable-actions-api"
+        },
+        {
+          "@id": "kt:apex-flex-queue"
+        },
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:autolaunched-flow"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:batch-apex"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:loyalty-management"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:monitor-workflow-services"
+        }
+      ]
+    },
+    {
       "@id": "kt:business-hours",
       "@type": "kto:Feature",
       "skos:prefLabel": "Business Hours",

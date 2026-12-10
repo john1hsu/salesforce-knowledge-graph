@@ -3630,6 +3630,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2000/01/rdf-schema#label> "Batch Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#altLabel> "Batch Management job definition" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#altLabel> "Batch Management job" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#altLabel> "BatchProcessJobDefinition" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Batch Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/process-automation> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-industries> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#definition> "A Salesforce Industries automation feature that runs an autolaunched flow (or another supported process) over a high volume of standard or custom object records in sized, retryable batches, defined as a BatchProcessJobDefinition, started by an invocable action and tracked in Monitor Workflow Services." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#prefLabel> "Batch Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-flex-queue> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-processing-engine> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/invocable-actions-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/schedule-triggered-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/loyalty-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/autolaunched-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/monitor-workflow-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://purl.org/dc/terms/created> "2026-12-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/bearer-token-security> <http://www.w3.org/2000/01/rdf-schema#label> "Bearer Token Security" .
@@ -27399,6 +27430,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-data-synchronization/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-data-synchronization/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-data-synchronization/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-bulkapi.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s1> <http://purl.org/dc/terms/title> "Batch Management (Industries Common Resources Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.industries_reference.meta/industries_reference/batch_management_dev_overview.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s2> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s2> <http://purl.org/dc/terms/title> "Batch Management (Loyalty Management Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/batch_management_dev_overview.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s3> <http://purl.org/dc/terms/title> "BatchProcessJobDefinition (Metadata API type, Loyalty Management Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/meta_batchprocessjobdefinition.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s4> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s4> <http://purl.org/dc/terms/title> "Batch Job Actions (Loyalty Management Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/batch_mgt_actions_batch_job.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s5> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s5> <http://purl.org/dc/terms/title> "Submit Failed Records Batch Job (Loyalty Management Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/actions_obj_submit_failed_records_batchjob.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s6> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s6> <http://purl.org/dc/terms/title> "Monitor Workflow Services (Industries Common Resources Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/batch-management/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.industries_reference.meta/industries_reference/monitor_workflow_services_dev_overview.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> <http://purl.org/dc/terms/title> "RFC 6750: The OAuth 2.0 Authorization Framework: Bearer Token Usage" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/bearer-token-security/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
