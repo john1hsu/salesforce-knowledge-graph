@@ -67414,6 +67414,105 @@
       ]
     },
     {
+      "@id": "kt:headless-commerce",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Headless Commerce",
+      "skos:definition": "An architecture pattern that decouples the shopper- or buyer-facing front end from the commerce back end, with APIs as the only contract between them; on Salesforce it means building a custom storefront on the B2C Commerce API (SCAPI) or the B2B Commerce Connect REST APIs instead of a Salesforce-rendered storefront.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understanding Headless Commerce Benefits (Headless Commerce Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2c-headless-commerce-basics/b2c-explore-headless-commerce",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Headless Roles: Architect (Headless Implementation Strategies)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2c-headless-implementation-strategies/b2c-explore-headless-roles-architect",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "B2B Commerce Headless API Architecture",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/salesforce-commerce/guide/b2b-comm-headless-api-architecture.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "B2B Commerce Headless Storefront Implementation Overview",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/salesforce-commerce/guide/b2b-comm-headless-journey-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "B2C Commerce API Overview",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Headless Commerce",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/commerce/headless/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/headless-commerce.md",
+      "skos:altLabel": [
+        "headless commerce architecture",
+        "decoupled commerce",
+        "headless storefront"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:commerce-cloud"
+        },
+        {
+          "@id": "kt:microservices-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:composable-storefront"
+        },
+        {
+          "@id": "kt:b2b-commerce"
+        },
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:content-delivery-network"
+        },
+        {
+          "@id": "kt:heroku"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-commerce-api"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:storefront-reference-architecture"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:experience-builder"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:composable-storefront"
+        }
+      ]
+    },
+    {
       "@id": "kt:hyperforce-assistant",
       "@type": "kto:Tool",
       "skos:prefLabel": "Hyperforce Assistant",

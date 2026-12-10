@@ -12000,6 +12000,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/guest-user-record-access> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-breach-risk> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/guest-user-record-access> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/guest-user-record-access> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2000/01/rdf-schema#label> "Headless Commerce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#altLabel> "decoupled commerce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#altLabel> "headless commerce architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#altLabel> "headless storefront" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/commerce-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/microservices-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#definition> "An architecture pattern that decouples the shopper- or buyer-facing front end from the commerce back end, with APIs as the only contract between them; on Salesforce it means building a custom storefront on the B2C Commerce API (SCAPI) or the B2B Commerce Connect REST APIs instead of a Salesforce-rendered storefront." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#prefLabel> "Headless Commerce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2b-commerce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-commerce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/composable-storefront> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-delivery-network> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/heroku> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/storefront-reference-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/composable-storefront> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-commerce> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-identity> <http://purl.org/dc/terms/created> "2026-11-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-identity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/headless-identity> <http://www.w3.org/2000/01/rdf-schema#label> "Headless Identity" .
@@ -35454,6 +35482,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/guest-user-record-access/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/guest-user-record-access/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/guest-user-record-access/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/communities-dev/guide/communities-dev-security-guest-user-guidelines.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s1> <http://purl.org/dc/terms/title> "Understanding Headless Commerce Benefits (Headless Commerce Basics)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/b2c-headless-commerce-basics/b2c-explore-headless-commerce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s2> <http://purl.org/dc/terms/title> "Explore Headless Roles: Architect (Headless Implementation Strategies)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/b2c-headless-implementation-strategies/b2c-explore-headless-roles-architect" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s3> <http://purl.org/dc/terms/title> "B2B Commerce Headless API Architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/salesforce-commerce/guide/b2b-comm-headless-api-architecture.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s4> <http://purl.org/dc/terms/title> "B2B Commerce Headless Storefront Implementation Overview" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/salesforce-commerce/guide/b2b-comm-headless-journey-overview.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s5> <http://purl.org/dc/terms/title> "B2C Commerce API Overview" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-api/overview" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s6> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s6> <http://purl.org/dc/terms/title> "Headless Commerce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "news" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-commerce/s6> <https://schema.org/url> "https://www.salesforce.com/commerce/headless/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-identity/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-identity/s1> <http://purl.org/dc/terms/title> "What Is Headless Identity? (Headless Identity Implementation Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/headless-identity/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
