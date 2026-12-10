@@ -8257,6 +8257,106 @@
       ]
     },
     {
+      "@id": "kt:data-processing-engine",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Data Processing Engine",
+      "skos:definition": "A Salesforce core service for declarative, high-volume batch data transformation: a definition of nodes reads from Salesforce objects, Data 360 objects or CRM Analytics datasets, joins, filters, aggregates and computes, then writes results back, running on CRM Analytics or Data 360 and powering industry-cloud processes.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Data Processing Engine (Data Processing Engine Basics module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/pt-BR/content/learn/modules/data-processing-engine-basics/get-to-know-data-processing-engine",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Perform Data Transformation with Nodes (Data Processing Engine Basics module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-processing-engine-basics/perform-data-transformation-with-nodes",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Started with Data Processing Engine (Build Definitions and Nodes with Data Processing Engine project)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/build-definitions-and-nodes-with-data-processing-engine/get-started-with-data-processing-engine",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Transform and Write Back Data (Build Definitions and Nodes with Data Processing Engine project)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/build-definitions-and-nodes-with-data-processing-engine/transform-and-write-back-data",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Data Processing Engine, Batch Management, and Monitor Workflow Services (Loyalty Management Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.loyalty.meta/loyalty/batch.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Determine Your Customization Strategy (Data Processing Engine Essentials in Advanced Account Forecasting)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-processing-engine-essentials-in-advanced-account-forecasting/determine-your-customization-strategy",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/data-processing-engine.md",
+      "skos:altLabel": [
+        "DPE",
+        "Salesforce Data Processing Engine",
+        "DPE definition",
+        "Data Processing Engine definition builder"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:process-automation"
+        },
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:business-rules-engine"
+        },
+        {
+          "@id": "kt:batch-apex"
+        },
+        {
+          "@id": "kt:schedule-triggered-flow"
+        },
+        {
+          "@id": "kt:financial-services-cloud"
+        },
+        {
+          "@id": "kt:batch-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:crm-analytics"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:loyalty-management"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:batch-apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-table-screen-component",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data Table Screen Component",
