@@ -23200,6 +23200,29 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soc-3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "public-sector-and-compliance" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soc-3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soc-3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2000/01/rdf-schema#label> "Social Engineering" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#altLabel> "human hacking" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#altLabel> "pretexting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#altLabel> "social engineering attack" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#definition> "The manipulation of people, rather than software, into revealing credentials or sensitive data, granting access or committing fraud; phishing, vishing, pretexting, tailgating and quid pro quo are its common forms, and in Salesforce orgs it has been used to trick staff into authorising malicious connected apps that exfiltrate data." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#prefLabel> "Social Engineering" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-monitoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-ip-ranges-and-trusted-ip-ranges> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multi-factor-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/phishing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/principle-of-least-privilege> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#causes> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/connected-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/social-sign-on> <http://purl.org/dc/terms/created> "2026-12-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/social-sign-on> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/social-sign-on> <http://www.w3.org/2000/01/rdf-schema#label> "Social Sign-On" .
@@ -46357,6 +46380,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soc-3/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soc-3/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soc-3/s6> <https://schema.org/url> "https://aws.amazon.com/compliance/soc-faqs/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s1> <http://purl.org/dc/terms/title> "social engineering (Glossary)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s1> <https://schema.org/url> "https://csrc.nist.gov/glossary/term/social_engineering" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s2> <http://purl.org/dc/terms/title> "Identify Threat Actor Tactics (Cybersecurity Threats and Threat Actors)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/cybersecurity-threats-and-threat-actors/identify-threat-actor-tactics" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s3> <http://purl.org/dc/terms/title> "Improving Workplace Cybersecurity Awareness (Security Basics)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/security_basics/security_basics_threats" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s4> <http://purl.org/dc/terms/publisher> "Salesforce Security (Salesforce blog)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s4> <http://purl.org/dc/terms/title> "Protect Your Salesforce Environment from Social Engineering Threats" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-engineering/s4> <https://schema.org/url> "https://www.salesforce.com/blog/protect-against-social-engineering/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-sign-on/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-sign-on/s1> <http://purl.org/dc/terms/title> "Set Up Social Sign-On | Identity for Customers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/social-sign-on/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

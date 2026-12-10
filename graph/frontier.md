@@ -14,6 +14,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:web-to-lead` | `kt:auto-response-rules`, `kt:web-to-case` |
+| `kt:information-security` | `kt:email-security`, `kt:social-engineering` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-archive` | `kt:archiving-strategy` |
@@ -22,11 +23,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dynamic-revenue-orchestrator` | `kt:revenue-cloud` |
 | `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
 | `kt:headless-commerce` | `kt:composable-storefront` |
-| `kt:backup-and-recover-next` | `kt:backup-and-recover` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
+| `kt:backup-and-recover-next` | `kt:backup-and-recover` |
 | `kt:actionable-relationship-center` | `kt:financial-services-cloud` |
-| `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
+| `kt:link-cartridges` | `kt:storefront-reference-architecture` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
@@ -47,25 +48,24 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:ui-api` | `kt:field-dependencies` |
-| `kt:social-engineering` | `kt:phishing` |
 | `kt:historical-trending` | `kt:pipeline-inspection` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
-| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
+| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:lightning-sync` | `kt:einstein-activity-capture` |
 | `kt:cryptography` | `kt:transport-layer-security` |
+| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:man-in-the-middle-attack` | `kt:transport-layer-security` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
-| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:objectives-and-key-results` | `kt:success-metrics-and-kpis` |
+| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:json` | `kt:apex-json-serialization` |
 | `kt:postgresql` | `kt:heroku-postgres` |
@@ -80,14 +80,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
-| `kt:signup-request-api` | `kt:trialforce` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:domain-driven-design` | `kt:microservices-architecture` |
+| `kt:signup-request-api` | `kt:trialforce` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
-| `kt:salesforce-surveys` | `kt:translation-workbench` |
-| `kt:information-security` | `kt:email-security` |
 | `kt:mta-sts` | `kt:email-security` |
+| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:page-object-pattern` | `kt:ui-test-automation-model` |
 | `kt:shadow-dom` | `kt:ui-test-automation-model` |
 | `kt:webdriverio` | `kt:ui-test-automation-model` |
