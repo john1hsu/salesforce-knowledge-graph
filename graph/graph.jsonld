@@ -63905,6 +63905,94 @@
       ]
     },
     {
+      "@id": "kt:service-oriented-architecture",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Service-Oriented Architecture",
+      "skos:definition": "An enterprise-wide architectural style that exposes business capabilities as reusable, loosely coupled services behind standardized contracts, so applications integrate by calling services instead of each other. It is the lineage behind the enterprise service bus and, in the Salesforce ecosystem, behind MuleSoft's API-led connectivity.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Service-Oriented Architecture (SOA) - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/service_oriented_architecture",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Service-Oriented Architecture – What Is SOA?",
+          "dcterms:publisher": "The Open Group SOA Working Group",
+          "schema:url": "https://www.opengroup.org/soa/source-book/soa/p1.htm",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "What is Service-Oriented Architecture (SOA)?",
+          "dcterms:publisher": "IBM",
+          "schema:url": "https://www.ibm.com/topics/soa",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "8 Principles of Service-Oriented Architecture",
+          "dcterms:publisher": "Salesforce (Michael Park)",
+          "schema:url": "https://www.salesforce.com/blog/soa-principles/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "API-led Connectivity vs. SOA",
+          "dcterms:publisher": "MuleSoft Blog (Hilmar Schuschel)",
+          "schema:url": "https://blogs.mulesoft.com/biz/connectivity/api-led-connectivity-vs-soa/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/service-oriented-architecture.md",
+      "skos:altLabel": [
+        "SOA",
+        "service oriented architecture",
+        "service-orientation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:enterprise-architecture"
+        },
+        {
+          "@id": "kt:distributed-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-led-connectivity"
+        },
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:enterprise-service-bus"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:point-to-point-integration"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:microservices-architecture"
+        }
+      ]
+    },
+    {
       "@id": "kt:slack-api-rate-limits",
       "@type": "kto:Limit",
       "skos:prefLabel": "Slack API Rate Limits",
