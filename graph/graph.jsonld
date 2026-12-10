@@ -39293,6 +39293,99 @@
       ]
     },
     {
+      "@id": "kt:dataweave-in-apex",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "DataWeave in Apex",
+      "skos:definition": "A native Apex capability that runs MuleSoft DataWeave transformation scripts, deployed as DataWeaveResource metadata, on Salesforce application servers to convert data between CSV, JSON, XML and Apex objects, invoked through the DataWeave namespace classes Script and Result.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "DataWeave in Apex (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/DataWeaveInApex.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Implementing DataWeave in Apex (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/DataWeaveInApex_impl.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limitations of DataWeave in Apex (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/DataWeaveInApex_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DataWeave Namespace (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_namespace_dataweave.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Examples of DataWeave in Apex (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/DataWeaveInApex_UseCase.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "5 Ways to Use MuleSoft's Magical Transformation Language: DataWeave",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/12/5-ways-to-use-mulesofts-magical-transformation-language-dataweave",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/development/dataweave-in-apex.md",
+      "skos:altLabel": [
+        "DataWeave Apex integration",
+        "DataWeave namespace",
+        "DataWeave.Script",
+        "DataWeaveResource",
+        "DataWeaveScriptResource"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mule-runtime-engine"
+        },
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        },
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:dataweave"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-json-serialization"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:apex-heap-size-limit"
+        },
+        {
+          "@id": "kt:apex-cpu-time-limit"
+        }
+      ]
+    },
+    {
       "@id": "kt:dynamic-soql",
       "@type": "kto:Feature",
       "skos:prefLabel": "Dynamic SOQL",
