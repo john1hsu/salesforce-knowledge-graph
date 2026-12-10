@@ -3638,6 +3638,87 @@
       ]
     },
     {
+      "@id": "kt:objectives-and-key-results",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Objectives and Key Results",
+      "skos:definition": "A goal-setting framework that pairs a small number of qualitative objectives with two to four measurable key results per objective, reset on a short (usually quarterly) cycle; Salesforce programmes meet it when a customer runs on OKRs rather than, or alongside, Salesforce's own V2MOM.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Objectives and Key Results in Software Teams: Challenges, Opportunities and Impact on Development",
+          "dcterms:publisher": "arXiv (Jenna Butler, Thomas Zimmermann, Christian Bird; Microsoft Research)",
+          "schema:url": "https://ar5iv.labs.arxiv.org/html/2311.00236",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Introduction to OKRs, Chapter 2: An Extremely Short History of OKRs",
+          "dcterms:publisher": "O'Reilly Media (Christina Wodtke)",
+          "schema:url": "https://oreilly.com/library/view/introduction-to-okrs/9781491971475/ch02.html",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "What Are Objectives and Key Results (OKRs)?",
+          "dcterms:publisher": "IBM Think",
+          "schema:url": "https://www.ibm.com/think/topics/okrs",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Objectives and key results (OKR)",
+          "dcterms:publisher": "GitLab Docs",
+          "schema:url": "https://docs.gitlab.com/ee/user/okrs",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Achieve Organizational Alignment with V2MOM",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/manage_the_sfdc_organizational_alignment_v2mom/msfw_oav2m_creating_org_alignment_v2mom",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/objectives-and-key-results.md",
+      "skos:altLabel": [
+        "OKRs",
+        "OKR",
+        "OKR framework",
+        "objectives and key results framework"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:v2mom"
+        },
+        {
+          "@id": "kt:success-metrics-and-kpis"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        },
+        {
+          "@id": "kt:agile-delivery"
+        },
+        {
+          "@id": "kt:steering-committee"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:benefits-realization"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:v2mom"
+        }
+      ]
+    },
+    {
       "@id": "kt:org-health-assessment",
       "@type": "kto:Concept",
       "skos:prefLabel": "Org Health Assessment",
