@@ -55852,6 +55852,86 @@
       ]
     },
     {
+      "@id": "kt:saml-assertion-validator",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "SAML Assertion Validator",
+      "skos:definition": "A Setup tool on the Single Sign-On Settings page that checks a SAML assertion from an identity provider against the org's SAML SSO configuration and reports which requirement (timestamp, issuer, audience, recipient, subject, signature and so on) a failed login broke.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Troubleshoot SAML Assertion Errors",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.sso_saml_validation.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SAML Login Errors",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.sso_saml_validation_errors.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Review the Login History",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.sso_saml_login_history.htm&amp=&language=en_US&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How to Troubleshoot SSO Login Issues for a User in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005389422&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Validate an Okta SAML Response Using the Salesforce SAML Validator",
+          "dcterms:publisher": "Okta Support",
+          "schema:url": "https://support.okta.com/help/s/article/How-to-use-Salesforce-SAML-Validator-to-validate-your-SAML-response",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "SAML Security Cheat Sheet",
+          "dcterms:publisher": "OWASP Cheat Sheet Series",
+          "schema:url": "https://cheatsheetseries.owasp.org/cheatsheets/SAML_Security_Cheat_Sheet.html",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/identity/saml-assertion-validator.md",
+      "skos:altLabel": [
+        "Salesforce SAML Validator",
+        "SAML validator"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:login-history"
+        },
+        {
+          "@id": "kt:saml-2-0"
+        },
+        {
+          "@id": "kt:federation-id"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        },
+        {
+          "@id": "kt:just-in-time-provisioning"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        }
+      ]
+    },
+    {
       "@id": "kt:saml-bearer-assertion-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "OAuth 2.0 SAML Bearer Assertion Flow",

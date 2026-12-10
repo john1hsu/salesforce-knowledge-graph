@@ -21274,6 +21274,29 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2000/01/rdf-schema#label> "SAML Assertion Validator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#altLabel> "SAML validator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce SAML Validator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/single-sign-on-saml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#definition> "A Setup tool on the Single Sign-On Settings page that checks a SAML assertion from an identity provider against the org's SAML SSO configuration and reports which requirement (timestamp, issuer, audience, recipient, subject, signature and so on) a failed login broke." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#prefLabel> "SAML Assertion Validator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/federation-id> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/just-in-time-provisioning> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/single-sign-on-saml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-assertion-validator> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://purl.org/dc/terms/created> "2026-12-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-bearer-assertion-flow> <http://www.w3.org/2000/01/rdf-schema#label> "OAuth 2.0 SAML Bearer Assertion Flow" .
@@ -44474,6 +44497,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-2-0/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-2-0/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-2-0/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/identity_login/identity_login_sso" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s1> <http://purl.org/dc/terms/title> "Troubleshoot SAML Assertion Errors" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.sso_saml_validation.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s2> <http://purl.org/dc/terms/title> "SAML Login Errors" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.sso_saml_validation_errors.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s3> <http://purl.org/dc/terms/title> "Review the Login History" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.sso_saml_login_history.htm&amp=&language=en_US&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s4> <http://purl.org/dc/terms/title> "How to Troubleshoot SSO Login Issues for a User in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=005389422&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s5> <http://purl.org/dc/terms/publisher> "Okta Support" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s5> <http://purl.org/dc/terms/title> "Validate an Okta SAML Response Using the Salesforce SAML Validator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s5> <https://schema.org/url> "https://support.okta.com/help/s/article/How-to-use-Salesforce-SAML-Validator-to-validate-your-SAML-response" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s6> <http://purl.org/dc/terms/publisher> "OWASP Cheat Sheet Series" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s6> <http://purl.org/dc/terms/title> "SAML Security Cheat Sheet" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-assertion-validator/s6> <https://schema.org/url> "https://cheatsheetseries.owasp.org/cheatsheets/SAML_Security_Cheat_Sheet.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> <http://purl.org/dc/terms/title> "OAuth 2.0 SAML Bearer Assertion Flow for Previously Authorized Apps" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saml-bearer-assertion-flow/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
