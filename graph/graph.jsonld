@@ -46958,6 +46958,91 @@
       ]
     },
     {
+      "@id": "kt:org-browser",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Org Browser",
+      "skos:definition": "A panel in Salesforce Extensions for VS Code, Agentforce Vibes IDE and Web Console that lists the default org's metadata types and components and retrieves them into the project with a click, without writing a package.xml manifest.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Org Browser (Salesforce Extensions for Visual Studio Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/org-browser.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Org Browser (Web Console)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/webconsole/guide/org-browser.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Org Browser (Agentforce Vibes IDE)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/code-builder/guide/codebuilder-org-browser.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Retrieve Source (Salesforce Extensions for Visual Studio Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/retrieve-source.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Agentforce Vibes IDE",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/code-builder-quick-look/get-to-know-code-builder",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/org-browser.md",
+      "skos:altLabel": [
+        "Salesforce Org Browser",
+        "VS Code Org Browser",
+        "SFDX Org Browser"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:source-tracking"
+        },
+        {
+          "@id": "kt:package-xml-manifest"
+        },
+        {
+          "@id": "kt:web-console"
+        },
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:package-xml-manifest"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ]
+    },
+    {
       "@id": "kt:org-check",
       "@type": "kto:Tool",
       "skos:prefLabel": "Org Check",

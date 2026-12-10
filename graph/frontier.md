@@ -23,8 +23,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dynamic-revenue-orchestrator` | `kt:revenue-cloud` |
 | `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
 | `kt:link-cartridges` | `kt:storefront-reference-architecture` |
-| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:backup-and-recover-next` | `kt:backup-and-recover` |
+| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:actionable-relationship-center` | `kt:financial-services-cloud` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:waterfall-delivery` | `kt:agile-delivery` |
@@ -43,9 +43,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:artificial-intelligence` | `kt:generative-ai` |
 | `kt:large-language-models` | `kt:generative-ai` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
+| `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
-| `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:historical-trending` | `kt:pipeline-inspection` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
@@ -57,8 +57,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:lightning-sync` | `kt:einstein-activity-capture` |
 | `kt:cryptography` | `kt:transport-layer-security` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:man-in-the-middle-attack` | `kt:transport-layer-security` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:managed-runtime-api` | `kt:managed-runtime` |
@@ -67,8 +67,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:postgresql` | `kt:heroku-postgres` |
 | `kt:sql` | `kt:heroku-postgres` |
 | `kt:json` | `kt:apex-json-serialization` |
-| `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:domain-driven-design` | `kt:microservices-architecture` |
+| `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
@@ -91,13 +91,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:anypoint-exchange` | `kt:api-community-manager` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
-| `kt:records-management` | `kt:information-management` |
-| `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
+| `kt:records-management` | `kt:information-management` |
+| `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:document-checklist-items` | `kt:action-plans` |
@@ -117,7 +117,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:federation-id` | `kt:saml-assertion-validator` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
@@ -134,5 +133,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:security-impact-analysis` | `kt:change-control-board` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
