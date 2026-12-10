@@ -68007,6 +68007,99 @@
       ]
     },
     {
+      "@id": "kt:managed-runtime",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Managed Runtime",
+      "skos:definition": "The Salesforce-operated serverless hosting service for B2C Commerce headless storefronts, which runs PWA Kit and Storefront Next app servers behind a CDN and is administered through Runtime Admin or the Managed Runtime API.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Managed Runtime Administration",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/managed-runtime-administration.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Managed Runtime API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/using-the-managed-runtime-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deploy Your Code",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/pushing-and-deploying-bundles.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Proxy Requests",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/proxying-requests.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Environment Variables",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/environment-variables.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/managed-runtime.md",
+      "skos:altLabel": [
+        "MRT",
+        "Commerce Managed Runtime",
+        "Salesforce Managed Runtime"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:composable-storefront"
+        },
+        {
+          "@id": "kt:serverless-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:pwa-kit"
+        },
+        {
+          "@id": "kt:storefront-next"
+        },
+        {
+          "@id": "kt:content-delivery-network"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:composable-storefront"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:account-manager"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-commerce-api"
+        },
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:managed-runtime-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:metadata-driven-architecture",
       "@type": "kto:Concept",
       "skos:prefLabel": "Metadata-Driven Architecture",
