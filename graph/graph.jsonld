@@ -30184,6 +30184,99 @@
       ]
     },
     {
+      "@id": "kt:contracts",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Contracts",
+      "skos:definition": "The standard Contract object records a business agreement with an account: a start date and term in months drive a calculated end date, a status picklist rolls up to the Draft, In Approval and Activated categories, and an activated contract can't be deleted or moved back out of activation through the API.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Contract | Object Reference for Salesforce and Lightning Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.228.0.object_reference.meta/object_reference/sforce_api_objects_contract.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContractStatus | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contractstatus.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContractSettings | Metadata API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_contractsettings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Products, Prices, Quotes, and Orders: Create Orders with Products",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-order-with-products",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create Orders, Contracts, and Assets with Salesforce CPQ",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/simplify-home-security-subscription-renewals/generate-orders-assets-contracts-subscriptions",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Contracts Foundations: Dive into Salesforce Contracts Capabilities",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-contracts-foundations/dive-into-salesforce-contracts-capabilities",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/contracts.md",
+      "skos:altLabel": [
+        "Contract object",
+        "Salesforce Contract",
+        "contract activation",
+        "ContractStatus",
+        "Contract Status Category"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:orders"
+        },
+        {
+          "@id": "kt:quotes-and-quote-line-items"
+        },
+        {
+          "@id": "kt:approval-processes"
+        },
+        {
+          "@id": "kt:salesforce-contracts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:price-books"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-cpq"
+        }
+      ]
+    },
+    {
       "@id": "kt:custom-address-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Custom Address Fields",

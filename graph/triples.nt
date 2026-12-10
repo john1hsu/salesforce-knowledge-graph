@@ -5456,6 +5456,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-monitoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/authority-to-operate> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-monitoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-monitoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2000/01/rdf-schema#label> "Contracts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#altLabel> "Contract Status Category" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#altLabel> "Contract object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#altLabel> "ContractStatus" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Contract" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#altLabel> "contract activation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#definition> "The standard Contract object records a business agreement with an account: a start date and term in months drive a calculated end date, a status picklist rolls up to the Draft, In Approval and Activated categories, and an activated contract can't be deleted or moved back out of activation through the API." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#prefLabel> "Contracts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/quotes-and-quote-line-items> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-contracts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cpq> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/price-books> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/controlled-unclassified-information> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/controlled-unclassified-information> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/controlled-unclassified-information> <http://www.w3.org/2000/01/rdf-schema#label> "Controlled Unclassified Information" .
@@ -29001,6 +29029,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/continuous-monitoring/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/continuous-monitoring/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/continuous-monitoring/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/security-center/learn-about-security-center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s1> <http://purl.org/dc/terms/title> "Contract | Object Reference for Salesforce and Lightning Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.228.0.object_reference.meta/object_reference/sforce_api_objects_contract.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s2> <http://purl.org/dc/terms/title> "ContractStatus | Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contractstatus.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s3> <http://purl.org/dc/terms/title> "ContractSettings | Metadata API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_contractsettings.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s4> <http://purl.org/dc/terms/title> "Manage Products, Prices, Quotes, and Orders: Create Orders with Products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-order-with-products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s5> <http://purl.org/dc/terms/title> "Create Orders, Contracts, and Assets with Salesforce CPQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/simplify-home-security-subscription-renewals/generate-orders-assets-contracts-subscriptions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s6> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s6> <http://purl.org/dc/terms/title> "Salesforce Contracts Foundations: Dive into Salesforce Contracts Capabilities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contracts/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/salesforce-contracts-foundations/dive-into-salesforce-contracts-capabilities" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/controlled-unclassified-information/s1> <http://purl.org/dc/terms/publisher> "U.S. National Archives and Records Administration" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/controlled-unclassified-information/s1> <http://purl.org/dc/terms/title> "About Controlled Unclassified Information (CUI)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/controlled-unclassified-information/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
