@@ -32352,6 +32352,9 @@
         },
         {
           "@id": "kt:custom-indexes"
+        },
+        {
+          "@id": "kt:spanning-relationships-limit"
         }
       ],
       "kto:queriedWith": [
@@ -35409,6 +35412,105 @@
       "kto:queriedWith": [
         {
           "@id": "kt:soql"
+        }
+      ]
+    },
+    {
+      "@id": "kt:spanning-relationships-limit",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Spanning Relationships Limit",
+      "skos:definition": "The per-object cap on unique cross-object relationships that declarative logic such as formula fields, validation rules, workflow, approval processes and lookup filters may reference: 15 by default, raisable through Salesforce Support to a hard maximum of 20, with any increase applying org-wide.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Error 'You have reached the maximum number of 15 object references' in Salesforce Formula Fields",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000006372",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Formula Error: Maximum Spanning Relationships Exceeded",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000382367&type=1&language=en_US",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Limits Quick Reference Guide (Winter '18)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/210/latest/en-us/sfdc/pdf/limits_limitations.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Relationship Query Limitations (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_relationships_query_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tips for Reducing Formula Size (Spring '23)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_formula_size_tipsheet.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Lookup Filters (Customize a Salesforce Object project)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/customize-a-salesforce-object/create-lookup-filters",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/spanning-relationships-limit.md",
+      "skos:altLabel": [
+        "spanning relationships per object",
+        "unique relationships per object",
+        "cross-object reference limit",
+        "maximum number of 15 object references",
+        "formula object references limit"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:object-limits-and-allocations"
+        },
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:formula-fields"
+        },
+        {
+          "@id": "kt:validation-rules"
+        },
+        {
+          "@id": "kt:lookup-filters"
+        },
+        {
+          "@id": "kt:object-relationships"
+        },
+        {
+          "@id": "kt:workflow-rules"
+        },
+        {
+          "@id": "kt:approval-processes"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-triggers"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:junction-object"
         }
       ]
     },
