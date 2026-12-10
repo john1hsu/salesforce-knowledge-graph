@@ -13,7 +13,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:web-to-lead` | `kt:auto-response-rules`, `kt:web-to-case` |
-| `kt:information-security` | `kt:email-security`, `kt:social-engineering` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-archive` | `kt:archiving-strategy` |
@@ -53,11 +52,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
-| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:decision-matrices` | `kt:decision-tables` |
-| `kt:lightning-sync` | `kt:einstein-activity-capture` |
+| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:cryptography` | `kt:transport-layer-security` |
 | `kt:man-in-the-middle-attack` | `kt:transport-layer-security` |
+| `kt:lightning-sync` | `kt:einstein-activity-capture` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
@@ -67,30 +66,31 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:postgresql` | `kt:heroku-postgres` |
 | `kt:sql` | `kt:heroku-postgres` |
 | `kt:json` | `kt:apex-json-serialization` |
-| `kt:domain-driven-design` | `kt:microservices-architecture` |
+| `kt:mta-sts` | `kt:email-security` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
+| `kt:domain-driven-design` | `kt:microservices-architecture` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
+| `kt:risk-management` | `kt:information-security` |
 | `kt:einstein-lead-scoring` | `kt:sales-engagement` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:signup-request-api` | `kt:trialforce` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:batch-management` | `kt:data-processing-engine` |
-| `kt:mta-sts` | `kt:email-security` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:page-object-pattern` | `kt:ui-test-automation-model` |
 | `kt:shadow-dom` | `kt:ui-test-automation-model` |
 | `kt:webdriverio` | `kt:ui-test-automation-model` |
-| `kt:anypoint-api-manager` | `kt:api-community-manager` |
-| `kt:anypoint-exchange` | `kt:api-community-manager` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:anypoint-api-manager` | `kt:api-community-manager` |
+| `kt:anypoint-exchange` | `kt:api-community-manager` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |

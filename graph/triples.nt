@@ -12684,6 +12684,29 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/information-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/records-management> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/information-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/information-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2000/01/rdf-schema#label> "Information Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#altLabel> "CIA triad" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#altLabel> "INFOSEC" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#altLabel> "InfoSec" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#altLabel> "confidentiality integrity availability" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#definition> "The protection of information and information systems from unauthorized access, use, disclosure, disruption, modification or destruction so as to preserve confidentiality, integrity and availability (the CIA triad); it is the umbrella discipline under which Salesforce security controls, threats such as social engineering, and control catalogues such as NIST SP 800-53 sit." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#prefLabel> "Information Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multi-factor-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/nist-risk-management-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/nist-sp-800-53> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/principle-of-least-privilege> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/social-engineering> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/infrastructure-as-a-service> <http://purl.org/dc/terms/created> "2026-11-12" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/infrastructure-as-a-service> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/infrastructure-as-a-service> <http://www.w3.org/2000/01/rdf-schema#label> "Infrastructure as a Service" .
@@ -36192,6 +36215,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-management/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-management/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-management/s6> <https://schema.org/url> "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1220" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s1> <http://purl.org/dc/terms/title> "information security (Glossary)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s1> <https://schema.org/url> "https://csrc.nist.gov/glossary/term/information_security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s2> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s2> <http://purl.org/dc/terms/title> "confidentiality, integrity, availability (Glossary)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s2> <https://schema.org/url> "https://csrc.nist.gov/glossary/term/confidentiality_integrity_availability" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s3> <http://purl.org/dc/terms/title> "Implement Security Fundamentals (Security Principles)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/security-principles/implement-security-fundamentals" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s4> <http://purl.org/dc/terms/title> "Understand Cybersecurity (Cybersecurity Threats and Threat Actors)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/information-security/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/cybersecurity-threats-and-threat-actors/understand-cybersecurity" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/infrastructure-as-a-service/s1> <http://purl.org/dc/terms/publisher> "National Institute of Standards and Technology" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/infrastructure-as-a-service/s1> <http://purl.org/dc/terms/title> "The NIST Definition of Cloud Computing (NIST SP 800-145)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/infrastructure-as-a-service/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

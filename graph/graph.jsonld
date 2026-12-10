@@ -82371,6 +82371,74 @@
       ]
     },
     {
+      "@id": "kt:information-security",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Information Security",
+      "skos:definition": "The protection of information and information systems from unauthorized access, use, disclosure, disruption, modification or destruction so as to preserve confidentiality, integrity and availability (the CIA triad); it is the umbrella discipline under which Salesforce security controls, threats such as social engineering, and control catalogues such as NIST SP 800-53 sit.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "information security (Glossary)",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/information_security",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "confidentiality, integrity, availability (Glossary)",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/confidentiality_integrity_availability",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Implement Security Fundamentals (Security Principles)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/security-principles/implement-security-fundamentals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understand Cybersecurity (Cybersecurity Threats and Threat Actors)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cybersecurity-threats-and-threat-actors/understand-cybersecurity",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/information-security.md",
+      "skos:altLabel": [
+        "InfoSec",
+        "INFOSEC",
+        "CIA triad",
+        "confidentiality integrity availability"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:risk-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:nist-sp-800-53"
+        },
+        {
+          "@id": "kt:nist-risk-management-framework"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        },
+        {
+          "@id": "kt:social-engineering"
+        },
+        {
+          "@id": "kt:email-security"
+        }
+      ]
+    },
+    {
       "@id": "kt:lookalike-domains",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Lookalike Domains",
