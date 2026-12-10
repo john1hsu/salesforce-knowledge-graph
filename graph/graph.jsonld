@@ -28492,6 +28492,96 @@
       ]
     },
     {
+      "@id": "kt:segment-intelligence",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Segment Intelligence",
+      "skos:definition": "A Marketing Intelligence feature in Marketing Cloud Next that links Data 360 segments to campaign performance, using a Cross-Channel Segment Intelligence dashboard to compare how activated audiences perform across paid media (such as Google Ads and Meta) and owned channels (such as email and SMS).",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Marketing Intelligence",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=mktg.mc_mi_setup.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Dashboards in Marketing Intelligence",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=mktg.mc_mi_marketing_analytics.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Marketing Intelligence in Marketing Cloud Next",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=mktg.mc_mi_marketing_intelligence.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Visualize and Act On Your Marketing Data (AI-Powered Analytics with Marketing Intelligence)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/ai-powered-analytics-with-marketing-intelligence/visualize-and-act-on-your-marketing-data",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Marketing Cloud Next Use Cases (Marketing Cloud Next Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-next-basics/explore-marketing-cloud-next-use-cases",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Setup Marketing Intelligence (Marketing Cloud Partner Workshops)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://partnerworkshops.salesforce.com/workshops/marketing-intelligence/setup-intelligence.html",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Limits in Marketing Intelligence",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=mktg.mc_mi_limits.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/segment-intelligence.md",
+      "skos:altLabel": [
+        "Cross-Channel Segment Intelligence",
+        "Cross-Channel Segment Intelligence Dashboard",
+        "Segment Intelligence dashboard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:marketing-intelligence"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:marketing-cloud-next"
+        },
+        {
+          "@id": "kt:data-cloud-activation"
+        },
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:tableau-next"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:salesforce-crm-connector"
+        }
+      ]
+    },
+    {
       "@id": "kt:streaming-insights",
       "@type": "kto:Feature",
       "skos:prefLabel": "Streaming Insights",
