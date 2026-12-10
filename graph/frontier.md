@@ -10,6 +10,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:pwa-kit` | `kt:composable-storefront`, `kt:managed-runtime` |
 | `kt:storefront-next` | `kt:composable-storefront`, `kt:managed-runtime` |
 | `kt:superbadges` | `kt:trailhead`, `kt:trailhead-playground` |
+| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy`, `kt:public-sector-solutions-consultant-certification` |
 | `kt:einstein-opportunity-scoring` | `kt:pipeline-inspection`, `kt:revenue-intelligence` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
@@ -53,17 +54,16 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
-| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
+| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:lightning-sync` | `kt:einstein-activity-capture` |
 | `kt:cryptography` | `kt:transport-layer-security` |
-| `kt:experience-cloud-consultant-certification` | `kt:licensing-strategy` |
 | `kt:man-in-the-middle-attack` | `kt:transport-layer-security` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
+| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:objectives-and-key-results` | `kt:success-metrics-and-kpis` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
@@ -91,17 +91,17 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:shadow-dom` | `kt:ui-test-automation-model` |
 | `kt:webdriverio` | `kt:ui-test-automation-model` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
-| `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:anypoint-api-manager` | `kt:api-community-manager` |
 | `kt:anypoint-exchange` | `kt:api-community-manager` |
+| `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
+| `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
+| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
-| `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
-| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
-| `kt:statement-of-objectives` | `kt:performance-work-statement` |
-| `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
+| `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
@@ -113,8 +113,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
-| `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
-| `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
@@ -122,8 +120,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
+| `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
+| `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:federation-id` | `kt:saml-assertion-validator` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |

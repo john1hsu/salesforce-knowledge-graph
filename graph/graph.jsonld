@@ -77036,6 +77036,93 @@
       ]
     },
     {
+      "@id": "kt:public-sector-solutions-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Public Sector Solutions Consultant Certification",
+      "skos:definition": "Salesforce's consultant credential for designing, configuring and delivering Public Sector Solutions (Agentforce Public Sector); it began as a partner-oriented Accredited Professional exam (AP-222) and became a full Salesforce Certification on October 27, 2026, with existing holders migrated automatically.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Public Sector Solutions Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/publicsectorsolutionsconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Certification - Salesforce Accredited Professional",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/accreditedprofessionaloverview",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare for Your Salesforce Public Sector Solutions Consultant Certification (trail)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-salesforce-public-sector-solutions-consultant-certification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Heads Up: Public Sector Accredited Professional Is Becoming a Salesforce Certification",
+          "dcterms:publisher": "Trailblazer Community (Trailhead Academy group, Salesforce staff post)",
+          "schema:url": "https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000jAUaP0AW",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "One Week Away: Public Sector Accredited Professional → Salesforce Certification",
+          "dcterms:publisher": "Trailblazer Community (Trailhead Academy group, Salesforce staff post)",
+          "schema:url": "https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000jAVpQ0AW",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Salesforce Accredited Professionals Credentials Move to WebAssessor Platform",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforce-accredited-professionals-credentials-move-to-webassessor-platform/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Program Terms for Learning and Credential Programs",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/company/legal/program-terms-for-learning-and-credential-programs/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/public-sector-solutions-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Public Sector Solutions Consultant",
+        "Public Sector Solutions Accredited Professional",
+        "Salesforce Accredited Agentforce 360 for Public Sector Professional",
+        "Public Sector Solutions AP",
+        "AP-222"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:public-sector-solutions"
+        },
+        {
+          "@id": "kt:service-cloud-consultant-certification"
+        },
+        {
+          "@id": "kt:experience-cloud-consultant-certification"
+        },
+        {
+          "@id": "kt:platform-administrator-certification"
+        },
+        {
+          "@id": "kt:omnistudio"
+        },
+        {
+          "@id": "kt:crm-analytics"
+        }
+      ]
+    },
+    {
       "@id": "kt:public-sector-solutions",
       "@type": "kto:Product",
       "skos:prefLabel": "Public Sector Solutions",
@@ -77103,6 +77190,9 @@
         },
         {
           "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:public-sector-solutions-consultant-certification"
         }
       ],
       "kto:dependsOn": [

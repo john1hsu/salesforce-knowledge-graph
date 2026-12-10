@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-industries]
-related: [kt:service-cloud, kt:experience-cloud, kt:person-accounts]
+related: [kt:service-cloud, kt:experience-cloud, kt:person-accounts, kt:public-sector-solutions-consultant-certification]
 relations:
   - {predicate: dependsOn, object: kt:omnistudio}
   - {predicate: integratesWith, object: kt:agentforce}
