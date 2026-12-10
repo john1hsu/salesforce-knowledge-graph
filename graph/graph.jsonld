@@ -16439,6 +16439,83 @@
       ]
     },
     {
+      "@id": "kt:experience-cloud-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Experience Cloud Consultant Certification",
+      "skos:definition": "Salesforce's consultant-tier credential for implementing and advising on Experience Cloud sites (portals, help centers and partner sites); it requires the Platform Administrator credential and is booked through the EX-Con-101 exam, with sharing, licensing and site setup carrying the most weight.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Experience Cloud Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/experiencecloudconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create a Partner Portal, Enable Partner Account and Users, and Add Members",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/communities_share_crm_data/create_portal_and_users",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Certification Lifecycle: How we build, maintain, and evolve our certification portfolio",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-certification-lifecycle/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Maintain Your Salesforce Certifications",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/trails/maintain-your-salesforce-certifications",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Experience Cloud Consultant Certification Guide & Tips",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/experience-cloud-consultant-certification-guide-tips/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/experience-cloud-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Experience Cloud Consultant",
+        "EX-Con-101"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:experience-builder"
+        },
+        {
+          "@id": "kt:customer-community-licenses"
+        },
+        {
+          "@id": "kt:partner-community-licenses"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        },
+        {
+          "@id": "kt:service-cloud-consultant-certification"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:platform-administrator-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:experience-cloud",
       "@type": "kto:Product",
       "skos:prefLabel": "Experience Cloud",
