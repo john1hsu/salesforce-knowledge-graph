@@ -52942,6 +52942,93 @@
       ]
     },
     {
+      "@id": "kt:federation-id",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Federation ID",
+      "skos:definition": "A field on the Salesforce User record that holds the identifier an external identity provider uses for that user, so a SAML single sign-on setting can match an incoming assertion to the right Salesforce user.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "User (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_user.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Federation ID field on User detail page is not visible",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000386215&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Step 2: Create a SAML Single Sign-On Setting in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.sso_service_provider_configuration.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Single Sign-On for Your Internal Users (Identity Login module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/identity_login/identity_login_sso",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Configure SAML SSO Between Salesforce Orgs or Experience Cloud Sites",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.sso_between_multiple_orgs.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/federation-id.md",
+      "skos:altLabel": [
+        "FederationIdentifier",
+        "Federation Identifier",
+        "User Federation ID",
+        "FedID"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:user-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        },
+        {
+          "@id": "kt:just-in-time-provisioning"
+        },
+        {
+          "@id": "kt:saml-assertion-validator"
+        },
+        {
+          "@id": "kt:salesforce-scim"
+        },
+        {
+          "@id": "kt:delegated-administration"
+        },
+        {
+          "@id": "kt:report-types"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:data-loader"
+        }
+      ]
+    },
+    {
       "@id": "kt:frontdoor-jsp-session-bridging",
       "@type": "kto:API",
       "skos:prefLabel": "Frontdoor.jsp Session Bridging",
