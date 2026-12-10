@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:security-compliance-frameworks, kt:data-governance]
-related: [kt:data-sovereignty, kt:hyperforce, kt:hyperforce-operating-zones, kt:shield-platform-encryption, kt:shared-responsibility-model]
+related: [kt:general-data-protection-regulation, kt:data-sovereignty, kt:hyperforce, kt:hyperforce-operating-zones, kt:shield-platform-encryption, kt:shared-responsibility-model]
 relations:
   - {predicate: contrastsWith, object: kt:data-residency}
 sources:

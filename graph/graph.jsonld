@@ -75054,6 +75054,9 @@
       ],
       "skos:related": [
         {
+          "@id": "kt:general-data-protection-regulation"
+        },
+        {
           "@id": "kt:data-sovereignty"
         },
         {
@@ -75072,6 +75075,97 @@
       "kto:contrastsWith": [
         {
           "@id": "kt:data-residency"
+        }
+      ]
+    },
+    {
+      "@id": "kt:general-data-protection-regulation",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "General Data Protection Regulation",
+      "skos:definition": "The European Union's data protection law, adopted in 2016 and applied from 25 May 2018, which sets seven principles for processing personal data, gives individuals rights such as access, rectification, erasure and portability, and splits duties between controllers and processors; Salesforce acts as a processor, while customers use tools such as Privacy Center to meet their controller obligations.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Principles of the GDPR",
+          "dcterms:publisher": "European Commission",
+          "schema:url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "The general data protection regulation",
+          "dcterms:publisher": "Council of the European Union",
+          "schema:url": "https://www.consilium.europa.eu/en/policies/data-protection-regulation/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Get to Know EU Privacy Law (European Union Privacy Law Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/european-union-privacy-law-basics/get-to-know-eu-privacy-law",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn Key Principles of the GDPR (European Union Privacy Law Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/european-union-privacy-law-basics/learn-key-principles-of-the-gdpr",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Implement a GDPR Compliance Program (European Union Privacy Law Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/european-union-privacy-law-basics/implement-a-gdpr-compliance-program",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Handle Privacy Requests in Privacy Center",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/privacy-center/handle-privacy-requests-in-privacy-center",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/general-data-protection-regulation.md",
+      "skos:altLabel": [
+        "GDPR",
+        "EU GDPR",
+        "Regulation (EU) 2016/679",
+        "EU General Data Protection Regulation",
+        "GDPR compliance on Salesforce"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:gdpr-international-transfers"
+        },
+        {
+          "@id": "kt:ccpa-and-cpra"
+        },
+        {
+          "@id": "kt:privacy-center"
+        },
+        {
+          "@id": "kt:data-classification"
+        },
+        {
+          "@id": "kt:salesforce-data-mask"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shared-responsibility-model"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:hipaa"
         }
       ]
     },
