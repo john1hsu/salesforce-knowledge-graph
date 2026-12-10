@@ -49569,6 +49569,89 @@
       ]
     },
     {
+      "@id": "kt:trailhead-playground",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Trailhead Playground",
+      "skos:definition": "A free Developer Edition org customized for Trailhead, created from a hands-on challenge in a couple of minutes with no sign-up form, preloaded with a managed package that checks challenges; it does not expire while used, and the Playground Starter app helps learners get its login credentials.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-10",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create a Trailhead Playground (Trailhead Playground Management)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/trailhead_playground_management/create-a-trailhead-playground",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Your Trailhead Playground Username and Password (Trailhead Playground Management)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/trailhead_playground_management/get-your-trailhead-playground-username-and-password",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Trailhead Playground and Developer Edition Orgs Overview",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005299078&type=1&language=en_US",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Unable to Create New Trailhead Playgrounds",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=004576372&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Can't Launch a Trailhead Playground",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298789&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/trailhead-playground.md",
+      "skos:altLabel": [
+        "TP",
+        "Trailhead Playground org",
+        "Trailhead org",
+        "hands-on org"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:developer-edition"
+        },
+        {
+          "@id": "kt:trailhead"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:environment-strategy"
+        },
+        {
+          "@id": "kt:superbadges"
+        },
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:trailhead"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:scratch-orgs"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ]
+    },
+    {
       "@id": "kt:trialforce",
       "@type": "kto:Feature",
       "skos:prefLabel": "Trialforce",
