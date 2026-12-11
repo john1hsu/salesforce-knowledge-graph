@@ -16996,6 +16996,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2000/01/rdf-schema#label> "Operating Hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#altLabel> "Field Service operating hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#altLabel> "OperatingHours object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#altLabel> "OperatingHours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#altLabel> "Scheduler operating hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-scheduler> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#definition> "The OperatingHours object and its child TimeSlot records define the weekly windows when service territories, resources, accounts or work types are available, and are used by Field Service, Salesforce Scheduler and Workforce Engagement to decide when work can be scheduled." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#prefLabel> "Operating Hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/business-hours> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-appointments> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-territories> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/enhanced-scheduling-and-optimization> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-service-scheduling-policies> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/scheduling-console> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/operating-hours> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://purl.org/dc/terms/created> "2026-12-09" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> <http://www.w3.org/2000/01/rdf-schema#label> "Opportunity Products" .
@@ -41053,6 +41079,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/openid-connect/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/openid-connect/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/openid-connect/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.mobile_sdk.meta/mobile_sdk/sso_provider_openid_connect.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s1> <http://purl.org/dc/terms/title> "Operating Hours Fields for Field Service" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=fs_oh_fields.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s2> <http://purl.org/dc/terms/title> "Guidelines for Creating Operating Hours for Field Service" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.fs_oh_considerations.htm&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s3> <http://purl.org/dc/terms/title> "Set Up Operating Hours in Salesforce Scheduler" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=platform.ls_set_up_oh.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s4> <http://purl.org/dc/terms/title> "TimeSlot (Field Service Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_timeslot.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s5> <http://purl.org/dc/terms/title> "Work Rule Type: Service Appointment Visiting Hours" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/operating-hours/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=service.pfs_optimization_theory_work_rules_visiting_hours.htm&type=5" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> <http://purl.org/dc/terms/title> "OpportunityLineItem | Object Reference for the Salesforce Platform" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/opportunity-products/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

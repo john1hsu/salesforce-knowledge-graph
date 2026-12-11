@@ -12891,6 +12891,90 @@
       ]
     },
     {
+      "@id": "kt:operating-hours",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Operating Hours",
+      "skos:definition": "The OperatingHours object and its child TimeSlot records define the weekly windows when service territories, resources, accounts or work types are available, and are used by Field Service, Salesforce Scheduler and Workforce Engagement to decide when work can be scheduled.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Operating Hours Fields for Field Service",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=fs_oh_fields.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Guidelines for Creating Operating Hours for Field Service",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.fs_oh_considerations.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Operating Hours in Salesforce Scheduler",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.ls_set_up_oh.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "TimeSlot (Field Service Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_timeslot.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Work Rule Type: Service Appointment Visiting Hours",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=service.pfs_optimization_theory_work_rules_visiting_hours.htm&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/automation/operating-hours.md",
+      "skos:altLabel": [
+        "OperatingHours object",
+        "OperatingHours",
+        "Field Service operating hours",
+        "Scheduler operating hours"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:field-service"
+        },
+        {
+          "@id": "kt:salesforce-scheduler"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:business-hours"
+        },
+        {
+          "@id": "kt:service-appointments"
+        },
+        {
+          "@id": "kt:service-territories"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:holidays"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:field-service-scheduling-policies"
+        },
+        {
+          "@id": "kt:enhanced-scheduling-and-optimization"
+        },
+        {
+          "@id": "kt:scheduling-console"
+        }
+      ]
+    },
+    {
       "@id": "kt:orchestration-work-guide",
       "@type": "kto:Feature",
       "skos:prefLabel": "Orchestration Work Guide",
