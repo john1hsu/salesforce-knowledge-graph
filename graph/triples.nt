@@ -17113,6 +17113,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/order-of-execution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/order-of-execution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/order-of-execution> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2000/01/rdf-schema#label> "Orders" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#altLabel> "Order Status Category" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#altLabel> "Order object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#altLabel> "OrderItem" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Order" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#altLabel> "order products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#altLabel> "reduction orders" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#definition> "The standard Order object records a customer's request for products or services against an account (and optionally a contract) with a required price book; its OrderItem children are the order products, a status picklist rolls up to Draft or Activated, and activated orders are locked against deletion and changed through reduction orders." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#prefLabel> "Orders" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/asset-hierarchy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contracts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-products> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/quotes-and-quote-line-items> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-order-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2b-commerce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cpq> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/price-books> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/orders> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-browser> <http://purl.org/dc/terms/created> "2026-12-10" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-browser> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-browser> <http://www.w3.org/2000/01/rdf-schema#label> "Org Browser" .
@@ -41097,6 +41126,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/order-of-execution/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/order-of-execution/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/order-of-execution/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/record-triggered-flows/meet-flow-trigger-explorer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s1> <http://purl.org/dc/terms/title> "Order | Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_order.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s2> <http://purl.org/dc/terms/title> "OrderItem | Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_orderitem.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s3> <http://purl.org/dc/terms/title> "Manage Products, Prices, Quotes, and Orders: Create Orders with Products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-order-with-products" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s4> <http://purl.org/dc/terms/title> "Create Orders, Contracts, and Assets with Salesforce CPQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/orders/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/simplify-home-security-subscription-renewals/generate-orders-assets-contracts-subscriptions" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-browser/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-browser/s1> <http://purl.org/dc/terms/title> "Org Browser (Salesforce Extensions for Visual Studio Code)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-browser/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

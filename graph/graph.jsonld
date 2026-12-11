@@ -35154,6 +35154,94 @@
       ]
     },
     {
+      "@id": "kt:orders",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Orders",
+      "skos:definition": "The standard Order object records a customer's request for products or services against an account (and optionally a contract) with a required price book; its OrderItem children are the order products, a status picklist rolls up to Draft or Activated, and activated orders are locked against deletion and changed through reduction orders.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Order | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_order.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OrderItem | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_orderitem.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Products, Prices, Quotes, and Orders: Create Orders with Products",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-order-with-products",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create Orders, Contracts, and Assets with Salesforce CPQ",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/simplify-home-security-subscription-renewals/generate-orders-assets-contracts-subscriptions",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/orders.md",
+      "skos:altLabel": [
+        "Order object",
+        "Salesforce Order",
+        "order products",
+        "OrderItem",
+        "reduction orders",
+        "Order Status Category"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:contracts"
+        },
+        {
+          "@id": "kt:quotes-and-quote-line-items"
+        },
+        {
+          "@id": "kt:opportunity-products"
+        },
+        {
+          "@id": "kt:salesforce-order-management"
+        },
+        {
+          "@id": "kt:asset-hierarchy"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:price-books"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-cpq"
+        },
+        {
+          "@id": "kt:b2b-commerce"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ]
+    },
+    {
       "@id": "kt:page-layouts",
       "@type": "kto:Feature",
       "skos:prefLabel": "Page Layouts",
