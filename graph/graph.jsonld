@@ -81375,6 +81375,88 @@
       ]
     },
     {
+      "@id": "kt:cryptography",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Cryptography",
+      "skos:definition": "The discipline of protecting information with keyed mathematical algorithms (hash functions, symmetric-key and asymmetric-key algorithms) to provide confidentiality, integrity, source authentication and non-repudiation. On Salesforce it underpins TLS, Shield Platform Encryption and the Apex Crypto class.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SP 800-175B Rev. 1: Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175Br1.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Glossary: encryption",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/encryption",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Crypto Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Shield Platform Encryption",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/spe_admins/spe_admins_get_started",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/cryptography.md",
+      "skos:altLabel": [
+        "cryptographic mechanisms",
+        "applied cryptography"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:information-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:transport-layer-security"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        },
+        {
+          "@id": "kt:fips-140-3"
+        },
+        {
+          "@id": "kt:post-quantum-cryptography"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:shield-platform-encryption"
+        },
+        {
+          "@id": "kt:apex-crypto-class"
+        },
+        {
+          "@id": "kt:json-web-signature"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:man-in-the-middle-attack"
+        }
+      ]
+    },
+    {
       "@id": "kt:csrf-protection",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "CSRF Protection",

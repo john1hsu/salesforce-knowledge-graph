@@ -11,6 +11,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:web-to-lead` | `kt:auto-response-rules`, `kt:web-to-case` |
+| `kt:man-in-the-middle-attack` | `kt:cryptography`, `kt:transport-layer-security` |
 | `kt:einstein-lead-scoring` | `kt:einstein-opportunity-scoring`, `kt:sales-engagement` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
@@ -55,26 +56,24 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:cryptography` | `kt:transport-layer-security` |
-| `kt:man-in-the-middle-attack` | `kt:transport-layer-security` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
+| `kt:risk-management` | `kt:information-security` |
 | `kt:postgresql` | `kt:heroku-postgres` |
 | `kt:sql` | `kt:heroku-postgres` |
-| `kt:domain-driven-design` | `kt:microservices-architecture` |
 | `kt:mta-sts` | `kt:email-security` |
+| `kt:domain-driven-design` | `kt:microservices-architecture` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
-| `kt:risk-management` | `kt:information-security` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
-| `kt:signup-request-api` | `kt:trialforce` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:signup-request-api` | `kt:trialforce` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
@@ -97,13 +96,15 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
+| `kt:post-quantum-cryptography` | `kt:cryptography` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:dora` | `kt:nis2-directive` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:monitor-workflow-services` | `kt:batch-management` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
+| `kt:json-web-encryption` | `kt:apex-crypto-class` |
+| `kt:monitor-workflow-services` | `kt:batch-management` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
@@ -122,7 +123,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:null-coalescing-operator` | `kt:apex-safe-navigation-operator` |

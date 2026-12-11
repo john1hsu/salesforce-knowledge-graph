@@ -5707,6 +5707,30 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cross-site-scripting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cross-site-scripting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cross-site-scripting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2000/01/rdf-schema#label> "Cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#altLabel> "applied cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#altLabel> "cryptographic mechanisms" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#definition> "The discipline of protecting information with keyed mathematical algorithms (hash functions, symmetric-key and asymmetric-key algorithms) to provide confidentiality, integrity, source authentication and non-repudiation. On Salesforce it underpins TLS, Shield Platform Encryption and the Apex Crypto class." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#prefLabel> "Cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/fips-140-3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-signature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shield-platform-encryption> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/man-in-the-middle-attack> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/csa-star-and-cloud-controls-matrix> <http://purl.org/dc/terms/created> "2026-12-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/csa-star-and-cloud-controls-matrix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/csa-star-and-cloud-controls-matrix> <http://www.w3.org/2000/01/rdf-schema#label> "CSA STAR and Cloud Controls Matrix" .
@@ -29641,6 +29665,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cross-site-scripting/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cross-site-scripting/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cross-site-scripting/s5> <https://schema.org/url> "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> <http://purl.org/dc/terms/title> "SP 800-175B Rev. 1: Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> <https://schema.org/url> "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175Br1.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s2> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s2> <http://purl.org/dc/terms/title> "Glossary: encryption" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s2> <https://schema.org/url> "https://csrc.nist.gov/glossary/term/encryption" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s3> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s3> <http://purl.org/dc/terms/title> "NIST Releases First 3 Finalized Post-Quantum Encryption Standards" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s3> <https://schema.org/url> "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s4> <http://purl.org/dc/terms/title> "Crypto Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s5> <http://purl.org/dc/terms/title> "Get Started with Shield Platform Encryption" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/spe_admins/spe_admins_get_started" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/csa-star-and-cloud-controls-matrix/s1> <http://purl.org/dc/terms/publisher> "Cloud Security Alliance" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/csa-star-and-cloud-controls-matrix/s1> <http://purl.org/dc/terms/title> "Cloud Controls Matrix (CCM)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/csa-star-and-cloud-controls-matrix/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
