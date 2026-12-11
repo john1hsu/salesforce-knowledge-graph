@@ -27466,6 +27466,96 @@
       ]
     },
     {
+      "@id": "kt:einstein-opportunity-scoring",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Opportunity Scoring",
+      "skos:definition": "A predictive Sales Cloud Einstein feature that scores each open opportunity from 1 to 99 on how likely it is to close, using a model trained on the org's past closed deals (or a global model when data is thin), and lists the factors that push each score up or down.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Sales Cloud Einstein (Sales Cloud Einstein Implementation Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/sales_einstein_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understand Deal Health with Insights and Scores",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sell-smarter-with-pipeline-inspection/understand-deal-health-with-insights-and-scores",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Close More Deals",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/ai_sales/units/ai_sales_deals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Start Using Sales Cloud Einstein",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sales-cloud-einstein-rollout-strategies/start-using-sales-cloud-einstein",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "AI for Admins: What You Can Do with Einstein Opportunity Scoring",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2021/what-you-can-do-with-einstein-opportunity-scoring",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-opportunity-scoring.md",
+      "skos:altLabel": [
+        "Opportunity Scoring",
+        "Opportunity Score field",
+        "EOS"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:pipeline-inspection"
+        },
+        {
+          "@id": "kt:revenue-intelligence"
+        },
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:einstein-lead-scoring"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:pipeline-inspection"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:field-level-security"
+        },
+        {
+          "@id": "kt:einstein-activity-capture"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:einstein-prediction-builder"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-prediction-builder",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Prediction Builder",

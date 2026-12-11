@@ -8996,6 +8996,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-next-best-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-prediction-builder> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-next-best-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-next-best-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2000/01/rdf-schema#label> "Einstein Opportunity Scoring" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#altLabel> "EOS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#altLabel> "Opportunity Score field" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#altLabel> "Opportunity Scoring" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#definition> "A predictive Sales Cloud Einstein feature that scores each open opportunity from 1 to 99 on how likely it is to close, using a model trained on the org's past closed deals (or a global model when data is thin), and lists the factors that push each score up or down." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#prefLabel> "Einstein Opportunity Scoring" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-lead-scoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/revenue-intelligence> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-prediction-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-activity-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-level-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-opportunity-scoring> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-prediction-builder> <http://purl.org/dc/terms/created> "2026-12-02" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-prediction-builder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-prediction-builder> <http://www.w3.org/2000/01/rdf-schema#label> "Einstein Prediction Builder" .
@@ -32668,6 +32694,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-next-best-action/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-next-best-action/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-next-best-action/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=platform.nba_lab_cmp.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s1> <http://purl.org/dc/terms/title> "Set Up Sales Cloud Einstein (Sales Cloud Einstein Implementation Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s1> <https://schema.org/url> "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/sales_einstein_implementation_guide.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s2> <http://purl.org/dc/terms/title> "Understand Deal Health with Insights and Scores" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/sell-smarter-with-pipeline-inspection/understand-deal-health-with-insights-and-scores" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s3> <http://purl.org/dc/terms/title> "Close More Deals" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s3> <https://schema.org/url> "https://trailhead.salesforce.com/modules/ai_sales/units/ai_sales_deals" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s4> <http://purl.org/dc/terms/title> "Start Using Sales Cloud Einstein" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/sales-cloud-einstein-rollout-strategies/start-using-sales-cloud-einstein" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s5> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s5> <http://purl.org/dc/terms/title> "AI for Admins: What You Can Do with Einstein Opportunity Scoring" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-opportunity-scoring/s5> <https://schema.org/url> "https://admin.salesforce.com/blog/2021/what-you-can-do-with-einstein-opportunity-scoring" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-prediction-builder/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-prediction-builder/s1> <http://purl.org/dc/terms/title> "Set Up Einstein Prediction Builder" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/einstein-prediction-builder/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
