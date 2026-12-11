@@ -27977,6 +27977,82 @@
       ]
     },
     {
+      "@id": "kt:einstein-lead-scoring",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Lead Scoring",
+      "skos:definition": "A predictive Sales Cloud Einstein feature that scores each lead from 1 to 99 on how closely it matches the org's own lead conversion patterns, so reps can work the most promising leads first.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Sales Cloud Einstein (Sales Cloud Einstein Implementation Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/sales_einstein_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Target the Best Leads",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/ai_sales/units/ai_sales_leads",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Einstein Behavior and Lead Scoring Overview",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lead-scoring-and-grading-in-account-engagement/einstein-scoring-in-account-engagement",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Einstein Features for Account Engagement",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/account-engagement-for-targeted-audiences/explore-einstein-features-for-account-engagement",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-lead-scoring.md",
+      "skos:altLabel": [
+        "Lead Scoring (Sales Cloud Einstein)",
+        "Einstein Lead Score",
+        "Lead Score field"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-opportunity-scoring"
+        },
+        {
+          "@id": "kt:lead-conversion"
+        },
+        {
+          "@id": "kt:einstein-behavior-scoring"
+        },
+        {
+          "@id": "kt:sales-engagement"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:einstein-prediction-builder"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:crm-analytics"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-opportunity-scoring",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Opportunity Scoring",
