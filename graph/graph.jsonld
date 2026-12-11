@@ -29381,6 +29381,85 @@
       ]
     },
     {
+      "@id": "kt:unified-knowledge",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Unified Knowledge",
+      "skos:definition": "A Service Cloud feature, built on Zoomin connectors, that imports articles from third-party knowledge systems such as SharePoint, Confluence and Google Docs into Lightning Knowledge as read-only content, so agents, customers and Einstein generative AI can search and ground answers in one knowledge base.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with Unified Knowledge (Unified Knowledge Quick Look, Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/unified-knowledge-quick-look/get-started-with-unified-knowledge",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enterprise Knowledge: Centralize Search and AI Answers (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-quick-look/get-to-know-enterprise-knowledge",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Announces Unified Knowledge, Helping Service Organizations Use Third-Party Data to Power Generative AI and Self-Service Experiences",
+          "dcterms:publisher": "Salesforce Newsroom",
+          "schema:url": "https://www.salesforce.com/news/stories/unified-knowledge-news/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Introducing Enterprise Knowledge powered by Data Cloud",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-enterprise-knowledge-data-cloud-unstructured-data/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/unified-knowledge.md",
+      "skos:altLabel": [
+        "Salesforce Unified Knowledge",
+        "Unified Knowledge for Service",
+        "third-party knowledge import"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:knowledge-base"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:unstructured-data-in-data-cloud"
+        },
+        {
+          "@id": "kt:retrieval-augmented-generation-in-salesforce"
+        },
+        {
+          "@id": "kt:agentforce-data-library"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-categories"
+        },
+        {
+          "@id": "kt:einstein-trust-layer"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:enterprise-knowledge"
+        }
+      ]
+    },
+    {
       "@id": "kt:unstructured-data-in-data-cloud",
       "@type": "kto:Feature",
       "skos:prefLabel": "Unstructured Data in Data 360",
