@@ -5184,6 +5184,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-long-running-apex-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-monitoring> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-long-running-apex-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-long-running-apex-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2000/01/rdf-schema#label> "Concurrent Session Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Concurrent User Session Limit policy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "concurrent user session limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "concurrent-sessions login flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "limit concurrent sessions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "maximum sessions per user" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#definition> "Techniques for capping how many Salesforce sessions one user can hold at once, built from a login flow that counts the user's AuthSession records and blocks logins over the limit, or historically from a transaction security policy." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#prefLabel> "Concurrent Session Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-monitoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-flows> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-settings> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transaction-security-policies> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-flows> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/profiles> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-session-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/connect-api> <http://purl.org/dc/terms/created> "2026-11-11" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/connect-api> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#API> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/connect-api> <http://www.w3.org/2000/01/rdf-schema#label> "Connect REST API" .
@@ -29135,6 +29164,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-long-running-apex-limit/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-long-running-apex-limit/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-long-running-apex-limit/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-concurrency" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s1> <http://purl.org/dc/terms/title> "Limit the Number of Concurrent Sessions with Login Flows (Salesforce Security Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.232.0.securityImplGuide.meta/securityImplGuide/security_login_flow_limit_concurrent_sessions.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s2> <http://purl.org/dc/terms/title> "AuthSession | Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_authsession.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s3> <http://purl.org/dc/terms/title> "SessionManagement Class | Apex Reference Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_class_Auth_SessionManagement.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s4> <http://purl.org/dc/terms/title> "Set Up Legacy Transaction Security (Salesforce Security Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.230.0.securityImplGuide.meta/securityImplGuide/security_transactions_setup.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s5> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s5> <http://purl.org/dc/terms/title> "Create Transaction Security Policies (Trailhead: Enhanced Transaction Security)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/concurrent-session-limits/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/enhanced_transaction_security/enhanced_transaction_security_create" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/connect-api/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/connect-api/s1> <http://purl.org/dc/terms/title> "Connect REST API Introduction (Connect REST API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/connect-api/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

@@ -52486,6 +52486,99 @@
       ]
     },
     {
+      "@id": "kt:concurrent-session-limits",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Concurrent Session Limits",
+      "skos:definition": "Techniques for capping how many Salesforce sessions one user can hold at once, built from a login flow that counts the user's AuthSession records and blocks logins over the limit, or historically from a transaction security policy.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Limit the Number of Concurrent Sessions with Login Flows (Salesforce Security Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.232.0.securityImplGuide.meta/securityImplGuide/security_login_flow_limit_concurrent_sessions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AuthSession | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_authsession.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SessionManagement Class | Apex Reference Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_class_Auth_SessionManagement.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Legacy Transaction Security (Salesforce Security Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.230.0.securityImplGuide.meta/securityImplGuide/security_transactions_setup.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Transaction Security Policies (Trailhead: Enhanced Transaction Security)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enhanced_transaction_security/enhanced_transaction_security_create",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/identity/concurrent-session-limits.md",
+      "skos:altLabel": [
+        "concurrent user session limit",
+        "limit concurrent sessions",
+        "Concurrent User Session Limit policy",
+        "concurrent-sessions login flow",
+        "maximum sessions per user"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:session-management"
+        },
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:login-flows"
+        },
+        {
+          "@id": "kt:transaction-security-policies"
+        },
+        {
+          "@id": "kt:session-settings"
+        },
+        {
+          "@id": "kt:login-history"
+        },
+        {
+          "@id": "kt:event-monitoring"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:login-flows"
+        },
+        {
+          "@id": "kt:profiles"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:account-takeover"
+        }
+      ]
+    },
+    {
       "@id": "kt:connected-apps",
       "@type": "kto:Feature",
       "skos:prefLabel": "Connected Apps",

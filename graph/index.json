@@ -4541,6 +4541,30 @@
     ]
   },
   {
+    "id": "kt:concurrent-session-limits",
+    "title": "Concurrent Session Limits",
+    "aliases": [
+      "concurrent user session limit",
+      "limit concurrent sessions",
+      "Concurrent User Session Limit policy",
+      "concurrent-sessions login flow",
+      "maximum sessions per user"
+    ],
+    "type": "SecurityControl",
+    "domain": "identity",
+    "file": "articles/identity/concurrent-session-limits.md",
+    "created": "2026-12-11",
+    "release": "Winter '27",
+    "status": "current",
+    "source_urls": [
+      "https://developer.salesforce.com/docs/atlas.en-us.232.0.securityImplGuide.meta/securityImplGuide/security_login_flow_limit_concurrent_sessions.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_authsession.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_class_Auth_SessionManagement.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.230.0.securityImplGuide.meta/securityImplGuide/security_transactions_setup.htm",
+      "https://trailhead.salesforce.com/content/learn/modules/enhanced_transaction_security/enhanced_transaction_security_create"
+    ]
+  },
+  {
     "id": "kt:connect-api",
     "title": "Connect REST API",
     "aliases": [
