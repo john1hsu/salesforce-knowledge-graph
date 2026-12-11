@@ -4269,6 +4269,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/capability-maps> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/capability-maps> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#usedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-architect> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/capability-maps> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2000/01/rdf-schema#label> "Cascade Delete Behavior" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "DELETE_OPERATION_TOO_LARGE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "cascade delete" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "cascading delete" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "delete this record also" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "deleteConstraint" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#altLabel> "lookup deletion options" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#definition> "How deleting a parent record propagates to related records in Salesforce: master-detail children are always deleted with their master, while each custom lookup chooses to clear the reference, block the delete, or (when Support has enabled it) cascade, subject to a 100,000-record ceiling and trigger and history side effects." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#prefLabel> "Cascade Delete Behavior" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-history-tracking> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/junction-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lookup-vs-master-detail> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/recycle-bin> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/roll-up-summary-field> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sharing-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://purl.org/dc/terms/created> "2026-11-27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://www.w3.org/2000/01/rdf-schema#label> "CCPA and CPRA" .
@@ -28094,6 +28124,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/capability-maps/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/capability-maps/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/capability-maps/s6> <https://schema.org/url> "https://medium.com/salesforce-architects/architects-guide-to-effective-roadmaps-fa8cbbb573e9" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s1> <http://purl.org/dc/terms/title> "Considerations for Object Relationships" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=platform.relationships_considerations.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s2> <http://purl.org/dc/terms/title> "Enable the Cascade Delete on Custom Lookup Relationships Feature in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000382017&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s3> <http://purl.org/dc/terms/title> "Error 'Record Has Too Many Associations with Other Objects' When Deleting a Salesforce Record in a Master-Detail Junction Object Relationship" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000386246&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s4> <http://purl.org/dc/terms/title> "Operations That Don't Invoke Triggers — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers_ignoring_operations.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s5> <http://purl.org/dc/terms/title> "CustomField — Metadata API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-customfield.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <http://purl.org/dc/terms/title> "Triggers and Recovered Records — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_triggers_recovered_records.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://purl.org/dc/terms/publisher> "California Privacy Protection Agency" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://purl.org/dc/terms/title> "Frequently Asked Questions (FAQs)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

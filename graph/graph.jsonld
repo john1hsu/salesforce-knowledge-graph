@@ -30082,6 +30082,103 @@
       ]
     },
     {
+      "@id": "kt:cascade-delete-behavior",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Cascade Delete Behavior",
+      "skos:definition": "How deleting a parent record propagates to related records in Salesforce: master-detail children are always deleted with their master, while each custom lookup chooses to clear the reference, block the delete, or (when Support has enabled it) cascade, subject to a 100,000-record ceiling and trigger and history side effects.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Considerations for Object Relationships",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.relationships_considerations.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enable the Cascade Delete on Custom Lookup Relationships Feature in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000382017&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Error 'Record Has Too Many Associations with Other Objects' When Deleting a Salesforce Record in a Master-Detail Junction Object Relationship",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000386246&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Operations That Don't Invoke Triggers — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers_ignoring_operations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CustomField — Metadata API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-customfield.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Triggers and Recovered Records — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_triggers_recovered_records.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/cascade-delete-behavior.md",
+      "skos:altLabel": [
+        "cascade delete",
+        "cascading delete",
+        "deleteConstraint",
+        "delete this record also",
+        "lookup deletion options",
+        "DELETE_OPERATION_TOO_LARGE"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:object-relationships"
+        },
+        {
+          "@id": "kt:data-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        },
+        {
+          "@id": "kt:recycle-bin"
+        },
+        {
+          "@id": "kt:junction-object"
+        },
+        {
+          "@id": "kt:roll-up-summary-field"
+        },
+        {
+          "@id": "kt:field-history-tracking"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-triggers"
+        }
+      ]
+    },
+    {
       "@id": "kt:checkbox-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Checkbox Fields",
