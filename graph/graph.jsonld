@@ -76427,6 +76427,102 @@
       ]
     },
     {
+      "@id": "kt:gramm-leach-bliley-act",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Gramm-Leach-Bliley Act",
+      "skos:definition": "The 1999 US financial-privacy law that requires financial institutions to explain their information-sharing practices and safeguard customer data; its Privacy Rule and Safeguards Rule shape how banks, lenders, insurers and advisers design consent, sharing, encryption, MFA and vendor oversight in Salesforce orgs.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Gramm-Leach-Bliley Act",
+          "dcterms:publisher": "U.S. Federal Trade Commission",
+          "schema:url": "https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FTC Safeguards Rule: What Your Business Needs to Know",
+          "dcterms:publisher": "U.S. Federal Trade Commission",
+          "schema:url": "https://www.ftc.gov/business-guidance/resources/safeguards-rule-what-your-business-needs-know",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "How To Comply with the Privacy of Consumer Financial Information Rule of the Gramm-Leach-Bliley Act",
+          "dcterms:publisher": "U.S. Federal Trade Commission",
+          "schema:url": "https://www.ftc.gov/business-guidance/resources/how-comply-privacy-consumer-financial-information-rule-gramm-leach-bliley-act",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Dive into Financial Services Cloud Solutions",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/financial-services-cloud-basics/dive-into-financial-services-cloud-solutions",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Financial Services Compliance — Salesforce Compliance Site",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://compliance.salesforce.com/categories/financial-services-compliance",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How Financial Services Companies Can Build Trust With Effective Data Privacy Management",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/privacy-center-for-financial-services/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/gramm-leach-bliley-act.md",
+      "skos:altLabel": [
+        "GLBA",
+        "GLB Act",
+        "Financial Services Modernization Act",
+        "FTC Safeguards Rule",
+        "GLBA Privacy Rule"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:financial-services-cloud"
+        },
+        {
+          "@id": "kt:privacy-center"
+        },
+        {
+          "@id": "kt:compliant-data-sharing"
+        },
+        {
+          "@id": "kt:salesforce-shield"
+        },
+        {
+          "@id": "kt:sarbanes-oxley-act"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shield-platform-encryption"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:data-breach-risk"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:ccpa-and-cpra"
+        }
+      ]
+    },
+    {
       "@id": "kt:hipaa",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "HIPAA",
