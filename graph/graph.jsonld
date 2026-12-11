@@ -7044,6 +7044,88 @@
       ]
     },
     {
+      "@id": "kt:work-breakdown-structure",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Work Breakdown Structure",
+      "skos:definition": "A deliverable-oriented, hierarchical decomposition of a project's total scope down to work packages that can be assigned, estimated and tracked; with its WBS dictionary it forms part of the scope baseline and is the input to the schedule, cost estimate and responsibility assignments of a Salesforce implementation.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Plan the Activities, Schedule, and Cost (Best Practices for Project Management)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/best-practices-for-project-management/plan-the-activities-schedule-and-cost",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Project Management Fundamentals (Project Management Essentials)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-essentials/get-to-know-project-management-fundamentals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Work Breakdown Structure: Define the Work Before You Build It",
+          "dcterms:publisher": "Project Management Institute",
+          "schema:url": "https://www.pmi.org/blog/work-breakdown-structure",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Applying the work breakdown structure to the project management lifecycle",
+          "dcterms:publisher": "Project Management Institute (PMI Global Congress 2008 paper)",
+          "schema:url": "https://www.pmi.org/learning/library/applying-work-breakdown-structure-project-lifecycle-6979",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "5.4. Work Breakdown Structures (Essentials of Project Management)",
+          "dcterms:publisher": "eCampusOntario Pressbooks",
+          "schema:url": "https://ecampusontario.pressbooks.pub/essentialsofprojectmanagement/chapter/5-4-work-breakdown-structures/",
+          "kto:sourceType": "textbook"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/work-breakdown-structure.md",
+      "skos:altLabel": [
+        "WBS",
+        "WBS dictionary",
+        "work packages"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:project-charter"
+        },
+        {
+          "@id": "kt:statement-of-work"
+        },
+        {
+          "@id": "kt:raci-matrix"
+        },
+        {
+          "@id": "kt:change-control-board"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:requirements-gathering"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:project-management-plan"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:product-backlog-management"
+        }
+      ]
+    },
+    {
       "@id": "kt:action-button-screen-component",
       "@type": "kto:Feature",
       "skos:prefLabel": "Action Button Screen Component",
