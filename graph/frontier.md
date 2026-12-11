@@ -10,7 +10,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:operating-hours` | `kt:holidays`, `kt:salesforce-scheduler` |
 | `kt:web-to-lead` | `kt:auto-response-rules`, `kt:web-to-case` |
-| `kt:man-in-the-middle-attack` | `kt:cryptography`, `kt:transport-layer-security` |
 | `kt:einstein-lead-scoring` | `kt:einstein-opportunity-scoring`, `kt:sales-engagement` |
 | `kt:project-management-plan` | `kt:project-charter`, `kt:work-breakdown-structure` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
@@ -69,12 +68,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:dynamic-apex` | `kt:apex-schema-describe-methods` |
+| `kt:post-quantum-cryptography` | `kt:cryptography` |
 | `kt:push-notification-limits` | `kt:custom-notifications` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:signup-request-api` | `kt:trialforce` |
-| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
+| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:page-object-pattern` | `kt:ui-test-automation-model` |
@@ -92,18 +92,17 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
-| `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
+| `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
-| `kt:post-quantum-cryptography` | `kt:cryptography` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:dora` | `kt:nis2-directive` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
+| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:monitor-workflow-services` | `kt:batch-management` |
