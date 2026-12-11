@@ -6967,6 +6967,91 @@
       ]
     },
     {
+      "@id": "kt:value-streams",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Value Streams",
+      "skos:definition": "A business-architecture view of how an organization delivers a result to a triggering stakeholder, modeled as a verb-noun named, end-to-end sequence of value-adding stages, each with entrance and exit criteria and a value item; cross-mapped to a capability map, it shows which capabilities matter most and where Salesforce investment should go.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "TOGAF Series Guide to Value Streams",
+          "dcterms:publisher": "The Open Group",
+          "schema:url": "https://pubs.opengroup.org/togaf-standard/business-architecture/value-streams.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "TOGAF Series Guide to Business Capability Planning",
+          "dcterms:publisher": "The Open Group",
+          "schema:url": "https://pubs.opengroup.org/togaf-standard/business-architecture/business-capability-planning.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Capabilities & Value Streams: Business Architecture's Essential Alliance",
+          "dcterms:publisher": "BPMInstitute.org",
+          "schema:url": "https://www.bpminstitute.org/resources/articles/capabilities-value-streams-business-architectures-essential-alliance",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Create Value Stream Maps (Salesforce DevOps with Copado)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-devops-with-copado/map-value-streams",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Capability Roadmap (Diagram Template Gallery)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/diagrams/template-gallery/capability-roadmap",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Map Salesforce Capabilities to Your Business Needs",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-industry-blueprints-quick-look/map-salesforce-capabilities-to-business-needs",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/value-streams.md",
+      "skos:altLabel": [
+        "value stream",
+        "business value stream",
+        "value stream model",
+        "value stream stages"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:business-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:capability-maps"
+        },
+        {
+          "@id": "kt:value-stream-mapping"
+        },
+        {
+          "@id": "kt:business-process-mapping"
+        },
+        {
+          "@id": "kt:architecture-roadmaps"
+        },
+        {
+          "@id": "kt:togaf"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        },
+        {
+          "@id": "kt:business-analyst"
+        }
+      ]
+    },
+    {
       "@id": "kt:well-architected-framework",
       "@type": "kto:Concept",
       "skos:prefLabel": "Salesforce Well-Architected Framework",
