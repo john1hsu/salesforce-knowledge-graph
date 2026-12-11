@@ -23508,6 +23508,27 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/share-groups> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/share-groups> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/share-groups> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2000/01/rdf-schema#label> "Shared Activities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#altLabel> "Relate Multiple Contacts to Tasks and Events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#altLabel> "allowUsersToRelateMultipleContactsToTasksAndEvents" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#altLabel> "multiple contacts on activities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/activity-data-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#definition> "The Activity Settings option that lets users relate one task or event to up to 50 contacts, storing the extra links as relation records; once on, only Salesforce Support can turn it off." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#prefLabel> "Shared Activities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/page-layouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/polymorphic-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-responsibility-model> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-responsibility-model> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-responsibility-model> <http://www.w3.org/2000/01/rdf-schema#label> "Shared Responsibility Model" .
@@ -47559,6 +47580,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/share-groups/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/share-groups/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/share-groups/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/communities_share_crm_data/external_user_sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s1> <http://purl.org/dc/terms/title> "Boost Sales Rep Productivity with Salesforce Activities: Help Your Reps Use Activities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s1> <https://schema.org/url> "https://trailhead.salesforce.com/modules/sales_admin_maximize_productivity/units/sales_admin_maximize_productivity_unit_1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s2> <http://purl.org/dc/terms/title> "EventRelation (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_eventrelation.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s3> <http://purl.org/dc/terms/title> "ActivitiesSettings (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_activitiessettings.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> <http://purl.org/dc/terms/title> "Task (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_task.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-responsibility-model/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-responsibility-model/s1> <http://purl.org/dc/terms/title> "Security as a Shared Responsibility Between Provider and Customer" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-responsibility-model/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

@@ -37071,6 +37071,74 @@
       ]
     },
     {
+      "@id": "kt:shared-activities",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Shared Activities",
+      "skos:definition": "The Activity Settings option that lets users relate one task or event to up to 50 contacts, storing the extra links as relation records; once on, only Salesforce Support can turn it off.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Boost Sales Rep Productivity with Salesforce Activities: Help Your Reps Use Activities",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/sales_admin_maximize_productivity/units/sales_admin_maximize_productivity_unit_1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "EventRelation (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_eventrelation.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ActivitiesSettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_activitiessettings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Task (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_task.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/shared-activities.md",
+      "skos:altLabel": [
+        "Relate Multiple Contacts to Tasks and Events",
+        "allowUsersToRelateMultipleContactsToTasksAndEvents",
+        "multiple contacts on activities"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:activity-data-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        },
+        {
+          "@id": "kt:page-layouts"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:polymorphic-relationships"
+        }
+      ]
+    },
+    {
       "@id": "kt:spanning-relationships-limit",
       "@type": "kto:Limit",
       "skos:prefLabel": "Spanning Relationships Limit",
