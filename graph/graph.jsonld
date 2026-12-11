@@ -44763,6 +44763,95 @@
       ]
     },
     {
+      "@id": "kt:apex-log-analyzer",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Apex Log Analyzer",
+      "skos:definition": "A free, open-source VS Code extension from Certinia (formerly FinancialForce), recommended in the Salesforce Extensions docs, that turns an Apex debug log into a flame-chart timeline, call tree, method analysis and SOQL/DML breakdown for performance troubleshooting.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Extensions We Recommend (Salesforce Extensions for Visual Studio Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/recommended-extensions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Generate and View Apex Debug Logs (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.sfdx_dev.meta/sfdx_dev/sfdx_dev_develop_view_apex_debug_logs.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Find Problems Faster with the Apex Log Analyzer",
+          "dcterms:publisher": "Salesforce Developers Blog (Stephanie Maddox, 2020-12-10)",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/12/find-problems-faster-with-the-apex-log-analyzer",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Find Problems Faster with the Apex Log Analyzer (v1.5)",
+          "dcterms:publisher": "Salesforce Developers Blog (2022-09-15)",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/09/find-problems-faster-with-the-apex-log-analyzer-2",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Apex Log Analyzer for Salesforce",
+          "dcterms:publisher": "Certinia",
+          "schema:url": "https://certinia.github.io/debug-log-analyzer",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Getting Started | Apex Log Analyzer for Salesforce",
+          "dcterms:publisher": "Certinia",
+          "schema:url": "https://certinia.github.io/debug-log-analyzer/docs/gettingstarted",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/apex-log-analyzer.md",
+      "skos:altLabel": [
+        "Certinia Apex Log Analyzer",
+        "FinancialForce Apex Log Analyzer",
+        "debug-log-analyzer",
+        "financialforce.lana"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:developer-console"
+        },
+        {
+          "@id": "kt:governor-limits"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:web-console"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:apex-replay-debugger"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-replay-debugger",
       "@type": "kto:Tool",
       "skos:prefLabel": "Apex Replay Debugger",
