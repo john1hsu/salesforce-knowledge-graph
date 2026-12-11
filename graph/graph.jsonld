@@ -39570,6 +39570,71 @@
       ]
     },
     {
+      "@id": "kt:apex-switch-statement",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Switch Statement",
+      "skos:definition": "The Apex switch statement, which tests an Integer, Long, String, sObject or Enum expression against unique when values and runs the first matching block, with no fall-through and an optional when else.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Switch Statements (Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_switch.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Summer'18: Rethink Trigger Logic with Apex Switch",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2018/05/summer18-rethink-trigger-logic-with-apex-switch",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Trigger Context Variables",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apex/apex_triggers_context_variables.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: TriggerOperation Enum",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_enum_System_TriggerOperation.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/apex-switch-statement.md",
+      "skos:altLabel": [
+        "switch on",
+        "Apex switch",
+        "switch on ... when",
+        "Apex when else"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-enums"
+        },
+        {
+          "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:trigger-framework-pattern"
+        },
+        {
+          "@id": "kt:polymorphic-relationships"
+        },
+        {
+          "@id": "kt:apex-safe-navigation-operator"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-testing",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex Testing",
