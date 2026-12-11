@@ -69981,6 +69981,92 @@
       ]
     },
     {
+      "@id": "kt:managed-runtime-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Managed Runtime API",
+      "skos:definition": "The REST administration API for Salesforce Managed Runtime, authenticated with a per-user API key, that scripts projects, environments, proxies, B2C instance links, deployments and CDN cache invalidation for headless storefronts.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Managed Runtime API (Composable Storefront)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/using-the-managed-runtime-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Automate Environment Administration with the API (Storefront Next)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-mrt-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Managed Runtime Overview",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/mrt-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MRT Commands (B2C Developer Tooling CLI)",
+          "dcterms:publisher": "Salesforce Commerce Cloud (GitHub)",
+          "schema:url": "https://salesforcecommercecloud.github.io/b2c-developer-tooling/cli/mrt.md",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/managed-runtime-api.md",
+      "skos:altLabel": [
+        "MRT API",
+        "MRT Admin API",
+        "Managed Runtime Admin API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:managed-runtime"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:pwa-kit"
+        },
+        {
+          "@id": "kt:storefront-next"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:business-manager"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:managed-runtime"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:account-manager"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:b2c-cli"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:runtime-admin"
+        }
+      ]
+    },
+    {
       "@id": "kt:managed-runtime",
       "@type": "kto:Feature",
       "skos:prefLabel": "Managed Runtime",
