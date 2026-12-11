@@ -11295,6 +11295,108 @@
       ]
     },
     {
+      "@id": "kt:flow-start-element",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Start Element",
+      "skos:definition": "The fixed first element on every Flow Builder canvas, where the flow's launch is configured: the triggering object and event for record-triggered flows, the schedule and record filter for schedule-triggered flows, and the before-save or after-save optimization that decides what the flow is allowed to do.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Build a Record-Triggered Flow (Record-Triggered Flows module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/record-triggered-flows/build-a-record-triggered-flow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Schedule a Flow (Autolaunched and Scheduled Flows module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/autolaunched-scheduled-flows/schedule-a-flow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "What Is a Record-Triggered Flow?",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2023/what-is-a-record-triggered-flow",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "What Is a Schedule-Triggered Flow?",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2023/what-is-a-schedule-triggered-flow",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Record-Triggered Automation (Architect Decision Guide)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/decision-guides/trigger-automation",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Meet Flow Builder (Flow Basics module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-basics/meet-flow-builder",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/flow-start-element.md",
+      "skos:altLabel": [
+        "start element",
+        "flow start node",
+        "flow trigger configuration"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:schedule-triggered-flow"
+        },
+        {
+          "@id": "kt:flow-entry-conditions"
+        },
+        {
+          "@id": "kt:scheduled-paths"
+        },
+        {
+          "@id": "kt:flow-debugging"
+        },
+        {
+          "@id": "kt:flow-trigger-explorer"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:flow-entry-conditions"
+        },
+        {
+          "@id": "kt:scheduled-paths"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:order-of-execution"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:flow-limits"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-templates",
       "@type": "kto:Feature",
       "skos:prefLabel": "Flow Templates",
