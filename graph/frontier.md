@@ -43,9 +43,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
-| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
+| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:decision-matrices` | `kt:decision-tables` |
@@ -70,8 +70,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:signup-request-api` | `kt:trialforce` |
-| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:hl7-v2` | `kt:fhir` |
+| `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
@@ -88,10 +88,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:anypoint-exchange` | `kt:api-community-manager` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
+| `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
-| `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:document-checklist-items` | `kt:action-plans` |
@@ -119,6 +119,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
+| `kt:open-cti` | `kt:canvas-apps` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |

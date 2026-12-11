@@ -62170,6 +62170,106 @@
       ]
     },
     {
+      "@id": "kt:canvas-apps",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Canvas Framework",
+      "skos:definition": "Salesforce's UI-integration framework of tools and JavaScript APIs that surfaces an existing third-party web application inside Salesforce as a \"canvas app\", authenticated by a signed request or OAuth 2.0 and registered through an external client app or connected app.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Introducing Canvas (Canvas Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/canvas-framework/guide/canvas-framework-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Canvas SDK (Canvas Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.262.0.platform_connect.meta/platform_connect/canvas_framework_using_sdk.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Signed Request Authentication (Canvas Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/canvas-framework/guide/canvas-app-signed-req-authentication.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Where Canvas Apps Appear (Canvas Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/canvas-framework/guide/canvas-apps-where-they-appear.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set the Canvas App Location for External Client Apps (Canvas Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/canvas-framework/guide/quick-start-simple-set-app-location-eca.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Prerequisites, Quick Start—Advanced (Canvas Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/canvas-framework/guide/quick-start-prereqs.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/canvas-apps.md",
+      "skos:altLabel": [
+        "Canvas apps",
+        "Salesforce Canvas",
+        "Force.com Canvas",
+        "Canvas SDK",
+        "canvas app",
+        "Canvas App Previewer"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-out"
+        },
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:salesforce-mobile-app"
+        },
+        {
+          "@id": "kt:page-layouts"
+        },
+        {
+          "@id": "kt:quick-actions"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:aura-components"
+        },
+        {
+          "@id": "kt:open-cti"
+        }
+      ]
+    },
+    {
       "@id": "kt:change-data-capture-allocations",
       "@type": "kto:Limit",
       "skos:prefLabel": "Change Data Capture Allocations",
