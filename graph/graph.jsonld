@@ -21403,6 +21403,83 @@
       ]
     },
     {
+      "@id": "kt:superbadges",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Superbadges",
+      "skos:definition": "Trailhead's hands-on, scenario-based skills assessments: unlike step-by-step modules, each superbadge presents a business use case and checks the learner's own configuration or code in a dedicated org, now in a short 1–3 hour format with recommended (not required) prerequisite learning.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The Next Evolution of Superbadges on Trailhead",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-superbadges-on-trailhead/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "How to Stand Out in the AI Era with Superbadges",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/advance-career-superbadges-super-sets/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Get Ready for the Superbadge: Approval Process Management",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/superbadges/superbadge_ap_management_sbu/superbadge-approval-process-management-get-ready",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Superbadges and the Salesforce Credentialing Program",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/superbadge-cred-security-quick-look/superbadges-and-the-salesforce-credentialing-program",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/superbadges.md",
+      "skos:altLabel": [
+        "Trailhead superbadges",
+        "superbadge",
+        "superbadge units",
+        "super sets"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:trailhead"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:trailhead-playground"
+        },
+        {
+          "@id": "kt:developer-edition"
+        },
+        {
+          "@id": "kt:approval-processes"
+        },
+        {
+          "@id": "kt:trailblazer-community"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:trailhead"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:developer-edition"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-next",
       "@type": "kto:Product",
       "skos:prefLabel": "Tableau Next",
