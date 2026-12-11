@@ -18926,6 +18926,87 @@
       ]
     },
     {
+      "@id": "kt:page-designer",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Page Designer",
+      "skos:definition": "The visual, drag-and-drop page editor in B2C Commerce Business Manager where merchandisers design, schedule and publish storefront pages from page types and component types that developers define in a custom cartridge as JSON meta definitions paired with render scripts.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Page Designer (B2C Commerce developer guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-dev-for-page-designer.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Page Designer (Storefront Next developer guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-dev-for-page-designer.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "No-Code Page Designer for Merchandisers and Teams (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2c-page-designer-merchandiser/b2c-page-designer-explore",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Page Designer: Build Pages, Components, and Regions (Trailhead unit)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-b2c-commerce-page-designer-for-sfra-developers/explore-pages-components-and-development-elements",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/page-designer.md",
+      "skos:altLabel": [
+        "B2C Commerce Page Designer",
+        "Commerce Cloud Page Designer"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:business-manager"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:storefront-reference-architecture"
+        },
+        {
+          "@id": "kt:pwa-kit"
+        },
+        {
+          "@id": "kt:storefront-next"
+        },
+        {
+          "@id": "kt:managed-runtime"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:business-manager"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:storefront-reference-architecture"
+        },
+        {
+          "@id": "kt:storefront-next"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:pwa-kit"
+        }
+      ]
+    },
+    {
       "@id": "kt:pipeline-inspection",
       "@type": "kto:Feature",
       "skos:prefLabel": "Pipeline Inspection",
