@@ -50671,6 +50671,85 @@
       ]
     },
     {
+      "@id": "kt:sandbox-refresh",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sandbox Refresh",
+      "skos:definition": "Re-copying an existing sandbox from its source org (production or another sandbox) so it matches the source again, subject to a per-type minimum interval, with optional auto-activation and a new org ID each time.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Refresh Your Sandbox",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.data_sandbox_refresh.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "org refresh sandbox (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_org_refresh_sandbox.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SSO (Single Sign-On) SAML Settings Behavior During Sandbox Refresh — What Is Copied and What Changes",
+          "dcterms:publisher": "Salesforce Help (Knowledge Article 000385851)",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385851&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What is a Salesforce Sandbox?",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/platform/sandboxes-environments/salesforce-sandbox-guide/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/sandbox-refresh.md",
+      "skos:altLabel": [
+        "refresh a sandbox",
+        "refreshing a sandbox",
+        "sandbox refresh interval",
+        "sf org refresh sandbox",
+        "Auto Activate sandbox"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:environment-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sandbox-cloning"
+        },
+        {
+          "@id": "kt:sandbox-templates"
+        },
+        {
+          "@id": "kt:sandboxpostcopy-interface"
+        },
+        {
+          "@id": "kt:single-sign-on-saml"
+        },
+        {
+          "@id": "kt:data-mask-and-seed"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ]
+    },
+    {
       "@id": "kt:sandbox-templates",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sandbox Templates",
@@ -73546,6 +73625,9 @@
         },
         {
           "@id": "kt:devops-center"
+        },
+        {
+          "@id": "kt:sandbox-refresh"
         }
       ],
       "kto:partOf": [

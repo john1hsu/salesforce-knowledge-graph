@@ -22147,6 +22147,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-seasonal-releases> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2000/01/rdf-schema#label> "Sandbox Refresh" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#altLabel> "Auto Activate sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#altLabel> "refresh a sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#altLabel> "refreshing a sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#altLabel> "sandbox refresh interval" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#altLabel> "sf org refresh sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/environment-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#definition> "Re-copying an existing sandbox from its source org (production or another sandbox) so it matches the source again, subject to a per-type minimum interval, with optional auto-activation and a new org ID each time." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sandbox Refresh" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-mask-and-seed> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-cloning> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-templates> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandboxpostcopy-interface> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/single-sign-on-saml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-templates> <http://purl.org/dc/terms/created> "2026-11-09" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-templates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-templates> <http://www.w3.org/2000/01/rdf-schema#label> "Sandbox Templates" .
@@ -22190,6 +22216,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-sets> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-center> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandboxpostcopy-interface> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-types/s1> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-types/s2> .
@@ -46164,6 +46191,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-preview/s4> <https://schema.org/url> "https://admin.salesforce.com/blog/2025/admin-spring-26-release-dates-countdown" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s1> <http://purl.org/dc/terms/title> "Refresh Your Sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=platform.data_sandbox_refresh.htm&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s2> <http://purl.org/dc/terms/title> "org refresh sandbox (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_org_refresh_sandbox.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help (Knowledge Article 000385851)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s3> <http://purl.org/dc/terms/title> "SSO (Single Sign-On) SAML Settings Behavior During Sandbox Refresh — What Is Copied and What Changes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000385851&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> <http://purl.org/dc/terms/title> "What is a Salesforce Sandbox?" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> <https://schema.org/url> "https://www.salesforce.com/platform/sandboxes-environments/salesforce-sandbox-guide/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-templates/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-templates/s1> <http://purl.org/dc/terms/title> "Salesforce Sandboxes: Staging Environments for Customizing and Testing (Summer '23 PDF)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-templates/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
