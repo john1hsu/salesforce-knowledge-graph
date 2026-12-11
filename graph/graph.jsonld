@@ -55204,6 +55204,109 @@
       ]
     },
     {
+      "@id": "kt:identity-only-license",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Identity Only License",
+      "skos:definition": "The internal Salesforce user license for employees who need only identity services such as single sign-on, the App Launcher and Salesforce acting as an identity provider, without Sales Cloud, Service Cloud or other CRM apps; it comes with a cloneable Identity User profile.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Identity Features (Trailhead, Identity Basics module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/identity_basics/identity_basics_product",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Identity Licenses",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.identity_licenses.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OEM User License Guide (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/isvforce/guide/oem-user-license-comparison.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Setting Different Roles in Account Engagement for Salesforce Identity License Users",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000389098&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What Is Salesforce Identity? (Identity Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.identityImplGuide.meta/%20identityImplGuide/identity_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How to Use Identity (Identity Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.identityImplGuide.meta/%20identityImplGuide/identity_how_to.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/identity-only-license.md",
+      "skos:altLabel": [
+        "Identity user license",
+        "Identity Only user license",
+        "Identity for Employees",
+        "Salesforce Identity license for employees"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:user-licenses"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:app-launcher"
+        },
+        {
+          "@id": "kt:single-sign-on-saml"
+        },
+        {
+          "@id": "kt:identity-connect"
+        },
+        {
+          "@id": "kt:profiles"
+        },
+        {
+          "@id": "kt:salesforce-licensing"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:salesforce-as-identity-provider"
+        },
+        {
+          "@id": "kt:app-launcher"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:external-identity-license"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        }
+      ]
+    },
+    {
       "@id": "kt:identity-provider-event-log",
       "@type": "kto:Feature",
       "skos:prefLabel": "Identity Provider Event Log",
