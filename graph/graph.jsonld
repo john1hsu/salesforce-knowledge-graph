@@ -63091,6 +63091,97 @@
       ]
     },
     {
+      "@id": "kt:lightning-sync",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Lightning Sync",
+      "skos:definition": "A server-side Salesforce feature that syncs contacts and events between Salesforce and users' Microsoft Exchange or Google calendars and address books without user logins; closed to new orgs since Winter '21 and scheduled to retire on January 28, 2028, with Einstein Activity Capture as the migration path.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-11",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Active Product & Feature Retirements",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000381744&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Sync Security Guide",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_lightning_sync_security_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Microsoft Exchange Web Services (EWS) Retirement: Salesforce Inbox, Lightning Sync and Einstein Activity Capture",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=002630842&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Upgrade Lightning Sync from Exchange Web Services to Microsoft Graph",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005389876&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Outlook Integration: Set Up the Outlook Integration and Einstein Activity Capture",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/outlook_integration/outlook_integration_unit_3",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Email and Calendar Integrations Quick Look: Learn About Email and Calendar Integration Tools",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/it/content/learn/modules/email-and-calendar-integrations-quick-look/learn-about-email-and-calendar-integration-tools",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/lightning-sync.md",
+      "skos:altLabel": [
+        "Lightning Sync for Microsoft Exchange",
+        "Lightning Sync for Google",
+        "Lightning Sync for Microsoft Exchange and Google"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:activity-data-model"
+        },
+        {
+          "@id": "kt:batch-data-synchronization"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:salesforce-for-outlook"
+        },
+        {
+          "@id": "kt:outlook-integration"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:einstein-activity-capture"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:microsoft-graph"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:outlook-integration"
+        }
+      ]
+    },
+    {
       "@id": "kt:managed-event-subscriptions",
       "@type": "kto:Feature",
       "skos:prefLabel": "Managed Event Subscriptions",
