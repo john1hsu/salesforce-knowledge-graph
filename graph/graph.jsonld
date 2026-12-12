@@ -64533,6 +64533,87 @@
       ]
     },
     {
+      "@id": "kt:link-cartridges",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "LINK Cartridges",
+      "skos:definition": "Partner-built integration cartridges for B2C Commerce (now Agentforce Commerce for B2C) that plug third-party services such as payments, tax, ratings and reviews, and address verification into a storefront by uploading the cartridge and adding it to a site's cartridge path; once listed on the LINK marketplace, they are now found on AppExchange.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "B2C Commerce Cartridges: Build and Configure Storefront Code",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2c-cartridges/b2c-cartridges-explore",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Integrate Third-Party Applications",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2c-implement-functional-solution/b2c-integrate-third-party-apps",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Third-Party Applications (B2C Commerce)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-third-party.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Third-Party Applications (Storefront Reference Architecture)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-third-party.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learn more about the Expanded Commerce Ecosystem on AppExchange",
+          "dcterms:publisher": "Salesforce AppExchange",
+          "schema:url": "https://appexchange.salesforce.com/learn/learn-more-about-the-expanded-commerce-ecosystem-on-appexchange",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/link-cartridges.md",
+      "skos:altLabel": [
+        "B2C Commerce LINK cartridges",
+        "LINK integration cartridges",
+        "LINK partner cartridges",
+        "LINK marketplace"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:storefront-reference-architecture"
+        },
+        {
+          "@id": "kt:composable-storefront"
+        },
+        {
+          "@id": "kt:storefront-next"
+        },
+        {
+          "@id": "kt:appexchange-security-review"
+        },
+        {
+          "@id": "kt:appexchange"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:storefront-reference-architecture"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:business-manager"
+        }
+      ]
+    },
+    {
       "@id": "kt:managed-event-subscriptions",
       "@type": "kto:Feature",
       "skos:prefLabel": "Managed Event Subscriptions",
