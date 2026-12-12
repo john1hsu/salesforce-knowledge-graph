@@ -73226,6 +73226,94 @@
       ]
     },
     {
+      "@id": "kt:salesforce-archive",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Salesforce Archive",
+      "skos:definition": "Salesforce's native, policy-driven data archiving product that moves inactive records, files and attachments out of a production org into separate secure storage, while keeping them searchable, viewable and restorable from inside Salesforce and subject to retention, purge and legal-hold rules.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understanding Data Archiving with Archive Solution (Archive Basics: Get Started with Archive)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/archive-basics/get-started-with-archive",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Data Optimization and Archiving Strategies in Salesforce (Archive Basics: Optimize Data with Archive)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/archive-basics/optimize-data-with-archive",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Data Archiving Solutions | Salesforce Archive",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/platform/data-archiving-solutions/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What Is Data Archiving? (Guide to Data Archiving)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/platform/data-archiving-solutions/guide/?bc=OTH",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/salesforce-archive.md",
+      "skos:altLabel": [
+        "Archive for Salesforce",
+        "Salesforce data archiving solution"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:large-data-volumes"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:archiving-strategy"
+        },
+        {
+          "@id": "kt:data-and-file-storage-allocations"
+        },
+        {
+          "@id": "kt:big-objects"
+        },
+        {
+          "@id": "kt:privacy-center"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:backup-and-recover"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:big-objects"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:large-data-volumes"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:archiving-strategy"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:general-data-protection-regulation"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-classic",
       "@type": "kto:Feature",
       "skos:prefLabel": "Salesforce Classic",
