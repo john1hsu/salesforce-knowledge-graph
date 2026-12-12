@@ -47920,6 +47920,92 @@
       ]
     },
     {
+      "@id": "kt:entitlement-process-metadata",
+      "@type": "kto:MetadataType",
+      "skos:prefLabel": "EntitlementProcess Metadata Type",
+      "skos:definition": "The Metadata API type that represents an entitlement process (SLA policy), including its versions, entry and exit criteria, business hours and timed milestones, so service-level timelines can be retrieved and deployed between orgs.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "EntitlementProcess (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_entitlementprocess.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "The Admin's Guide to Entitlement Management",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_entitlements_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Support Milestones (Entitlement Management for Lightning Experience)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/entitlement-management-for-lightning-experience/set-up-milestones",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "EntitlementTemplate (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_entitlementtemplate.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "The Developer's Guide to the Winter '27 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/entitlement-process-metadata.md",
+      "skos:altLabel": [
+        "EntitlementProcess",
+        "entitlementProcesses",
+        ".entitlementProcess file",
+        "SLA process metadata"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:entitlement-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-sets"
+        },
+        {
+          "@id": "kt:ant-migration-tool"
+        },
+        {
+          "@id": "kt:package-xml-manifest"
+        },
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:entitlement-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:business-hours"
+        }
+      ]
+    },
+    {
       "@id": "kt:environment-hub",
       "@type": "kto:Tool",
       "skos:prefLabel": "Environment Hub",
