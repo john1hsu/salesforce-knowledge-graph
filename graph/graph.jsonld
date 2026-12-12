@@ -49736,6 +49736,95 @@
       ]
     },
     {
+      "@id": "kt:pre-release-orgs",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Pre-Release Orgs",
+      "skos:definition": "Stand-alone Developer Edition style orgs that Salesforce opens for sign-up a couple of weeks before sandbox preview each season, running a very early build of the next release so teams can explore new features before any sandbox or production org is upgraded; not built for scale and without support SLAs.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Admin Release Countdown: Get Ready for Winter '27",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2026/admin-winter-27-release-countdown",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Select the Salesforce Release for a Scratch Org (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-scratch-orgs-version-selection.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Save These Dates: Summer '24 Sandbox Preview",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/key-dates-summer-sandbox-preview/?bc=OTH",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "The Pre-Release Sign-Up is LIVE",
+          "dcterms:publisher": "Trailblazer Community (Release Readiness Trailblazers group)",
+          "schema:url": "https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000PYkd7",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/pre-release-orgs.md",
+      "skos:altLabel": [
+        "pre-release org",
+        "prerelease org",
+        "pre-release Developer Edition org",
+        "pre-release trial org",
+        "pre-release trial Dev Hub"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-seasonal-releases"
+        },
+        {
+          "@id": "kt:environment-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sandbox-preview"
+        },
+        {
+          "@id": "kt:developer-edition"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        },
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:release-updates"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:salesforce-seasonal-releases"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:sandbox-preview"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:hyperforce"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:dev-hub"
+        }
+      ]
+    },
+    {
       "@id": "kt:push-upgrades",
       "@type": "kto:Feature",
       "skos:prefLabel": "Push Upgrades",
