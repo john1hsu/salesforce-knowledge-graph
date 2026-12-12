@@ -19113,6 +19113,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-install-scripts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-install-scripts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-install-scripts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://purl.org/dc/terms/created> "2026-12-12" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2000/01/rdf-schema#label> "Post-Quantum Cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#altLabel> "PQC" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#altLabel> "post-quantum encryption" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#altLabel> "quantum-resistant cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#altLabel> "quantum-safe cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#definition> "Public-key algorithms designed to stay secure against attackers with large quantum computers, standardized by NIST as ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205), with HQC and a FALCON-based signature to follow. NIST plans to deprecate quantum-vulnerable RSA and elliptic-curve schemes after 2030 and disallow them after 2035, and Salesforce is rolling PQC out across its services to counter harvest-now-decrypt-later attacks." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#prefLabel> "Post-Quantum Cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/crypto-agility> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/fips-140-3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-commerce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hyperforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/harvest-now-decrypt-later> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/postgresql> <http://purl.org/dc/terms/created> "2026-12-12" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/postgresql> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/postgresql> <http://www.w3.org/2000/01/rdf-schema#label> "PostgreSQL" .
@@ -43733,6 +43759,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-install-scripts/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-install-scripts/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-install-scripts/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/sfdx-dev2gp-adv-config-file.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s1> <http://purl.org/dc/terms/title> "Selected Algorithms (Post-Quantum Cryptography Standardization)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s1> <https://schema.org/url> "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/Post-Quantum-Cryptography-Standardization/selected-algorithms" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s2> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s2> <http://purl.org/dc/terms/title> "NIST IR 8547: Transition to Post-Quantum Cryptography Standards" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s2> <https://schema.org/url> "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s3> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s3> <http://purl.org/dc/terms/title> "NIST Selects HQC as Fifth Algorithm for Post-Quantum Encryption" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s3> <https://schema.org/url> "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s4> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s4> <http://purl.org/dc/terms/title> "RFC 9954: Hybrid Key Exchange in TLS 1.3" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s4> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc9954" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> <http://purl.org/dc/terms/publisher> "Salesforce Compliance Site" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> <http://purl.org/dc/terms/title> "Salesforce Post-Quantum Cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> <https://schema.org/url> "https://compliance.salesforce.com/en/documents/a00Kd00000z7HMjIAM" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/postgresql/s1> <http://purl.org/dc/terms/publisher> "The PostgreSQL Global Development Group" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/postgresql/s1> <http://purl.org/dc/terms/title> "About PostgreSQL" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/postgresql/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
