@@ -53716,6 +53716,95 @@
       ]
     },
     {
+      "@id": "kt:connected-apps-oauth-usage",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Connected Apps OAuth Usage",
+      "skos:definition": "The Setup page that lists every OAuth connected app users have connected to an org, with user counts, install status and denied attempts, and where admins install, block or unblock apps under the 2025 uninstalled-app restrictions.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Prepare for Salesforce Connected App Usage Restrictions Change",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005132365&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Current OAuth Connected App Sessions",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=connected_app_manage_current_sessions.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Error Accessing App After Uninstall: How to Assign the \"Approve Uninstalled Connected Apps\" Permission",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005388257&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Platform: Security Updates to the \"Use Any API Client\" Permission",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005228838&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Ready: Changes to Connected App Usage Restrictions Coming This September",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/identity/connected-apps-oauth-usage.md",
+      "skos:altLabel": [
+        "OAuth Usage page",
+        "Connected Apps OAuth Usage page",
+        "uninstalled connected app restrictions",
+        "connected app usage restrictions"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:connected-apps"
+        },
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-access-control"
+        },
+        {
+          "@id": "kt:device-flow"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:oauth-token-revocation-and-introspection"
+        },
+        {
+          "@id": "kt:username-password-flow"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:account-takeover"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:oauth-2-flows-in-salesforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:connected-apps",
       "@type": "kto:Feature",
       "skos:prefLabel": "Connected Apps",
