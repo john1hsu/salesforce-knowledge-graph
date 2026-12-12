@@ -44591,6 +44591,99 @@
       ]
     },
     {
+      "@id": "kt:sql",
+      "@type": "kto:Language",
+      "skos:prefLabel": "SQL",
+      "skos:definition": "The standardized, declarative language for defining, querying and changing data in relational databases; in the Salesforce ecosystem it is the language of Heroku Postgres and Data 360 SQL, and the model that SOQL deliberately departs from.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ISO/IEC 9075-1:2023 Information technology — Database languages — SQL — Part 1: Framework (SQL/Framework), preview",
+          "dcterms:publisher": "ISO/IEC (via ANSI Webstore)",
+          "schema:url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+IEC+9075-1-2023.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "SEQUEL: A Structured English Query Language (SIGFIDET 1974)",
+          "dcterms:publisher": "IBM Research / ACM",
+          "schema:url": "https://research.ibm.com/publications/sequel-a-struciured-english-query-language",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "What is Structured Query Language (SQL)?",
+          "dcterms:publisher": "IBM Think",
+          "schema:url": "https://www.ibm.com/think/topics/structured-query-language",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "SQL (Structured Query Language) — Research Starters",
+          "dcterms:publisher": "EBSCO Information Services",
+          "schema:url": "https://www.ebsco.com/research-starters/computer-science/sql-structured-query-language",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Move from SQL to SOQL",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/database_basics_dotnet/sql_to_soql",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Data 360 SQL Query APIs (Data 360 Query Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/guide/dc-sql-query-apis.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data 360 SQL and Tableau Hyper API (Data 360 SQL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/data-cloud-sql-context.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/sql.md",
+      "skos:altLabel": [
+        "Structured Query Language",
+        "SEQUEL",
+        "ISO/IEC 9075",
+        "ANSI SQL"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:relational-database"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:postgresql"
+        },
+        {
+          "@id": "kt:heroku-postgres"
+        },
+        {
+          "@id": "kt:data-360-query-editor"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-360-query-api"
+        },
+        {
+          "@id": "kt:heroku-postgres"
+        }
+      ]
+    },
+    {
       "@id": "kt:static-resources",
       "@type": "kto:Feature",
       "skos:prefLabel": "Static Resources",
