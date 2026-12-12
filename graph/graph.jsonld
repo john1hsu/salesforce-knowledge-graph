@@ -66691,6 +66691,94 @@
       ]
     },
     {
+      "@id": "kt:postgresql",
+      "@type": "kto:Product",
+      "skos:prefLabel": "PostgreSQL",
+      "skos:definition": "The open-source object-relational database system that descends from UC Berkeley's POSTGRES project; in the Salesforce ecosystem it is the engine behind Heroku Postgres and a source that Data 360 (Data Cloud) can ingest through its PostgreSQL connectors.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "About PostgreSQL",
+          "dcterms:publisher": "The PostgreSQL Global Development Group",
+          "schema:url": "https://www.postgresql.org/about/",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "What Is PostgreSQL? (PostgreSQL 19 Documentation)",
+          "dcterms:publisher": "The PostgreSQL Global Development Group",
+          "schema:url": "https://www.postgresql.org/docs/current/intro-whatis.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "A Brief History of PostgreSQL (PostgreSQL 19 Documentation)",
+          "dcterms:publisher": "The PostgreSQL Global Development Group",
+          "schema:url": "https://www.postgresql.org/docs/current/history.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Heroku Postgres Version Support",
+          "dcterms:publisher": "Heroku Dev Center",
+          "schema:url": "https://devcenter.heroku.com/articles/heroku-postgres-version-support",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "PostgreSQL Connectors (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-postgresql-connector.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up a PostgreSQL Connection (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-postgresql-connection.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/postgresql.md",
+      "skos:altLabel": [
+        "Postgres",
+        "Postgres95",
+        "POSTGRES"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:relational-database"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:heroku-postgres"
+        },
+        {
+          "@id": "kt:data-streams"
+        },
+        {
+          "@id": "kt:data-lake-objects"
+        },
+        {
+          "@id": "kt:zero-copy-data-federation"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:sql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:heroku-postgres"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:process-integration",
       "@type": "kto:Concept",
       "skos:prefLabel": "Process Integration",
