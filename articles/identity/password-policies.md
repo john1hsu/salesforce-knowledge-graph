@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-identity]
-related: [kt:multi-factor-authentication, kt:login-ip-ranges-and-trusted-ip-ranges, kt:session-security-levels, kt:single-sign-on-saml]
+related: [kt:multi-factor-authentication, kt:login-ip-ranges-and-trusted-ip-ranges, kt:session-security-levels, kt:single-sign-on-saml, kt:password-reset]
 relations:
   - {predicate: configuredVia, object: kt:profiles}
   - {predicate: configuredVia, object: kt:metadata-api}

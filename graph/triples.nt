@@ -18158,6 +18158,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <http://www.w3.org/2004/02/skos/core#prefLabel> "Password Policies" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-ip-ranges-and-trusted-ip-ranges> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multi-factor-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-security-levels> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/single-sign-on-saml> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-policies/s1> .
@@ -18174,6 +18175,39 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://purl.org/dc/terms/created> "2026-12-12" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2000/01/rdf-schema#label> "Password Reset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#altLabel> "Expire All Passwords" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#altLabel> "Forgot Your Password" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#altLabel> "Reset Password button" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce password reset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#altLabel> "System.resetPassword" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#altLabel> "forgot password" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#altLabel> "self-service password reset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/user-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#definition> "The ways a Salesforce user's password gets reset: an admin's Reset Password action in Setup, the user's own forgot-password link on the login page, an org-wide Expire All Passwords switch, and programmatic resets through Apex System methods and the SOAP API resetPassword() call." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#prefLabel> "Password Reset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/identity-verification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multi-factor-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/single-sign-on-saml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-policies> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/patch-releases> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/patch-releases> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/patch-releases> <http://www.w3.org/2000/01/rdf-schema#label> "Patch Releases" .
@@ -42731,6 +42765,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-policies/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-policies/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-policies/s6> <https://schema.org/url> "https://pages.nist.gov/800-63-4/sp800-63b/authenticators" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s1> <http://purl.org/dc/terms/title> "Reset Passwords for Your Users" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=xcloud.resetting_and_expiring_passwords.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s2> <http://purl.org/dc/terms/title> "Reset Your Forgotten Password" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.retrieving_forgotten_passwords.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s3> <http://purl.org/dc/terms/title> "Expire Passwords for All Users" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.expiring_passwords.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s4> <http://purl.org/dc/terms/title> "Troubleshoot Password Reset Issues in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000386502&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s5> <http://purl.org/dc/terms/title> "System Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-system.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s6> <http://purl.org/dc/terms/title> "resetPassword() (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/password-reset/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/apexcode/sforce_api_calls_resetpassword.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/patch-releases/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/patch-releases/s1> <http://purl.org/dc/terms/title> "Preferred Salesforce Maintenance Schedule" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/patch-releases/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
