@@ -24733,6 +24733,86 @@
       ]
     },
     {
+      "@id": "kt:artificial-intelligence",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Artificial Intelligence",
+      "skos:definition": "The field of building machine-based systems that, for a given set of objectives, produce outputs such as predictions, recommendations, decisions or content with varying levels of autonomy; it spans machine learning, deep learning, natural language processing, computer vision and generative AI, and underlies Salesforce's predictive Einstein features and Agentforce.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0): Executive Summary",
+          "dcterms:publisher": "National Institute of Standards and Technology (NIST AI Resource Center)",
+          "schema:url": "https://airc.nist.gov/airmf-resources/airmf/0-ai-rmf-1-0",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Artificial Intelligence (AI) Coined at Dartmouth",
+          "dcterms:publisher": "Dartmouth College",
+          "schema:url": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Data Fundamentals for AI: Discover AI Techniques and Applications",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-fundamentals-for-ai/discover-ai-techniques-and-applications",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce AI Associate Certification Prep: Review AI Fundamentals",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cert-prep-salesforce-ai-associate/review-ai-fundamentals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce AI Associate Certification Prep: Get Started",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cert-prep-salesforce-ai-associate/get-started-with-salesforce-ai-associate-certification-prep",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/artificial-intelligence.md",
+      "skos:altLabel": [
+        "AI",
+        "artificial intelligence systems",
+        "AI system"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:computer-science"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:generative-ai"
+        },
+        {
+          "@id": "kt:einstein-prediction-builder"
+        },
+        {
+          "@id": "kt:einstein-trust-layer"
+        },
+        {
+          "@id": "kt:ai-models"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:machine-learning"
+        },
+        {
+          "@id": "kt:natural-language-processing"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:atlas-reasoning-engine",
       "@type": "kto:Feature",
       "skos:prefLabel": "Atlas Reasoning Engine",
