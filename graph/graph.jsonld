@@ -85466,6 +85466,93 @@
       ]
     },
     {
+      "@id": "kt:mta-sts",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "MTA-STS",
+      "skos:definition": "An IETF standard (RFC 8461) that lets a receiving mail domain publish, through a DNS TXT record and an HTTPS-hosted policy file, that sending servers must deliver its mail only over TLS to listed MX hosts with valid certificates, closing the downgrade gap left by opportunistic STARTTLS.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 8461: SMTP MTA Strict Transport Security (MTA-STS)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc8461.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 8460: SMTP TLS Reporting",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc8460.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Using the Mail Transfer Agent Strict Transport Security (MTA-STS) protocol in your organisation",
+          "dcterms:publisher": "GOV.UK (Government Digital Service)",
+          "schema:url": "https://www.gov.uk/government/publications/email-security-standards/using-the-mail-transfer-agent-strict-transport-security-mta-sts-protocol-in-your-organisation",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Enhance mail flow with MTA-STS",
+          "dcterms:publisher": "Microsoft Learn",
+          "schema:url": "https://learn.microsoft.com/en-us/purview/enhancing-mail-flow-with-mta-sts",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Set Up Email Relay",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/mta-sts.md",
+      "skos:altLabel": [
+        "SMTP MTA Strict Transport Security",
+        "RFC 8461",
+        "mail transfer agent strict transport security"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:email-relay"
+        },
+        {
+          "@id": "kt:dane"
+        },
+        {
+          "@id": "kt:smtp-tls-reporting"
+        },
+        {
+          "@id": "kt:email-authentication"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:email-security"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:man-in-the-middle-attack"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:dane"
+        }
+      ]
+    },
+    {
       "@id": "kt:opportunity-teams",
       "@type": "kto:Feature",
       "skos:prefLabel": "Opportunity Teams",

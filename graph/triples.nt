@@ -15867,6 +15867,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/modify-metadata-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://purl.org/dc/terms/created> "2026-12-12" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2000/01/rdf-schema#label> "MTA-STS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 8461" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#altLabel> "SMTP MTA Strict Transport Security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#altLabel> "mail transfer agent strict transport security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#definition> "An IETF standard (RFC 8461) that lets a receiving mail domain publish, through a DNS TXT record and an HTTPS-hosted policy file, that sending servers must deliver its mail only over TLS to listed MX hosts with valid certificates, closing the downgrade gap left by opportunistic STARTTLS." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#prefLabel> "MTA-STS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/man-in-the-middle-attack> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> <http://purl.org/dc/terms/created> "2026-11-18" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> <http://www.w3.org/2000/01/rdf-schema#label> "Mule Runtime Engine" .
@@ -40123,6 +40148,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/modify-metadata-permission/s3> <https://schema.org/url> "https://cloudsecurityalliance.org/blog/2020/08/19/saas-security-series-understanding-salesforce-administrative-permissions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> <http://purl.org/dc/terms/title> "RFC 8461: SMTP MTA Strict Transport Security (MTA-STS)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> <https://schema.org/url> "https://rfc-editor.org/rfc/rfc8461.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s2> <http://purl.org/dc/terms/title> "RFC 8460: SMTP TLS Reporting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s2> <https://schema.org/url> "https://rfc-editor.org/rfc/rfc8460.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s3> <http://purl.org/dc/terms/publisher> "GOV.UK (Government Digital Service)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s3> <http://purl.org/dc/terms/title> "Using the Mail Transfer Agent Strict Transport Security (MTA-STS) protocol in your organisation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s3> <https://schema.org/url> "https://www.gov.uk/government/publications/email-security-standards/using-the-mail-transfer-agent-strict-transport-security-mta-sts-protocol-in-your-organisation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s4> <http://purl.org/dc/terms/publisher> "Microsoft Learn" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s4> <http://purl.org/dc/terms/title> "Enhance mail flow with MTA-STS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s4> <https://schema.org/url> "https://learn.microsoft.com/en-us/purview/enhancing-mail-flow-with-mta-sts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s5> <http://purl.org/dc/terms/title> "Set Up Email Relay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s5> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mule-runtime-engine/s1> <http://purl.org/dc/terms/publisher> "MuleSoft (Salesforce)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mule-runtime-engine/s1> <http://purl.org/dc/terms/title> "Mule Runtime Engine Overview" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mule-runtime-engine/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
