@@ -5862,6 +5862,97 @@
       ]
     },
     {
+      "@id": "kt:story-point-estimation",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Story Point Estimation",
+      "skos:definition": "An agile technique for sizing user stories in relative, unitless points rather than hours, usually by comparing each story with a reference story and agreeing a value through planning poker. Combined with a team's historical velocity it supports sprint planning on Salesforce delivery teams, but points are team-specific and lose their value when converted to hours or used to compare teams.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "FAS-IT Playbook - Agile Resources - Quick Tips",
+          "dcterms:publisher": "U.S. General Services Administration (FAS-IT Playbook)",
+          "schema:url": "https://fas.itplaybook.gsa.gov/standards-alignment/agile-delivery/quick-tips/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Agile Estimation: What's the Point? (FY20 Joint IT and Software Cost Forum)",
+          "dcterms:publisher": "U.S. Department of Homeland Security (presentation by Ian Brown, Galorath)",
+          "schema:url": "https://dhs.gov/sites/default/files/publications/agile_estimation_whats_the_point_brown.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Points (estimates in) - Agile Glossary",
+          "dcterms:publisher": "Agile Alliance",
+          "schema:url": "https://agilealliance.org/glossary/points-estimates-in",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Story Point",
+          "dcterms:publisher": "martinfowler.com (Martin Fowler)",
+          "schema:url": "https://martinfowler.com/bliki/StoryPoint.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Overcommitting in Agile: (Part 2) 11 Practical Solutions",
+          "dcterms:publisher": "Salesforce Engineering Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2015/04/overcommitting-agile-11-practical-solutions-part-2",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Learn About Scrum (Scrum and Kanban at Salesforce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scrum-and-kanban-at-salesforce/learn-about-scrum",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/story-point-estimation.md",
+      "skos:altLabel": [
+        "story points",
+        "story pointing",
+        "relative sizing",
+        "relative estimation",
+        "planning poker"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:project-estimation"
+        },
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-stories"
+        },
+        {
+          "@id": "kt:scrum"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:definition-of-done"
+        },
+        {
+          "@id": "kt:rough-order-of-magnitude-estimate"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:user-stories"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:rough-order-of-magnitude-estimate"
+        }
+      ]
+    },
+    {
       "@id": "kt:success-metrics-and-kpis",
       "@type": "kto:Concept",
       "skos:prefLabel": "Success Metrics and KPIs",
