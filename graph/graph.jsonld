@@ -31113,6 +31113,87 @@
       ]
     },
     {
+      "@id": "kt:campaigns-and-campaign-members",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Campaigns and Campaign Members",
+      "skos:definition": "The standard Campaign object, which represents a marketing initiative and can be nested in a hierarchy of up to five levels, and the CampaignMember object, which links a campaign to a lead, a contact or (optionally) an account and records that person's status and response.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: CampaignMember",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-campaignmember.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Salesforce Campaigns",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewHelpDoc?id=campaigns_def.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Campaign Basics: Get Started with Campaigns",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/campaign_basics/campaigns_basics_unit_1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Campaign Basics: Add Campaign Members and Track Responses",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/campaign_basics/campaigns_basics_unit_3",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/campaigns-and-campaign-members.md",
+      "skos:altLabel": [
+        "Campaign object",
+        "CampaignMember",
+        "CampaignMemberStatus",
+        "campaign member statuses",
+        "campaign hierarchy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:junction-object"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lead-conversion"
+        },
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        },
+        {
+          "@id": "kt:data-import-wizard"
+        },
+        {
+          "@id": "kt:campaign-influence"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:polymorphic-relationships"
+        }
+      ]
+    },
+    {
       "@id": "kt:cascade-delete-behavior",
       "@type": "kto:Concept",
       "skos:prefLabel": "Cascade Delete Behavior",

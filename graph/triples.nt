@@ -4292,6 +4292,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/streaming-insights> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://purl.org/dc/terms/created> "2026-12-12" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2000/01/rdf-schema#label> "Campaigns and Campaign Members" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#altLabel> "Campaign object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#altLabel> "CampaignMember" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#altLabel> "CampaignMemberStatus" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#altLabel> "campaign hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#altLabel> "campaign member statuses" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/junction-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#definition> "The standard Campaign object, which represents a marketing initiative and can be nested in a hierarchy of up to five levels, and the CampaignMember object, which links a campaign to a lead, a contact or (optionally) an account and records that person's status and response." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#prefLabel> "Campaigns and Campaign Members" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/campaign-influence> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-import-wizard> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-account-engagement> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/polymorphic-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/canvas-apps> <http://purl.org/dc/terms/created> "2026-12-11" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/canvas-apps> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/canvas-apps> <http://www.w3.org/2000/01/rdf-schema#label> "Canvas Framework" .
@@ -28883,6 +28909,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/customer-data-platform-insights/use-insights-in-customer-data-platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s1> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: CampaignMember" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-campaignmember.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s2> <http://purl.org/dc/terms/title> "Get to Know Salesforce Campaigns" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s2> <https://schema.org/url> "https://help.salesforce.com/HTViewHelpDoc?id=campaigns_def.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s3> <http://purl.org/dc/terms/title> "Campaign Basics: Get Started with Campaigns" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/campaign_basics/campaigns_basics_unit_1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> <http://purl.org/dc/terms/title> "Campaign Basics: Add Campaign Members and Track Responses" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/campaign_basics/campaigns_basics_unit_3" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canvas-apps/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canvas-apps/s1> <http://purl.org/dc/terms/title> "Introducing Canvas (Canvas Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canvas-apps/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
