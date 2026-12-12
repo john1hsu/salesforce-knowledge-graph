@@ -72629,6 +72629,90 @@
       ]
     },
     {
+      "@id": "kt:query-plan-tool",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Query Plan Tool",
+      "skos:definition": "A diagnostic in the Developer Console (and, as Get Query Plan, in the Web Console and the Salesforce Extensions for VS Code) that shows the execution plans the Salesforce query optimizer considers for a SOQL query, with each plan's leading operation, estimated cardinality and cost relative to the selectivity threshold.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Developer Console Query Plan Tool FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000199003",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Query Performance Feedback (Beta) | REST API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api/resources_query_performance_feedback.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Retrieve Query Plans | Web Console",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/webconsole/guide/retrieve-query-plans.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Retrieve Query Plans | Salesforce Extensions for Visual Studio Code",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/soql-plans.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/query-plan-tool.md",
+      "skos:altLabel": [
+        "Developer Console Query Plan",
+        "Query Plan",
+        "Get Query Plan",
+        "SOQL query plan",
+        "query explain plan"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:developer-console"
+        },
+        {
+          "@id": "kt:large-data-volumes"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:query-optimizer-selectivity"
+        },
+        {
+          "@id": "kt:custom-indexes"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:web-console"
+        },
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:developer-console"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:query-optimizer-selectivity"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:read-only-mode",
       "@type": "kto:Feature",
       "skos:prefLabel": "Read-Only Mode",
