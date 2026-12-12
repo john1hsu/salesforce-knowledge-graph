@@ -9520,6 +9520,93 @@
       ]
     },
     {
+      "@id": "kt:external-system-change-triggered-flow",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "External System Change-Triggered Flow",
+      "skos:definition": "The Flow type that starts automation when data changes in a connected outside system such as NetSuite or Jira. A MuleSoft for Flow: Integration connector polls the system on a schedule and launches the flow for new or changed records.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with MuleSoft for Flow: Integration",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.automate_flow_get_started_mfi.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Flow with a Connector as an Action",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.automate_build_flow_esct_third_party_as_action.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Connecting with External Systems and Data",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.flow_build_data_integrate.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Explore New Integration Features for Winter '26 Release (Salesforce Architect Certification Maintenance)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-architect-certification-maintenance-winter-26/discover-whats-new-with-integration-for-winter-26",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Maintain Your MuleSoft Hyperautomation Developer Certification for Winter '26",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/mulesoft-hyperautomation-developer-certification-maintenance-winter-26/maintain-your-mulesoft-hyperautomation-developer-certification-for-winter-26",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/external-system-change-triggered-flow.md",
+      "skos:altLabel": [
+        "external system change-triggered flows",
+        "External System Change-Triggered flow type"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        },
+        {
+          "@id": "kt:process-automation"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:schedule-triggered-flow"
+        },
+        {
+          "@id": "kt:platform-event-triggered-flow"
+        },
+        {
+          "@id": "kt:wait-elements"
+        },
+        {
+          "@id": "kt:flow-fault-handling"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:mulesoft-for-flow-integration"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:automation-lightning-app"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:platform-event-triggered-flow"
+        }
+      ]
+    },
+    {
       "@id": "kt:file-upload-screen-component",
       "@type": "kto:Feature",
       "skos:prefLabel": "File Upload Screen Component",

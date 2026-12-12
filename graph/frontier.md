@@ -39,8 +39,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
-| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
@@ -59,8 +59,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:mulesoft-agent-fabric` | `kt:multi-agent-orchestration` |
 | `kt:security-impact-analysis` | `kt:change-control-board` |
-| `kt:signup-request-api` | `kt:trialforce` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:signup-request-api` | `kt:trialforce` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:next-generation-access-control` | `kt:xacml` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
@@ -85,11 +85,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:smtp-tls-reporting` | `kt:mta-sts` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
-| `kt:external-system-change-triggered-flow` | `kt:mulesoft-for-flow-integration` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
-| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
+| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
@@ -101,9 +100,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
+| `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
-| `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
