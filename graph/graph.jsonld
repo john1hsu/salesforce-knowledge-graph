@@ -41174,6 +41174,88 @@
       ]
     },
     {
+      "@id": "kt:dynamic-apex",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Dynamic Apex",
+      "skos:definition": "The family of Apex capabilities that let code discover and work with objects, fields and apps chosen at run time instead of compile time: describe information and sObject/field tokens, dynamic SOQL, dynamic SOSL and dynamic DML.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Dynamic Apex",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/pages/apex_dynamic.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Understanding Apex Describe Information",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/pages/apex_dynamic_describe_objects_understanding.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Dynamic DML",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_dynamic_dml.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Dynamic SOSL",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/pages/apex_dynamic_sosl.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/dynamic-apex.md",
+      "skos:altLabel": [
+        "Apex dynamic programming",
+        "dynamic DML",
+        "dynamic SOSL",
+        "Search.query",
+        "sObject tokens"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sosl"
+        },
+        {
+          "@id": "kt:apex-dml"
+        },
+        {
+          "@id": "kt:apex-user-mode"
+        },
+        {
+          "@id": "kt:external-id-fields"
+        },
+        {
+          "@id": "kt:soql-injection"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:apex-schema-describe-methods"
+        },
+        {
+          "@id": "kt:dynamic-soql"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:static-soql"
+        }
+      ]
+    },
+    {
       "@id": "kt:dynamic-soql",
       "@type": "kto:Feature",
       "skos:prefLabel": "Dynamic SOQL",
