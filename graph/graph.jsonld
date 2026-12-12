@@ -80972,6 +80972,88 @@
       ]
     },
     {
+      "@id": "kt:risk-management",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Risk Management",
+      "skos:definition": "The coordinated discipline of identifying, assessing, treating and monitoring the effect of uncertainty on an organization's objectives, codified in ISO 31000 and, for information security, in NIST SP 800-39; for a Salesforce program it decides which risks to an org and its data are accepted, mitigated or escalated, and how that is evidenced.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ISO 31000 — Risk management",
+          "dcterms:publisher": "International Organization for Standardization",
+          "schema:url": "https://www.iso.org/iso-31000-risk-management.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "The new ISO 31000 keeps risk management simple",
+          "dcterms:publisher": "International Organization for Standardization",
+          "schema:url": "https://www.iso.org/news/ref2263.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "SP 800-39, Managing Information Security Risk: Organization, Mission, and Information System View",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/39/final",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST SP 800-39 (PDF)",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-39.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Identify Cybersecurity Risks and Business Impacts (Cybersecurity Risk Manager Responsibilities)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cybersecurity-risk-manager-responsibilities/identify-cybersecurity-risks-and-business-impacts",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/risk-management.md",
+      "skos:altLabel": [
+        "enterprise risk management",
+        "information security risk management",
+        "ISO 31000",
+        "NIST SP 800-39"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governance-risk-and-compliance"
+        },
+        {
+          "@id": "kt:management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:nist-risk-management-framework"
+        },
+        {
+          "@id": "kt:nist-cybersecurity-framework"
+        },
+        {
+          "@id": "kt:iso-iec-27001"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        },
+        {
+          "@id": "kt:risk-and-assumption-logs"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:information-security"
+        },
+        {
+          "@id": "kt:plan-of-action-and-milestones"
+        }
+      ]
+    },
+    {
       "@id": "kt:sarbanes-oxley-act",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Sarbanes-Oxley Act",

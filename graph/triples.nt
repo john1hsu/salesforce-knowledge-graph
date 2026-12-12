@@ -20640,6 +20640,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-and-assumption-logs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-and-assumption-logs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#usedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-architect> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-and-assumption-logs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://purl.org/dc/terms/created> "2026-12-12" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#altLabel> "ISO 31000" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#altLabel> "NIST SP 800-39" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#altLabel> "enterprise risk management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#altLabel> "information security risk management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governance-risk-and-compliance> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#definition> "The coordinated discipline of identifying, assessing, treating and monitoring the effect of uncertainty on an organization's objectives, codified in ISO 31000 and, for information security, in NIST SP 800-39; for a Salesforce program it decides which risks to an org and its data are accepted, mitigated or escalated, and how that is evidenced." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#prefLabel> "Risk Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-monitoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/iso-iec-27001> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/nist-cybersecurity-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/nist-risk-management-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-and-assumption-logs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "public-sector-and-compliance" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/information-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/plan-of-action-and-milestones> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/risk-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/role-based-access-control> <http://purl.org/dc/terms/created> "2026-12-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/role-based-access-control> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/role-based-access-control> <http://www.w3.org/2000/01/rdf-schema#label> "Role-Based Access Control" .
@@ -44960,6 +44986,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-and-assumption-logs/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-and-assumption-logs/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-and-assumption-logs/s4> <https://schema.org/url> "https://www.pmi.org/learning/library/risks-vs-issues-project-failure-2328" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s1> <http://purl.org/dc/terms/publisher> "International Organization for Standardization" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s1> <http://purl.org/dc/terms/title> "ISO 31000 — Risk management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s1> <https://schema.org/url> "https://www.iso.org/iso-31000-risk-management.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s2> <http://purl.org/dc/terms/publisher> "International Organization for Standardization" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s2> <http://purl.org/dc/terms/title> "The new ISO 31000 keeps risk management simple" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s2> <https://schema.org/url> "https://www.iso.org/news/ref2263.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s3> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s3> <http://purl.org/dc/terms/title> "SP 800-39, Managing Information Security Risk: Organization, Mission, and Information System View" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s3> <https://schema.org/url> "https://csrc.nist.gov/pubs/sp/800/39/final" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s4> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s4> <http://purl.org/dc/terms/title> "NIST SP 800-39 (PDF)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s4> <https://schema.org/url> "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-39.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s5> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s5> <http://purl.org/dc/terms/title> "Identify Cybersecurity Risks and Business Impacts (Cybersecurity Risk Manager Responsibilities)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/risk-management/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/cybersecurity-risk-manager-responsibilities/identify-cybersecurity-risks-and-business-impacts" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/role-based-access-control/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/role-based-access-control/s1> <http://purl.org/dc/terms/title> "Role Based Access Control (project overview)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/role-based-access-control/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
