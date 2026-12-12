@@ -78187,6 +78187,92 @@
       ]
     },
     {
+      "@id": "kt:ferpa",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Family Educational Rights and Privacy Act (FERPA)",
+      "skos:definition": "The 1974 US federal law that protects the privacy of student education records at institutions receiving US Department of Education funds; its access, amendment and consent rules, and the school-official exception for vendors, shape how schools and universities design sharing, deletion and processing restrictions in Education Cloud and other Salesforce orgs.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "FERPA | Protecting Student Privacy",
+          "dcterms:publisher": "U.S. Department of Education, Student Privacy Policy Office",
+          "schema:url": "https://studentprivacy.ed.gov/ferpa",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "34 CFR Part 99 Subpart A — General",
+          "dcterms:publisher": "Electronic Code of Federal Regulations (eCFR)",
+          "schema:url": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-A",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Frequently Asked Questions – Cloud Computing (PTAC-FAQ-8)",
+          "dcterms:publisher": "U.S. Department of Education, Privacy Technical Assistance Center",
+          "schema:url": "https://studentprivacy.ed.gov/sites/default/files/resource_document/file/FAQ_Cloud_Computing_0.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Restrict Data Processing for Education Cloud",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.restriction_of_processing_edu.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Deletion for Education Cloud",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.data_deletion_edu.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Slack and FERPA Compliance",
+          "dcterms:publisher": "Slack (a Salesforce company)",
+          "schema:url": "https://slack.com/intl/en-in/ferpa-compliance",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/ferpa.md",
+      "skos:altLabel": [
+        "FERPA",
+        "34 CFR Part 99",
+        "20 U.S.C. 1232g"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:education-cloud"
+        },
+        {
+          "@id": "kt:privacy-center"
+        },
+        {
+          "@id": "kt:hipaa"
+        },
+        {
+          "@id": "kt:gramm-leach-bliley-act"
+        },
+        {
+          "@id": "kt:slack-platform"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:ccpa-and-cpra"
+        }
+      ]
+    },
+    {
       "@id": "kt:fips-140-3",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "FIPS 140-3",
