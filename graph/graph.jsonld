@@ -43293,6 +43293,77 @@
       ]
     },
     {
+      "@id": "kt:null-coalescing-operator",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Null Coalescing Operator",
+      "skos:definition": "The Apex ?? operator, which returns its left operand when that operand is not null and otherwise evaluates and returns its right operand, replacing verbose null checks and supplying defaults.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Null Coalescing Operator (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_NullCoalescingOperator.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Operator Precedence",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/langcon-apex-expressions-operators-precedence.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Spring '24 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/01/spring24-developers",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Null Coalescing Operator (Winter '25, API version 62.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.252.0.apexcode.meta/apexcode/langCon_apex_NullCoalescingOperator.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Expressions and Operators (Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_expressions.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/null-coalescing-operator.md",
+      "skos:altLabel": [
+        "null coalescing operator",
+        "Apex nullish coalescing operator"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-safe-navigation-operator"
+        },
+        {
+          "@id": "kt:static-soql"
+        },
+        {
+          "@id": "kt:apex-user-mode"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soql"
+        }
+      ]
+    },
+    {
       "@id": "kt:omnistudio-developer-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Omnistudio Developer Certification",
