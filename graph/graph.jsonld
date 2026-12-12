@@ -7143,6 +7143,93 @@
       ]
     },
     {
+      "@id": "kt:waterfall-delivery",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Waterfall Delivery",
+      "skos:definition": "A plan-driven, sequential way of delivering a project in which each phase (plan, analyze, design, build, test, implement) is finished before the next starts, requirements are fixed up front and the product is delivered once at the end; on Salesforce programs it still fits fixed-scope, fixed-price or tightly governed work, often in a hybrid with agile.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore Project Management Methodologies (Project Management Essentials)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-essentials/explore-project-management-methodologies",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understand Why Salesforce Adopted Agile (Salesforce Agile Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-agile-basics/understand-why-salesforce-adopted-agile",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Agile vs. Waterfall- Scope, Schedule and Cost",
+          "dcterms:publisher": "U.S. General Services Administration (GSA IT)",
+          "schema:url": "https://tech.gsa.gov/guides/agilevs.waterfall_scope_schedule_and_cost/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "1.1.4 Waterfall and Agile (CA-Agile Project Resources)",
+          "dcterms:publisher": "California Department of Technology",
+          "schema:url": "https://projectresources.cdt.ca.gov/agile/waterfall-and-agile/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "1.1.5 Selecting the Right Approach (CA-Agile Project Resources)",
+          "dcterms:publisher": "California Department of Technology",
+          "schema:url": "https://projectresources.cdt.ca.gov/agile/selecting-the-right-approach/",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/waterfall-delivery.md",
+      "skos:altLabel": [
+        "waterfall",
+        "waterfall model",
+        "waterfall methodology",
+        "waterfall project management",
+        "predictive delivery",
+        "plan-driven delivery",
+        "traditional project delivery"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:project-charter"
+        },
+        {
+          "@id": "kt:work-breakdown-structure"
+        },
+        {
+          "@id": "kt:change-control-board"
+        },
+        {
+          "@id": "kt:statement-of-work"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:cutover-plan"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:scrum"
+        }
+      ]
+    },
+    {
       "@id": "kt:well-architected-framework",
       "@type": "kto:Concept",
       "skos:prefLabel": "Salesforce Well-Architected Framework",
