@@ -76288,6 +76288,87 @@
       ]
     },
     {
+      "@id": "kt:dora",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Digital Operational Resilience Act (DORA)",
+      "skos:definition": "Regulation (EU) 2022/2554, applicable since 17 January 2025, which sets uniform ICT risk-management, incident-reporting, resilience-testing and ICT third-party risk rules for EU financial entities and creates direct EU oversight of critical ICT third-party providers; Salesforce customers in scope address it through contract terms and shared responsibility.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Digital operational resilience for the financial sector (summary of Regulation (EU) 2022/2554)",
+          "dcterms:publisher": "EUR-Lex, Publications Office of the European Union",
+          "schema:url": "https://eur-lex.europa.eu/EN/legal-content/summary/digital-operational-resilience-for-the-financial-sector.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "The European Supervisory Authorities designate critical ICT third-party providers under the Digital Operational Resilience Act",
+          "dcterms:publisher": "European Securities and Markets Authority (ESMA)",
+          "schema:url": "https://www.esma.europa.eu/press-news/esma-news/european-supervisory-authorities-designate-critical-ict-third-party-providers",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "DORA oversight",
+          "dcterms:publisher": "European Banking Authority (EBA)",
+          "schema:url": "https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/dora-oversight",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Digital Operational Resilience Act (DORA) — Salesforce Compliance",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://compliance.salesforce.com/en/dora",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Building Digital Resilience Now: What Salesforce Customers Need to Know About the EU's DORA",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/news/stories/salesforce-dora-update/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/dora.md",
+      "skos:altLabel": [
+        "DORA",
+        "Regulation (EU) 2022/2554",
+        "EU Digital Operational Resilience Act",
+        "DORA regulation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:financial-services-cloud"
+        },
+        {
+          "@id": "kt:governance-risk-and-compliance"
+        },
+        {
+          "@id": "kt:penetration-testing"
+        },
+        {
+          "@id": "kt:hyperforce"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:nis2-directive"
+        },
+        {
+          "@id": "kt:gramm-leach-bliley-act"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shared-responsibility-model"
+        }
+      ]
+    },
+    {
       "@id": "kt:en-301-549",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "EN 301 549",
