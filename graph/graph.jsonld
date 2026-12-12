@@ -12880,6 +12880,101 @@
       ]
     },
     {
+      "@id": "kt:monitor-workflow-services",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Monitor Workflow Services",
+      "skos:definition": "The Salesforce Industries Setup page and shared data model (BatchJob, BatchJobPart, BatchJobPartFailedRecord) that track every Batch Management job and Data Processing Engine run, show each part's progress and failed records, and let admins cancel in-progress runs or resubmit failed records.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-12",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Monitor Workflow Services (Industries Common Resources Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.industries_reference.meta/industries_reference/monitor_workflow_services_dev_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Monitor Your Batch Jobs",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=ind.task_monitor_batches.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Key Batch Management Terms",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.concept_batch_key_terms.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Cancel a Batch Job Run",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=ind.task_cancel_batch_job_run.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Submit Failed Records",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=ind.task_submit_failed_records.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Things to Keep in Mind While Using Batch Management",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=ind.concept_batch_management_limits.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/automation/monitor-workflow-services.md",
+      "skos:altLabel": [
+        "MWS",
+        "Monitor Workflow Services page",
+        "batch job run monitoring",
+        "BatchJob object"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:process-automation"
+        },
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:batch-management"
+        },
+        {
+          "@id": "kt:data-processing-engine"
+        },
+        {
+          "@id": "kt:apex-flex-queue"
+        },
+        {
+          "@id": "kt:deployment-status-monitoring"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:batch-management"
+        },
+        {
+          "@id": "kt:data-processing-engine"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:loyalty-management"
+        }
+      ]
+    },
+    {
       "@id": "kt:omni-channel-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "Omni-Channel Flow",
