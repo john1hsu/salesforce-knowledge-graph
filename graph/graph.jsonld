@@ -4061,6 +4061,92 @@
       ]
     },
     {
+      "@id": "kt:project-status-reporting",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Project Status Reporting",
+      "skos:definition": "The recurring practice in which a project manager summarizes a project's health against its schedule, budget, scope and resources, usually with a red/amber/green rating, and distributes it to the sponsor, governance bodies and stakeholders so that variances, risks and decisions surface early.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Manage Project Performance (Best Practices for Project Management)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/best-practices-for-project-management/manage-project-performance",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Monitor Project Progress (Technical Project Manager Responsibilities)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/technical-project-manager-responsibilities/monitor-project-progress",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Project Status Report (VPAF Project Management Office)",
+          "dcterms:publisher": "University of Waterloo",
+          "schema:url": "https://uwaterloo.ca/vpaf-project-management-office/node/196",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "11.1 Monitoring and Controlling Project Work (Project Management, 2nd Edition)",
+          "dcterms:publisher": "Cleveland State University Pressbooks",
+          "schema:url": "https://pressbooks.ulib.csuohio.edu/projectmanagement2ndedition/wp-json/pressbooks/v2/chapters/331",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "RAG status definitions",
+          "dcterms:publisher": "University of Cambridge, University Information Services",
+          "schema:url": "https://www.uis.cam.ac.uk/node/1471",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/project-status-reporting.md",
+      "skos:altLabel": [
+        "project status report",
+        "status report",
+        "project performance reporting",
+        "RAG status reporting"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:steering-committee"
+        },
+        {
+          "@id": "kt:risk-and-assumption-logs"
+        },
+        {
+          "@id": "kt:success-metrics-and-kpis"
+        },
+        {
+          "@id": "kt:stakeholder-mapping"
+        },
+        {
+          "@id": "kt:project-charter"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:project-management-plan"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:earned-value-management"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:project-manager"
+        }
+      ]
+    },
+    {
       "@id": "kt:proof-of-concept",
       "@type": "kto:Concept",
       "skos:prefLabel": "Proof of Concept",

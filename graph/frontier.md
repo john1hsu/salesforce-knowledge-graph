@@ -4,7 +4,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:project-management-plan` | `kt:change-order-process`, `kt:project-charter`, `kt:work-breakdown-structure` |
+| `kt:project-management-plan` | `kt:change-order-process`, `kt:project-charter`, `kt:project-status-reporting`, `kt:work-breakdown-structure` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:anypoint-code-builder` | `kt:anypoint-exchange`, `kt:mulesoft-agent-fabric` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
@@ -24,8 +24,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -62,21 +62,21 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
-| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
+| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
-| `kt:microsoft-graph` | `kt:lightning-sync` |
-| `kt:outlook-integration` | `kt:lightning-sync` |
 | `kt:page-object-pattern` | `kt:ui-test-automation-model` |
-| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
+| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:shadow-dom` | `kt:ui-test-automation-model` |
 | `kt:webdriverio` | `kt:ui-test-automation-model` |
+| `kt:microsoft-graph` | `kt:lightning-sync` |
+| `kt:outlook-integration` | `kt:lightning-sync` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
+| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
@@ -91,8 +91,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
+| `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
@@ -104,7 +104,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
-| `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
@@ -118,5 +117,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:earned-value-management` | `kt:project-status-reporting` |
+| `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
