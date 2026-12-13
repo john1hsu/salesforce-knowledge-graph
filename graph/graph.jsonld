@@ -1623,6 +1623,99 @@
       ]
     },
     {
+      "@id": "kt:change-order-process",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Change Order Process",
+      "skos:definition": "The formal, written procedure by which a customer and a Salesforce implementation partner propose, assess, approve and record a change to the scope, schedule or fees agreed in a statement of work. It keeps the signed baseline intact by forcing every departure through impact analysis and an explicit decision.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Optimize Your Statement of Work Creation (Statement of Work Best Practices)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sow-best-practices/understand-a-sow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Crafting Effective Statements of Work (Statement of Work Best Practices)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sow-best-practices/build-a-sow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "FAR Subpart 43.2 - Change Orders",
+          "dcterms:publisher": "U.S. General Services Administration (Acquisition.gov)",
+          "schema:url": "https://www.acquisition.gov/far/subpart-43.2",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Integrated Change Control Procedure",
+          "dcterms:publisher": "Virginia Tech Division of Information Technology",
+          "schema:url": "https://it.vt.edu/projects/project_management/integratedchangecontrol.html",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Project Change Request",
+          "dcterms:publisher": "University of Waterloo Project Management Office",
+          "schema:url": "https://uwaterloo.ca/ist-project-management-office/methodologies/project-management/execution/project-change-request",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Managing project scope and change",
+          "dcterms:publisher": "Victorian Government (vic.gov.au)",
+          "schema:url": "https://www.vic.gov.au/tafe-toolkit-managing-project-scope-and-change",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/change-order-process.md",
+      "skos:altLabel": [
+        "change order",
+        "change request process",
+        "project change request",
+        "SOW change order",
+        "scope change control"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-control-board"
+        },
+        {
+          "@id": "kt:steering-committee"
+        },
+        {
+          "@id": "kt:risk-and-assumption-logs"
+        },
+        {
+          "@id": "kt:requirements-traceability-matrix"
+        },
+        {
+          "@id": "kt:project-management-plan"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:statement-of-work"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:scope-creep"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:change-management-and-adoption"
+        }
+      ]
+    },
+    {
       "@id": "kt:cta-review-board",
       "@type": "kto:Certification",
       "skos:prefLabel": "CTA Review Board",
