@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-industries]
-related: [kt:screen-flow, kt:experience-cloud, kt:public-sector-solutions, kt:health-cloud, kt:omnistudio-developer-certification, kt:omnistudio-consultant-certification]
+related: [kt:screen-flow, kt:omnistudio-integration-procedures, kt:experience-cloud, kt:public-sector-solutions, kt:health-cloud, kt:omnistudio-developer-certification, kt:omnistudio-consultant-certification]
 relations:
   - {predicate: dependsOn, object: kt:lightning-web-components}
   - {predicate: integratesWith, object: kt:business-rules-engine}

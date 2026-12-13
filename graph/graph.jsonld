@@ -13523,6 +13523,92 @@
       ]
     },
     {
+      "@id": "kt:omnistudio-integration-procedures",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Omnistudio Integration Procedures",
+      "skos:definition": "Declarative, server-side Omnistudio processes that run a sequence of data actions (Data Mapper reads and writes, HTTP callouts, Apex Remote Actions, calculations) in one server call, returning trimmed JSON to Omniscripts, FlexCards, Apex, REST callers or Flow.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Omnistudio Integration Procedures (Omnistudio Integration Procedure Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-integration-procedure-fundamentals/get-to-know-omnistudio-integration-procedures",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Configure Your Integration Procedure (Omnistudio Integration Procedure Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/es/content/learn/modules/omnistudio-integration-procedure-fundamentals/configure-your-integration-procedure",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Manage Long-Running Integration Procedures (Advanced Features of Omnistudio Integration Procedures)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/advanced-features-of-omnistudio-integration-procedures/manage-long-running-integration-procedures",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Started with OmniStudio Integration Procedures (OmniStudio Integration Procedures)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-integration-procedures/get-started-omnistudio-integration-procedures",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/omnistudio-integration-procedures.md",
+      "skos:altLabel": [
+        "Integration Procedure",
+        "Integration Procedures",
+        "OmniStudio Integration Procedure",
+        "IP (Omnistudio)"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:omnistudio"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-builder"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:platform-cache"
+        },
+        {
+          "@id": "kt:business-rules-engine"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:omnistudio-data-mappers"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:queueable-apex"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:omniscripts"
+        },
+        {
+          "@id": "kt:flexcards"
+        }
+      ]
+    },
+    {
       "@id": "kt:operating-hours",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "Operating Hours",
@@ -19492,6 +19578,9 @@
       "skos:related": [
         {
           "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:omnistudio-integration-procedures"
         },
         {
           "@id": "kt:experience-cloud"
