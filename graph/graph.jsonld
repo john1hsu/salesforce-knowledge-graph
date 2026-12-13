@@ -62464,6 +62464,86 @@
       ]
     },
     {
+      "@id": "kt:anypoint-exchange",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Anypoint Exchange",
+      "skos:definition": "The curated catalog of reusable assets in MuleSoft Anypoint Platform: teams publish, version, discover and reuse API specifications, connectors, templates, policies, agents and MCP servers there, and published REST APIs get an auto-generated portal with documentation, an interactive console and a mocking service.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Anypoint Exchange Overview",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/exchange/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Creating an Asset",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/exchange/to-create-an-asset",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Publishing Assets Using the Exchange API",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/exchange/exchange-api",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint Exchange Release Notes",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/release-notes/exchange/anypoint-exchange-release-notes",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Anypoint Exchange for API Development (Anypoint Platform Basics)",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/it/content/learn/modules/anypoint-platform-basics/explore-anypoint-exchange",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enhance Visibility and Collaboration by Publishing APIs (API Design with MuleSoft)",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/api-design-with-mulesoft/publish-and-share-apis",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/anypoint-exchange.md",
+      "skos:altLabel": [
+        "MuleSoft Exchange",
+        "Exchange public portal"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-led-connectivity"
+        },
+        {
+          "@id": "kt:mulesoft-agent-fabric"
+        },
+        {
+          "@id": "kt:api-experience-hub"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-code-builder"
+        },
+        {
+          "@id": "kt:anypoint-api-manager"
+        },
+        {
+          "@id": "kt:api-community-manager"
+        }
+      ]
+    },
+    {
       "@id": "kt:anypoint-monitoring",
       "@type": "kto:Tool",
       "skos:prefLabel": "Anypoint Monitoring",
