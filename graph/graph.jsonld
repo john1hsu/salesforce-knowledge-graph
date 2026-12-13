@@ -66578,6 +66578,104 @@
       ]
     },
     {
+      "@id": "kt:mulesoft-agent-fabric",
+      "@type": "kto:Product",
+      "skos:prefLabel": "MuleSoft Agent Fabric",
+      "skos:definition": "MuleSoft's control plane for AI agents built on any platform: it catalogs agents, MCP servers and APIs in a registry, routes work across A2A-compliant agents with an LLM-driven Agent Broker, enforces A2A and MCP policies at Omni Gateway, and maps live agent traffic in Agent Visualizer.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Agent Fabric Overview",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/agent-fabric/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learn About Agent Fabric",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/agent-fabric/learning-map-agent-fabric",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MuleSoft Agent Fabric - Deep Dive",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/fundamentals/mulesoft-agent-fabric-deep-dive",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MuleSoft Agent Fabric | Agent Governance and Orchestration",
+          "dcterms:publisher": "MuleSoft",
+          "schema:url": "https://www.mulesoft.com/ai/agent-fabric",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Launches MuleSoft Agent Fabric to Orchestrate and Govern Any AI Agent Across the Agentic Enterprise",
+          "dcterms:publisher": "Salesforce News",
+          "schema:url": "https://www.salesforce.com/news/stories/mulesoft-agent-fabric-announcement/?blaid=7921331",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/integration/mulesoft-agent-fabric.md",
+      "skos:altLabel": [
+        "Agent Fabric",
+        "MuleSoft Agent Broker",
+        "MuleSoft Agent Registry",
+        "MuleSoft Agent Visualizer",
+        "MuleSoft Agent Governance"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:multi-agent-orchestration"
+        },
+        {
+          "@id": "kt:agent-script"
+        },
+        {
+          "@id": "kt:anypoint-exchange"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        },
+        {
+          "@id": "kt:cloudhub-2"
+        },
+        {
+          "@id": "kt:runtime-fabric"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:agent-to-agent-protocol"
+        },
+        {
+          "@id": "kt:model-context-protocol"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:omni-gateway"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:anypoint-code-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:mulesoft-anypoint-platform",
       "@type": "kto:Product",
       "skos:prefLabel": "MuleSoft Anypoint Platform",
@@ -66647,6 +66745,9 @@
         },
         {
           "@id": "kt:mulesoft-platform-architect-certification"
+        },
+        {
+          "@id": "kt:mulesoft-agent-fabric"
         }
       ],
       "kto:implements": [
