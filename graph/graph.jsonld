@@ -40730,6 +40730,68 @@
       ]
     },
     {
+      "@id": "kt:apex-pattern-and-matcher-classes",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Pattern and Matcher Classes",
+      "skos:definition": "The Apex System.Pattern and System.Matcher classes: Pattern holds a compiled regular expression, and Matcher runs find, match and replace operations with it against a string, using Java-style regex syntax.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Apex Developer Guide: Using Patterns and Matchers",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_pattern_and_matcher_using.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: Pattern Class",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_pattern_and_matcher_pattern_methods.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: Matcher Class",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_pattern_and_matcher_matcher_methods.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Java SE 8 API: Class Pattern (java.util.regex)",
+          "dcterms:publisher": "Oracle",
+          "schema:url": "https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/development/apex-pattern-and-matcher-classes.md",
+      "skos:altLabel": [
+        "Apex regular expressions",
+        "Apex regex",
+        "System.Pattern",
+        "System.Matcher"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-email-services"
+        },
+        {
+          "@id": "kt:validation-rules"
+        },
+        {
+          "@id": "kt:soql-injection"
+        },
+        {
+          "@id": "kt:dynamic-apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-safe-navigation-operator",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex Safe Navigation Operator",

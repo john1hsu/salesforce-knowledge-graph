@@ -65,9 +65,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
-| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:page-object-pattern` | `kt:ui-test-automation-model` |
 | `kt:shadow-dom` | `kt:ui-test-automation-model` |
 | `kt:webdriverio` | `kt:ui-test-automation-model` |
@@ -81,16 +81,16 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:smtp-tls-reporting` | `kt:mta-sts` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
+| `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -105,8 +105,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:database-querylocator` | `kt:apex-custom-iterators` |
-| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
@@ -114,6 +112,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
+| `kt:database-querylocator` | `kt:apex-custom-iterators` |
+| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:education-cloud` | `kt:ferpa` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
