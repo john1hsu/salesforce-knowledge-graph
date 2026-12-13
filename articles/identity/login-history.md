@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-identity]
-related: [kt:login-ip-ranges-and-trusted-ip-ranges, kt:multi-factor-authentication, kt:account-takeover, kt:oauth-2-flows-in-salesforce]
+related: [kt:login-ip-ranges-and-trusted-ip-ranges, kt:multi-factor-authentication, kt:account-takeover, kt:oauth-2-flows-in-salesforce, kt:loginevent]
 relations:
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: instanceOf, object: kt:standard-objects}

@@ -58364,6 +58364,9 @@
         },
         {
           "@id": "kt:oauth-2-flows-in-salesforce"
+        },
+        {
+          "@id": "kt:loginevent"
         }
       ],
       "kto:queriedWith": [
@@ -58570,6 +58573,106 @@
       "kto:coveredBy": [
         {
           "@id": "kt:identity-and-access-management-architect-certification"
+        }
+      ]
+    },
+    {
+      "@id": "kt:loginevent",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "LoginEvent",
+      "skos:definition": "The Real-Time Event Monitoring login event: LoginEventStream publishes each login as it happens, and the LoginEvent big object stores those events for SOQL investigation and Transaction Security policies. It needs Salesforce Shield or the Event Monitoring add-on.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "LoginEvent | Platform Events Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.262.0.platform_events.meta/platform_events/sforce_api_objects_loginevent.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "LoginEventStream | Platform Events Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_logineventstream.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learn the Core Concepts of Event Monitoring (Explore Core Concepts of Event Monitoring for Security)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/event-monitoring-basics/learn-the-core-concepts-of-event-monitoring",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Introduction to Real-Time Event Monitoring",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/05/introduction-to-real-time-event-monitoring",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "An Introduction to Forensic Reconstruction of a Salesforce Security Incident",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/an-introduction-to-forensic-reconstruction-of-a-salesforce-security-incident/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/identity/loginevent.md",
+      "skos:altLabel": [
+        "LoginEvent object",
+        "LoginEventStream",
+        "Login Event",
+        "Login Forensics",
+        "real-time login event monitoring"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:event-monitoring"
+        },
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:login-history"
+        },
+        {
+          "@id": "kt:account-takeover"
+        },
+        {
+          "@id": "kt:session-management"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:salesforce-shield"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:big-objects"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:transaction-security-policies"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:pub-sub-api"
+        },
+        {
+          "@id": "kt:streaming-api"
         }
       ]
     },
