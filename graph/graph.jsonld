@@ -60335,6 +60335,81 @@
       ]
     },
     {
+      "@id": "kt:security-token",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Security Token",
+      "skos:definition": "A case-sensitive alphanumeric key that Salesforce generates for each user and emails to them; API and desktop client logins from outside trusted IP ranges append it to the password unless the user has MFA for API logins.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Security and the API (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Reset Your Security Token",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000003783",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Unable to see the Reset Security Token option",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000182450",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/security-token.md",
+      "skos:altLabel": [
+        "user security token",
+        "Salesforce security token",
+        "Reset My Security Token",
+        "API security token",
+        "password plus security token"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:password-reset"
+        },
+        {
+          "@id": "kt:username-password-flow"
+        },
+        {
+          "@id": "kt:integration-security"
+        },
+        {
+          "@id": "kt:login-history"
+        },
+        {
+          "@id": "kt:user-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:login-ip-ranges-and-trusted-ip-ranges"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:session-management",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Session Management",

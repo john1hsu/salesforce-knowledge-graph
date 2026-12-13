@@ -23734,6 +23734,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-stripinaccessible> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-stripinaccessible> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-stripinaccessible> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://purl.org/dc/terms/created> "2026-12-13" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2000/01/rdf-schema#label> "Security Token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#altLabel> "API security token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#altLabel> "Reset My Security Token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce security token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#altLabel> "password plus security token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#altLabel> "user security token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#definition> "A case-sensitive alphanumeric key that Salesforce generates for each user and emails to them; API and desktop client logins from outside trusted IP ranges append it to the password unless the user has MFA for API logins." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#prefLabel> "Security Token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/password-reset> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/user-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/username-password-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multi-factor-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-ip-ranges-and-trusted-ip-ranges> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/seealldata> <http://purl.org/dc/terms/created> "2026-11-20" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/seealldata> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/seealldata> <http://www.w3.org/2000/01/rdf-schema#label> "SeeAllData Annotation" .
@@ -48437,6 +48462,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-stripinaccessible/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-stripinaccessible/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-stripinaccessible/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/apex_crud_fls.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s1> <http://purl.org/dc/terms/title> "Security and the API (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s2> <http://purl.org/dc/terms/title> "Reset Your Security Token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s2> <https://schema.org/url> "https://help.salesforce.com/HTViewSolution?id=000003783" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s3> <http://purl.org/dc/terms/title> "Unable to see the Reset Security Token option" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-token/s3> <https://schema.org/url> "https://help.salesforce.com/HTViewSolution?id=000182450" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/seealldata/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/seealldata/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide (Winter '27): Isolation of Test Data from Organization Data in Unit Tests" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/seealldata/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
