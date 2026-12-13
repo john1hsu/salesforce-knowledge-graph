@@ -35212,6 +35212,96 @@
       ]
     },
     {
+      "@id": "kt:historical-trending",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Historical Trending",
+      "skos:definition": "A reporting feature that keeps daily-level history of up to eight chosen fields on Opportunities, Cases, Forecasting Items and up to three custom objects in a separate \"(Historical)\" table, so a special report type can compare values across up to five snapshot dates in the last three months plus the current month.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Track Changes Over Time with Historical Trend Reporting",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.reports_historical_concepts.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Historical Trend Reporting",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.reports_historical_setup.htm&type=5&language=en_US",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limitations on Historical Trend Reporting",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=analytics.reports_historical_limits.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How to Manage and Delete Salesforce Historical Trending Data to Recover Storage Space",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000382005&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Filter Historical Report Data",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.reports_historical_filter.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/historical-trending.md",
+      "skos:altLabel": [
+        "historical trend reporting",
+        "historical tracking reports",
+        "historical trending reports"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:reports-and-dashboards"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:field-history-tracking"
+        },
+        {
+          "@id": "kt:report-types"
+        },
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:reporting-snapshots"
+        },
+        {
+          "@id": "kt:custom-objects"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:pipeline-inspection"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:data-and-file-storage-allocations"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:field-level-security"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:reports-and-dashboards-rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:information-management",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Information Management",

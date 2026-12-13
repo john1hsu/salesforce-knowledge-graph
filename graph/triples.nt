@@ -12938,6 +12938,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hipaa> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-breach-risk> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hipaa> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hipaa> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://purl.org/dc/terms/created> "2026-12-13" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2000/01/rdf-schema#label> "Historical Trending" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#altLabel> "historical tracking reports" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#altLabel> "historical trend reporting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#altLabel> "historical trending reports" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/reports-and-dashboards> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#definition> "A reporting feature that keeps daily-level history of up to eight chosen fields on Opportunities, Cases, Forecasting Items and up to three custom objects in a separate \"(Historical)\" table, so a special report type can compare values across up to five snapshot dates in the last three months plus the current month." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#prefLabel> "Historical Trending" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-history-tracking> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/report-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/reporting-snapshots> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/reports-and-dashboards-rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-level-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-and-file-storage-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/historical-trending> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hitrust-csf> <http://purl.org/dc/terms/created> "2026-11-15" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hitrust-csf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hitrust-csf> <http://www.w3.org/2000/01/rdf-schema#label> "HITRUST CSF" .
@@ -37978,6 +38004,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hipaa/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hipaa/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hipaa/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.health_cloud.meta/null/admin_salesforce_shield.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s1> <http://purl.org/dc/terms/title> "Track Changes Over Time with Historical Trend Reporting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.reports_historical_concepts.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s2> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s2> <http://purl.org/dc/terms/title> "Set Up Historical Trend Reporting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.reports_historical_setup.htm&type=5&language=en_US" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s3> <http://purl.org/dc/terms/title> "Limitations on Historical Trend Reporting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=analytics.reports_historical_limits.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s4> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s4> <http://purl.org/dc/terms/title> "How to Manage and Delete Salesforce Historical Trending Data to Recover Storage Space" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000382005&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s5> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s5> <http://purl.org/dc/terms/title> "Filter Historical Report Data" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/historical-trending/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.reports_historical_filter.htm&language=en_US&type=5" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hitrust-csf/s1> <http://purl.org/dc/terms/publisher> "HITRUST Alliance" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hitrust-csf/s1> <http://purl.org/dc/terms/title> "HITRUST Framework" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hitrust-csf/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
