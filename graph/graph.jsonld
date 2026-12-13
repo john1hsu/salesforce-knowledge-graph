@@ -53274,6 +53274,104 @@
       ]
     },
     {
+      "@id": "kt:signup-request-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "SignupRequest API",
+      "skos:definition": "The ISV-facing API, built on the SignupRequest standard object in a partner's Trialforce Management or Partner Business Org, that creates new trial orgs from an approved Trialforce template, so partners can run their own free-trial sign-up forms and, with a connected app, provision trials silently with API access.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SignupRequest (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_signuprequest.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sign-Ups Using the API (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/isvforce/guide/trialforce-signup-api-introduction.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Provide Free Trials on Your Website (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packageGuide/free_trial_website_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enable the SignupRequest API (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/isvforce/guide/trialforce-enable-signuprequest-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Proxy Signups for OAuth and API Access (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/isvforce/guide/trialforce-proxy-signup.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deliver Your Trial (Trailhead: ISV App Trials)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/isv_app_trials/units/isv_app_trials_deliver",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/signup-request-api.md",
+      "skos:altLabel": [
+        "Signup Request API",
+        "SignupRequest object",
+        "Signup Request object",
+        "Trialforce sign-up API",
+        "proxy signup"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:trialforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentexchange"
+        },
+        {
+          "@id": "kt:partner-business-org"
+        },
+        {
+          "@id": "kt:web-to-lead"
+        },
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:trialforce"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:rest-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:environment-hub"
+        }
+      ]
+    },
+    {
       "@id": "kt:slds-linter",
       "@type": "kto:Tool",
       "skos:prefLabel": "SLDS Linter",
