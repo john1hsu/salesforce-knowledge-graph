@@ -86679,6 +86679,105 @@
       ]
     },
     {
+      "@id": "kt:dane",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "DANE (DNS-Based Authentication of Named Entities)",
+      "skos:definition": "A family of IETF standards that lets a domain publish, in DNSSEC-signed TLSA records, which certificate or public key its TLS servers must present; applied to SMTP (RFC 7672) it gives mail transfer agents downgrade-resistant, authenticated TLS without relying on public certificate authorities.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 6698: The DNS-Based Authentication of Named Entities (DANE) Transport Layer Security (TLS) Protocol: TLSA",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc6698",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 7671: The DNS-Based Authentication of Named Entities (DANE) Protocol: Updates and Operational Guidance",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc7671",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 7672: SMTP Security via Opportunistic DANE Transport Layer Security (TLS)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc7672.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "How SMTP DNS-based Authentication of Named Entities (DANE) works",
+          "dcterms:publisher": "Microsoft Learn",
+          "schema:url": "https://learn.microsoft.com/en-us/purview/how-smtp-dane-works",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Set Up Email Relay",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/dane.md",
+      "skos:altLabel": [
+        "DANE",
+        "DNS-Based Authentication of Named Entities",
+        "TLSA records",
+        "SMTP DANE",
+        "RFC 6698",
+        "RFC 7672"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:email-security"
+        },
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mta-sts"
+        },
+        {
+          "@id": "kt:smtp-tls-reporting"
+        },
+        {
+          "@id": "kt:email-relay"
+        },
+        {
+          "@id": "kt:dnssec"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:email-security"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transport-layer-security"
+        },
+        {
+          "@id": "kt:dnssec"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:man-in-the-middle-attack"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:mta-sts"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-breach-risk",
       "@type": "kto:Concept",
       "skos:prefLabel": "Data Breach Risk",

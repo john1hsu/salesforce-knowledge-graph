@@ -6618,6 +6618,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/daily-asynchronous-apex-execution-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/daily-asynchronous-apex-execution-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/daily-asynchronous-apex-execution-limit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://purl.org/dc/terms/created> "2026-12-13" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2000/01/rdf-schema#label> "DANE (DNS-Based Authentication of Named Entities)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#altLabel> "DANE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#altLabel> "DNS-Based Authentication of Named Entities" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 6698" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 7672" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#altLabel> "SMTP DANE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#altLabel> "TLSA records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#definition> "A family of IETF standards that lets a domain publish, in DNSSEC-signed TLSA records, which certificate or public key its TLS servers must present; applied to SMTP (RFC 7672) it gives mail transfer agents downgrade-resistant, authenticated TLS without relying on public certificate authorities." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#prefLabel> "DANE (DNS-Based Authentication of Named Entities)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/man-in-the-middle-attack> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-access-policies> <http://purl.org/dc/terms/created> "2026-11-30" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-access-policies> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-360-access-policies> <http://www.w3.org/2000/01/rdf-schema#label> "Data 360 Access Policies" .
@@ -31842,6 +31873,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/daily-asynchronous-apex-execution-limit/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/daily-asynchronous-apex-execution-limit/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/daily-asynchronous-apex-execution-limit/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-rate" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s1> <http://purl.org/dc/terms/title> "RFC 6698: The DNS-Based Authentication of Named Entities (DANE) Transport Layer Security (TLS) Protocol: TLSA" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc6698" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s2> <http://purl.org/dc/terms/title> "RFC 7671: The DNS-Based Authentication of Named Entities (DANE) Protocol: Updates and Operational Guidance" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s2> <https://schema.org/url> "https://rfc-editor.org/rfc/rfc7671" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s3> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s3> <http://purl.org/dc/terms/title> "RFC 7672: SMTP Security via Opportunistic DANE Transport Layer Security (TLS)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s3> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc7672.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s4> <http://purl.org/dc/terms/publisher> "Microsoft Learn" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s4> <http://purl.org/dc/terms/title> "How SMTP DNS-based Authentication of Named Entities (DANE) works" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s4> <https://schema.org/url> "https://learn.microsoft.com/en-us/purview/how-smtp-dane-works" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s5> <http://purl.org/dc/terms/title> "Set Up Email Relay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dane/s5> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-access-policies/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-access-policies/s1> <http://purl.org/dc/terms/title> "Set Up Your Policy Frameworks (Data 360 Data Governance Strategies)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/data-360-access-policies/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
