@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:sales-cloud]
-related: [kt:collaborative-forecasts, kt:opportunity-teams, kt:role-hierarchy, kt:enterprise-territory-management]
+related: [kt:collaborative-forecasts, kt:opportunity-teams, kt:role-hierarchy, kt:enterprise-territory-management, kt:salesforce-spiff]
 relations:
   - {predicate: partOf, object: kt:sales-cloud}
   - {predicate: dependsOn, object: kt:opportunity-teams}

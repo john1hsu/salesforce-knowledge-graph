@@ -19423,6 +19423,9 @@
         },
         {
           "@id": "kt:enterprise-territory-management"
+        },
+        {
+          "@id": "kt:salesforce-spiff"
         }
       ],
       "kto:partOf": [
@@ -21395,6 +21398,95 @@
       "kto:queriedWith": [
         {
           "@id": "kt:connect-api"
+        }
+      ]
+    },
+    {
+      "@id": "kt:salesforce-spiff",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Salesforce Spiff",
+      "skos:definition": "Salesforce's incentive compensation management (ICM) product, acquired with Spiff in 2024 and now part of Sales Cloud, that models commission plans, calculates payouts from CRM and other system data, and gives sellers, managers and finance teams real-time statements, estimates and dispute tickets.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Salesforce Spiff (Salesforce Spiff Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-spiff-basics/get-to-know-salesforce-spiff",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore the Plans Page (Salesforce Spiff Plans)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-spiff-plans/explore-the-plans-page",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Streamline Commission Management (Commission Management with Salesforce Spiff)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/commission-management-with-salesforce-spiff/streamline-commission-management",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Signs Definitive Agreement to Acquire Spiff",
+          "dcterms:publisher": "Salesforce Newsroom",
+          "schema:url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spiff/?bc=OTH",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Salesforce Spiff | Incentive Compensation Management Software",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/sales/incentive-compensation-management/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/salesforce-spiff.md",
+      "skos:altLabel": [
+        "Spiff",
+        "Spiff for Sales",
+        "Salesforce Incentive Compensation Management",
+        "Spiff Designer"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:opportunity-splits"
+        },
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:sales-planning"
+        },
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:salesforce-pricing"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:acquiredBy": [
+        {
+          "@id": "kt:salesforce-inc"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:slack-platform"
         }
       ]
     },
