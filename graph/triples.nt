@@ -20414,6 +20414,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/registration-handler> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-token> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/registration-handler> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/registration-handler> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://purl.org/dc/terms/created> "2026-12-13" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2000/01/rdf-schema#label> "Relational Database" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#altLabel> "RDBMS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#altLabel> "relational database management system" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#altLabel> "relational model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/computer-science> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#definition> "A database that organizes data as related tables (relations) of rows and columns, linked by primary and foreign keys and queried declaratively with SQL; the model, introduced by E. F. Codd in 1970, underlies the Salesforce object model and the shared multitenant database beneath it." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#prefLabel> "Relational Database" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/heroku-postgres> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multitenancy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/skinny-tables> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-driven-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/postgresql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> <http://purl.org/dc/terms/created> "2026-11-14" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> <http://www.w3.org/2000/01/rdf-schema#label> "Release Management" .
@@ -45059,6 +45086,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/registration-handler/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/registration-handler/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/registration-handler/s4> <https://schema.org/url> "https://trailhead.salesforce.com/identity/identity_external/identity_external_social" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s1> <http://purl.org/dc/terms/publisher> "E. F. Codd, IBM Research / ACM (course copy, University of Michigan)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s1> <http://purl.org/dc/terms/title> "A Relational Model of Data for Large Shared Data Banks (Communications of the ACM 13(6), June 1970)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s1> <https://schema.org/url> "https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s2> <http://purl.org/dc/terms/publisher> "IBM" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s2> <http://purl.org/dc/terms/title> "The relational database" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s2> <https://schema.org/url> "https://www.ibm.com/history/relational-database" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s3> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s3> <http://purl.org/dc/terms/title> "Database Basics and Types: Relational vs Non-relational (Understand the Basics of Databases)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/big-data-strategy/understand-the-basics-of-databases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s4> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s4> <http://purl.org/dc/terms/title> "Platform Multitenant Architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s4> <https://schema.org/url> "https://architect.salesforce.com/fundamentals/platform-multitenant-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s5> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s5> <http://purl.org/dc/terms/title> "Optimize Customer Data with Standard and Custom Objects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s5> <https://schema.org/url> "https://trailhead.salesforce.com/en/data_modeling/objects_intro" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> <http://purl.org/dc/terms/title> "Multitenancy and Metadata Overview (Best Practices for Deployments with Large Data Volumes)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-concepts-multitenancy-and-metadata.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-management/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-management/s1> <http://purl.org/dc/terms/title> "Org Development Model: Plan for Changes to Your Org" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

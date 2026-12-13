@@ -37263,6 +37263,100 @@
       ]
     },
     {
+      "@id": "kt:relational-database",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Relational Database",
+      "skos:definition": "A database that organizes data as related tables (relations) of rows and columns, linked by primary and foreign keys and queried declaratively with SQL; the model, introduced by E. F. Codd in 1970, underlies the Salesforce object model and the shared multitenant database beneath it.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "A Relational Model of Data for Large Shared Data Banks (Communications of the ACM 13(6), June 1970)",
+          "dcterms:publisher": "E. F. Codd, IBM Research / ACM (course copy, University of Michigan)",
+          "schema:url": "https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "The relational database",
+          "dcterms:publisher": "IBM",
+          "schema:url": "https://www.ibm.com/history/relational-database",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Database Basics and Types: Relational vs Non-relational (Understand the Basics of Databases)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/big-data-strategy/understand-the-basics-of-databases",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Platform Multitenant Architecture",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/fundamentals/platform-multitenant-architecture",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Optimize Customer Data with Standard and Custom Objects",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/data_modeling/objects_intro",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Multitenancy and Metadata Overview (Best Practices for Deployments with Large Data Volumes)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-concepts-multitenancy-and-metadata.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/relational-database.md",
+      "skos:altLabel": [
+        "relational model",
+        "RDBMS",
+        "relational database management system"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:computer-science"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:object-relationships"
+        },
+        {
+          "@id": "kt:custom-objects"
+        },
+        {
+          "@id": "kt:multitenancy"
+        },
+        {
+          "@id": "kt:heroku-postgres"
+        },
+        {
+          "@id": "kt:skinny-tables"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:sql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:postgresql"
+        },
+        {
+          "@id": "kt:metadata-driven-architecture"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ]
+    },
+    {
       "@id": "kt:report-types",
       "@type": "kto:Feature",
       "skos:prefLabel": "Report Types",
