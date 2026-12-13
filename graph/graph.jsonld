@@ -82054,6 +82054,82 @@
       ]
     },
     {
+      "@id": "kt:nydfs-cybersecurity-regulation",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "NYDFS Cybersecurity Regulation (23 NYCRR Part 500)",
+      "skos:definition": "New York Department of Financial Services regulation, effective March 1, 2017 and amended in 2023, that requires banks, insurers and other DFS-licensed entities to run a cybersecurity program, report incidents within 72 hours, certify compliance each April 15 and, since November 1, 2025, use MFA for anyone accessing their information systems.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Second Amendment to 23 NYCRR 500 — Cybersecurity Requirements for Financial Services Companies (unofficial text)",
+          "dcterms:publisher": "New York State Department of Financial Services",
+          "schema:url": "https://www.dfs.ny.gov/cybersecurity/23-NYCRR-Part-500",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "NY DFS Multi-Factor Authentication Requirements",
+          "dcterms:publisher": "New York State Department of Financial Services",
+          "schema:url": "https://www.dfs.ny.gov/system/files/documents/2025/09/multifactor-authentication.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Cybersecurity Training Resources and Compliance Tools",
+          "dcterms:publisher": "New York State Department of Financial Services",
+          "schema:url": "https://www.dfs.ny.gov/cybersecurity/compliance-resources",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Salesforce Multi-Factor Authentication",
+          "dcterms:publisher": "Salesforce Security",
+          "schema:url": "https://security.salesforce.com/mfa",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/nydfs-cybersecurity-regulation.md",
+      "skos:altLabel": [
+        "23 NYCRR 500",
+        "23 NYCRR Part 500",
+        "NYDFS Part 500",
+        "NY DFS Cybersecurity Requirements for Financial Services Companies",
+        "NYDFS Cybersecurity Regulation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:financial-services-cloud"
+        },
+        {
+          "@id": "kt:governance-risk-and-compliance"
+        },
+        {
+          "@id": "kt:shared-responsibility-model"
+        },
+        {
+          "@id": "kt:penetration-testing"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:gramm-leach-bliley-act"
+        },
+        {
+          "@id": "kt:dora"
+        }
+      ]
+    },
+    {
       "@id": "kt:organizational-governance",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Organizational Governance",
