@@ -19868,6 +19868,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/public-sector-solutions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/public-sector-solutions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/public-sector-solutions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://purl.org/dc/terms/created> "2026-12-13" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2000/01/rdf-schema#label> "Push Notification Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce mobile push limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "hourly push notification limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "mobile push notification limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#definition> "The org-wide hourly caps on mobile push notifications that Salesforce delivers to iOS and Android apps (20,000 iOS and 10,000 Android per hour), counting only deliverable pushes, plus the per-transaction metering of Apex push calls; once the cap is hit, notifications are still created in-app but no longer pushed." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#prefLabel> "Push Notification Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/connected-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-notifications> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-client-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sdk> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-mobile-app> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multitenancy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limits-class> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/push-notification-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/push-upgrades> <http://purl.org/dc/terms/created> "2026-11-16" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/push-upgrades> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/push-upgrades> <http://www.w3.org/2000/01/rdf-schema#label> "Push Upgrades" .
@@ -44672,6 +44697,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/public-sector-solutions/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/public-sector-solutions/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/public-sector-solutions/s6> <https://schema.org/url> "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/admin_public_sector_cloud.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s1> <http://purl.org/dc/terms/title> "Push Notification Limits (Salesforce Mobile Notifications Implementation Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-push-notifications/guide/pns-limits.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s2> <http://purl.org/dc/terms/title> "Custom Notification Actions (Actions Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_custom_notification.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s3> <http://purl.org/dc/terms/title> "Apex Limits Functions for Push Notifications (Salesforce Mobile Notifications Implementation Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-push-notifications/guide/pns-apex-limits-functions.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s4> <http://purl.org/dc/terms/title> "Sending Push Notifications (Salesforce Mobile Notifications Implementation Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-push-notifications/guide/pns-sending-notifications.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s5> <http://purl.org/dc/terms/title> "Step 1. Developer Registration with Mobile OS Vendors (Salesforce Mobile Notifications Implementation Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.pushImplGuide.meta/pushImplGuide/pns_dev_registration.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s6> <http://purl.org/dc/terms/title> "Configure a Connected App or External Client App for FCM (Android) (Mobile SDK Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-notification-limits/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/push-android-conn-app.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-upgrades/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-upgrades/s1> <http://purl.org/dc/terms/title> "Push a Package Upgrade for Second-Generation Managed Packages" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/push-upgrades/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

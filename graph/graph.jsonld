@@ -74475,6 +74475,92 @@
       ]
     },
     {
+      "@id": "kt:push-notification-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Push Notification Limits",
+      "skos:definition": "The org-wide hourly caps on mobile push notifications that Salesforce delivers to iOS and Android apps (20,000 iOS and 10,000 Android per hour), counting only deliverable pushes, plus the per-transaction metering of Apex push calls; once the cap is hit, notifications are still created in-app but no longer pushed.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Push Notification Limits (Salesforce Mobile Notifications Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-push-notifications/guide/pns-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Custom Notification Actions (Actions Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_custom_notification.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Limits Functions for Push Notifications (Salesforce Mobile Notifications Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-push-notifications/guide/pns-apex-limits-functions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sending Push Notifications (Salesforce Mobile Notifications Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-push-notifications/guide/pns-sending-notifications.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Step 1. Developer Registration with Mobile OS Vendors (Salesforce Mobile Notifications Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.pushImplGuide.meta/pushImplGuide/pns_dev_registration.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure a Connected App or External Client App for FCM (Android) (Mobile SDK Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/push-android-conn-app.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/push-notification-limits.md",
+      "skos:altLabel": [
+        "mobile push notification limits",
+        "hourly push notification limit",
+        "Salesforce mobile push limits"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:custom-notifications"
+        },
+        {
+          "@id": "kt:salesforce-mobile-app"
+        },
+        {
+          "@id": "kt:mobile-sdk"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:limits-class"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multitenancy"
+        }
+      ]
+    },
+    {
       "@id": "kt:query-optimizer-selectivity",
       "@type": "kto:Concept",
       "skos:prefLabel": "Query Optimizer Selectivity",
