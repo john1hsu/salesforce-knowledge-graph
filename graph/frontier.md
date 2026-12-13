@@ -4,9 +4,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
+| `kt:anypoint-exchange` | `kt:api-community-manager`, `kt:mulesoft-agent-fabric`, `kt:mulesoft-rpa` |
 | `kt:project-management-plan` | `kt:change-order-process`, `kt:project-charter`, `kt:work-breakdown-structure` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
-| `kt:anypoint-exchange` | `kt:api-community-manager`, `kt:mulesoft-agent-fabric` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
@@ -24,8 +24,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
@@ -39,10 +39,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
-| `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:currency-type-object` | `kt:multiple-currencies` |
-| `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:contact-hierarchy` | `kt:account-hierarchy` |
+| `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
@@ -61,9 +61,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:slds-validator` | `kt:slds-linter` |
-| `kt:signup-request-api` | `kt:trialforce` |
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
+| `kt:signup-request-api` | `kt:trialforce` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:scope-creep` | `kt:change-order-process` |
 | `kt:hl7-v2` | `kt:fhir` |
@@ -86,8 +86,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
-| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:lightning-experience-configuration-converter` | `kt:lightning-experience-transition-assistant` |
+| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |

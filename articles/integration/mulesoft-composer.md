@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-integration]
-related: [kt:mulesoft-anypoint-platform, kt:application-network, kt:point-to-point-integration, kt:external-services, kt:mulesoft-for-flow-integration]
+related: [kt:mulesoft-anypoint-platform, kt:application-network, kt:point-to-point-integration, kt:external-services, kt:mulesoft-for-flow-integration, kt:mulesoft-rpa]
 relations:
   - {predicate: integratesWith, object: kt:salesforce-platform}
   - {predicate: integratesWith, object: kt:slack-platform}

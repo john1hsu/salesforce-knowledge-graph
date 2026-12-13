@@ -13242,6 +13242,99 @@
       ]
     },
     {
+      "@id": "kt:mulesoft-rpa",
+      "@type": "kto:Product",
+      "skos:prefLabel": "MuleSoft RPA",
+      "skos:definition": "MuleSoft's robotic process automation product, in which software bots running on Windows hosts drive the user interfaces of systems that lack APIs, designed and governed from the cloud-based RPA Manager inside Anypoint Platform.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "MuleSoft RPA Overview",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/rpa-home",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RPA Manager Overview",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/rpa-manager/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MuleSoft RPA Glossary",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/rpa-home/glossary",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MuleSoft RPA Hardware and Software Requirements",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/rpa-home/hardware-software-requirements",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know MuleSoft RPA",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/mulesoft-rpa-basics/get-to-know-mulesoft-rpa",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover the MuleSoft RPA Project Lifecycle",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/mulesoft-rpa-basics/discover-the-mulesoft-rpa-project-lifecycle",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/mulesoft-rpa.md",
+      "skos:altLabel": [
+        "MuleSoft Robotic Process Automation",
+        "RPA Manager",
+        "RPA Builder",
+        "RPA Recorder",
+        "RPA Bot"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:process-automation"
+        },
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:anypoint-exchange"
+        },
+        {
+          "@id": "kt:flow-builder"
+        },
+        {
+          "@id": "kt:salesforce-center-of-excellence"
+        },
+        {
+          "@id": "kt:data-360-document-ai"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:mulesoft-composer"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:mulesoft-for-flow-integration"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:anypoint-exchange"
+        }
+      ]
+    },
+    {
       "@id": "kt:omni-channel-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "Omni-Channel Flow",
@@ -67012,6 +67105,9 @@
         },
         {
           "@id": "kt:mulesoft-for-flow-integration"
+        },
+        {
+          "@id": "kt:mulesoft-rpa"
         }
       ],
       "kto:integratesWith": [
