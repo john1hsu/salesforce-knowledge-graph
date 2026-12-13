@@ -83952,6 +83952,95 @@
       ]
     },
     {
+      "@id": "kt:security-impact-analysis",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Security Impact Analysis",
+      "skos:definition": "The analysis of a proposed change to an information system to determine its potential security and privacy impacts before the change is approved and implemented; it is NIST SP 800-53 control CM-4, a step in configuration change control, and the input FedRAMP uses to decide whether a change is significant.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST SP 800-128: Guide for Security-Focused Configuration Management of Information Systems",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-128.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Significant Changes (Rev5 Continuous Monitoring playbook, legacy documentation)",
+          "dcterms:publisher": "FedRAMP (GSA)",
+          "schema:url": "https://fedramp.gov/legacy/playbook/csp/continuous-monitoring/significant-changes/",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Security Impact Analysis (SIA)",
+          "dcterms:publisher": "CMS Information Security and Privacy Program",
+          "schema:url": "https://security.cms.gov/learn/security-impact-analysis-sia",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "IT System Configuration Management Standard, Version 1.3",
+          "dcterms:publisher": "U.S. Department of Education",
+          "schema:url": "https://www2.ed.gov/fund/contract/about/acs/2023-cm-configuration-management-standard.pdf",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/security-impact-analysis.md",
+      "skos:altLabel": [
+        "SIA",
+        "security impact analyses",
+        "CM-4 impact analyses",
+        "NIST CM-4"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:continuous-monitoring"
+        },
+        {
+          "@id": "kt:risk-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:system-security-plan"
+        },
+        {
+          "@id": "kt:authority-to-operate"
+        },
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:nist-risk-management-framework"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:nist-sp-800-53"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:change-control-board"
+        },
+        {
+          "@id": "kt:fedramp-significant-change-request"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:privacy-impact-assessment"
+        }
+      ]
+    },
+    {
       "@id": "kt:separation-of-duties",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Separation of Duties",
