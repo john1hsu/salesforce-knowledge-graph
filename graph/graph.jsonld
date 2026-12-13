@@ -20550,6 +20550,105 @@
       ]
     },
     {
+      "@id": "kt:sales-planning",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Sales Planning",
+      "skos:definition": "A paid Sales Cloud add-on in Salesforce's Sales Performance Management portfolio that builds sales plans from CRM and external data, organizes them into hierarchies and segments, and allocates territories, quotas and targets before publishing them back into Sales Cloud.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Sales Planning Basics",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.sales_planning_basics.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Quota Plan",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sales.quota_planning_create.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Product Hierarchy and Product Seasonality in Sales Planning",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sales.sales_planning_products.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Establish a Hierarchy for Your Sales Plan (Legacy Sales Planning)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.legacy_sales_planning_plans_hierarchies.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Take the Pain Out of Planning for Sales (Sales Planning: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sales-planning-quick-look/take-the-pain-out-of-planning-for-sales",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Unveils Sales Planning Within CRM to Help Companies Build Data-Driven Sales Plans",
+          "dcterms:publisher": "Salesforce News",
+          "schema:url": "https://www.salesforce.com/uk/news/stories/sales-planning-news/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/sales-planning.md",
+      "skos:altLabel": [
+        "Salesforce Sales Planning",
+        "Sales Planning version 1",
+        "Legacy Sales Planning",
+        "Quota Planning",
+        "Territory Planning"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-spiff"
+        },
+        {
+          "@id": "kt:enterprise-territory-management"
+        },
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:sales-programs"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:enterprise-territory-management"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-analytics",
       "@type": "kto:Concept",
       "skos:prefLabel": "Salesforce Analytics",
