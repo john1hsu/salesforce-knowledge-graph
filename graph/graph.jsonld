@@ -53731,6 +53731,105 @@
       ]
     },
     {
+      "@id": "kt:workbench",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Workbench",
+      "skos:definition": "A free, open-source, web-based suite of tools hosted at workbench.developerforce.com that lets admins and developers query, load and purge data, deploy and retrieve metadata, call the REST API and test Streaming push topics against an org through its APIs; Salesforce hosts it but does not support it.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Workbench: About",
+          "dcterms:publisher": "salesforce.com (workbench.developerforce.com)",
+          "schema:url": "https://workbench.developerforce.com/about.php",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Workbench: Terms of Service",
+          "dcterms:publisher": "salesforce.com (workbench.developerforce.com)",
+          "schema:url": "https://workbench.developerforce.com/terms.php",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Using Workbench (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.230.0.api_rest.meta/api/quickstart_using_workbench.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learning Salesforce.com Workbench Part 1 - Guest Post",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2013/learning-salesforce-com-workbench-part-1-guest-post",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Learning Salesforce.com Workbench Part 2 - Guest Post",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2013/learning-salesforce-com-workbench-part-2-guest-post",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Workbench: Help",
+          "dcterms:publisher": "salesforce.com (workbench.developerforce.com)",
+          "schema:url": "https://workbench.developerforce.com/help.php",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/workbench.md",
+      "skos:altLabel": [
+        "Salesforce Workbench",
+        "Force.com Workbench",
+        "forceworkbench",
+        "workbench.developerforce.com"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:sosl"
+        },
+        {
+          "@id": "kt:package-xml-manifest"
+        },
+        {
+          "@id": "kt:streaming-api"
+        },
+        {
+          "@id": "kt:developer-console"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:bulk-api-1"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:data-loader"
+        },
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ]
+    },
+    {
       "@id": "kt:account-manager",
       "@type": "kto:Tool",
       "skos:prefLabel": "Account Manager",
