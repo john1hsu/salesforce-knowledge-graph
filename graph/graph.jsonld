@@ -87995,6 +87995,89 @@
       ]
     },
     {
+      "@id": "kt:next-generation-access-control",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Next Generation Access Control",
+      "skos:definition": "An attribute-based access control standard, developed by NIST and an INCITS working group out of the Policy Machine project, that expresses policy as a graph of users, objects, attributes and policy classes linked by assignments, associations, prohibitions and obligations, and enforces it through a standard functional architecture.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "NIST SP 800-178: A Comparison of Attribute Based Access Control (ABAC) Standards for Data Service Applications: XACML and NGAC",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-178.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Policy Machine project",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/projects/policy-machine",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "INCITS 565-2020: Information Technology - Next Generation Access Control (NGAC)",
+          "dcterms:publisher": "ANSI Webstore / INCITS",
+          "schema:url": "https://webstore.ansi.org/standards/incits/incits5652020",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "INCITS 499-2018: Information Technology - Next Generation Access Control - Functional Architecture (NGAC-FA)",
+          "dcterms:publisher": "ANSI Webstore / INCITS",
+          "schema:url": "https://webstore.ansi.org/standards/incits/incits4992018",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ITL Bulletin, November 2016: Exploring the Next Generation of Access Control Methodologies",
+          "dcterms:publisher": "NIST Information Technology Laboratory",
+          "schema:url": "https://csrc.nist.gov/files/pubs/shared/itlb/itlbul2016-11.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Extensible Access Control Markup Language (XACML) and Next Generation Access Control (NGAC), ABAC '16",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/pubs/conference/2016/03/11/xacml-and-next-generation-access-control-ngac/final",
+          "kto:sourceType": "peer-reviewed"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/next-generation-access-control.md",
+      "skos:altLabel": [
+        "NGAC",
+        "NIST Policy Machine",
+        "Policy Machine",
+        "INCITS 565",
+        "NGAC-FA",
+        "INCITS 499"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:access-control-models"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:role-based-access-control"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        },
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:attribute-based-access-control"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:xacml"
+        }
+      ]
+    },
+    {
       "@id": "kt:opportunity-teams",
       "@type": "kto:Feature",
       "skos:prefLabel": "Opportunity Teams",
