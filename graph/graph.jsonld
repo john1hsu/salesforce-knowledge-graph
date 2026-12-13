@@ -30709,6 +30709,95 @@
       ]
     },
     {
+      "@id": "kt:tableau-visual-segment-creation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Tableau Visual Segment Creation",
+      "skos:definition": "A Tableau Cloud feature that lets an analyst select marks in a viz built on a live Data 360 connection and publish that subset as a Data 360 segment, which marketers then publish to activation targets.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-13",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Visual Segment Creation to Data 360 (Tableau Cloud Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/segments.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Visual Segment Creation to Data 360 (Tableau Desktop and Web Authoring Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/pro/desktop/en-us/segments.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Connect Tableau Server to Salesforce Data Cloud",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/config_oauth_sfdc_cdp.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CdpSegment Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_ConnectAPI_CdpSegment_static_methods.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data 360 Features Brief Overview (Data 360 Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-dev/guide/dc-features-overview.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-visual-segment-creation.md",
+      "skos:altLabel": [
+        "Visual Segment Creation to Data 360",
+        "Visual Segment Creation to Data Cloud",
+        "Publish Segment to Salesforce",
+        "Tableau segments to Data 360"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-cloud-activation"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:tableau-next"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:data-cloud-activation"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:unified-knowledge",
       "@type": "kto:Feature",
       "skos:prefLabel": "Unified Knowledge",
