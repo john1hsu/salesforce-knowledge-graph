@@ -15189,6 +15189,104 @@
       ]
     },
     {
+      "@id": "kt:service-process-studio",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Service Process Studio",
+      "skos:definition": "An Industries framework, set up in Setup, for defining repeatable service requests (such as a checkbook order or a fee reversal) as service process definitions that bundle data attributes, an intake form, an optional preprocessor, integrations and a fulfillment flow, and that create an extended Case when a rep or customer starts them.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Essential Guide to Service Process Studio for Banking (Service Process Studio Foundations)",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service-process-studio-foundations/meet-service-process-studio",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create a Service Process Definition with Data Attributes",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service-process-studio-foundations/create-and-activate-a-service-process-definition",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Launch and Deploy Your Service Process Effectively",
+          "dcterms:publisher": "Trailhead (Salesforce)",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service-process-studio-foundations/launch-the-service-process-definition-and-complete-the-request",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Service Process Studio (Public Sector Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.psc_api.meta/psc_api/service_process_studio.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Service Process (Connect REST resources, Public Sector Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.psc_api.meta/psc_api/service_process_resource.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/automation/service-process-studio.md",
+      "skos:altLabel": [
+        "service process definition",
+        "service process definitions",
+        "SPS"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:process-automation"
+        },
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:omnistudio"
+        },
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:public-sector-solutions"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:financial-services-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:omnistudio"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:flow-orchestrator"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:connect-api"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:action-launcher"
+        }
+      ]
+    },
+    {
       "@id": "kt:slack-actions-in-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "Slack Actions in Flow",
