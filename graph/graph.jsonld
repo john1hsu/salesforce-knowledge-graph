@@ -15891,6 +15891,103 @@
       ]
     },
     {
+      "@id": "kt:automotive-cloud",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Automotive Cloud",
+      "skos:definition": "Salesforce's industry CRM for automakers (OEMs), dealers, captive finance companies and fleet operators, which adds a vehicle-centric data model, Vehicle and Driver consoles, dealer performance tools, warranty and claims, lending and repossession, and telematics-driven actionable events to the Salesforce platform.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Automotive Cloud Standard Objects (Automotive Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/industries/automotive-cloud/guide/automotive-objects.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Automotive Cloud (Automotive Cloud: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/automotive-cloud-quick-look/get-to-know-automotive-cloud",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Connect Customer and Vehicle Data (Automotive Cloud Foundations)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/automotive-cloud-foundations/connect-customer-and-vehicle-data",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Review Asset and Vehicle Records (Vehicle and Asset Management in Automotive Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/vehicle-and-asset-management-in-automotive-cloud/review-asset-and-vehicle-records",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Automotive Cloud — product page and release highlights",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/automotive/cloud/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "New Salesforce Automotive Cloud Helps the Industry Deliver on the Promise of Connected Vehicles",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/it/news/stories/salesforce-announces-automotive-cloud-driver360/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/automotive-cloud.md",
+      "skos:altLabel": [
+        "Salesforce Automotive Cloud",
+        "Agentforce Automotive",
+        "Driver 360"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:manufacturing-cloud"
+        },
+        {
+          "@id": "kt:financial-services-cloud"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        },
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:omnistudio"
+        },
+        {
+          "@id": "kt:salesforce-scheduler"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:action-plans"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:actionable-relationship-center"
+        }
+      ]
+    },
+    {
       "@id": "kt:b2b-commerce",
       "@type": "kto:Product",
       "skos:prefLabel": "B2B Commerce",
