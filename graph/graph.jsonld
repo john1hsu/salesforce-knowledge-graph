@@ -29423,6 +29423,99 @@
       ]
     },
     {
+      "@id": "kt:einstein-segment-creation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Segment Creation",
+      "skos:definition": "A generative AI option in Data 360 and Marketing Cloud Next segmentation: a marketer describes an audience in natural language, and Einstein drafts a segment description with suggested attributes that the marketer refines, counts, saves and then edits and publishes like any other segment.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create a Segment with AI in Marketing Cloud Next",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.mktg_audiences_segment_cocreate.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Segments in Data 360",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_segments.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learn What's New with Segmentation, Insights, and Data Actions for Winter '25",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-consultant-certification-maintenance-winter-25/explore-whats-new-with-segmentation-insights-and-data-actions-for-winter-25",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Segmentation in Marketing Cloud Next",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/segment-creation-and-activation-in-marketing-cloud-next/explore-segmentation-in-marketing-cloud-next",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Step-by-step Guide for Segmentation and Activation",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/Segmentation-Activation.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-segment-creation.md",
+      "skos:altLabel": [
+        "Einstein Segments",
+        "Einstein Segments in Data 360",
+        "Create a Segment with AI",
+        "Co-Create a Segment with Einstein",
+        "Einstein segments in Data Cloud"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:generative-ai"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:marketing-cloud-next"
+        },
+        {
+          "@id": "kt:data-cloud-activation"
+        },
+        {
+          "@id": "kt:tableau-visual-segment-creation"
+        },
+        {
+          "@id": "kt:einstein-generative-ai-setup"
+        },
+        {
+          "@id": "kt:data-spaces"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-data-prism"
+        },
+        {
+          "@id": "kt:identity-resolution"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:tableau-visual-segment-creation"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:data-cloud-activation"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-trust-layer",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Einstein Trust Layer",
