@@ -86471,6 +86471,82 @@
       ]
     },
     {
+      "@id": "kt:statement-of-objectives",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Statement of Objectives",
+      "skos:definition": "A short U.S. federal solicitation document, defined in FAR 37.602(c), that states the results an agency needs and leaves offerors to propose how to achieve them, usually by writing their own performance work statement. Agencies use it to invite competing approaches to Salesforce implementation, modernization and managed-services work.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "FAR 37.602 Performance work statement",
+          "dcterms:publisher": "U.S. General Services Administration (Acquisition.gov)",
+          "schema:url": "https://www.acquisition.gov/far/37.602",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "48 CFR Part 37 Subpart 37.6 — Performance-Based Acquisition",
+          "dcterms:publisher": "Office of the Federal Register (eCFR)",
+          "schema:url": "https://www.ecfr.gov/current/title-48/chapter-1/subchapter-F/part-37/subpart-37.6",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Respond to a solicitation",
+          "dcterms:publisher": "U.S. General Services Administration",
+          "schema:url": "https://www.gsa.gov/sell-to-government/step-2-compete-for-a-contract/respond-to-a-solicitation",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "14 FAH-2 H-340 The Performance Work Statement (PWS)",
+          "dcterms:publisher": "U.S. Department of State, Foreign Affairs Handbook",
+          "schema:url": "https://fam.state.gov/fam/14FAH02/14FAH020340.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "A Practical Guide to Improving Procurement Outcomes with the Right Requirements Document",
+          "dcterms:publisher": "U.S. Department of Homeland Security",
+          "schema:url": "https://dhs.gov/sites/default/files/2025-01/25_0116_cpo_A%20Practical%20Guide%20To%20Improving%20Procurement%20Outcomes%20With%20The%20Right%20Requirements%20%281%29.pdf",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/statement-of-objectives.md",
+      "skos:altLabel": [
+        "SOO",
+        "statement of objective"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:federal-acquisition-regulation"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:quality-assurance-surveillance-plan"
+        },
+        {
+          "@id": "kt:requirements-gathering"
+        },
+        {
+          "@id": "kt:public-sector-solutions"
+        },
+        {
+          "@id": "kt:non-functional-requirements"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:performance-work-statement"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:statement-of-work"
+        }
+      ]
+    },
+    {
       "@id": "kt:system-security-plan",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "System Security Plan (SSP)",

@@ -11,10 +11,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:omni-gateway` | `kt:anypoint-api-manager`, `kt:mulesoft-agent-fabric` |
 | `kt:actionable-relationship-center` | `kt:automotive-cloud`, `kt:financial-services-cloud` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
+| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement`, `kt:statement-of-objectives` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
 | `kt:flexcards` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
 | `kt:omniscripts` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
-| `kt:statement-of-objectives` | `kt:federal-acquisition-regulation`, `kt:performance-work-statement` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-administrator` | `kt:salesforce-ecosystem-roles` |
@@ -47,15 +47,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
+| `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:anypoint-studio` | `kt:anypoint-code-builder` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:lwc-light-dom` | `kt:shadow-dom` |
 | `kt:service-territories` | `kt:operating-hours` |
-| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:dnssec` | `kt:dane` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -63,10 +62,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
 | `kt:webdriver-bidi` | `kt:webdriverio` |
+| `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
+| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
@@ -83,13 +83,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
-| `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -108,7 +107,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:education-cloud` | `kt:ferpa` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:salesforce-integration-user-license` | `kt:api-only-user-permission` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
@@ -118,6 +116,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
+| `kt:education-cloud` | `kt:ferpa` |
 | `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
 | `kt:einstein-engagement-frequency` | `kt:einstein-send-time-optimization` |
 | `kt:einstein-engagement-scoring` | `kt:einstein-send-time-optimization` |
