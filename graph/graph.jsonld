@@ -4154,6 +4154,100 @@
       ]
     },
     {
+      "@id": "kt:project-management-plan",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Project Management Plan",
+      "skos:definition": "The document, built after the charter is approved (or, on a Salesforce partner project, after the statement of work is signed), that sets out how a project will be managed, documented and produced: its objectives and scope, how scope, schedule and budget are controlled, who does what, and how risks, changes, reporting and communication are handled. Salesforce offers Micro, Lite and Large templates sized to the project.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Discover Project Management Plan Lite (Project Management Plan Lite)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-plan-lite/discover-pm-plan-lite",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use Project Management Plan Lite (Project Management Plan Lite)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-plan-lite/use-pm-plan-lite",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Project Management Fundamentals (Project Management Essentials)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-essentials/get-to-know-project-management-fundamentals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Brainstorm, Plan, and Schedule Your Project (Technical Project Manager Responsibilities)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/technical-project-manager-responsibilities/brainstorm-plan-and-schedule-your-project",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Design and development of a schedule management plan",
+          "dcterms:publisher": "Project Management Institute",
+          "schema:url": "https://www.pmi.org/learning/library/project-development-schedule-management-plan-6205",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "5. Project Planning (Project Management Fundamentals)",
+          "dcterms:publisher": "Seneca Polytechnic Pressbooks",
+          "schema:url": "https://pressbooks.senecapolytechnic.ca/projectmanagementfundamentals/?p=69",
+          "kto:sourceType": "textbook"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/project-management-plan.md",
+      "skos:altLabel": [
+        "PM plan",
+        "PMP document",
+        "project plan",
+        "Project Management Plan Lite",
+        "PM Plan Lite"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:raci-matrix"
+        },
+        {
+          "@id": "kt:project-status-reporting"
+        },
+        {
+          "@id": "kt:risk-and-assumption-logs"
+        },
+        {
+          "@id": "kt:change-control-board"
+        },
+        {
+          "@id": "kt:change-order-process"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:project-charter"
+        },
+        {
+          "@id": "kt:statement-of-work"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:work-breakdown-structure"
+        },
+        {
+          "@id": "kt:communication-plan"
+        }
+      ]
+    },
+    {
       "@id": "kt:project-status-reporting",
       "@type": "kto:Concept",
       "skos:prefLabel": "Project Status Reporting",

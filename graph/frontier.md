@@ -4,7 +4,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:project-management-plan` | `kt:change-order-process`, `kt:project-charter`, `kt:project-status-reporting`, `kt:work-breakdown-structure` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:lwc-events-and-communication` | `kt:lwc-lifecycle-hooks`, `kt:shadow-dom` |
 | `kt:lwc-slots-and-composition` | `kt:lwc-lifecycle-hooks`, `kt:shadow-dom` |
@@ -47,6 +46,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
+| `kt:communication-plan` | `kt:project-management-plan` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
@@ -54,6 +54,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:anypoint-studio` | `kt:anypoint-code-builder` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:lwc-light-dom` | `kt:shadow-dom` |
+| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -63,9 +64,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:webdriver-bidi` | `kt:webdriverio` |
 | `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
-| `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
@@ -75,45 +75,45 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
+| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
-| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
-| `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:domain-name-system` | `kt:dnssec` |
+| `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:heroku-fir` | `kt:heroku-architect-certification` |
+| `kt:earned-value-management` | `kt:project-status-reporting` |
+| `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
+| `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:consumer-goods-cloud` | `kt:manufacturing-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:rebate-management` | `kt:manufacturing-cloud` |
-| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:salesforce-integration-user-license` | `kt:api-only-user-permission` |
+| `kt:consumer-goods-cloud` | `kt:manufacturing-cloud` |
+| `kt:rebate-management` | `kt:manufacturing-cloud` |
+| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
-| `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
-| `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:education-cloud` | `kt:ferpa` |
 | `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
 | `kt:einstein-engagement-frequency` | `kt:einstein-send-time-optimization` |
@@ -123,9 +123,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
-| `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:stage-gate-review` | `kt:project-closure` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
