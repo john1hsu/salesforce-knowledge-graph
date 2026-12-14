@@ -51583,6 +51583,79 @@
       ]
     },
     {
+      "@id": "kt:page-object-pattern",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Page Object Pattern",
+      "skos:definition": "A UI test design pattern in which each page, or significant fragment of a page, is wrapped in an object that exposes the services a user can perform there, so tests call that API instead of touching locators and DOM details; Salesforce's UTAM framework applies it to Lightning UIs.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Page object models",
+          "dcterms:publisher": "Selenium Project",
+          "schema:url": "https://selenium.dev/documentation/test_practices/encouraged/page_object_models",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Page Object",
+          "dcterms:publisher": "martinfowler.com (Martin Fowler)",
+          "schema:url": "https://martinfowler.com/bliki/PageObject.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "What Is UTAM?",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/utam/guide/what-is-utam.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Design Page Objects",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/utam/guide/page-objects.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/page-object-pattern.md",
+      "skos:altLabel": [
+        "Page Object Model",
+        "POM",
+        "page objects pattern",
+        "Window Driver",
+        "page component objects"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:testing-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:ui-test-automation-model"
+        },
+        {
+          "@id": "kt:devops-testing"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:lwc-jest-testing"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shadow-dom"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:webdriverio"
+        }
+      ]
+    },
+    {
       "@id": "kt:partner-business-org",
       "@type": "kto:Concept",
       "skos:prefLabel": "Partner Business Org",
