@@ -4061,6 +4061,99 @@
       ]
     },
     {
+      "@id": "kt:project-closure",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Project Closure",
+      "skos:definition": "The final phase of a project, in which the team confirms all work is accepted, closes contracts and the administrative record, hands the solution to operations, captures lessons learned, archives records and releases people; on a Salesforce implementation it follows go-live and hypercare and formally ends the project.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understanding Project Management Fundamentals (Project Management Essentials)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-essentials/get-to-know-project-management-fundamentals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Streamline Your Work and Archive Project Channels (Maximize Project Management in Slack)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-with-slack/streamline-your-work-and-archive-project-channels",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Project closing: the small process group with big impact",
+          "dcterms:publisher": "Project Management Institute",
+          "schema:url": "https://www.pmi.org/learning/library/importance-of-closing-process-group-9949",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "13.1 Closing the Project (Project Management, 2nd Edition)",
+          "dcterms:publisher": "Cleveland State University Pressbooks",
+          "schema:url": "https://pressbooks.ulib.csuohio.edu/projectmanagement2ndedition/chapter/13-1-closing-the-project/",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "18. Project Completion (Project Management)",
+          "dcterms:publisher": "eCampusOntario Pressbooks",
+          "schema:url": "https://ecampusontario.pressbooks.pub/projectmanagement/chapter/chapter-18-project-completion-project-management/",
+          "kto:sourceType": "textbook"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/project-closure.md",
+      "skos:altLabel": [
+        "project closeout",
+        "closing phase",
+        "close project or phase",
+        "project closing",
+        "administrative closure"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hypercare"
+        },
+        {
+          "@id": "kt:lessons-learned-retrospective"
+        },
+        {
+          "@id": "kt:project-charter"
+        },
+        {
+          "@id": "kt:benefits-realization"
+        },
+        {
+          "@id": "kt:steering-committee"
+        },
+        {
+          "@id": "kt:stage-gate-review"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:statement-of-work"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:lessons-learned-retrospective"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:benefits-realization"
+        }
+      ]
+    },
+    {
       "@id": "kt:project-status-reporting",
       "@type": "kto:Concept",
       "skos:prefLabel": "Project Status Reporting",
