@@ -55349,6 +55349,95 @@
       ]
     },
     {
+      "@id": "kt:api-only-user-permission",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "API Only User Permission",
+      "skos:definition": "A system permission that confines a Salesforce user to the APIs: the user can call REST, SOAP or Bulk API but cannot log in through the user interface. It is the defining trait of integration users, and it is locked on in the Minimum Access – API Only Integrations profile.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Security and the API (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Best Practices for Configuring Your Integration User",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2023/best-practices-for-configuring-your-integration-user",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Invoke REST APIs with the Salesforce Integration User and OAuth Client Credentials",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/02/invoke-rest-apis-with-the-salesforce-integration-user-and-oauth-client-credentials",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Supported Editions and Required Permissions (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "3 Reasons Why Every Company Needs a Dedicated Salesforce Integration User",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2020/3-reasons-why-every-company-needs-a-dedicated-salesforce-integration-user",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/identity/api-only-user-permission.md",
+      "skos:altLabel": [
+        "API Only User",
+        "API-only users",
+        "API only access",
+        "API-only user permission"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:security-token"
+        },
+        {
+          "@id": "kt:client-credentials-flow"
+        },
+        {
+          "@id": "kt:frontdoor-jsp-session-bridging"
+        },
+        {
+          "@id": "kt:user-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:api-enabled-permission"
+        },
+        {
+          "@id": "kt:permission-set-licenses"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:profiles"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:salesforce-integration-user-license"
+        }
+      ]
+    },
+    {
       "@id": "kt:app-launcher",
       "@type": "kto:Feature",
       "skos:prefLabel": "App Launcher",
