@@ -32933,6 +32933,89 @@
       ]
     },
     {
+      "@id": "kt:currency-type-object",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "CurrencyType Object",
+      "skos:definition": "The standard object that stores one record per currency in a multicurrency Salesforce org, holding its ISO code, conversion rate against the corporate currency, decimal places and active/corporate flags; it can be read and written through the APIs but not through Apex DML.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Object Reference: CurrencyType",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_currencytype.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "sObjects That Don't Support DML Operations (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-dml-non-dml-objects.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Querying Currency Fields in Multicurrency Orgs (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-querying-currency-fields.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Company-Wide Org Settings: Configure Multiple Currencies",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/company_wide_org_settings/org_settings_currency",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare Your Salesforce Org for Users: Update the Exchange Rate",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/prepare-your-salesforce-org-for-users/update-the-exchange-rate",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/currency-type-object.md",
+      "skos:altLabel": [
+        "CurrencyType",
+        "CurrencyType sObject",
+        "currency type standard object"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:multiple-currencies"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:number-currency-and-percent-fields"
+        },
+        {
+          "@id": "kt:opportunity-products"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-dml"
+        }
+      ]
+    },
+    {
       "@id": "kt:custom-address-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Custom Address Fields",
