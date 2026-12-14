@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-platform]
-related: [kt:apex, kt:screen-flow, kt:experience-cloud, kt:lightning-data-service, kt:lightning-message-service, kt:wire-service, kt:live-preview]
+related: [kt:apex, kt:screen-flow, kt:experience-cloud, kt:lightning-data-service, kt:lightning-message-service, kt:wire-service, kt:live-preview, kt:lwc-lifecycle-hooks]
 relations:
   - {predicate: alternativeTo, object: kt:aura-components}
   - {predicate: dependsOn, object: kt:lightning-web-security}

@@ -43904,6 +43904,9 @@
         },
         {
           "@id": "kt:live-preview"
+        },
+        {
+          "@id": "kt:lwc-lifecycle-hooks"
         }
       ],
       "kto:alternativeTo": [
@@ -44357,6 +44360,95 @@
       "kto:integratesWith": [
         {
           "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ]
+    },
+    {
+      "@id": "kt:lwc-lifecycle-hooks",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "LWC Lifecycle Hooks",
+      "skos:definition": "The callback methods that the Lightning Web Components framework calls at fixed phases of a component instance's life: construction, insertion into the DOM, rendering, removal, and errors thrown by descendants.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Lifecycle Hooks",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-lifecycle-hooks.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: connectedCallback() and disconnectedCallback()",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-lifecycle-hooks-dom",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: renderedCallback()",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-lifecycle-hooks-rendered.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: errorCallback() (Handle Component Errors)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/component-library/documentation/lwc/create_lifecycle_hooks_error.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Runtime Behavior Anti-Patterns in Lightning Web Components",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/11/runtime-behavior-anti-patterns-in-lightning-web-components",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Basics: Create Lightning Web Components",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-web-components-basics/create-lightning-web-components",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/development/lwc-lifecycle-hooks.md",
+      "skos:altLabel": [
+        "Lightning web component lifecycle",
+        "connectedCallback",
+        "renderedCallback",
+        "disconnectedCallback",
+        "errorCallback",
+        "LWC error boundary"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:wire-service"
+        },
+        {
+          "@id": "kt:lightning-message-service"
+        },
+        {
+          "@id": "kt:lwc-jest-testing"
+        },
+        {
+          "@id": "kt:lwc-events-and-communication"
+        },
+        {
+          "@id": "kt:lwc-slots-and-composition"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:lightning-web-security"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:aura-components"
         }
       ]
     },
