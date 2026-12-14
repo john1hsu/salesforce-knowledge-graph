@@ -18693,6 +18693,104 @@
       ]
     },
     {
+      "@id": "kt:manufacturing-cloud",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Manufacturing Cloud",
+      "skos:definition": "Salesforce's industry cloud for manufacturers, which adds sales agreements, account-based and advanced account forecasting, partner visit management, rebate management and warranty-centric service to Sales Cloud and Service Cloud, giving commercial teams one view of run-rate business, demand and channel partners.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Manufacturing Cloud — Product Overview, Pricing and FAQ",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/products/manufacturing-cloud/faq/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Track Sales with Agreement Terms (Manufacturing Cloud Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/manufacturing-cloud-basics/track-sales-with-agreement-terms",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Strengthen Partner Relationships with Visit and Rebate Tools (Manufacturing Cloud Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/manufacturing-cloud-basics/get-insights-and-plan-better-with-account-forecasts",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Sales Agreements (Manufacturing Cloud Admin Essentials)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/manufacturing-cloud-admin-essentials/configure-sales-agreements-to-negotiate-better",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Manage the Lifecycle of an Agreement (Sales Agreements and Forecasting in Manufacturing Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sales-agreements-forecasting-manufacturing-cloud/manage-lifecycle-agreement",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Manufacturing Apex Reference (Manufacturing Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.242.0.mfg_api_devguide.meta/mfg_api_devguide/apex_reference.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/manufacturing-cloud.md",
+      "skos:altLabel": [
+        "Salesforce Manufacturing Cloud",
+        "Agentforce Manufacturing",
+        "Manufacturing Cloud for Sales",
+        "Manufacturing Cloud for Service"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sales-cloud"
+        },
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:consumer-goods-cloud"
+        },
+        {
+          "@id": "kt:automotive-cloud"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:sales-agreements"
+        },
+        {
+          "@id": "kt:rebate-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-processing-engine"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:business-rules-engine"
+        }
+      ]
+    },
+    {
       "@id": "kt:marketing-cloud-account-engagement",
       "@type": "kto:Product",
       "skos:prefLabel": "Marketing Cloud Account Engagement",
