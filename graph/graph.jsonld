@@ -63180,6 +63180,85 @@
       ]
     },
     {
+      "@id": "kt:anypoint-code-builder",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Anypoint Code Builder",
+      "skos:definition": "MuleSoft's integrated development environment, delivered as the Anypoint Extension Pack for Visual Studio Code (and compatible editors), used to design API specifications, implement and test Mule integrations, publish to Anypoint Exchange, deploy to CloudHub, and build agent networks for MuleSoft Agent Fabric.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Anypoint Code Builder Overview",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/anypoint-code-builder/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Getting Started with Anypoint Code Builder",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/anypoint-code-builder/get-started",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint Code Builder Release Notes",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/anypoint-code-builder/whats-new",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Anypoint Code Builder (MuleSoft Anypoint Code Builder Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/mulesoft-anypoint-code-builder-quick-look/get-started-with-anypoint-code-builder",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Work with Anypoint Code Builder (Anypoint Platform Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/anypoint-platform-basics/work-with-anypoint-code-builder",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/anypoint-code-builder.md",
+      "skos:altLabel": [
+        "ACB",
+        "Anypoint Extension Pack",
+        "MuleSoft IDE for VS Code"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:anypoint-exchange"
+        },
+        {
+          "@id": "kt:mulesoft-agent-fabric"
+        },
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:mule-runtime-engine"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:cloudhub-2"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:anypoint-studio"
+        }
+      ]
+    },
+    {
       "@id": "kt:anypoint-exchange",
       "@type": "kto:Tool",
       "skos:prefLabel": "Anypoint Exchange",
