@@ -28,8 +28,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:product-catalog-management` | `kt:product-configurator` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
+| `kt:product-catalog-management` | `kt:product-configurator` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -67,12 +67,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:omnistudio-data-mappers` | `kt:omnistudio-integration-procedures` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:slds-validator` | `kt:slds-linter` |
-| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:hl7-v2` | `kt:fhir` |
-| `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
-| `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
+| `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
@@ -93,6 +93,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
+| `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
@@ -102,7 +103,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
-| `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:api-enabled-permission` | `kt:api-only-user-permission` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |

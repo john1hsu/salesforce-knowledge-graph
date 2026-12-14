@@ -71756,6 +71756,87 @@
       ]
     },
     {
+      "@id": "kt:asynchronous-processing-architecture",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Asynchronous Processing Architecture",
+      "skos:definition": "How the Salesforce platform queues and runs background work (async Apex, flow paths, platform events, Bulk API) through a shared, fairly allocated message queue with no start-time SLA, and how architects choose and combine async mechanisms within its limits.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Asynchronous Processing on the Lightning Platform",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/fundamentals/guide/async-fundamentals",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Asynchronous Processing on the Lightning Platform Decision Guide",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/decision-guides/async-processing",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Asynchronous Apex (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_async_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Design a Resilient Async Architecture That Scales With Demand",
+          "dcterms:publisher": "Salesforce Architecture Blog",
+          "schema:url": "https://www.salesforce.com/blog/resilient-async-architecture/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Step-Based Async Framework",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/fundamentals/guide/step-based-async-framework",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/asynchronous-processing-architecture.md",
+      "skos:altLabel": [
+        "Asynchronous Processing on the Lightning Platform",
+        "async processing decision guide",
+        "async architecture on Salesforce",
+        "Salesforce message queue framework"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:multitenancy"
+        },
+        {
+          "@id": "kt:architect-decision-guides"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:asynchronous-apex"
+        },
+        {
+          "@id": "kt:queueable-apex"
+        },
+        {
+          "@id": "kt:batch-apex"
+        },
+        {
+          "@id": "kt:scheduled-paths"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:daily-asynchronous-apex-execution-limit"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:orglimits-class"
+        }
+      ]
+    },
+    {
       "@id": "kt:briefcase-builder",
       "@type": "kto:Tool",
       "skos:prefLabel": "Briefcase Builder",
