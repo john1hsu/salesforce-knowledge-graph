@@ -36173,6 +36173,97 @@
       ]
     },
     {
+      "@id": "kt:individual-object",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Individual Object",
+      "skos:definition": "The standard object that stores one person's data privacy and protection preferences, such as opting out of processing, profiling, tracking or solicitation, and linked to that person's leads, contacts, person accounts and users.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: Individual",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_individual.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Consent Management with Salesforce: Design the Platform Consent Data Model for General Consent",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/consent-management-with-salesforce/design-the-consent-data-model-for-general-consent",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Consent Management with Salesforce: Manage Your Platform Consent Data Model",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/consent-management-with-salesforce/manage-your-consent-data-model",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Privacy Center: Prepare for Privacy Center",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/privacy-center/prepare-for-privacy-center",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Customer Preferences in Salesforce Platform and Privacy Center",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/platform-preference/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-model/individual-object.md",
+      "skos:altLabel": [
+        "Individual",
+        "Individual standard object",
+        "data privacy record",
+        "data protection details"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:privacy-center"
+        },
+        {
+          "@id": "kt:consent-management-in-data-cloud"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:general-data-protection-regulation"
+        },
+        {
+          "@id": "kt:ccpa-and-cpra"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:privacy-center"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:merge-records"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:record-triggered-flow"
+        }
+      ]
+    },
+    {
       "@id": "kt:information-management",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Information Management",
