@@ -9573,6 +9573,9 @@
         },
         {
           "@id": "kt:send-email-action"
+        },
+        {
+          "@id": "kt:email-limits"
         }
       ],
       "kto:consumedBy": [
@@ -73987,6 +73990,84 @@
       "kto:dependsOn": [
         {
           "@id": "kt:lightning-web-components"
+        }
+      ]
+    },
+    {
+      "@id": "kt:email-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Email Limits",
+      "skos:definition": "The org-level daily allocations that cap outbound email from Salesforce: the single email limit for Apex and API sends, the mass and list email limit, and the workflow email allocation for email alerts, each counted per GMT day.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Overview of Salesforce Email Limit Types",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000386730&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Daily Allocations for Email Alerts",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.workflow_limits_email.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Mass Email Limitations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&amp=&id=sales.limitations_email_mass.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SingleEmailMessage Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/email-limits.md",
+      "skos:altLabel": [
+        "Salesforce email limits",
+        "daily single email limit",
+        "Maximum Single Email Message Recipients Per Day",
+        "daily mass email limit",
+        "daily workflow email limit",
+        "SINGLE_EMAIL_LIMIT_EXCEEDED"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        },
+        {
+          "@id": "kt:email-administration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:email-alerts"
+        },
+        {
+          "@id": "kt:send-email-action"
+        },
+        {
+          "@id": "kt:email-templates"
+        },
+        {
+          "@id": "kt:approval-processes"
+        },
+        {
+          "@id": "kt:record-triggered-flow"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:daily-asynchronous-apex-execution-limit"
         }
       ]
     },

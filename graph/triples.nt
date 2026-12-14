@@ -9815,6 +9815,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <http://www.w3.org/2004/02/skos/core#definition> "Reusable, object-specific email actions defined in Setup that pair an email template with a recipient list, extra CC addresses and a sender, and that flows and other automation invoke against one record to send a templated notification." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <http://www.w3.org/2004/02/skos/core#prefLabel> "Email Alerts" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-triggered-flow> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/workflow-rules> .
@@ -9886,6 +9887,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://purl.org/dc/terms/created> "2026-12-14" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2000/01/rdf-schema#label> "Email Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Maximum Single Email Message Recipients Per Day" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "SINGLE_EMAIL_LIMIT_EXCEEDED" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce email limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "daily mass email limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "daily single email limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "daily workflow email limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-administration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#definition> "The org-level daily allocations that cap outbound email from Salesforce: the single email limit for Apex and API sends, the mass and list email limit, and the workflow email allocation for email alerts, each counted per GMT day." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#prefLabel> "Email Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/approval-processes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-templates> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-triggered-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/daily-asynchronous-apex-execution-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> <http://www.w3.org/2000/01/rdf-schema#label> "Email, Phone, and URL Fields" .
@@ -35624,6 +35652,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <https://schema.org/url> "https://www.salesforceben.com/salesforces-new-email-domain-verification-explained/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> <http://purl.org/dc/terms/title> "Overview of Salesforce Email Limit Types" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000386730&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s2> <http://purl.org/dc/terms/title> "Daily Allocations for Email Alerts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=platform.workflow_limits_email.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s3> <http://purl.org/dc/terms/title> "Mass Email Limitations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&amp=&id=sales.limitations_email_mass.htm&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s4> <http://purl.org/dc/terms/title> "SingleEmailMessage Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-email-outbound-single.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s1> <http://purl.org/dc/terms/title> "Custom Field Types" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-phone-and-url-fields/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
