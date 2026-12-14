@@ -45943,6 +45943,100 @@
       ]
     },
     {
+      "@id": "kt:shadow-dom",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Shadow DOM",
+      "skos:definition": "The web-standard mechanism that attaches a hidden, encapsulated DOM tree to an element; Lightning web components render into shadow trees, using a synthetic polyfill in Lightning Experience and Experience Cloud and native shadow elsewhere.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Shadow DOM",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-dom.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Synthetic Shadow",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-dom-synthetic.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Build Components in Mixed Shadow Mode (Beta)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-mixed-shadow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Light DOM",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-light-dom.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Your LWC Components Ready for Native Shadow DOM in Spring '24",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/01/get-your-lwc-components-ready-native-shadow-dom.html",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Shadow DOM (W3C Working Group Note)",
+          "dcterms:publisher": "W3C",
+          "schema:url": "https://www.w3.org/TR/shadow-dom/",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/development/shadow-dom.md",
+      "skos:altLabel": [
+        "shadow root",
+        "shadow tree",
+        "synthetic shadow",
+        "native shadow DOM",
+        "mixed shadow mode",
+        "shadowSupportMode"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lwc-lifecycle-hooks"
+        },
+        {
+          "@id": "kt:lwc-slots-and-composition"
+        },
+        {
+          "@id": "kt:lwc-events-and-communication"
+        },
+        {
+          "@id": "kt:ui-test-automation-model"
+        },
+        {
+          "@id": "kt:salesforce-lightning-design-system"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:lightning-web-security"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:lightning-locker"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:lwc-light-dom"
+        }
+      ]
+    },
+    {
       "@id": "kt:smartstore",
       "@type": "kto:Feature",
       "skos:prefLabel": "SmartStore",

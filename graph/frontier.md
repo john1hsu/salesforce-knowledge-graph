@@ -6,10 +6,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 |---|---|
 | `kt:project-management-plan` | `kt:change-order-process`, `kt:project-charter`, `kt:project-status-reporting`, `kt:work-breakdown-structure` |
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
+| `kt:lwc-events-and-communication` | `kt:lwc-lifecycle-hooks`, `kt:shadow-dom` |
+| `kt:lwc-slots-and-composition` | `kt:lwc-lifecycle-hooks`, `kt:shadow-dom` |
 | `kt:omni-gateway` | `kt:anypoint-api-manager`, `kt:mulesoft-agent-fabric` |
 | `kt:actionable-relationship-center` | `kt:automotive-cloud`, `kt:financial-services-cloud` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
-| `kt:shadow-dom` | `kt:page-object-pattern`, `kt:ui-test-automation-model` |
 | `kt:webdriverio` | `kt:page-object-pattern`, `kt:ui-test-automation-model` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
 | `kt:flexcards` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
@@ -19,8 +20,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-administrator` | `kt:salesforce-ecosystem-roles` |
 | `kt:tableau-pulse` | `kt:tableau` |
-| `kt:lwc-events-and-communication` | `kt:lwc-lifecycle-hooks` |
-| `kt:lwc-slots-and-composition` | `kt:lwc-lifecycle-hooks` |
 | `kt:backup-and-recover-next` | `kt:backup-and-recover` |
 | `kt:dynamic-revenue-orchestrator` | `kt:revenue-cloud` |
 | `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
@@ -63,16 +62,17 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
+| `kt:lwc-light-dom` | `kt:shadow-dom` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
-| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:scope-creep` | `kt:change-order-process` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
-| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
@@ -84,8 +84,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
@@ -111,8 +111,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
-| `kt:database-querylocator` | `kt:apex-custom-iterators` |
-| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:education-cloud` | `kt:ferpa` |
 | `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
@@ -122,6 +120,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-integration-user-license` | `kt:api-only-user-permission` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:database-querylocator` | `kt:apex-custom-iterators` |
+| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:open-cti` | `kt:canvas-apps` |
