@@ -80337,6 +80337,91 @@
       ]
     },
     {
+      "@id": "kt:federal-acquisition-regulation",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Federal Acquisition Regulation",
+      "skos:definition": "The primary U.S. regulation governing how executive agencies buy products and services, issued jointly by DoD, GSA and NASA as Chapter 1 of Title 48 of the Code of Federal Regulations. It sets the rules, clauses and contract documents (commercial buying under Part 12, accessibility under Subpart 39.2, performance work statements under 37.602) that shape every federal purchase of Salesforce licenses and services.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "FAR Subpart 1.1 - Purpose, Authority, Issuance",
+          "dcterms:publisher": "U.S. General Services Administration (Acquisition.gov)",
+          "schema:url": "https://www.acquisition.gov/far/subpart-1.1",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FAR Part 1 - Federal Acquisition Regulations System",
+          "dcterms:publisher": "U.S. General Services Administration (Acquisition.gov)",
+          "schema:url": "https://www.acquisition.gov/far/part-1",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FAR Part 12 - Acquisition of Commercial Products and Commercial Services",
+          "dcterms:publisher": "U.S. General Services Administration (Acquisition.gov)",
+          "schema:url": "https://acquisition.gov/far/part-12",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Revolutionary FAR Overhaul",
+          "dcterms:publisher": "U.S. General Services Administration (Acquisition.gov)",
+          "schema:url": "https://www.acquisition.gov/index.php/far-overhaul",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "OMB Advances Revolutionary FAR Overhaul with Formal Publication of Regulatory Changes",
+          "dcterms:publisher": "The White House",
+          "schema:url": "https://www.whitehouse.gov/release/2026/06/omb-advances-revolutionary-far-overhaul-with-formal-publication-of-regulatory-changes",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FAR 37.602 Performance Work Statement",
+          "dcterms:publisher": "U.S. General Services Administration (Acquisition.gov)",
+          "schema:url": "https://www.acquisition.gov/far/37.602",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/federal-acquisition-regulation.md",
+      "skos:altLabel": [
+        "FAR",
+        "FAR System",
+        "48 CFR Chapter 1",
+        "Revolutionary FAR Overhaul",
+        "RFO"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:government-procurement"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:public-sector-solutions"
+        },
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:cmmc"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:performance-work-statement"
+        },
+        {
+          "@id": "kt:statement-of-objectives"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:section-508-accessibility"
+        }
+      ]
+    },
+    {
       "@id": "kt:fedramp-20x",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "FedRAMP 20x",

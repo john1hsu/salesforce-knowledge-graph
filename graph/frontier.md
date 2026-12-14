@@ -11,6 +11,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:shadow-dom` | `kt:page-object-pattern`, `kt:ui-test-automation-model` |
 | `kt:webdriverio` | `kt:page-object-pattern`, `kt:ui-test-automation-model` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
+| `kt:statement-of-objectives` | `kt:federal-acquisition-regulation`, `kt:performance-work-statement` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-administrator` | `kt:salesforce-ecosystem-roles` |
@@ -23,12 +24,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:revenue-management-consultant-certification` | `kt:revenue-cloud` |
 | `kt:omni-gateway` | `kt:mulesoft-agent-fabric` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
-| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
+| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -55,6 +56,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
+| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:dnssec` | `kt:dane` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
@@ -65,21 +67,18 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:omnistudio-data-mappers` | `kt:omnistudio-integration-procedures` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:slds-validator` | `kt:slds-linter` |
-| `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
-| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
-| `kt:statement-of-objectives` | `kt:performance-work-statement` |
 | `kt:scope-creep` | `kt:change-order-process` |
 | `kt:hl7-v2` | `kt:fhir` |
-| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
+| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
+| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
-| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
@@ -92,6 +91,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
+| `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
@@ -102,7 +102,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
-| `kt:education-cloud` | `kt:ferpa` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:api-enabled-permission` | `kt:api-only-user-permission` |
@@ -117,6 +116,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
+| `kt:education-cloud` | `kt:ferpa` |
 | `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
