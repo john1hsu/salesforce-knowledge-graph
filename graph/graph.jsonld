@@ -13616,6 +13616,89 @@
       ]
     },
     {
+      "@id": "kt:omnistudio-data-mappers",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Omnistudio Data Mappers",
+      "skos:definition": "Declarative Omnistudio mapping tools that read Salesforce data (Extract and Turbo Extract), reshape JSON or XML without touching the database (Transform), and create or update records (Load) for Omniscripts, FlexCards, Integration Procedures and Apex.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Data Mapper (Public Sector Solutions Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.psc_api.meta/psc_api/omnistudio_data_mapper_apis.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Explore Data Mapper Types (Omnistudio Data Mapper Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-data-mapper-fundamentals/explore-data-mapper-types",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Solve Data Handling Challenges with Data Mappers (Omnistudio Data Mapper Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-data-mapper-fundamentals/solve-data-handling-challenges-with-data-mappers",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Data Mapper Features (Omnistudio Data Mappers in Omnistudio for Managed Packages)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-dataraptors/explore-dataraptor-features",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/omnistudio-data-mappers.md",
+      "skos:altLabel": [
+        "Data Mapper",
+        "Data Mappers",
+        "DataRaptor",
+        "DataRaptors",
+        "Omnistudio DataRaptors",
+        "Data Mapper Extract",
+        "Data Mapper Turbo Extract",
+        "Data Mapper Transform",
+        "Data Mapper Load"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:omnistudio"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:omnistudio-integration-procedures"
+        },
+        {
+          "@id": "kt:transform-element"
+        },
+        {
+          "@id": "kt:flow-data-elements"
+        },
+        {
+          "@id": "kt:platform-cache"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:omnistudio-integration-procedures"
+        },
+        {
+          "@id": "kt:omniscripts"
+        },
+        {
+          "@id": "kt:flexcards"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:field-level-security"
+        }
+      ]
+    },
+    {
       "@id": "kt:omnistudio-integration-procedures",
       "@type": "kto:Feature",
       "skos:prefLabel": "Omnistudio Integration Procedures",

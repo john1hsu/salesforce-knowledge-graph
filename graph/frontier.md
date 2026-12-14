@@ -8,10 +8,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:anypoint-api-manager` | `kt:anypoint-exchange`, `kt:api-community-manager` |
+| `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
 | `kt:shadow-dom` | `kt:page-object-pattern`, `kt:ui-test-automation-model` |
 | `kt:webdriverio` | `kt:page-object-pattern`, `kt:ui-test-automation-model` |
-| `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
 | `kt:statement-of-objectives` | `kt:federal-acquisition-regulation`, `kt:performance-work-statement` |
+| `kt:flexcards` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
+| `kt:omniscripts` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-administrator` | `kt:salesforce-ecosystem-roles` |
@@ -62,9 +64,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
-| `kt:flexcards` | `kt:omnistudio-integration-procedures` |
-| `kt:omniscripts` | `kt:omnistudio-integration-procedures` |
-| `kt:omnistudio-data-mappers` | `kt:omnistudio-integration-procedures` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:scope-creep` | `kt:change-order-process` |
@@ -76,18 +75,18 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
-| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
+| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
-| `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
+| `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
-| `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
