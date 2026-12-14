@@ -55959,6 +55959,101 @@
       ]
     },
     {
+      "@id": "kt:api-enabled-permission",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "API Enabled Permission",
+      "skos:definition": "The Salesforce user permission that lets a user call the platform's APIs at all. It works only in an org that has API access, and it opens no data by itself: every call is still limited to what the user's profile and permission sets allow.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Supported Editions and Required Permissions (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Security and the API (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Access in Group and Professional Editions (ISVforce Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/isvforce/guide/dev-packages-api-access.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Add Permissions to a Profile (Mobile SDK Development Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/communities-tutorial-profile.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Profile (Salesforce Field Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.256.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_Profile.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Best Practices for Configuring Your Integration User",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2023/best-practices-for-configuring-your-integration-user",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/identity/api-enabled-permission.md",
+      "skos:altLabel": [
+        "API Enabled",
+        "PermissionsApiEnabled",
+        "API Enabled user permission"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-only-user-permission"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:security-token"
+        },
+        {
+          "@id": "kt:api-access-control"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:profiles"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-editions"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ]
+    },
+    {
       "@id": "kt:api-only-user-permission",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "API Only User Permission",

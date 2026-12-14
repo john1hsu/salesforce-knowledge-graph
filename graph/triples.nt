@@ -2564,6 +2564,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-community-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#requiresLicense> <https://github.com/john1hsu/salesforce-knowledge-graph/id/customer-community-licenses> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-community-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-community-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://purl.org/dc/terms/created> "2026-12-14" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2000/01/rdf-schema#label> "API Enabled Permission" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#altLabel> "API Enabled user permission" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#altLabel> "API Enabled" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#altLabel> "PermissionsApiEnabled" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#definition> "The Salesforce user permission that lets a user call the platform's APIs at all. It works only in an org that has API access, and it opens no data by itself: every call is still limited to what the user's profile and permission sets allow." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#prefLabel> "API Enabled Permission" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-access-control> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-only-user-permission> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud-identity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/profiles> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multi-factor-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-editions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-experience-hub> <http://purl.org/dc/terms/created> "2026-11-21" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-experience-hub> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-experience-hub> <http://www.w3.org/2000/01/rdf-schema#label> "API Experience Hub" .
@@ -28417,6 +28445,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-community-manager/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-community-manager/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-community-manager/s6> <https://schema.org/url> "https://docs.mulesoft.com/api-community-manager/client-apps-contracts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s1> <http://purl.org/dc/terms/title> "Supported Editions and Required Permissions (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s2> <http://purl.org/dc/terms/title> "Security and the API (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s3> <http://purl.org/dc/terms/title> "API Access in Group and Professional Editions (ISVforce Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/isvforce/guide/dev-packages-api-access.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s4> <http://purl.org/dc/terms/title> "Add Permissions to a Profile (Mobile SDK Development Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/communities-tutorial-profile.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s5> <http://purl.org/dc/terms/title> "Profile (Salesforce Field Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.256.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_Profile.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s6> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s6> <http://purl.org/dc/terms/title> "Best Practices for Configuring Your Integration User" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-enabled-permission/s6> <https://schema.org/url> "https://admin.salesforce.com/blog/2023/best-practices-for-configuring-your-integration-user" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-experience-hub/s1> <http://purl.org/dc/terms/publisher> "MuleSoft Documentation (Salesforce)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-experience-hub/s1> <http://purl.org/dc/terms/title> "API Experience Hub Overview" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-experience-hub/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
