@@ -9,7 +9,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:anypoint-api-manager` | `kt:anypoint-exchange`, `kt:api-community-manager` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
-| `kt:smtp-tls-reporting` | `kt:dane`, `kt:mta-sts` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-administrator` | `kt:salesforce-ecosystem-roles` |
@@ -23,9 +22,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:engagement-studio` | `kt:marketing-cloud-account-engagement` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:product-catalog-management` | `kt:product-configurator` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -42,8 +41,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:currency-type-object` | `kt:multiple-currencies` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
@@ -54,6 +53,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
+| `kt:dnssec` | `kt:dane` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
@@ -65,8 +65,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:federal-acquisition-regulation` | `kt:performance-work-statement` |
 | `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:statement-of-objectives` | `kt:performance-work-statement` |
-| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:hl7-v2` | `kt:fhir` |
+| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
@@ -85,13 +85,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:dnssec` | `kt:dane` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
-| `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
@@ -100,9 +99,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
+| `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
-| `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |

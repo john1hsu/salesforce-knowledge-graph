@@ -25154,6 +25154,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/smartstore> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mobile-sdk> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/smartstore> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/smartstore> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://purl.org/dc/terms/created> "2026-12-14" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2000/01/rdf-schema#label> "SMTP TLS Reporting (TLS-RPT)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 8460" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#altLabel> "SMTP TLS reports" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#altLabel> "TLS-RPT" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#altLabel> "TLSRPT" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#definition> "An IETF standard (RFC 8460) that lets a receiving mail domain publish a DNS TXT record naming where sending servers should send daily JSON reports on successful and failed TLS sessions, so the domain can spot MTA-STS or DANE misconfigurations and downgrade attacks." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#prefLabel> "SMTP TLS Reporting (TLS-RPT)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-relay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/smtp-tls-reporting> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> <http://purl.org/dc/terms/created> "2026-11-12" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#API> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> <http://www.w3.org/2000/01/rdf-schema#label> "SOAP API" .
@@ -50318,6 +50344,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smartstore/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smartstore/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smartstore/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/mobile_sdk_offline/mobilesdk_offline_smartstore" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s1> <http://purl.org/dc/terms/title> "RFC 8460: SMTP TLS Reporting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s1> <https://schema.org/url> "https://rfc-editor.org/rfc/rfc8460.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s2> <http://purl.org/dc/terms/publisher> "GOV.UK (Government Digital Service)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s2> <http://purl.org/dc/terms/title> "Using TLS Reporting (TLS-RPT) in your organisation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s2> <https://schema.org/url> "https://www.gov.uk/government/publications/email-security-standards/using-tls-reporting-tls-rpt-in-your-organisation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s3> <http://purl.org/dc/terms/title> "Set Up Email Relay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/smtp-tls-reporting/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=email_relay.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soap-api/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soap-api/s1> <http://purl.org/dc/terms/title> "About SOAP API (SOAP API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soap-api/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
