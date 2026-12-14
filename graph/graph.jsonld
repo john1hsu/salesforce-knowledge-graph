@@ -89134,6 +89134,100 @@
       ]
     },
     {
+      "@id": "kt:dnssec",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "DNSSEC (DNS Security Extensions)",
+      "skos:definition": "A set of IETF extensions to the Domain Name System that add digital signatures to DNS data, so a validating resolver can confirm that an answer came from the zone owner and was not altered in transit; it authenticates DNS data but does not encrypt it or protect against denial of service.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 4033: DNS Security Introduction and Requirements",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc4033",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 9364: DNS Security Extensions (DNSSEC) (BCP 237)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc9364.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST SP 800-81 Rev. 3, Secure Domain Name System (DNS) Deployment Guide",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/81/r3/final",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "NIST Publishes SP 800-81r3: Secure Domain Name System (DNS) Deployment Guide final version",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://www.nist.gov/news-events/news/2026/03/secure-domain-name-system-dns-deployment-guide-final-publication",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Deploying DNSSEC in a large enterprise",
+          "dcterms:publisher": "APNIC Blog (guest post by a Salesforce DNS engineer)",
+          "schema:url": "https://blog.apnic.net/2020/02/26/deploying-dnssec-in-a-large-enterprise/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Unable to Activate the DKIM Keys in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000391930",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/dnssec.md",
+      "skos:altLabel": [
+        "DNSSEC",
+        "DNS Security Extensions",
+        "Domain Name System Security Extensions",
+        "signed DNS zones",
+        "RFC 4033",
+        "BCP 237"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:domain-name-system"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dane"
+        },
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:email-security"
+        },
+        {
+          "@id": "kt:zero-trust-architecture"
+        },
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:dane"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:man-in-the-middle-attack"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ]
+    },
+    {
       "@id": "kt:domainkeys-identified-mail",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "DomainKeys Identified Mail (DKIM)",

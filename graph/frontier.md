@@ -57,7 +57,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:dnssec` | `kt:dane` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
@@ -80,12 +79,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
-| `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
+| `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
+| `kt:domain-name-system` | `kt:dnssec` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |

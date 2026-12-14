@@ -9123,6 +9123,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dmarc> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://purl.org/dc/terms/created> "2026-12-14" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2000/01/rdf-schema#label> "DNSSEC (DNS Security Extensions)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#altLabel> "BCP 237" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#altLabel> "DNS Security Extensions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#altLabel> "DNSSEC" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#altLabel> "Domain Name System Security Extensions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 4033" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#altLabel> "signed DNS zones" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/domain-name-system> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#definition> "A set of IETF extensions to the Domain Name System that add digital signatures to DNS data, so a validating resolver can confirm that an answer came from the zone owner and was not altered in transit; it authenticates DNS data but does not encrypt it or protect against denial of service." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#prefLabel> "DNSSEC (DNS Security Extensions)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dkim-keys> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/zero-trust-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dane> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/man-in-the-middle-attack> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dnssec> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <http://purl.org/dc/terms/created> "2026-11-03" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dod-cloud-computing-srg> <http://www.w3.org/2000/01/rdf-schema#label> "DoD Cloud Computing Security Requirements Guide" .
@@ -34890,6 +34919,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dmarc/s5> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=005316950" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s1> <http://purl.org/dc/terms/title> "RFC 4033: DNS Security Introduction and Requirements" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc4033" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s2> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s2> <http://purl.org/dc/terms/title> "RFC 9364: DNS Security Extensions (DNSSEC) (BCP 237)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s2> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc9364.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s3> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s3> <http://purl.org/dc/terms/title> "NIST SP 800-81 Rev. 3, Secure Domain Name System (DNS) Deployment Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s3> <https://schema.org/url> "https://csrc.nist.gov/pubs/sp/800/81/r3/final" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s4> <http://purl.org/dc/terms/publisher> "NIST" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s4> <http://purl.org/dc/terms/title> "NIST Publishes SP 800-81r3: Secure Domain Name System (DNS) Deployment Guide final version" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s4> <https://schema.org/url> "https://www.nist.gov/news-events/news/2026/03/secure-domain-name-system-dns-deployment-guide-final-publication" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s5> <http://purl.org/dc/terms/publisher> "APNIC Blog (guest post by a Salesforce DNS engineer)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s5> <http://purl.org/dc/terms/title> "Deploying DNSSEC in a large enterprise" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s5> <https://schema.org/url> "https://blog.apnic.net/2020/02/26/deploying-dnssec-in-a-large-enterprise/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s6> <http://purl.org/dc/terms/title> "Unable to Activate the DKIM Keys in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dnssec/s6> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000391930" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s1> <http://purl.org/dc/terms/publisher> "Defense Information Systems Agency (copy hosted by RMF.org)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s1> <http://purl.org/dc/terms/title> "Cloud Service Provider Security Requirements Guide, Version 1, Release 2 (30 January 2025)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dod-cloud-computing-srg/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
