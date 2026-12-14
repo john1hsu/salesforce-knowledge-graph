@@ -11,7 +11,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:omni-gateway` | `kt:anypoint-api-manager`, `kt:mulesoft-agent-fabric` |
 | `kt:actionable-relationship-center` | `kt:automotive-cloud`, `kt:financial-services-cloud` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
-| `kt:webdriverio` | `kt:page-object-pattern`, `kt:ui-test-automation-model` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
 | `kt:flexcards` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
 | `kt:omniscripts` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
@@ -44,8 +43,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
-| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
@@ -53,25 +52,26 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:anypoint-studio` | `kt:anypoint-code-builder` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
-| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
+| `kt:lwc-light-dom` | `kt:shadow-dom` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
+| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:dnssec` | `kt:dane` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
-| `kt:lwc-light-dom` | `kt:shadow-dom` |
+| `kt:webdriver-bidi` | `kt:webdriverio` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:scope-creep` | `kt:change-order-process` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
@@ -98,9 +98,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:consumer-goods-cloud` | `kt:manufacturing-cloud` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
@@ -112,7 +112,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:education-cloud` | `kt:ferpa` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:salesforce-integration-user-license` | `kt:api-only-user-permission` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
@@ -128,6 +127,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:stage-gate-review` | `kt:project-closure` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

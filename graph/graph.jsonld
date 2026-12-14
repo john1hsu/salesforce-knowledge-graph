@@ -55396,6 +55396,98 @@
       ]
     },
     {
+      "@id": "kt:webdriverio",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "WebdriverIO",
+      "skos:definition": "An open-source Node.js browser and mobile automation framework that drives browsers over WebDriver BiDi or classic WebDriver; it is the JavaScript runtime Salesforce's UTAM framework plugs into for end-to-end tests of Lightning UIs.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-14",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Automation Protocols",
+          "dcterms:publisher": "WebdriverIO (OpenJS Foundation project)",
+          "schema:url": "https://webdriver.io/docs/automationProtocols",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Setup Types",
+          "dcterms:publisher": "WebdriverIO (OpenJS Foundation project)",
+          "schema:url": "https://webdriver.io/docs/setuptypes",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Selectors",
+          "dcterms:publisher": "WebdriverIO (OpenJS Foundation project)",
+          "schema:url": "https://webdriver.io/docs/selectors",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Guide for JavaScript",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/utam/guide/js-guide.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What is UTAM?",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/utam/guide/what-is-utam.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "WebDriver BiDi (W3C Working Draft, 8 August 2025)",
+          "dcterms:publisher": "W3C Browser Testing and Tools Working Group",
+          "schema:url": "https://www.w3.org/TR/2025/WD-webdriver-bidi-20250808/",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/webdriverio.md",
+      "skos:altLabel": [
+        "WDIO",
+        "wdio",
+        "WebdriverIO testrunner",
+        "@wdio/cli"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:devops-testing"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:page-object-pattern"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:shadow-dom"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:ui-test-automation-model"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:webdriver-bidi"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:lwc-jest-testing"
+        }
+      ]
+    },
+    {
       "@id": "kt:workbench",
       "@type": "kto:Tool",
       "skos:prefLabel": "Workbench",
