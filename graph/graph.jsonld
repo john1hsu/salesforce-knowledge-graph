@@ -45645,6 +45645,86 @@
       ]
     },
     {
+      "@id": "kt:lwc-slots-and-composition",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "LWC Slots and Composition",
+      "skos:definition": "How Lightning web components are built from smaller ones: an owner template nests child components and sets their public properties, while slots act as placeholders that let a parent pass markup into a child's body.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Pass Markup into Slots",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-components-slots.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Light DOM",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-light-dom.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Compose Components",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-components-compose.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Set Properties on Child Components",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-components-data-binding.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Compose Components Using Slots Vs Data",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/create-components-best-composition.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Component Composition Best Practices",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-web-components-for-aura-developers/compose-components",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/development/lwc-slots-and-composition.md",
+      "skos:altLabel": [
+        "LWC slots",
+        "LWC composition",
+        "Lightning web component slots",
+        "named slots in LWC",
+        "scoped slots",
+        "slotchange event",
+        "lwc:slot-bind",
+        "lwc:slot-data"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lwc-events-and-communication"
+        },
+        {
+          "@id": "kt:lwc-lifecycle-hooks"
+        },
+        {
+          "@id": "kt:aura-components"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shadow-dom"
+        }
+      ]
+    },
+    {
       "@id": "kt:mixed-dml-error",
       "@type": "kto:Concept",
       "skos:prefLabel": "Mixed DML Error",
