@@ -44891,6 +44891,92 @@
       ]
     },
     {
+      "@id": "kt:lwc-events-and-communication",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "LWC Events and Communication",
+      "skos:definition": "How Lightning web components talk to each other: child components dispatch standard DOM and custom events up the containment hierarchy, parents pass data down through public properties and methods, and unrelated components use Lightning Message Service or a publish-subscribe utility.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Communicate with Events",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/events.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Create and Dispatch Events",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/events-create-dispatch.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Configure Event Propagation",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/events-propagation.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Handle Events",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/events-handling.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Events Best Practices",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/events-best-practices.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How Events Bubble in Lightning Web Components",
+          "dcterms:publisher": "Salesforce Developers Blog (Gonzalo Cordero)",
+          "schema:url": "https://developer.salesforce.com/blogs/2021/08/how-events-bubble-in-lightning-web-components",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/development/lwc-events-and-communication.md",
+      "skos:altLabel": [
+        "LWC events",
+        "Lightning web component events",
+        "LWC custom events",
+        "CustomEvent in LWC",
+        "LWC event propagation",
+        "LWC component communication"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lwc-lifecycle-hooks"
+        },
+        {
+          "@id": "kt:lwc-slots-and-composition"
+        },
+        {
+          "@id": "kt:wire-service"
+        },
+        {
+          "@id": "kt:lwc-jest-testing"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:shadow-dom"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:lightning-message-service"
+        }
+      ]
+    },
+    {
       "@id": "kt:lwc-jest-testing",
       "@type": "kto:Tool",
       "skos:prefLabel": "LWC Jest Testing",
