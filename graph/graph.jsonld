@@ -66485,6 +66485,94 @@
       ]
     },
     {
+      "@id": "kt:anypoint-studio",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Anypoint Studio",
+      "skos:definition": "MuleSoft's Eclipse-based desktop IDE for designing, running, testing and deploying Mule applications, with a drag-and-drop flow canvas, a synchronized XML editor, an embedded Mule runtime and Anypoint Exchange integration.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Anypoint Studio",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/studio",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint Studio 7.29.2 Release Notes",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/release-notes/studio/anypoint-studio-7.29.2-release-notes",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Download and Install Anypoint Studio",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/studio/to-download-and-install-studio",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Migrating Mule Projects from Anypoint Studio to Anypoint Code Builder",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/anypoint-code-builder/int-migrate-studio-to-acb",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introduction to Mule 4: Studio 7",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/mule-runtime/4.4/intro-studio",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Install Anypoint Studio on Windows",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/studio/to-download-and-install-studio-wx",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/anypoint-studio.md",
+      "skos:altLabel": [
+        "Studio 7",
+        "MuleSoft Eclipse IDE",
+        "Anypoint Studio IDE"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-led-connectivity"
+        },
+        {
+          "@id": "kt:mulesoft-government-cloud"
+        },
+        {
+          "@id": "kt:runtime-fabric"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:anypoint-code-builder"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:mule-runtime-engine"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-exchange"
+        },
+        {
+          "@id": "kt:cloudhub"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-rest-services",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex REST Services",
