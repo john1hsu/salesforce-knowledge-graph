@@ -12,6 +12,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
 | `kt:flexcards` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
 | `kt:omniscripts` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
+| `kt:einstein-engagement-frequency` | `kt:einstein-engagement-scoring`, `kt:einstein-send-time-optimization` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-administrator` | `kt:salesforce-ecosystem-roles` |
@@ -41,16 +42,17 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lwc-light-dom` | `kt:shadow-dom` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
-| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:communication-plan` | `kt:project-management-plan` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:anypoint-studio` | `kt:anypoint-code-builder` |
+| `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
+| `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:scope-creep` | `kt:change-order-process` |
 | `kt:anypoint-mule-gateway` | `kt:omni-gateway` |
@@ -59,20 +61,19 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
+| `kt:webdriver-bidi` | `kt:webdriverio` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
-| `kt:webdriver-bidi` | `kt:webdriverio` |
 | `kt:government-procurement` | `kt:federal-acquisition-regulation` |
-| `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
-| `kt:rebate-management` | `kt:manufacturing-cloud` |
-| `kt:sales-agreements` | `kt:manufacturing-cloud` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:prompt-engineering` | `kt:large-language-models` |
+| `kt:rebate-management` | `kt:manufacturing-cloud` |
+| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-files` | `kt:data-export-service` |
@@ -107,25 +108,23 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-integration-user-license` | `kt:api-only-user-permission` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
-| `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:education-cloud` | `kt:ferpa` |
-| `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
-| `kt:einstein-engagement-frequency` | `kt:einstein-send-time-optimization` |
-| `kt:einstein-engagement-scoring` | `kt:einstein-send-time-optimization` |
-| `kt:enterprise-knowledge` | `kt:unified-knowledge` |
-| `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
-| `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:action-launcher` | `kt:service-process-studio` |
+| `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
+| `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
+| `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:open-cti` | `kt:canvas-apps` |
+| `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:stage-gate-review` | `kt:project-closure` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

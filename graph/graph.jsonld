@@ -29626,6 +29626,82 @@
       ]
     },
     {
+      "@id": "kt:einstein-engagement-scoring",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Engagement Scoring",
+      "skos:definition": "A predictive Einstein feature in Marketing Cloud Engagement that scores each contact's likelihood to engage with email and MobilePush messages and groups contacts into personas for segmentation and Journey Builder splits.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Einstein Engagement Scoring",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=mc_anb_einstein_engagement_scoring.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Engagement Scoring Benefits & Insights",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-engagement-scoring-in-marketing-cloud/explore-engagement-scoring-",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Engagement Personas in Journey Builder",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-engagement-scoring-in-marketing-cloud/use-engagement-personas-in-journey-builder",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Einstein Engagement Scoring for Mobile Model Card",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.mc_anb_einstein_engagement_scoring_for_mobile_model_card.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Einstein Engagement Scoring for MobilePush Data Extension",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.mc_anb_einstein_engagement_scoring_mobile_data_extension.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Overview of Einstein in Marketing Cloud",
+          "dcterms:publisher": "University of Colorado",
+          "schema:url": "https://cu.edu/crm/integrated-online-services/posts/overview-einstein-marketing-cloud",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-engagement-scoring.md",
+      "skos:altLabel": [
+        "Einstein Engagement Scoring for Email",
+        "Einstein Engagement Scoring for Mobile",
+        "Einstein Scoring Split",
+        "engagement personas"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-send-time-optimization"
+        },
+        {
+          "@id": "kt:einstein-engagement-frequency"
+        },
+        {
+          "@id": "kt:einstein-lead-scoring"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:journey-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-generative-ai-setup",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Generative AI Setup",
