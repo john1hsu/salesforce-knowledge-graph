@@ -1716,6 +1716,99 @@
       ]
     },
     {
+      "@id": "kt:communication-plan",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Communication Plan",
+      "skos:definition": "The part of a project or release plan that records who needs which information, why, when, through which channel and from whom, so that sponsors, the delivery team and end users hear about a Salesforce change at the right time.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Communications Management (Enterprise Performance Life Cycle Framework Practices Guide)",
+          "dcterms:publisher": "U.S. Department of Health and Human Services",
+          "schema:url": "https://www.hhs.gov/sites/default/files/ocio/eplc/EPLC%20Archive%20Documents/11%20-%20Communications%20Plan/eplc_communications_management_practices_guide.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "15. Communications Planning (Project Management, 2nd Edition)",
+          "dcterms:publisher": "BCcampus",
+          "schema:url": "https://opentextbc.ca/projectmanagement/chapter/chapter-15-communication-planning-project-management/",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "6.1 Communications Management (Project Management: Navigating the Complexity)",
+          "dcterms:publisher": "Cleveland State University Pressbooks",
+          "schema:url": "https://pressbooks.ulib.csuohio.edu/project-management-navigating-the-complexity/?p=443",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "New Features Enablement and Communication (Salesforce Release Readiness Strategies)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sf_releases/sf_releases_strategy",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Engage Users with New Features (Advanced Salesforce Release Readiness Strategies)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/advanced-salesforce-release-readiness-strategies/communicate-new-features-to-users",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Effective Organizational Change Management (Drucker School—Organizational Change Leadership)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/drucker_org_change_leadership/manage-organizational-change",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/communication-plan.md",
+      "skos:altLabel": [
+        "communications plan",
+        "communications management plan",
+        "communication management plan",
+        "project communications plan",
+        "communications matrix"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:project-management-plan"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:project-status-reporting"
+        },
+        {
+          "@id": "kt:raci-matrix"
+        },
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:in-app-guidance"
+        },
+        {
+          "@id": "kt:cutover-plan"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:project-management-plan"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:stakeholder-mapping"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:change-management-and-adoption"
+        }
+      ]
+    },
+    {
       "@id": "kt:cta-review-board",
       "@type": "kto:Certification",
       "skos:prefLabel": "CTA Review Board",
