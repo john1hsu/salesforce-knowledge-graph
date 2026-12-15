@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:requirements-gathering]
-related: [kt:user-personas, kt:fit-gap-analysis, kt:user-acceptance-testing, kt:testing-strategy, kt:product-backlog-management]
+related: [kt:user-personas, kt:fit-gap-analysis, kt:user-acceptance-testing, kt:testing-strategy, kt:product-backlog-management, kt:business-analyst-certification]
 relations:
   - {predicate: usedBy, object: kt:business-analyst}
   - {predicate: usedBy, object: kt:salesforce-architect}

@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:requirements-gathering]
-related: [kt:user-personas, kt:raci-matrix, kt:change-management-and-adoption, kt:salesforce-governance, kt:design-authority]
+related: [kt:user-personas, kt:raci-matrix, kt:change-management-and-adoption, kt:salesforce-governance, kt:design-authority, kt:business-analyst-certification]
 relations:
   - {predicate: usedBy, object: kt:business-analyst}
   - {predicate: usedBy, object: kt:salesforce-architect}

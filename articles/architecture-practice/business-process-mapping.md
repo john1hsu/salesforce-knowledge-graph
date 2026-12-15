@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:requirements-gathering]
-related: [kt:capability-maps, kt:current-state-assessment, kt:raci-matrix, kt:salesforce-diagrams, kt:user-stories, kt:stakeholder-mapping]
+related: [kt:capability-maps, kt:current-state-assessment, kt:raci-matrix, kt:salesforce-diagrams, kt:user-stories, kt:stakeholder-mapping, kt:business-analyst-certification]
 relations:
   - {predicate: usedBy, object: kt:business-analyst}
   - {predicate: alternativeTo, object: kt:value-stream-mapping}
