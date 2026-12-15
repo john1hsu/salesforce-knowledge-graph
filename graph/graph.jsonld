@@ -52376,6 +52376,92 @@
       ]
     },
     {
+      "@id": "kt:metadata-string-replacement",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Metadata String Replacement",
+      "skos:definition": "A Salesforce CLI feature that swaps strings in metadata source files for environment-variable values or file contents just before a deployment or package version build, without changing the files in the project.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Replace Strings in Code Before Deploying or Packaging (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-string-replace.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce DX Project Configuration (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-config.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce CLI Environment Variables (Salesforce CLI Setup Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-setup/guide/sfdx-dev-cli-env-variables.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Example - Configure String Replacement for Agent Username (Agentforce Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce/guide/string-replace-example.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Developer Tooling Updates: Learn MOAR Spring '23",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/01/developer-tooling-updates-learn-moar-spring-23",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/metadata-string-replacement.md",
+      "skos:altLabel": [
+        "Salesforce DX string replacement",
+        "sfdx-project.json replacements",
+        "replaceWithEnv",
+        "replace strings before deploying"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-dx"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:forceignore-file"
+        },
+        {
+          "@id": "kt:named-credentials"
+        },
+        {
+          "@id": "kt:agentforce-dx"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:unlocked-packages"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:namespace-registry",
       "@type": "kto:Feature",
       "skos:prefLabel": "Namespace Registry",
@@ -54673,6 +54759,9 @@
         },
         {
           "@id": "kt:salesforce-extensions-for-vs-code"
+        },
+        {
+          "@id": "kt:metadata-string-replacement"
         }
       ],
       "kto:hasPart": [
