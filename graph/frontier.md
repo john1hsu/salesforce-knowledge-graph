@@ -8,7 +8,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
 | `kt:actionable-relationship-center` | `kt:automotive-cloud`, `kt:financial-services-cloud` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
-| `kt:quality-assurance-surveillance-plan` | `kt:performance-work-statement`, `kt:statement-of-objectives` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
 | `kt:flexcards` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
 | `kt:omniscripts` | `kt:omnistudio-data-mappers`, `kt:omnistudio-integration-procedures` |
@@ -46,12 +45,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:communication-plan` | `kt:project-management-plan` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
+| `kt:communication-plan` | `kt:project-management-plan` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:anypoint-studio` | `kt:anypoint-code-builder` |
+| `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
+| `kt:anypoint-studio` | `kt:anypoint-code-builder` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:scope-creep` | `kt:change-order-process` |
@@ -64,7 +64,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:webdriver-bidi` | `kt:webdriverio` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
-| `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
@@ -84,8 +83,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
-| `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:domain-name-system` | `kt:dnssec` |
+| `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
@@ -110,7 +109,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:education-cloud` | `kt:ferpa` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:action-launcher` | `kt:service-process-studio` |
@@ -119,6 +117,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
+| `kt:education-cloud` | `kt:ferpa` |
 | `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |

@@ -86140,6 +86140,90 @@
       ]
     },
     {
+      "@id": "kt:quality-assurance-surveillance-plan",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Quality Assurance Surveillance Plan",
+      "skos:definition": "The U.S. federal government's plan for checking a service contractor's work: what will be inspected, against which standard and acceptable quality level, by what method and how often. On federal Salesforce projects it decides how delivery quality is measured and rated.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "FAR Overhaul - Part 46, Quality Assurance",
+          "dcterms:publisher": "U.S. General Services Administration (Acquisition.gov)",
+          "schema:url": "https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-46",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Class Deviation 2026-00001: Revolutionary FAR Overhaul Part 37, Service Contracting",
+          "dcterms:publisher": "U.S. Department of the Treasury",
+          "schema:url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-37.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "AAS Quality Assurance Surveillance Plan (QASP) Template",
+          "dcterms:publisher": "U.S. General Services Administration, Assisted Acquisition Services",
+          "schema:url": "https://aas.gsa.gov/assets/pdf_docs/QASP_Template_FINAL_19Sep22.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "A COR's Guide to the Quality Assurance Surveillance Plan",
+          "dcterms:publisher": "ASI Government (hosted by NIH NITAAC)",
+          "schema:url": "https://nitaac.nih.gov/sites/default/files/2020-11/CORsGuideToQASP.pdf",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "De-risking Guide: Sample Quality Assessment Surveillance Plan (QASP)",
+          "dcterms:publisher": "18F, U.S. General Services Administration",
+          "schema:url": "https://guides.18f.gov/derisking/qasp",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Salesforce Apex Unit Testing Best Practices and Code Coverage Requirements",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385650&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/quality-assurance-surveillance-plan.md",
+      "skos:altLabel": [
+        "QASP",
+        "quality assessment surveillance plan",
+        "contract surveillance plan"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:federal-acquisition-regulation"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:statement-of-objectives"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:success-metrics-and-kpis"
+        },
+        {
+          "@id": "kt:definition-of-done"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:code-analyzer"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:performance-work-statement"
+        }
+      ]
+    },
+    {
       "@id": "kt:risk-management",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Risk Management",
