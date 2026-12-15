@@ -12031,6 +12031,96 @@
       ]
     },
     {
+      "@id": "kt:flow-screen-input-validation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Screen Input Validation",
+      "skos:definition": "The Validate Input setting on screen flow components: a Boolean formula that must be true before the user can leave the screen, paired with a custom error message shown below the component when it is false.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Improve Data Quality by Validating User Input",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=flow_ref_elements_screen_validate.htm&type=0",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Improve Screens: Buttons, Layouts, and Data Quality",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/screen-flows/improve-the-look-and-feel-of-your-screens",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Jen's Top Spring '24 Release Features",
+          "dcterms:publisher": "Salesforce Admins Blog (Jennifer W. Lee)",
+          "schema:url": "https://admin.salesforce.com/blog/2024/jens-top-spring-24-release-features",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Validation Methods for Screen Components",
+          "dcterms:publisher": "Salesforce Developers (LWC Developer Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/use-flow-validate-external-internal-methods.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Number Screen Input Component",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.flow_ref_elements_screencmp_number.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Improve Clarity in Error Messages and Hyperlinks",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/accessible-salesforce-customizations/improve-clarity-in-error-messages-and-hyperlinks",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/automation/flow-screen-input-validation.md",
+      "skos:altLabel": [
+        "validate input section",
+        "screen flow validation",
+        "screen component validation",
+        "flow input validation formula",
+        "FlowInputValidationRule"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:reactive-screen-components"
+        },
+        {
+          "@id": "kt:repeater-screen-component"
+        },
+        {
+          "@id": "kt:file-upload-screen-component"
+        },
+        {
+          "@id": "kt:flow-custom-error-element"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:flow-formula-resources"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:validation-rules"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:custom-flow-screen-components"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-screen-sections-and-columns",
       "@type": "kto:Feature",
       "skos:prefLabel": "Flow Screen Sections and Columns",
@@ -15377,6 +15467,9 @@
         },
         {
           "@id": "kt:reactive-screen-components"
+        },
+        {
+          "@id": "kt:flow-screen-input-validation"
         }
       ],
       "kto:integratesWith": [
