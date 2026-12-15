@@ -69930,6 +69930,90 @@
       ]
     },
     {
+      "@id": "kt:omni-gateway",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Omni Gateway",
+      "skos:definition": "MuleSoft's Envoy-based, lightweight API gateway, formerly called Flex Gateway, that secures and manages Mule and non-Mule APIs (including MCP and A2A agent traffic) anywhere, either managed on CloudHub 2.0 or Runtime Fabric or self-managed on Linux, Docker and Kubernetes, in Connected or Local Mode.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Omni Gateway Overview",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/gateway/latest/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Omni Gateway Deployment Models",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/gateway/latest/gateway-architecture-basic-deployments",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Anypoint Platform Gateways Overview",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/policies/policies-availability-by-gateway",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/omni-gateway.md",
+      "skos:altLabel": [
+        "MuleSoft Omni Gateway",
+        "Flex Gateway",
+        "Anypoint Flex Gateway",
+        "Managed Omni Gateway"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-led-connectivity"
+        },
+        {
+          "@id": "kt:integration-security"
+        },
+        {
+          "@id": "kt:agent-to-agent-protocol"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:anypoint-api-manager"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-runtime-manager"
+        },
+        {
+          "@id": "kt:kubernetes"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:mulesoft-agent-fabric"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:anypoint-mule-gateway"
+        }
+      ]
+    },
+    {
       "@id": "kt:outbound-messaging",
       "@type": "kto:Feature",
       "skos:prefLabel": "Outbound Messaging",
