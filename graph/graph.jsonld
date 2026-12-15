@@ -64962,6 +64962,101 @@
       ]
     },
     {
+      "@id": "kt:user-email-verification",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "User Email Verification",
+      "skos:definition": "Salesforce's requirement that each user prove they own the email address on their user record, normally by clicking a link sent to it. Unverified users can't send email from Salesforce, and a changed address takes effect only after it is confirmed.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Requirements to Send Email from Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.security_email_verification_requirements.htm&amp=&language=en_US&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Email Verification Updates for Winter '26 Major Release",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005134857&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Disable 'Email Change Verification'",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385107&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Summer '26: Changes to Email Verification and Password Reset Behavior After Sandbox Refresh",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005390303&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "UserManagement Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-system-usermanagement.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Experience Cloud: How to Verify the Email Address of an External User",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005237176&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/user-email-verification.md",
+      "skos:altLabel": [
+        "user-level email verification",
+        "User Verified Email",
+        "Email Change Verification",
+        "async email verification"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:email-administration"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        },
+        {
+          "@id": "kt:password-reset"
+        },
+        {
+          "@id": "kt:sandbox-refresh"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:email-domain-verification"
+        },
+        {
+          "@id": "kt:identity-verification"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:account-takeover"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:organization-wide-email-addresses"
+        }
+      ]
+    },
+    {
       "@id": "kt:user-management",
       "@type": "kto:Feature",
       "skos:prefLabel": "User Management",

@@ -5,8 +5,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
-| `kt:actionable-relationship-center` | `kt:automotive-cloud`, `kt:financial-services-cloud` |
 | `kt:engagement-studio` | `kt:einstein-engagement-frequency`, `kt:marketing-cloud-account-engagement` |
+| `kt:actionable-relationship-center` | `kt:automotive-cloud`, `kt:financial-services-cloud` |
 | `kt:product-catalog-management` | `kt:product-configurator`, `kt:products-and-product-families` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
@@ -85,8 +85,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
@@ -100,15 +100,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:auth-token-class` | `kt:third-party-account-links` |
-| `kt:configurable-self-registration` | `kt:contactless-users` |
-| `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
+| `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
+| `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
@@ -117,6 +116,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
+| `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:stage-gate-review` | `kt:project-closure` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
