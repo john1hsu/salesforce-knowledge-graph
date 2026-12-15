@@ -18869,6 +18869,9 @@
         },
         {
           "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:life-sciences-cloud"
         }
       ],
       "kto:implements": [
@@ -19242,6 +19245,131 @@
         },
         {
           "@id": "kt:platform-administrator-certification"
+        }
+      ]
+    },
+    {
+      "@id": "kt:life-sciences-cloud",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Life Sciences Cloud",
+      "skos:definition": "Salesforce's industry cloud for pharmaceutical, biotech and medical device companies, covering clinical trial recruitment, field engagement with healthcare professionals, patient services programs and MedTech sales on industry data models built into the platform.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Meet Life Sciences Cloud (Life Sciences Cloud: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/life-sciences-cloud-quick-look/meet-life-sciences-cloud",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Life Sciences Cloud Data Models (Life Sciences Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.life_sciences_dev_guide.meta/life_sciences_dev_guide/lsc_data_models_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Participant Management (Life Sciences Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/lsc-participant-management-data-model.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Patient Engagement (Life Sciences Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-patient-engagement-data-model.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Visit Management (Life Sciences Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.life_sciences_dev_guide.meta/life_sciences_dev_guide/life_sciences_provider_visit_management.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Life Sciences Cloud for Customer Engagement",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/au/life-sciences/cloud/customer-engagement/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Life Sciences Cloud: June 2026 Newsletter",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/blog/agentforce-life-sciences-june-2026-newsletter",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "The Life Sciences Cloud Consultant Certification",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/agentforce-life-sciences-consultant-certification/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Life Sciences Cloud — Product Overview and FAQ",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/products/life-sciences-cloud/overview",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Clinical Engagement (Life Sciences Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.life_sciences_dev_guide.meta/life_sciences_dev_guide/life_sciences_clinical_engagement.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Guide Patients from Access to Adherence (Life Sciences Cloud: Foundations)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/life-sciences-cloud-foundations/guide-patients-from-access-to-adherence",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/life-sciences-cloud.md",
+      "skos:altLabel": [
+        "Salesforce Life Sciences Cloud",
+        "Agentforce Life Sciences",
+        "LSC",
+        "Life Sciences Cloud for Customer Engagement",
+        "Agentforce 360 for Life Sciences"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:health-cloud"
+        },
+        {
+          "@id": "kt:life-sciences-cloud-consultant-certification"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:fhir"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:enterprise-territory-management"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:pharmacy-benefits-verification"
         }
       ]
     },

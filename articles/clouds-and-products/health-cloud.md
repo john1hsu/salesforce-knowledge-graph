@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-industries]
-related: [kt:hipaa, kt:service-cloud, kt:experience-cloud]
+related: [kt:hipaa, kt:service-cloud, kt:experience-cloud, kt:life-sciences-cloud]
 relations:
   - {predicate: implements, object: kt:fhir}
   - {predicate: dependsOn, object: kt:person-accounts}
