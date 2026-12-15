@@ -49,9 +49,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:anypoint-studio` | `kt:anypoint-code-builder` |
+| `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:scope-creep` | `kt:change-order-process` |
@@ -66,12 +66,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
@@ -82,7 +82,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
-| `kt:domain-name-system` | `kt:dnssec` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
@@ -98,8 +97,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
-| `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
+| `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |

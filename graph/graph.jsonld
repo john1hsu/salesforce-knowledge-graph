@@ -74717,6 +74717,101 @@
       ]
     },
     {
+      "@id": "kt:domain-name-system",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Domain Name System",
+      "skos:definition": "The internet's distributed, hierarchical naming database, which resolvers query and cache to turn hostnames into addresses and other records; Salesforce relies on it for My Domain hostnames, custom domains, email authentication and for steering traffic to a new instance after a site switch or org migration.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 1034: Domain Names - Concepts and Facilities",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc1034.txt",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 9499: DNS Terminology (BCP 219)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc9499.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST SP 800-81 Rev. 3, Secure Domain Name System (DNS) Deployment Guide (PDF)",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-81r3.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "DNS TTL Best Practice Before Salesforce Maintenance or Site Switch",
+          "dcterms:publisher": "Salesforce Help (Knowledge Article 000382920)",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000382920&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Troubleshooting DNS Issues After Salesforce Infrastructure Maintenance",
+          "dcterms:publisher": "Salesforce Help (Knowledge Article 000384884)",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000384884&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Point Your Custom Domain to Your Salesforce Org",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.domain_mgmt_update_dns.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/domain-name-system.md",
+      "skos:altLabel": [
+        "DNS",
+        "domain name resolution",
+        "DNS resolution",
+        "DNS records",
+        "RFC 1034",
+        "STD 13"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:distributed-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:instance-refresh-and-org-migration"
+        },
+        {
+          "@id": "kt:disaster-recovery-and-site-switching"
+        },
+        {
+          "@id": "kt:hyperforce"
+        },
+        {
+          "@id": "kt:amazon-route-53"
+        },
+        {
+          "@id": "kt:sender-policy-framework"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:custom-domains"
+        },
+        {
+          "@id": "kt:dkim-keys"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:content-delivery-network"
+        }
+      ]
+    },
+    {
       "@id": "kt:dynamic-actions",
       "@type": "kto:Feature",
       "skos:prefLabel": "Dynamic Actions",
