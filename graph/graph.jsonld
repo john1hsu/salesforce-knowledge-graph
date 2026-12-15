@@ -29953,6 +29953,92 @@
       ]
     },
     {
+      "@id": "kt:einstein-engagement-frequency",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Engagement Frequency",
+      "skos:definition": "A predictive Einstein feature that estimates how many marketing messages each contact can receive before engagement suffers, and labels contacts undersaturated, on target or saturated so journeys and lists can adjust send volume.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Einstein Engagement Frequency",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.mc_anb_eef.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Einstein Engagement Frequency Model Card",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.mc_anb_einstein_engagement_frequency_model_card.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Send the Right Number of Messages",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-send-time-and-frequency-optimization/send-the-right-number-of-messages",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Analyze Send Time and Frequency",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-send-time-and-frequency-optimization/analyze-send-time-and-frequency",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How Einstein Engagement Frequency Works",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.pardot_einstein_engagement_frequency_how.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Activate Einstein Engagement Frequency",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.mc_anb_eef_activate.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Einstein Engagement Frequency: Marketing Cloud and Account Engagement (Pardot)",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/einstein-engagement-frequency-marketing-cloud-and-account-engagement-pardot/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-engagement-frequency.md",
+      "skos:altLabel": [
+        "EEF",
+        "Einstein Frequency Split",
+        "Frequency Split activity",
+        "Einstein frequency optimization",
+        "mc_eef_recommendation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-send-time-optimization"
+        },
+        {
+          "@id": "kt:einstein-engagement-scoring"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:journey-builder"
+        },
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        },
+        {
+          "@id": "kt:engagement-studio"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-engagement-scoring",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Engagement Scoring",
