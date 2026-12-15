@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:standard-objects, kt:sales-cloud]
-related: [kt:junction-object, kt:apex-testing, kt:revenue-cloud]
+related: [kt:junction-object, kt:apex-testing, kt:revenue-cloud, kt:products-and-product-families]
 relations:
   - {predicate: consumedBy, object: kt:salesforce-cpq}
   - {predicate: consumedBy, object: kt:salesforce-pricing}

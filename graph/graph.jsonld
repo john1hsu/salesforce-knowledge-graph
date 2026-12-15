@@ -39181,6 +39181,9 @@
         },
         {
           "@id": "kt:revenue-cloud"
+        },
+        {
+          "@id": "kt:products-and-product-families"
         }
       ],
       "kto:consumedBy": [
@@ -39199,6 +39202,108 @@
       "kto:dependsOn": [
         {
           "@id": "kt:multiple-currencies"
+        }
+      ]
+    },
+    {
+      "@id": "kt:products-and-product-families",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Products and Product Families",
+      "skos:definition": "Product2 is the standard object that defines each item or service a company sells, and its Product Family picklist groups those products into categories that reports, quotas and forecasts can use; prices sit apart in price book entries.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Product2 | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object%5Freference.meta/object%5Freference/sforce_api_objects_product2.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Organize Products with Product Families",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sales.customize_productfamily.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Removing Products and Price Books",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=products_del.htm&type=0",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Products",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.products_setup.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Products, Prices, Quotes, and Orders: Create and Customize Products",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create and Configure Simple Products",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/product-catalog-management-with-revenue-cloud/build-a-simple-product",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/products-and-product-families.md",
+      "skos:altLabel": [
+        "Product2",
+        "product object",
+        "product family",
+        "product families",
+        "Product Family field"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:opportunity-products"
+        },
+        {
+          "@id": "kt:quotes-and-quote-line-items"
+        },
+        {
+          "@id": "kt:product-configurator"
+        },
+        {
+          "@id": "kt:product-catalog-management"
+        },
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        },
+        {
+          "@id": "kt:recycle-bin"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:price-books"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:revenue-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:picklist-fields"
         }
       ]
     },
