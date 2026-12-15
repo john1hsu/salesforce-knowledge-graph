@@ -90950,6 +90950,117 @@
       ]
     },
     {
+      "@id": "kt:enhanced-personal-information-management",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Enhanced Personal Information Management",
+      "skos:definition": "The User Management setting that conceals personal information fields on user records from other external users of Experience Cloud and other public sites, with the hidden fields chosen through the PersonalInfo_EPIM field set and, for guests, a separate Guest_PersonalInfo_EPIM field set.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Manage Personal User Information Visibility for External Users",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.users_manage_personal_info_visibility.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Personal User Information Considerations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.users_personal_info_considerations.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Personal User Information Policies and Timelines",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.users_personal_info_timeline.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Conceal Personal Information Fields from Guest Users (Release Update)",
+          "dcterms:publisher": "Salesforce Release Notes",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_experiences_conceal_pii_guests.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "UserManagementSettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_usermanagementsettings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Comply with a User's Personal Information Visibility Settings (Experience Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.250.0.communities_dev.meta/communities_dev/communities_dev_pii_settings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "User Sharing and Visibility",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=security_sharing_users.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/enhanced-personal-information-management.md",
+      "skos:altLabel": [
+        "EPIM",
+        "PersonalInfo_EPIM",
+        "Guest_PersonalInfo_EPIM",
+        "Independent Guest Field Masking",
+        "Hide Personal Information",
+        "View Concealed Field Data"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:information-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:guest-user-record-access"
+        },
+        {
+          "@id": "kt:data-classification"
+        },
+        {
+          "@id": "kt:view-all-data-and-modify-all-data"
+        },
+        {
+          "@id": "kt:setup-audit-trail"
+        },
+        {
+          "@id": "kt:user-management"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:field-sets"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:field-level-security"
+        },
+        {
+          "@id": "kt:organization-wide-defaults"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:data-breach-risk"
+        }
+      ]
+    },
+    {
       "@id": "kt:enterprise-territory-management",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sales Territories",
@@ -91414,6 +91525,9 @@
         },
         {
           "@id": "kt:view-all-and-modify-all-permissions"
+        },
+        {
+          "@id": "kt:enhanced-personal-information-management"
         }
       ],
       "kto:dependsOn": [

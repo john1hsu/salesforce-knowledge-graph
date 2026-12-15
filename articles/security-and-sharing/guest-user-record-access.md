@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-sharing-model, kt:experience-cloud]
-related: [kt:salesforce-sites, kt:share-groups, kt:profiles, kt:field-level-security, kt:view-all-and-modify-all-permissions]
+related: [kt:salesforce-sites, kt:share-groups, kt:profiles, kt:field-level-security, kt:view-all-and-modify-all-permissions, kt:enhanced-personal-information-management]
 relations:
   - {predicate: dependsOn, object: kt:sharing-rules}
   - {predicate: dependsOn, object: kt:organization-wide-defaults}
