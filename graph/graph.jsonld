@@ -91853,6 +91853,106 @@
       ]
     },
     {
+      "@id": "kt:external-account-hierarchies",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "External Account Hierarchies",
+      "skos:definition": "An Experience Cloud sharing feature that links partner or customer accounts into a role-like tree of up to five levels, so records owned by external users in child accounts become visible to external users in parent accounts without sharing rules.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "External Account Hierarchies Considerations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.exp_cloud_setup_ext_acc_hierarchy_settings.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure an External Account Hierarchy",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.networks_external_account_hierarchies.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ExternalAccountHierarchy (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_externalaccounthierarchy.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Digital Experiences Settings",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.networks_default_roles.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "External Account Hierarchy List Card",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=experience.rss_external_account_hierarchy.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Step-By-Step Guide To External Account Hierarchy in Salesforce",
+          "dcterms:publisher": "Asagarwal Academy",
+          "schema:url": "https://academy.asagarwal.com/c/blog-posts/step-by-step-guide-to-external-account-hierarchy-in-salesforce",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/external-account-hierarchies.md",
+      "skos:altLabel": [
+        "external account hierarchy",
+        "ExternalAccountHierarchy",
+        "EAH",
+        "Enable External Account Hierarchy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sharing-sets"
+        },
+        {
+          "@id": "kt:merge-records"
+        },
+        {
+          "@id": "kt:organization-wide-defaults"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:account-hierarchy"
+        },
+        {
+          "@id": "kt:person-accounts"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:sharing-rules"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:role-hierarchy"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:partner-community-licenses"
+        },
+        {
+          "@id": "kt:customer-community-licenses"
+        }
+      ]
+    },
+    {
       "@id": "kt:field-audit-trail",
       "@type": "kto:Feature",
       "skos:prefLabel": "Field Audit Trail",
