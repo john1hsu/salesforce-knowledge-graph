@@ -16951,6 +16951,85 @@
       ]
     },
     {
+      "@id": "kt:consumer-goods-cloud",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Consumer Goods Cloud",
+      "skos:definition": "Salesforce's industry cloud for consumer goods brands, combining retail execution (store visits, assessment tasks and KPIs on an offline mobile app), trade promotion management, sales planning, distributor management and asset service on one data model built on Sales Cloud and Service Cloud.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Consumer Goods Cloud CRM & Technology",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/products/consumer-goods-cloud/features/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Plan and Manage Store Visits (Retail Execution in Consumer Goods Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/retail-execution-in-consumer-goods-cloud/plan-and-manage-store-visits",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Store Visits: Capture Visit and KPI Data (Consumer Goods Cloud Data Model)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/consumer-goods-cloud-data-model/set-up-store-visits-and-capture-data",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Standard Objects for Retail Execution (Consumer Goods Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.retail_api.meta/retail_api/sforce_api_objects_retail_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Retail Execution Visit Assistant in Consumer Goods Cloud",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/retail-execution-visit-assistant-in-consumer-goods-cloud-base-model/get-started-with-retail-execution-visit-assistant-in-consumer-goods-cloud",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/consumer-goods-cloud.md",
+      "skos:altLabel": [
+        "Salesforce Consumer Goods Cloud",
+        "Consumer Goods Cloud Retail Execution",
+        "CG Cloud"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sales-cloud"
+        },
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:manufacturing-cloud"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:trade-promotion-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:action-plans"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-maps"
+        }
+      ]
+    },
+    {
       "@id": "kt:contact-builder",
       "@type": "kto:Feature",
       "skos:prefLabel": "Contact Builder",

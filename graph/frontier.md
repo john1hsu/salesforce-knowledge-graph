@@ -42,8 +42,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:lwc-light-dom` | `kt:shadow-dom` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:external-account-hierarchies` | `kt:account-hierarchy` |
-| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:communication-plan` | `kt:project-management-plan` |
@@ -54,6 +54,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:anypoint-studio` | `kt:anypoint-code-builder` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:scope-creep` | `kt:change-order-process` |
+| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -64,11 +65,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:government-procurement` | `kt:federal-acquisition-regulation` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:slds-validator` | `kt:slds-linter` |
-| `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:rebate-management` | `kt:manufacturing-cloud` |
+| `kt:sales-agreements` | `kt:manufacturing-cloud` |
+| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
@@ -78,9 +80,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:domain-name-system` | `kt:dnssec` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
@@ -98,11 +100,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:consumer-goods-cloud` | `kt:manufacturing-cloud` |
+| `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:rebate-management` | `kt:manufacturing-cloud` |
-| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:salesforce-integration-user-license` | `kt:api-only-user-permission` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
@@ -116,7 +116,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:einstein-engagement-frequency` | `kt:einstein-send-time-optimization` |
 | `kt:einstein-engagement-scoring` | `kt:einstein-send-time-optimization` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
@@ -126,6 +125,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:stage-gate-review` | `kt:project-closure` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
