@@ -62609,6 +62609,118 @@
       ]
     },
     {
+      "@id": "kt:salesforce-integration-user-license",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Salesforce Integration User License",
+      "skos:definition": "The Salesforce user license for system-to-system accounts. It limits the user to API access through a minimum-access profile, and data access is added with the Salesforce API Integration permission set license.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Give Integration Users API Only Access",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.integration_user.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Best Practices for Configuring Your Integration User",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2023/best-practices-for-configuring-your-integration-user",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Invoke REST APIs with the Salesforce Integration User and OAuth Client Credentials",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/02/invoke-rest-apis-with-the-salesforce-integration-user-and-oauth-client-credentials",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Health Cloud: Cannot Assign Health Cloud Starter or Provider Relationship Management Permission Set License to Salesforce Integration License Users",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005385054&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Can Salesforce Integration User License Be Used with Marketing Cloud Connect?",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000395036&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Integration User License (API Only)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.platform_o_integration_user_api.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Platform Integration User",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.security_platform_integration_user.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/salesforce-integration-user-license.md",
+      "skos:altLabel": [
+        "Salesforce Integration license",
+        "Integration user license",
+        "API-only integration user license",
+        "Salesforce API Integration permission set license"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:user-licenses"
+        },
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:integration-security"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:marketing-cloud-connect"
+        },
+        {
+          "@id": "kt:health-cloud"
+        },
+        {
+          "@id": "kt:backup-and-recover"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:api-only-user-permission"
+        },
+        {
+          "@id": "kt:client-credentials-flow"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-set-licenses"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:identity-only-license"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-scim",
       "@type": "kto:API",
       "skos:prefLabel": "Salesforce SCIM API",
