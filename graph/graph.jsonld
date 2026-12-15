@@ -14669,6 +14669,109 @@
       ]
     },
     {
+      "@id": "kt:reactive-screen-components",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Reactive Screen Components",
+      "skos:definition": "The screen flow behaviour in which a change to one component immediately updates other components, formulas and display text on the same screen, without moving to the next screen; set up by referencing a source component's output in another component's input.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Considerations for Reactivity in Screen Flows",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.flow_build_reactive_set.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Make Your Screen Elements Dynamic with Reactivity",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.flow_build_make_reactive.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Reactive Screen Flow Formula Operators",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.flow_build_reactive_screen_flow_formula_operators.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Reactive Screen",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/quick-start-build-reactive-screen-flows/create-a-reactive-screen",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Flow Reactive Screen Components (GA) | Learn MOAR Winter '24",
+          "dcterms:publisher": "Salesforce Admins Blog (Adam White)",
+          "schema:url": "https://admin.salesforce.com/blog/2023/flow-reactive-screen-components-ga-learn-moar-winter-24",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Best Practices for Reactivity in Screen Flows",
+          "dcterms:publisher": "Salesforce Developers (LWC Developer Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/use-best-practices-reactivity.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Flow Enhancements | Summer '24 Be Release Ready",
+          "dcterms:publisher": "Salesforce Admins Blog (Adam White)",
+          "schema:url": "https://admin.salesforce.com/blog/2024/flow-enhancements-summer-24-be-release-ready",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Reactive Screen Flow Components",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.flow_build_reactive_screen_flow_components.htm&amp=&language=en_US&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/automation/reactive-screen-components.md",
+      "skos:altLabel": [
+        "screen flow reactivity",
+        "reactive components",
+        "reactive screens",
+        "reactive formulas in screen flows",
+        "reactive screen flows"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-table-screen-component"
+        },
+        {
+          "@id": "kt:flow-choice-resources"
+        },
+        {
+          "@id": "kt:repeater-screen-component"
+        },
+        {
+          "@id": "kt:action-button-screen-component"
+        },
+        {
+          "@id": "kt:screen-actions"
+        },
+        {
+          "@id": "kt:flow-versioning"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:flow-formula-resources"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:custom-flow-screen-components"
+        }
+      ]
+    },
+    {
       "@id": "kt:record-triggered-flow",
       "@type": "kto:Feature",
       "skos:prefLabel": "Record-Triggered Flow",
@@ -15174,6 +15277,9 @@
         },
         {
           "@id": "kt:action-button-screen-component"
+        },
+        {
+          "@id": "kt:reactive-screen-components"
         }
       ],
       "kto:integratesWith": [
