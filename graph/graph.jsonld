@@ -56056,6 +56056,105 @@
       ]
     },
     {
+      "@id": "kt:webdriver-bidi",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "WebDriver BiDi",
+      "skos:definition": "The W3C draft protocol for controlling browsers over a two-way WebSocket connection, so tests can both send commands and receive live browser events; it underlies newer versions of tools used for Salesforce UI tests.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-15",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "WebDriver BiDi (W3C Working Draft, 11 December 2026)",
+          "dcterms:publisher": "W3C Browser Testing and Tools Working Group",
+          "schema:url": "https://www.w3.org/TR/webdriver-bidi/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "webSocketUrl capability (WebDriver reference)",
+          "dcterms:publisher": "MDN Web Docs",
+          "schema:url": "https://developer.mozilla.org/en-US/docs/Web/WebDriver/Reference/Capabilities/webSocketUrl",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "WebDriver BiDi (Selenium documentation)",
+          "dcterms:publisher": "Selenium project",
+          "schema:url": "https://www.selenium.dev/documentation/webdriver/bidi/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "A look back in time: the evolution of test automation",
+          "dcterms:publisher": "Chrome for Developers",
+          "schema:url": "https://developer.chrome.com/blog/test-automation-evolution.md.txt",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "WebDriver BiDi production-ready in Firefox, Chrome and Puppeteer",
+          "dcterms:publisher": "Chrome for Developers",
+          "schema:url": "https://developer.chrome.com/blog/firefox-support-in-puppeteer-with-webdriver-bidi",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "WebdriverIO v9 Release",
+          "dcterms:publisher": "WebdriverIO (OpenJS Foundation project)",
+          "schema:url": "https://webdriver.io/blog/2024/08/15/webdriverio-v9-release",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "End-to-End Tests (Lightning Web Components Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/testing-dom-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Conduct End-to-End Testing for Salesforce Omnistudio-based UIs",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/05/conduct-end-to-end-testing-for-salesforce-omnistudio-based-uis",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/webdriver-bidi.md",
+      "skos:altLabel": [
+        "WebDriver Bidirectional Protocol",
+        "BiDirectional WebDriver Protocol",
+        "W3C BiDi",
+        "Selenium BiDi"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:devops-testing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:shadow-dom"
+        },
+        {
+          "@id": "kt:ui-test-automation-model"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:page-object-pattern"
+        },
+        {
+          "@id": "kt:json"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:webdriverio"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:lwc-jest-testing"
+        }
+      ]
+    },
+    {
       "@id": "kt:webdriverio",
       "@type": "kto:Tool",
       "skos:prefLabel": "WebdriverIO",
