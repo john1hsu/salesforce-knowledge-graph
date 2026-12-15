@@ -4629,6 +4629,42 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://purl.org/dc/terms/created> "2026-12-15" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2000/01/rdf-schema#label> "Case Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Case standard object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Cases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#altLabel> "support case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#definition> "The standard object that stores a customer issue or problem, linking it to an account, contact, owner and optional parent case, with a Status picklist that decides whether the case counts as open or closed." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#prefLabel> "Case Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/escalation-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/web-to-case> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s8> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#coveredBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud-consultant-certification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/business-processes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#implements> <https://github.com/john1hsu/salesforce-knowledge-graph/id/self-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/assignment-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/entitlement-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://purl.org/dc/terms/created> "2026-11-27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://www.w3.org/2000/01/rdf-schema#label> "CCPA and CPRA" .
@@ -30743,6 +30779,51 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_triggers_recovered_records.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: Case" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-case.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s2> <http://purl.org/dc/terms/title> "Salesforce Field Reference: CaseStatus" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/field-reference/references/field-reference/salesforce-field-reference-casestatus.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s3> <http://purl.org/dc/terms/title> "Set Up Case Merge in Lightning Experience" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=service.cases_set_up_lex_case_merge.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s4> <http://purl.org/dc/terms/title> "Merge Duplicate Cases in Lightning Experience" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=service.cases_merge.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s5> <http://purl.org/dc/terms/title> "Related Cases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.cases_related.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s6> <http://purl.org/dc/terms/title> "Guidelines for Working with Cases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.cases_edit.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s7> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s7> <http://purl.org/dc/terms/title> "Set Up Case Escalation and Entitlements: Create Support Processes for Cases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s7> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/set-up-case-escalation-entitlements/create-support-processes-cases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s8> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s8> <http://purl.org/dc/terms/title> "Salesforce Certified Agentforce Service Consultant Exam Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s8> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s8> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=005298989&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> <http://purl.org/dc/terms/title> "Things to Know About Cases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=sf.cases_intro_considerations.htm&language=en_us" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://purl.org/dc/terms/publisher> "California Privacy Protection Agency" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://purl.org/dc/terms/title> "Frequently Asked Questions (FAQs)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
@@ -54952,6 +55033,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-driven-architecture> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> <http://www.w3.org/2004/02/skos/core#definition> "The objects Salesforce ships ready-made in every org, such as Account, Contact, Lead and Opportunity, which store business and setup data, can be extended with custom fields, and form the base of the platform data model." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> <http://www.w3.org/2004/02/skos/core#prefLabel> "Standard Objects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-relationships> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-types> .

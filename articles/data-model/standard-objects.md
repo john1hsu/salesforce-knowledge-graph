@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-architecture, kt:metadata-driven-architecture]
-related: [kt:object-relationships, kt:person-accounts, kt:record-types, kt:sales-cloud]
+related: [kt:object-relationships, kt:person-accounts, kt:record-types, kt:sales-cloud, kt:case-object]
 relations:
   - {predicate: contrastsWith, object: kt:custom-objects}
   - {predicate: contrastsWith, object: kt:external-objects}
