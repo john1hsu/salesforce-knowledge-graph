@@ -5,8 +5,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:business-analyst-certification` | `kt:business-analyst`, `kt:user-acceptance-testing` |
-| `kt:actionable-relationship-center` | `kt:automotive-cloud`, `kt:financial-services-cloud` |
 | `kt:engagement-studio` | `kt:einstein-engagement-frequency`, `kt:marketing-cloud-account-engagement` |
+| `kt:actionable-relationship-center` | `kt:automotive-cloud`, `kt:financial-services-cloud` |
 | `kt:product-catalog-management` | `kt:product-configurator`, `kt:products-and-product-families` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:project-estimation` | `kt:rough-order-of-magnitude-estimate`, `kt:story-point-estimation` |
@@ -43,11 +43,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:life-cycle-cost-estimate` | `kt:rough-order-of-magnitude-estimate` |
+| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
-| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:scope-creep` | `kt:change-order-process` |
 | `kt:anypoint-mule-gateway` | `kt:omni-gateway` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
@@ -59,18 +59,18 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:natural-language-processing` | `kt:artificial-intelligence` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
+| `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
+| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
@@ -90,11 +90,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
-| `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
+| `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
+| `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
