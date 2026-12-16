@@ -12739,6 +12739,36 @@
     ]
   },
   {
+    "id": "kt:insecure-direct-object-reference",
+    "title": "Insecure Direct Object Reference",
+    "aliases": [
+      "IDOR",
+      "insecure direct object references",
+      "broken object level authorization",
+      "BOLA",
+      "CWE-639",
+      "authorization bypass through user-controlled key",
+      "record ID tampering"
+    ],
+    "type": "Concept",
+    "domain": "security-and-sharing",
+    "file": "articles/security-and-sharing/insecure-direct-object-reference.md",
+    "created": "2026-12-16",
+    "release": "Winter '27",
+    "status": "concept",
+    "source_urls": [
+      "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html",
+      "https://cwe.mitre.org/data/definitions/639",
+      "https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-lightning-security.html",
+      "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-classes-keywords-sharing.html",
+      "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-classes-enforce-usermode.html",
+      "https://developer.salesforce.com/docs/platform/lwc/guide/apex-security.html",
+      "https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-considerations-flow-design.html",
+      "https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_record_id_encryption_for_guest_users.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_security_guest_user_guidelines.htm"
+    ]
+  },
+  {
     "id": "kt:install-request-approvals",
     "title": "Install Request Approvals",
     "aliases": [

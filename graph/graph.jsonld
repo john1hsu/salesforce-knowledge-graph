@@ -95279,6 +95279,128 @@
       ]
     },
     {
+      "@id": "kt:insecure-direct-object-reference",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Insecure Direct Object Reference",
+      "skos:definition": "An access control flaw in which an application accepts an identifier from the caller and returns or changes the matching object without checking that this caller may use it. On Salesforce the risk concentrates in custom code and flows that take a record ID and run without sharing or in system mode.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Insecure Direct Object Reference Prevention Cheat Sheet",
+          "dcterms:publisher": "OWASP Cheat Sheet Series",
+          "schema:url": "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "CWE-639: Authorization Bypass Through User-Controlled Key",
+          "dcterms:publisher": "MITRE",
+          "schema:url": "https://cwe.mitre.org/data/definitions/639",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Secure Coding Guide: Lightning Security",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-lightning-security.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Use the with sharing, without sharing, and inherited sharing Keywords",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-classes-keywords-sharing.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Set an Access Mode for Database Operations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-classes-enforce-usermode.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Lightning Web Components Developer Guide: Secure Apex Classes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lwc/guide/apex-security.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Secure Coding Guide: Security Considerations for Flow Design",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-considerations-flow-design.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Experience Cloud Developer Guide: Encrypt Record IDs for Guest Users",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_record_id_encryption_for_guest_users.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Experience Cloud Developer Guide: Unauthenticated Guest User Guidelines",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_security_guest_user_guidelines.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/insecure-direct-object-reference.md",
+      "skos:altLabel": [
+        "IDOR",
+        "insecure direct object references",
+        "broken object level authorization",
+        "BOLA",
+        "CWE-639",
+        "authorization bypass through user-controlled key",
+        "record ID tampering"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:secure-coding"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:record-id-formats"
+        },
+        {
+          "@id": "kt:auraenabled-annotation"
+        },
+        {
+          "@id": "kt:guest-user-record-access"
+        },
+        {
+          "@id": "kt:lightning-data-service"
+        },
+        {
+          "@id": "kt:penetration-testing"
+        },
+        {
+          "@id": "kt:flow-run-context"
+        },
+        {
+          "@id": "kt:apex-crypto-class"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:data-breach-risk"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-security-with-sharing"
+        },
+        {
+          "@id": "kt:apex-user-mode"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:soql-injection"
+        }
+      ]
+    },
+    {
       "@id": "kt:lookalike-domains",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Lookalike Domains",
