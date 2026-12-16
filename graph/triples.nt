@@ -22075,6 +22075,44 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/read-only-mode> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/read-only-mode> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/read-only-mode> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://purl.org/dc/terms/created> "2026-12-16" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2000/01/rdf-schema#label> "Record ID Formats" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#altLabel> "15-character ID" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#altLabel> "18-character ID" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#altLabel> "CASESAFEID" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce record ID" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#altLabel> "case-safe ID" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#altLabel> "key prefix" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#altLabel> "object key prefix" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#altLabel> "record ID" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#definition> "The two forms of the unique identifier Salesforce generates for every record: a 15-character case-sensitive ID, and an 18-character case-safe ID that adds three characters encoding the capitalization. The first three characters, the key prefix, indicate the object type." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#prefLabel> "Record ID Formats" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-metadata-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-export-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-loader> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-id-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/polymorphic-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-name-field> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s8> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s9> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/auto-number-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-schema-describe-methods> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-locking> <http://purl.org/dc/terms/created> "2026-11-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-locking> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-locking> <http://www.w3.org/2000/01/rdf-schema#label> "Record Locking" .
@@ -49074,6 +49112,51 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/read-only-mode/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/read-only-mode/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/read-only-mode/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=xcloud.getstart_upgrades.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s1> <http://purl.org/dc/terms/title> "Field Types (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/guide/field-types.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s2> <http://purl.org/dc/terms/title> "Convert a Salesforce 15-Character Record ID to an 18-Character ID" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s2> <https://schema.org/url> "https://help.salesforce.com/HTViewSolution?id=000005288" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s3> <http://purl.org/dc/terms/title> "Locate the Unique ID of a Record in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000004383" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s4> <http://purl.org/dc/terms/title> "Id Class (Apex Reference Guide, Winter '27)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexcode/apex_methods_system_id.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s5> <http://purl.org/dc/terms/title> "DescribeSObjectResult (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-describesobjects-describesobjectresult.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s6> <http://purl.org/dc/terms/title> "Primitive Data Types (Apex Developer Guide, Winter '27)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_primitives.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s7> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s7> <http://purl.org/dc/terms/title> "Salesforce Entity Key Prefix Decoder" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s7> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewSolution?id=000005995" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s8> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s8> <http://purl.org/dc/terms/title> "DescribeSObjectResult Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s8> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s8> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_sobject_describe.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s9> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s9> <http://purl.org/dc/terms/title> "Why You Should Avoid Hard Coding and Three Alternative Solutions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s9> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-id-formats/s9> <https://schema.org/url> "https://admin.salesforce.com/blog/2021/why-you-should-avoid-hard-coding-and-three-alternative-solutions" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-locking/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-locking/s1> <http://purl.org/dc/terms/title> "Locking Statements (Apex Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/record-locking/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

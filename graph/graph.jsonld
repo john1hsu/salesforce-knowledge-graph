@@ -40298,6 +40298,130 @@
       ]
     },
     {
+      "@id": "kt:record-id-formats",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Record ID Formats",
+      "skos:definition": "The two forms of the unique identifier Salesforce generates for every record: a 15-character case-sensitive ID, and an 18-character case-safe ID that adds three characters encoding the capitalization. The first three characters, the key prefix, indicate the object type.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Field Types (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/guide/field-types.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Convert a Salesforce 15-Character Record ID to an 18-Character ID",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000005288",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Locate the Unique ID of a Record in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000004383",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Id Class (Apex Reference Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexcode/apex_methods_system_id.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DescribeSObjectResult (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-describesobjects-describesobjectresult.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Primitive Data Types (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_primitives.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Entity Key Prefix Decoder",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000005995",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DescribeSObjectResult Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_sobject_describe.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Why You Should Avoid Hard Coding and Three Alternative Solutions",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2021/why-you-should-avoid-hard-coding-and-three-alternative-solutions",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-model/record-id-formats.md",
+      "skos:altLabel": [
+        "Salesforce record ID",
+        "record ID",
+        "15-character ID",
+        "18-character ID",
+        "case-safe ID",
+        "CASESAFEID",
+        "key prefix",
+        "object key prefix"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-fields"
+        },
+        {
+          "@id": "kt:relational-database"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:external-id-fields"
+        },
+        {
+          "@id": "kt:record-name-field"
+        },
+        {
+          "@id": "kt:polymorphic-relationships"
+        },
+        {
+          "@id": "kt:data-loader"
+        },
+        {
+          "@id": "kt:data-export-service"
+        },
+        {
+          "@id": "kt:record-types"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:custom-metadata-types"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:apex-schema-describe-methods"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:auto-number-fields"
+        }
+      ]
+    },
+    {
       "@id": "kt:record-name-field",
       "@type": "kto:Feature",
       "skos:prefLabel": "Record Name Field",
