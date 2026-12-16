@@ -98260,6 +98260,104 @@
       ]
     },
     {
+      "@id": "kt:user-visibility-settings",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "User Sharing and Visibility Settings",
+      "skos:definition": "The sharing controls that decide which user records a person can see: organization-wide defaults on the User object, user sharing rules, manual user record sharing, and the portal and site visibility settings that let Experience Cloud members see one another.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Control Which Users Experience Cloud Site Users Can See",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.networks_user_sharing.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Control User Visibility in Your Experience Cloud Site",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.networks_community_user_visibility.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SharingSettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_sharingsettings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "UserShare (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_usershare.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "User Sharing tip sheet (last updated January 2023)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_sharing_users_tipsheet.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set External Organization-Wide Defaults (Share CRM Data with Your Partners project)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/communities_share_crm_data/set_external_owd",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/user-visibility-settings.md",
+      "skos:altLabel": [
+        "User Sharing",
+        "user visibility settings",
+        "Site User Visibility",
+        "Community User Visibility",
+        "Portal User Visibility",
+        "Manual User Record Sharing",
+        "UserShare"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:guest-user-record-access"
+        },
+        {
+          "@id": "kt:high-volume-experience-cloud-users"
+        },
+        {
+          "@id": "kt:sharing-rules"
+        },
+        {
+          "@id": "kt:manual-sharing"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:organization-wide-defaults"
+        },
+        {
+          "@id": "kt:role-hierarchy"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:enhanced-personal-information-management"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:view-all-and-modify-all-permissions",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "View All and Modify All Permissions",
