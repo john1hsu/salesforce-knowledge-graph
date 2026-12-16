@@ -76730,6 +76730,109 @@
       ]
     },
     {
+      "@id": "kt:elastic-limits-for-asynchronous-apex",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Elastic Limits for Asynchronous Apex",
+      "skos:definition": "A beta Apex setting that lets a production org keep enqueueing batch, Queueable and future jobs after it passes its rolling 24-hour asynchronous Apex limit, with the overflow processed at a throttled rate up to a second, higher ceiling.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "beta",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Elastic Limits for Asynchronous Apex Jobs (Beta) (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/apex_limits_elastic_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ApexSettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_apexsettings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limits (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Winter '27 Release Architect Highlights: Security, Agentic Architecture, and Governance",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/winter-27-release-architect-highlights/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Design a Resilient Async Architecture That Scales With Demand",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/resilient-async-architecture/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md",
+      "skos:altLabel": [
+        "Elastic Limits for Asynchronous Apex Jobs",
+        "elastic async Apex jobs",
+        "DailyAsyncApexElasticExecutions",
+        "Use elastic limits for asynchronous Apex jobs"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:asynchronous-apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:governor-limits"
+        },
+        {
+          "@id": "kt:apex-flex-queue"
+        },
+        {
+          "@id": "kt:scheduled-apex"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:daily-asynchronous-apex-execution-limit"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:batch-apex"
+        },
+        {
+          "@id": "kt:queueable-apex"
+        },
+        {
+          "@id": "kt:future-methods"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:orglimits-class"
+        },
+        {
+          "@id": "kt:rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:email-limits",
       "@type": "kto:Limit",
       "skos:prefLabel": "Email Limits",

@@ -31,9 +31,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:appexchange` | `kt:link-cartridges` |
-| `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
+| `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
@@ -48,9 +48,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:scope-creep` | `kt:change-order-process` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:service-territories` | `kt:operating-hours` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
+| `kt:service-territories` | `kt:operating-hours` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:hl7-v2` | `kt:fhir` |
 | `kt:machine-learning` | `kt:artificial-intelligence` |
@@ -58,10 +58,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
-| `kt:elastic-limits-for-asynchronous-apex` | `kt:daily-asynchronous-apex-execution-limit` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
@@ -70,10 +69,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
-| `kt:records-management` | `kt:information-management` |
-| `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:salesforce-for-outlook` | `kt:lightning-sync` |
+| `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
@@ -84,8 +83,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
-| `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:sales-programs` | `kt:sales-planning` |
+| `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
