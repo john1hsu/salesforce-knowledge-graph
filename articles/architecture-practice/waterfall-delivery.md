@@ -13,7 +13,7 @@ created: 2026-12-12
 release: "Winter '27"
 status: concept
 broader: [kt:application-lifecycle-management]
-related: [kt:project-charter, kt:work-breakdown-structure, kt:change-control-board, kt:statement-of-work, kt:user-acceptance-testing, kt:cutover-plan]
+related: [kt:project-charter, kt:work-breakdown-structure, kt:change-control-board, kt:statement-of-work, kt:user-acceptance-testing, kt:cutover-plan, kt:hybrid-delivery]
 relations:
   - {predicate: contrastsWith, object: kt:agile-delivery}
   - {predicate: alternativeTo, object: kt:scrum}

@@ -172,6 +172,9 @@
         },
         {
           "@id": "kt:definition-of-done"
+        },
+        {
+          "@id": "kt:hybrid-delivery"
         }
       ],
       "kto:contrastsWith": [
@@ -3217,6 +3220,103 @@
       "kto:dependsOn": [
         {
           "@id": "kt:heroku-applink"
+        }
+      ]
+    },
+    {
+      "@id": "kt:hybrid-delivery",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Hybrid Delivery",
+      "skos:definition": "A delivery approach that deliberately combines plan-driven (waterfall) and agile practices in one project, typically fixing scope, design and sign-off up front and then building in sprints; Salesforce's own version for partner-led projects is the Salesforce Adaptive Methodology.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know the Template (Project Management Plan Lite)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-plan-lite/get-to-know-the-template",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certified Platform Development Lifecycle and Deployment Architect Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298968&type=1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Hybrid project management – a systematic literature review (Reiff and Schlegel, IJISPM 10(2), 2022)",
+          "dcterms:publisher": "International Journal of Information Systems and Project Management",
+          "schema:url": "https://revistas.uminho.pt/index.php/ijispm/article/download/4084/4295",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Catching up with Method and Process Practice: An Industry-Informed Baseline for Researchers (Klünder et al., ICSE-SEIP 2019)",
+          "dcterms:publisher": "arXiv / IEEE",
+          "schema:url": "https://arxiv.org/pdf/2101.12383",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Agile, Traditional, and Hybrid Approaches to Project Success: Is Hybrid a Poor Second Choice? (Gemino, Reich and Serrador, 2021; abstract page)",
+          "dcterms:publisher": "Project Management Institute",
+          "schema:url": "https://www.pmi.org/learning/library/methodology-project-success-12977",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Agile Assessment Guide, exposure draft (GAO-20-590G, September 2020)",
+          "dcterms:publisher": "U.S. Government Accountability Office",
+          "schema:url": "https://www.gao.gov/assets/710/709711.pdf",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/hybrid-delivery.md",
+      "skos:altLabel": [
+        "hybrid project management",
+        "hybrid methodology",
+        "hybrid agile-waterfall delivery",
+        "Water-Scrum-Fall",
+        "wagile",
+        "Salesforce Adaptive Methodology"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:project-management-plan"
+        },
+        {
+          "@id": "kt:solution-design-document"
+        },
+        {
+          "@id": "kt:statement-of-work"
+        },
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:stage-gate-review"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:scrum"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:waterfall-delivery"
+        },
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "kto:coveredBy": [
+        {
+          "@id": "kt:development-lifecycle-and-deployment-architect-certification"
         }
       ]
     },
@@ -7775,6 +7875,9 @@
         },
         {
           "@id": "kt:cutover-plan"
+        },
+        {
+          "@id": "kt:hybrid-delivery"
         }
       ],
       "kto:contrastsWith": [

@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:application-lifecycle-management]
-related: [kt:scrum, kt:kanban, kt:scaled-agile-framework, kt:product-backlog-management, kt:definition-of-done]
+related: [kt:scrum, kt:kanban, kt:scaled-agile-framework, kt:product-backlog-management, kt:definition-of-done, kt:hybrid-delivery]
 relations:
   - {predicate: contrastsWith, object: kt:waterfall-delivery}
 sources:
