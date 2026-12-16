@@ -32124,6 +32124,105 @@
       ]
     },
     {
+      "@id": "kt:natural-language-processing",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Natural Language Processing",
+      "skos:definition": "The branch of artificial intelligence that lets computers understand, interpret and generate human language, through tasks such as intent detection, sentiment analysis and named entity recognition; in Salesforce it underlies Einstein Bots intents and the language models behind Agentforce.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Natural Language Processing (Natural Language Processing Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/natural-language-processing-basics/get-to-know-natural-language-processing",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn About Natural Language Parsing (Natural Language Processing Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/natural-language-processing-basics/learn-about-natural-language-parsing",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "What is Natural Language Processing (NLP)?",
+          "dcterms:publisher": "Stanford HAI",
+          "schema:url": "https://hai.stanford.edu/ai-definitions/what-is-nlp",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Introduction to Salesforce Einstein Language",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/einstein-vision-language/guide/einstein-language.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Write Utterances for Einstein Bots",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.bots_service_intent_manual_utterance.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Attention Is All You Need",
+          "dcterms:publisher": "arXiv:1706.03762, Ashish Vaswani et al.",
+          "schema:url": "https://arxiv.org/abs/1706.03762",
+          "kto:sourceType": "peer-reviewed"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/natural-language-processing.md",
+      "skos:altLabel": [
+        "NLP",
+        "natural language understanding",
+        "NLU",
+        "natural language generation",
+        "NLG",
+        "computational language processing"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:artificial-intelligence"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:generative-ai"
+        },
+        {
+          "@id": "kt:einstein-copy-insights"
+        },
+        {
+          "@id": "kt:retrieval-augmented-generation-in-salesforce"
+        },
+        {
+          "@id": "kt:unstructured-data-in-data-cloud"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:artificial-intelligence"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:einstein-bots"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:machine-learning"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:large-language-models"
+        }
+      ]
+    },
+    {
       "@id": "kt:private-connect-for-data-360",
       "@type": "kto:Feature",
       "skos:prefLabel": "Private Connect for Data 360",

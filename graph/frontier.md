@@ -8,7 +8,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:engagement-studio` | `kt:einstein-engagement-frequency`, `kt:marketing-cloud-account-engagement` |
 | `kt:product-catalog-management` | `kt:product-configurator`, `kt:products-and-product-families` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
-| `kt:natural-language-processing` | `kt:artificial-intelligence`, `kt:einstein-copy-insights` |
+| `kt:machine-learning` | `kt:artificial-intelligence`, `kt:natural-language-processing` |
 | `kt:stage-gate-review` | `kt:hybrid-delivery`, `kt:project-closure` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
@@ -22,18 +22,18 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
-| `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:utilization-management` | `kt:health-cloud` |
+| `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:lwc-light-dom` | `kt:shadow-dom` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
+| `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
-| `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
@@ -49,18 +49,17 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:scope-creep` | `kt:change-order-process` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
-| `kt:service-territories` | `kt:operating-hours` |
+| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
+| `kt:service-territories` | `kt:operating-hours` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:hl7-v2` | `kt:fhir` |
-| `kt:machine-learning` | `kt:artificial-intelligence` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:slds-validator` | `kt:slds-linter` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
@@ -70,9 +69,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
 | `kt:records-management` | `kt:information-management` |
-| `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:salesforce-for-outlook` | `kt:lightning-sync` |
+| `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
@@ -83,8 +82,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
-| `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
+| `kt:json-web-encryption` | `kt:apex-crypto-class` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
@@ -97,20 +96,20 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
-| `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:data-clean-room` | `kt:data-360-clean-rooms` |
-| `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
-| `kt:enterprise-knowledge` | `kt:unified-knowledge` |
-| `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
-| `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:action-launcher` | `kt:service-process-studio` |
+| `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
+| `kt:einstein-data-prism` | `kt:einstein-segment-creation` |
+| `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:marketing-intelligence` | `kt:segment-intelligence` |
+| `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
