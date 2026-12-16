@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:unlocked-packages, kt:second-generation-managed-packages, kt:first-generation-managed-packages]
-related: [kt:package-uninstall, kt:package-installation-keys, kt:post-install-scripts, kt:push-upgrades, kt:license-management-app]
+related: [kt:install-request-approvals, kt:package-uninstall, kt:package-installation-keys, kt:post-install-scripts, kt:push-upgrades, kt:license-management-app]
 relations:
   - {predicate: configuredVia, object: kt:salesforce-cli}
   - {predicate: dependsOn, object: kt:remote-site-settings}

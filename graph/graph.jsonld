@@ -53260,6 +53260,103 @@
       ]
     },
     {
+      "@id": "kt:install-request-approvals",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Install Request Approvals",
+      "skos:definition": "Beta AgentExchange feature that lets Agentforce Builder users who can't install apps send an install or update request, with a business justification, to a designated list of approvers who are notified and can install for them.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "beta",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Manage Install Request Approvers (AgentExchange Install Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/agentexchange-agentforce-manage-install-approvers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Turn On Install Request Approvers (AgentExchange Install Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/agentexchange-agentforce-turn-on-install-approvers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Add Approvers (AgentExchange Install Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/agentexchange-agentforce-add-install-approvers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Turn Off Install Request Approvers (AgentExchange Install Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/agentexchange-agentforce-turn-off-install-approvers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Install and Update Agent Assets from AgentExchange (AgentExchange Install Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/agentexchange-agentforce-install-update-assets.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AgentExchange (Salesforce Winter '27 Release Notes)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_appexchange.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FAQ (AgentExchange Install Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/appexchange-install-faq.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Remove Approvers (AgentExchange Install Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/agentexchange-agentforce-remove-install-approvers.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/install-request-approvals.md",
+      "skos:altLabel": [
+        "Install Request Approvers",
+        "Install App Request Approvers",
+        "app install request",
+        "AgentExchange install request",
+        "Request App Installs and Updates From Your Admin"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:package-installation"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:salesforce-governance"
+        },
+        {
+          "@id": "kt:appexchange-security-review"
+        },
+        {
+          "@id": "kt:approval-processes"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:agentexchange"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:isv-customer-debugger",
       "@type": "kto:Tool",
       "skos:prefLabel": "ISV Customer Debugger",
@@ -54469,6 +54566,9 @@
         }
       ],
       "skos:related": [
+        {
+          "@id": "kt:install-request-approvals"
+        },
         {
           "@id": "kt:package-uninstall"
         },
