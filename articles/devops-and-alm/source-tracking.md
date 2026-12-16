@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-dx, kt:application-lifecycle-management]
-related: [kt:scratch-orgs, kt:devops-center, kt:sandbox-types, kt:change-sets]
+related: [kt:scratch-orgs, kt:devops-center, kt:sandbox-types, kt:change-sets, kt:deployment-conflict-detection]
 relations:
   - {predicate: configuredVia, object: kt:salesforce-cli}
   - {predicate: dependsOn, object: kt:metadata-api}

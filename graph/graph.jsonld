@@ -51252,6 +51252,98 @@
       ]
     },
     {
+      "@id": "kt:deployment-conflict-detection",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Detect Conflicts on Deploy",
+      "skos:definition": "A check in Salesforce Extensions for VS Code and Agentforce Vibes IDE that warns when a file in the default org is newer than the developer's last sync, so a deploy doesn't silently overwrite someone else's work.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Detect Conflicts on Deploy (Salesforce Extensions for VS Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/detect-conflicts.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Detect Conflicts on Deploy (Agentforce Vibes IDE)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/code-builder/guide/codebuilder-detect-conflicts.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Resolve Conflicts Between Your Local Project and Org (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-tracking-resolve-conflicts.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Track Changes Between Your Project and Org (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-tracking.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deploy On Save (Salesforce Extensions for VS Code)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/deploy-on-save.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "project deploy start (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_deploy_start.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/deployment-conflict-detection.md",
+      "skos:altLabel": [
+        "deployment conflict detection",
+        "Detect Conflicts At Sync",
+        "VS Code conflict detection",
+        "Org Differences view"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:source-tracking"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        },
+        {
+          "@id": "kt:salesforce-dx"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce-vibes-ide"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ]
+    },
+    {
       "@id": "kt:deployment-status-monitoring",
       "@type": "kto:Feature",
       "skos:prefLabel": "Deployment Status Monitoring",
@@ -56529,6 +56621,9 @@
         },
         {
           "@id": "kt:change-sets"
+        },
+        {
+          "@id": "kt:deployment-conflict-detection"
         }
       ],
       "kto:configuredVia": [
