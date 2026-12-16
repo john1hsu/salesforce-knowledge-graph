@@ -21,8 +21,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:utilization-management` | `kt:health-cloud` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:lwc-light-dom` | `kt:shadow-dom` |
@@ -53,7 +53,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:hl7-v2` | `kt:fhir` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
@@ -69,13 +68,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:microsoft-graph` | `kt:lightning-sync` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
-| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:records-management` | `kt:information-management` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
@@ -83,8 +82,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:json-web-encryption` | `kt:apex-crypto-class` |
-| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
+| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -98,7 +97,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
-| `kt:open-cti` | `kt:canvas-apps` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
@@ -110,6 +108,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
+| `kt:open-cti` | `kt:canvas-apps` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

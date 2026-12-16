@@ -71268,6 +71268,103 @@
       ]
     },
     {
+      "@id": "kt:hl7-v2",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "HL7 Version 2 (HL7 v2)",
+      "skos:definition": "HL7 International's event-triggered, delimiter-encoded messaging standard for exchanging clinical and administrative data between healthcare systems; Salesforce Health Cloud documents how to map HL7 v2.3 messages to its objects, and MuleSoft supplies connectors to parse them.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "HL7 Version 2.8, Chapter 2: Control",
+          "dcterms:publisher": "HL7",
+          "schema:url": "https://www.hl7.eu/HL7v2x/v28/std28/ch02.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Health Data Standards and Terminologies: A Tutorial - Version 2 (V2)",
+          "dcterms:publisher": "U.S. National Library of Medicine",
+          "schema:url": "https://www.nlm.nih.gov/oet/ed/healthdatastandards/03-300.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "HL7 v2.3 Messages Supported in Salesforce Standard Objects (Health Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.health_cloud_object_reference.meta/financial_services_cloud_object_reference/map_hl7_messages.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "HL7 v2.3 Segments Supported in Salesforce Standard Objects (Health Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-hl7-segments.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "HL7 EDI Connector 5.0",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/hl7-connector/latest/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "HL7 Version 2 to FHIR (v1.0.0, STU 1): Introduction",
+          "dcterms:publisher": "HL7 International",
+          "schema:url": "https://hl7.org/fhir/uv/v2mappings/introduction.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Health Cloud HL7 v2 ORU Listener - Implementation Template",
+          "dcterms:publisher": "MuleSoft (Anypoint Exchange)",
+          "schema:url": "https://anypoint.mulesoft.com/exchange/org.mule.examples/hls-sfdc-oru-listener/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Storing HL7 Observation Results (ORU) Data in the Packaged EHR Data Model (Health Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/hl7-oru.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/hl7-v2.md",
+      "skos:altLabel": [
+        "HL7 v2",
+        "HL7 v2.x",
+        "HL7 V2 messaging",
+        "HL7 Version 2 Messaging Standard",
+        "HL7 v2.3"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        },
+        {
+          "@id": "kt:anypoint-mq"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:hipaa"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:fhir"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:health-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Integration Architect Certification",
