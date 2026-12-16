@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:custom-fields]
-related: [kt:object-relationships, kt:validation-rules, kt:custom-indexes, kt:spanning-relationships-limit]
+related: [kt:object-relationships, kt:validation-rules, kt:custom-indexes, kt:spanning-relationships-limit, kt:formula-field-compile-size-limit]
 relations:
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: alternativeTo, object: kt:record-triggered-flow}

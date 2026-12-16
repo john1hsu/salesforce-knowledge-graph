@@ -37093,6 +37093,88 @@
       ]
     },
     {
+      "@id": "kt:formula-field-compile-size-limit",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Formula Field Compile Size Limit",
+      "skos:definition": "The cap on the size of the database query Salesforce generates from a formula, separate from the 3,900-character limit on the formula text, and driven mainly by how often the formula references other fields, especially other formula fields.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Tips for Reducing Formula Size (tip sheet, Spring '23)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_formula_size_tipsheet.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How I Solved This: Beat the Formula Compile Error",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2022/how-i-solved-this-beat-the-formula-compile-error",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Formula Evaluation in Apex (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-formulaeval.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "New Force.com Formula Tip Sheet: Reduce Your Formula Size",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2013/06/new-force-com-formula-tip-sheet-reduce-your-formula-size",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-model/formula-field-compile-size-limit.md",
+      "skos:altLabel": [
+        "formula compile size",
+        "compiled formula size",
+        "compiled formula is too big to execute",
+        "formula size limit",
+        "formula character limit"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:object-limits-and-allocations"
+        },
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:formula-fields"
+        },
+        {
+          "@id": "kt:validation-rules"
+        },
+        {
+          "@id": "kt:date-and-date-time-fields"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        },
+        {
+          "@id": "kt:workflow-rules"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:spanning-relationships-limit"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:record-triggered-flow"
+        }
+      ]
+    },
+    {
       "@id": "kt:formula-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Formula Fields",
@@ -37163,6 +37245,9 @@
         },
         {
           "@id": "kt:spanning-relationships-limit"
+        },
+        {
+          "@id": "kt:formula-field-compile-size-limit"
         }
       ],
       "kto:queriedWith": [
