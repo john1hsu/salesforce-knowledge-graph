@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:flow-builder]
-related: [kt:flow-assignment-element, kt:get-records-element, kt:subflows, kt:flow-choice-resources]
+related: [kt:flow-assignment-element, kt:flow-global-variables, kt:get-records-element, kt:subflows, kt:flow-choice-resources]
 relations:
   - {predicate: contrastsWith, object: kt:flow-formula-resources}
   - {predicate: consumedBy, object: kt:record-triggered-flow}

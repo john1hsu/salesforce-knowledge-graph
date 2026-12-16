@@ -11506,6 +11506,103 @@
       ]
     },
     {
+      "@id": "kt:flow-global-variables",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Flow Global Variables",
+      "skos:definition": "Built-in values that Salesforce supplies to every flow without a resource being created, such as the running user, the org, the current interview, custom labels and, in triggered flows, the triggering record.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "$Flow Global Variables Resource",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.flow_ref_resources_system_variables.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "$Flow Global Variables Flow Orchestration Resource",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.orchestrator_ref_resources_system_variables.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Make the Most of Global Variables and Values",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-and-actions-in-flows/global-variables-values",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Handle Flow Errors with Fault Paths",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-implementation-2/handle-flow-errors-with-fault-paths",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Global Variables in Flow",
+          "dcterms:publisher": "Salesforce Time",
+          "schema:url": "https://salesforcetime.com/2021/04/21/global-variables-in-flow/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "10 Salesforce Flow Formula Limitations and How to Solve Them",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/10-salesforce-flow-formula-limitations-and-how-to-solve-them/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/automation/flow-global-variables.md",
+      "skos:altLabel": [
+        "global variables in flow",
+        "$Flow global variable",
+        "$Record global variable",
+        "$Record__Prior",
+        "Running Flow Interview resource"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-formula-resources"
+        },
+        {
+          "@id": "kt:flow-run-context"
+        },
+        {
+          "@id": "kt:flow-stages"
+        },
+        {
+          "@id": "kt:custom-labels"
+        },
+        {
+          "@id": "kt:custom-permissions"
+        },
+        {
+          "@id": "kt:custom-settings"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:flow-variables"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:flow-fault-handling"
+        },
+        {
+          "@id": "kt:flow-orchestrator"
+        }
+      ]
+    },
+    {
       "@id": "kt:flow-http-callout",
       "@type": "kto:Feature",
       "skos:prefLabel": "HTTP Callout in Flow",
@@ -13087,6 +13184,9 @@
       "skos:related": [
         {
           "@id": "kt:flow-assignment-element"
+        },
+        {
+          "@id": "kt:flow-global-variables"
         },
         {
           "@id": "kt:get-records-element"
