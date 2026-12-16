@@ -18297,6 +18297,123 @@
       ]
     },
     {
+      "@id": "kt:education-cloud",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Education Cloud",
+      "skos:definition": "Salesforce's industry solution for schools, colleges and universities, also branded Agentforce Education, which adds standard objects and apps for recruitment and admissions, academic operations, student success and alumni relations, succeeding the Education Data Architecture managed package for new customers.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Your Org (Education Cloud)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sfdo.ec_set_up_your_org.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Turn On Education Cloud",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sfdo.ec_enable_education_cloud.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Education Cloud Standard Objects (Education Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.edu_cloud_dev_guide.meta/edu_cloud_dev_guide/edu_cloud_standard_objects.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Explore Education Cloud Data Model and Apps (Education Cloud Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/it/content/learn/modules/education-cloud-basics/education-cloud-tools-and-benefits",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover Learner Objects (Learning Data Model Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/it/content/learn/modules/learning-data-model-fundamentals/discover-learner-objects",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Started with EDA (Education Data Architecture Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/highered_heda_basics/highered_heda_basics_intro",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Data Migration to Education Cloud",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sfdo.EC_Migrate_Your_Data_to_Education_Cloud.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "LearnerProgram (Education Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-learnerprogram.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What Is Education Cloud?",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/education/cloud/guide/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/education-cloud.md",
+      "skos:altLabel": [
+        "Agentforce Education",
+        "Salesforce Education Cloud"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentforce-nonprofit"
+        },
+        {
+          "@id": "kt:ferpa"
+        },
+        {
+          "@id": "kt:action-plans"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        },
+        {
+          "@id": "kt:data-processing-engine"
+        }
+      ],
+      "kto:replaces": [
+        {
+          "@id": "kt:education-data-architecture"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:omnistudio"
+        },
+        {
+          "@id": "kt:business-rules-engine"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-activity-capture",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Activity Capture",
