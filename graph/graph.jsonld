@@ -16216,6 +16216,120 @@
       ]
     },
     {
+      "@id": "kt:actionable-relationship-center",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Actionable Relationship Center",
+      "skos:definition": "A Salesforce Industries feature that draws the records connected to an account or other root record as an interactive graph of cards, which users can view, create, edit and delete from a Lightning record page.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Actionable Relationship Center Considerations and Limitations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=ind.fsc_admin_arc_considerations.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Relationship Graph in Actionable Relationship Center",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=ind.fsc_admin_arc_create_relationship_graph.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ARC Editions and Permissions",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=ind.arc_editions_security_permissions.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Custom ARC Graphs (Custom Actionable Relationship Center Graphs)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/custom-actionable-relationship-center-graphs/get-started-with-custom-arc-graphs",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore and Use the ARC Relationship Graph (Custom Actionable Relationship Center Graphs)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/custom-actionable-relationship-center-graphs/explore-and-use-the-arc-relationship-graph",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Financial Services Cloud: ARC Relationship Graph not visible on Person Account pages",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005388916&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Accredited Agentforce Financial Services Professional Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298804&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/actionable-relationship-center.md",
+      "skos:altLabel": [
+        "Salesforce ARC",
+        "ARC Relationship Graph",
+        "ARC Relationship Graph Builder",
+        "ARC graph"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:account-hierarchy"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:health-cloud"
+        },
+        {
+          "@id": "kt:public-sector-solutions"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:financial-services-cloud"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:automotive-cloud"
+        },
+        {
+          "@id": "kt:flexcards"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:junction-object"
+        },
+        {
+          "@id": "kt:field-level-security"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ],
+      "kto:coveredBy": [
+        {
+          "@id": "kt:agentforce-financial-services-accredited-professional"
+        }
+      ]
+    },
+    {
       "@id": "kt:agentexchange",
       "@type": "kto:Product",
       "skos:prefLabel": "AgentExchange",
