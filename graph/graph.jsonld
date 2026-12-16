@@ -89739,6 +89739,111 @@
       ]
     },
     {
+      "@id": "kt:records-management",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Records Management",
+      "skos:definition": "The discipline of systematically controlling how records are created, maintained, used and disposed of, so that evidence of an organization's business is kept for an approved period and then destroyed or preserved; for U.S. federal agencies it is a legal duty overseen by the National Archives (NARA).",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Frequently Asked Questions about Records Management in General",
+          "dcterms:publisher": "U.S. National Archives and Records Administration",
+          "schema:url": "https://www.archives.gov/records-mgmt/faqs/general.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Records Basics",
+          "dcterms:publisher": "U.S. National Archives and Records Administration",
+          "schema:url": "https://www.archives.gov/records-mgmt/scheduling/basics",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "36 CFR 1220.18 - What definitions apply to the regulations in Subchapter B?",
+          "dcterms:publisher": "Cornell Law School, Legal Information Institute",
+          "schema:url": "https://www.law.cornell.edu/cfr/text/36/1220.18",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "36 CFR Part 1236 -- Electronic Records Management",
+          "dcterms:publisher": "eCFR, Office of the Federal Register (NARA regulations)",
+          "schema:url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "M-23-07, Update to Transition to Electronic Records",
+          "dcterms:publisher": "Office of Management and Budget and NARA",
+          "schema:url": "https://archives.gov/files/records-mgmt/pdf/m-23-07.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "ISO 15489-1:2016 - Information and documentation - Records management - Part 1: Concepts and principles",
+          "dcterms:publisher": "International Organization for Standardization",
+          "schema:url": "https://www.iso.org/standard/62542.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Create a Data Management Policy in Privacy Center",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/privacy-center/create-a-data-management-policy-in-privacy-center",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Universal Electronic Records Management (ERM) Requirements",
+          "dcterms:publisher": "U.S. National Archives and Records Administration",
+          "schema:url": "https://www.archives.gov/records-mgmt/policy/universalermrequirements",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Data Retention Policy: Benefits to Your Business",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/platform/data-retention-policy/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/records-management.md",
+      "skos:altLabel": [
+        "recordkeeping",
+        "electronic records management",
+        "ERM",
+        "records and information management",
+        "ISO 15489",
+        "federal records management"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:information-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:archiving-strategy"
+        },
+        {
+          "@id": "kt:salesforce-archive"
+        },
+        {
+          "@id": "kt:privacy-center"
+        },
+        {
+          "@id": "kt:government-cloud"
+        },
+        {
+          "@id": "kt:controlled-unclassified-information"
+        },
+        {
+          "@id": "kt:field-audit-trail"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:backup-and-recover"
+        }
+      ]
+    },
+    {
       "@id": "kt:risk-management",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Risk Management",
