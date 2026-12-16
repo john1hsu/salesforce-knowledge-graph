@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:marketing-cloud-engagement]
-related: [kt:einstein-send-time-optimization, kt:einstein-engagement-frequency, kt:einstein-lead-scoring]
+related: [kt:einstein-send-time-optimization, kt:einstein-engagement-frequency, kt:einstein-lead-scoring, kt:einstein-copy-insights]
 relations:
   - {predicate: consumedBy, object: kt:journey-builder}
 sources:

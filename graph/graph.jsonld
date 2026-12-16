@@ -30172,6 +30172,84 @@
       ]
     },
     {
+      "@id": "kt:einstein-copy-insights",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Copy Insights",
+      "skos:definition": "An Einstein feature in Marketing Cloud Engagement that analyzes the language of past commercial email subject lines, shows which phrases, tones and factors drive engagement, and predicts how a new subject line will perform.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Einstein Copy Insights",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.mc_anb_einstein_copy_insights.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Activate Einstein Copy Insights",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-copy-insights-quick-look/activate-einstein-copy-insights",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Test a Subject Line Before You Send",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.mc_anb_einstein_copy_insights_test_subject_line.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Einstein Subject Line Tester Model Card",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=mktg.mc_anb_einstein_subject_line_tester_model_card.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Subject Line Groups",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.mc_anb_einstein_copy_insights_subject_line_groups.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Overview of Einstein in Marketing Cloud",
+          "dcterms:publisher": "University of Colorado",
+          "schema:url": "https://cu.edu/crm/integrated-online-services/posts/overview-einstein-marketing-cloud",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-copy-insights.md",
+      "skos:altLabel": [
+        "Einstein Subject Line Tester",
+        "Copy Insights Performance Tester",
+        "Subject Line Groups"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-send-time-optimization"
+        },
+        {
+          "@id": "kt:einstein-engagement-scoring"
+        },
+        {
+          "@id": "kt:einstein-engagement-frequency"
+        },
+        {
+          "@id": "kt:natural-language-processing"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:generative-ai"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-discovery",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Discovery",
@@ -30328,6 +30406,9 @@
         },
         {
           "@id": "kt:einstein-engagement-scoring"
+        },
+        {
+          "@id": "kt:einstein-copy-insights"
         }
       ],
       "kto:consumedBy": [
@@ -30410,6 +30491,9 @@
         },
         {
           "@id": "kt:einstein-lead-scoring"
+        },
+        {
+          "@id": "kt:einstein-copy-insights"
         }
       ],
       "kto:consumedBy": [
@@ -30907,6 +30991,9 @@
         },
         {
           "@id": "kt:einstein-engagement-scoring"
+        },
+        {
+          "@id": "kt:einstein-copy-insights"
         }
       ],
       "kto:consumedBy": [
