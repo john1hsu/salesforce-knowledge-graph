@@ -9587,6 +9587,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-apex> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-apex> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-apex> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://purl.org/dc/terms/created> "2026-12-16" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2000/01/rdf-schema#label> "Dynamic Client Registration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#altLabel> "/services/oauth2/register" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#altLabel> "DCR" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#altLabel> "OAuth dynamic client registration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#altLabel> "OpenID Connect Dynamic Client Registration for External API Gateways" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#altLabel> "OpenID Connect Dynamic Client Registration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 7591" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#altLabel> "initial access token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-flows-in-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#definition> "The OAuth and OpenID Connect protocol for registering a client app by API call instead of by hand. Salesforce supports it at /services/oauth2/register so an external API gateway, such as MuleSoft Anypoint Platform, can create connected apps and use Salesforce as its authorization server." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#prefLabel> "Dynamic Client Registration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-client-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mulesoft-anypoint-platform> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-scopes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/connected-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/anypoint-api-manager> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-hosted-mcp-servers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-token-revocation-and-introspection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#implements> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-client-registration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-data-masking-in-data-360> <http://purl.org/dc/terms/created> "2026-11-29" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-data-masking-in-data-360> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-data-masking-in-data-360> <http://www.w3.org/2000/01/rdf-schema#label> "Dynamic Data Masking in Data 360" .
@@ -36670,6 +36701,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-apex/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-apex/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-apex/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/pages/apex_dynamic_sosl.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s1> <http://purl.org/dc/terms/title> "OpenID Connect Dynamic Client Registration for External API Gateways" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.remoteaccess_oidc_dynamic_client_reg_flow.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s2> <http://purl.org/dc/terms/title> "Generate an Initial Access Token" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.remoteaccess_oidc_initial_access_token.htm&amp=&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s3> <http://purl.org/dc/terms/title> "Connected App Use Cases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.connected_app_about.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s4> <http://purl.org/dc/terms/publisher> "MuleSoft Documentation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s4> <http://purl.org/dc/terms/title> "Configuring OpenID Connect Client Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s4> <https://schema.org/url> "https://docs.mulesoft.com/access-management/configure-client-management-openid-task" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s5> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s5> <http://purl.org/dc/terms/title> "RFC 7591: OAuth 2.0 Dynamic Client Registration Protocol" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s5> <https://schema.org/url> "https://rfc-editor.org/rfc/rfc7591.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s6> <http://purl.org/dc/terms/title> "Security Best Practices (Salesforce Hosted MCP Servers)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-client-registration/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/security-best-practices.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-data-masking-in-data-360/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-data-masking-in-data-360/s1> <http://purl.org/dc/terms/title> "Dynamic Data Masking Policies in Data 360" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-data-masking-in-data-360/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

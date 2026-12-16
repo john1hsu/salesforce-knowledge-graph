@@ -60674,6 +60674,108 @@
       ]
     },
     {
+      "@id": "kt:dynamic-client-registration",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Dynamic Client Registration",
+      "skos:definition": "The OAuth and OpenID Connect protocol for registering a client app by API call instead of by hand. Salesforce supports it at /services/oauth2/register so an external API gateway, such as MuleSoft Anypoint Platform, can create connected apps and use Salesforce as its authorization server.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "OpenID Connect Dynamic Client Registration for External API Gateways",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.remoteaccess_oidc_dynamic_client_reg_flow.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Generate an Initial Access Token",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.remoteaccess_oidc_initial_access_token.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Connected App Use Cases",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.connected_app_about.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configuring OpenID Connect Client Management",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/access-management/configure-client-management-openid-task",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 7591: OAuth 2.0 Dynamic Client Registration Protocol",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc7591.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Security Best Practices (Salesforce Hosted MCP Servers)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/security-best-practices.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/dynamic-client-registration.md",
+      "skos:altLabel": [
+        "DCR",
+        "OAuth dynamic client registration",
+        "OpenID Connect Dynamic Client Registration",
+        "OpenID Connect Dynamic Client Registration for External API Gateways",
+        "RFC 7591",
+        "/services/oauth2/register",
+        "initial access token"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:oauth-2-flows-in-salesforce"
+        },
+        {
+          "@id": "kt:openid-connect"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        },
+        {
+          "@id": "kt:oauth-scopes"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:oauth-token-revocation-and-introspection"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:anypoint-api-manager"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-hosted-mcp-servers"
+        }
+      ]
+    },
+    {
       "@id": "kt:embedded-login",
       "@type": "kto:Feature",
       "skos:prefLabel": "Embedded Login",
