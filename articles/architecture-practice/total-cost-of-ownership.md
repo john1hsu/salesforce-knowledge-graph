@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:solution-design-tradeoffs]
-related: [kt:build-vs-buy-decisions, kt:technical-debt-in-salesforce, kt:user-licenses, kt:permission-set-licenses, kt:agentexchange, kt:proof-of-concept]
+related: [kt:build-vs-buy-decisions, kt:technical-debt-in-salesforce, kt:user-licenses, kt:permission-set-licenses, kt:agentexchange, kt:proof-of-concept, kt:life-cycle-cost-estimate]
 relations:
   - {predicate: usedBy, object: kt:salesforce-architect}
   - {predicate: dependsOn, object: kt:well-architected-framework}

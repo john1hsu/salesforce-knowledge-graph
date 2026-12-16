@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:business-administration]
-related: [kt:public-sector-solutions, kt:govramp, kt:section-508-accessibility, kt:licensing-strategy, kt:statement-of-work]
+related: [kt:public-sector-solutions, kt:govramp, kt:section-508-accessibility, kt:licensing-strategy, kt:statement-of-work, kt:life-cycle-cost-estimate]
 relations:
   - {predicate: hasPart, object: kt:statement-of-objectives}
   - {predicate: hasPart, object: kt:performance-work-statement}

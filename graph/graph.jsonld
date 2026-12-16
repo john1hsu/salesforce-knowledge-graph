@@ -7164,6 +7164,9 @@
         },
         {
           "@id": "kt:proof-of-concept"
+        },
+        {
+          "@id": "kt:life-cycle-cost-estimate"
         }
       ],
       "kto:usedBy": [
@@ -85481,6 +85484,9 @@
         },
         {
           "@id": "kt:statement-of-work"
+        },
+        {
+          "@id": "kt:life-cycle-cost-estimate"
         }
       ],
       "kto:hasPart": [
@@ -86699,6 +86705,100 @@
       "kto:dependsOn": [
         {
           "@id": "kt:continuous-monitoring"
+        }
+      ]
+    },
+    {
+      "@id": "kt:life-cycle-cost-estimate",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Life-Cycle Cost Estimate",
+      "skos:definition": "A structured estimate of every cost of a program from first concept to disposal, whatever the funding source. U.S. federal programs, including those that buy Salesforce, use it as the basis for the program budget and for investment decisions.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Types of Cost Estimates (Cost Estimating and Assessment Guide, GAO-20-195G)",
+          "dcterms:publisher": "U.S. Government Accountability Office",
+          "schema:url": "https://gaoinnovations.gov/cost-guide/types-of-cost-estimates.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Cost Estimating Best Practices and the Estimating Process (Cost Estimating and Assessment Guide, GAO-20-195G)",
+          "dcterms:publisher": "U.S. Government Accountability Office",
+          "schema:url": "https://gaoinnovations.gov/cost-guide/cost-estimating-best-practices-and-the-estimating-process.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FAR 7.105, Contents of written acquisition plans",
+          "dcterms:publisher": "Acquisition.gov",
+          "schema:url": "https://www.acquisition.gov/far/7.105",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "FAR Overhaul - Part 7, Acquisition Planning",
+          "dcterms:publisher": "Acquisition.gov",
+          "schema:url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-7",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Independent Government Cost Estimate (IGCE)",
+          "dcterms:publisher": "U.S. Department of the Interior",
+          "schema:url": "https://www.doi.gov/node/25972",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Evaluating Enterprise CRM Total Cost of Ownership",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/au/crm/crm-total-cost-of-ownership/?bc=OTH",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/life-cycle-cost-estimate.md",
+      "skos:altLabel": [
+        "LCCE",
+        "life cycle cost estimate",
+        "lifecycle cost estimate",
+        "life-cycle cost",
+        "program office estimate"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:project-estimation"
+        },
+        {
+          "@id": "kt:government-procurement"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:business-case"
+        },
+        {
+          "@id": "kt:work-breakdown-structure"
+        },
+        {
+          "@id": "kt:risk-and-assumption-logs"
+        },
+        {
+          "@id": "kt:licensing-strategy"
+        },
+        {
+          "@id": "kt:build-vs-buy-decisions"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:rough-order-of-magnitude-estimate"
+        },
+        {
+          "@id": "kt:total-cost-of-ownership"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:federal-acquisition-regulation"
         }
       ]
     },
