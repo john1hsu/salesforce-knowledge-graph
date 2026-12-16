@@ -76287,6 +76287,102 @@
       ]
     },
     {
+      "@id": "kt:backup-and-recover-next",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Salesforce Backup & Recover Next",
+      "skos:definition": "Salesforce's platform-native backup add-on, which keeps daily copies of an org's data, files and attachments in a separate stack inside the Salesforce trust boundary, outside API governor limits, with built-in compare, restore, retention and audit tools. It is a separate product from the API-based Backup & Recover (formerly Own Recover).",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Back Up and Recover Data with Salesforce Backup & Recover Next",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.backup_recover.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Assign the Salesforce Backup & Recover Next Permissions",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.backup_recover_permissions.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understand Backup Retention",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.backup_recover_retention_policy.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introducing the Future of Salesforce Data Protection: Backup & Recover Next",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/introducing-salesforce-backup-recover-next/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Backup and Recover MCP Server (Salesforce Hosted MCP Servers)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/backup-and-recover.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Summer '26 Release: Top Development & Security Features",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/platform-summer-26-release/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/backup-and-recover-next.md",
+      "skos:altLabel": [
+        "Backup & Recover Next",
+        "Backup and Recover Next"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:shared-responsibility-model"
+        },
+        {
+          "@id": "kt:data-residency"
+        },
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:shield-platform-encryption"
+        },
+        {
+          "@id": "kt:salesforce-archive"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:backup-and-recover"
+        },
+        {
+          "@id": "kt:disaster-recovery-and-site-switching"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:fedramp-high"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-hosted-mcp-servers"
+        }
+      ]
+    },
+    {
       "@id": "kt:briefcase-builder",
       "@type": "kto:Tool",
       "skos:prefLabel": "Briefcase Builder",
