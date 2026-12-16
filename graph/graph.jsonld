@@ -20853,6 +20853,9 @@
       ],
       "skos:related": [
         {
+          "@id": "kt:flexcards"
+        },
+        {
           "@id": "kt:screen-flow"
         },
         {
@@ -45019,6 +45022,134 @@
       "kto:alternativeTo": [
         {
           "@id": "kt:static-soql"
+        }
+      ]
+    },
+    {
+      "@id": "kt:flexcards",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Omnistudio Flexcards",
+      "skos:definition": "Declarative, reusable Omnistudio UI cards that show contextual data and quick actions from sources such as Data Mappers and Integration Procedures, and that activate into Lightning web components for Lightning pages, Experience Cloud sites and Omniscripts.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know Omnistudio Flexcards (Omnistudio Flexcard Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-flexcard-fundamentals/get-to-know-omnistudio-flexcards",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Key Flexcard Features (Omnistudio Flexcard Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-flexcard-fundamentals/explore-key-flexcard-features",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Test and Activate Flexcards (Omnistudio Flexcard Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/es/content/learn/modules/omnistudio-flexcard-fundamentals/test-and-activate-flexcards",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Configure Flexcard Settings",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.os_set_up_a_flexcard_in_the_flexcard_designer_37646.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Activate and Publish Flexcards (Omnistudio for Managed Packages)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-flexcards-building-and-publishing/activate-and-publish-flexcards",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enable Omnistudio Metadata API Support",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.os_enable_omnistudio_metadata_api_support.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Omnistudio Flexcard (Lightning Component Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-omnistudio-flexcard.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Migrate From Managed Package Runtime to the Omnistudio Standard Runtime",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/08/migrate-from-managed-package-runtime-to-the-omnistudio-standard-runtime",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Meet the Data Source Wizard (Omnistudio for Managed Packages)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-flexcards/meet-the-data-source-wizard",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Work with Child Flexcards (Omnistudio for Managed Packages)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnistudio-flexcards-building-and-publishing/work-with-child-flexcards",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/development/flexcards.md",
+      "skos:altLabel": [
+        "Flexcard",
+        "Flexcards",
+        "FlexCard",
+        "OmniStudio FlexCards",
+        "OmniUiCard",
+        "Flexcard Designer",
+        "child Flexcard"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:omnistudio"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-app-builder"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:custom-permissions"
+        },
+        {
+          "@id": "kt:omnistudio-developer-certification"
+        },
+        {
+          "@id": "kt:omnistudio-consultant-certification"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:field-level-security"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:omnistudio-integration-procedures"
+        },
+        {
+          "@id": "kt:omnistudio-data-mappers"
+        },
+        {
+          "@id": "kt:omniscripts"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
         }
       ]
     },
