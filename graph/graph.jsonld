@@ -4435,6 +4435,99 @@
       ]
     },
     {
+      "@id": "kt:project-estimation",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Project Estimation",
+      "skos:definition": "The discipline of forecasting the effort, duration and cost of a project from its scope, using methods such as analogy, parametric models, bottom-up build-up and three-point ranges, then managing those figures as the work changes. On Salesforce implementations it links the work breakdown structure to the statement of work, schedule and budget.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Plan the Activities, Schedule, and Cost (Best Practices for Project Management)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/best-practices-for-project-management/plan-the-activities-schedule-and-cost",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Build a Statement of Work (Statement of Work Best Practices)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sow-best-practices/build-a-sow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Cost Estimating and Assessment Guide: Cost Estimating Methods (GAO-20-195G)",
+          "dcterms:publisher": "U.S. Government Accountability Office",
+          "schema:url": "https://gaoinnovations.gov/cost-guide/cost-estimating-methods.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Leveraging the new practice standard for project estimating",
+          "dcterms:publisher": "Project Management Institute (Kanabar and Warburton)",
+          "schema:url": "https://www.pmi.org/learning/library/leveraging-new-practice-standard-project-estimating-6222",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Execute the Project and Manage Your Budget (Technical Project Manager Responsibilities)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/technical-project-manager-responsibilities/execute-the-project-and-manage-your-budget",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Plan the B2C Commerce Implementation",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/de/content/learn/modules/cc-project-mgmt/cc-plan",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/project-estimation.md",
+      "skos:altLabel": [
+        "project estimating",
+        "effort estimation",
+        "estimation techniques",
+        "implementation estimating"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:project-management-plan"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:rough-order-of-magnitude-estimate"
+        },
+        {
+          "@id": "kt:story-point-estimation"
+        },
+        {
+          "@id": "kt:life-cycle-cost-estimate"
+        },
+        {
+          "@id": "kt:risk-and-assumption-logs"
+        },
+        {
+          "@id": "kt:change-order-process"
+        },
+        {
+          "@id": "kt:lessons-learned-retrospective"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:work-breakdown-structure"
+        },
+        {
+          "@id": "kt:requirements-gathering"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:statement-of-work"
+        }
+      ]
+    },
+    {
       "@id": "kt:project-management-plan",
       "@type": "kto:Concept",
       "skos:prefLabel": "Project Management Plan",
