@@ -69,11 +69,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:outlook-integration` | `kt:lightning-sync` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:salesforce-for-outlook` | `kt:lightning-sync` |
-| `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
+| `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
@@ -90,7 +90,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
@@ -106,6 +105,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
+| `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
