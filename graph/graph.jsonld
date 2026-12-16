@@ -62045,6 +62045,109 @@
       ]
     },
     {
+      "@id": "kt:login-page-branding",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Login Page Branding",
+      "skos:definition": "The settings that put a company's logo, colors and side content on Salesforce login and related identity pages: Authentication Configuration in My Domain for the org, and Experience Builder, Login & Registration and the experience ID (expid) for Experience Cloud sites.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-16",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Customize Your My Domain Login Page with Your Brand",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.domain_name_login_branding.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Brand the Login Pages",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.rss_login_background.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Dynamic URLs with Experience Workspaces",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=experience.external_identity_dynamic_set_up_reg_page.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Site Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-sites.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AuthConfiguration Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-class-auth-authconfiguration.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Your Login Page",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.external_identity_login_pages_configure.htm&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/login-page-branding.md",
+      "skos:altLabel": [
+        "My Domain login page branding",
+        "branded login page",
+        "login page customization",
+        "dynamic login branding",
+        "experience ID",
+        "expid",
+        "right frame URL"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:login-flows"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        },
+        {
+          "@id": "kt:identity-verification"
+        },
+        {
+          "@id": "kt:password-reset"
+        },
+        {
+          "@id": "kt:phishing"
+        },
+        {
+          "@id": "kt:headless-identity"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:my-domain"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:experience-builder"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:loginevent",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "LoginEvent",
@@ -62493,6 +62596,9 @@
       "skos:related": [
         {
           "@id": "kt:single-sign-on-saml"
+        },
+        {
+          "@id": "kt:login-page-branding"
         },
         {
           "@id": "kt:multi-factor-authentication"
