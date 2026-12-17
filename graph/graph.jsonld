@@ -31005,6 +31005,98 @@
       ]
     },
     {
+      "@id": "kt:einstein-case-classification",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Case Classification",
+      "skos:definition": "A predictive Service Cloud Einstein feature that learns from an org's closed cases to recommend, preselect or automatically save picklist, checkbox and lookup values on new cases, and can then rerun assignment rules.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn About Einstein Classification Apps",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service_case_class/learn-about-einstein-case-classification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare Your Data for Classification Apps",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service_case_class/prepare-your-data-for-case-classification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Turn on Einstein Classification Apps",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/service_case_class/turn-on-einstein-case-classification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Considerations for Choosing Fields to Predict",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.cc_service_field_considerations.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Automate Classification",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=cc_automate_classification.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Add Case Classification to a Flow",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.cc_service_add_to_flow.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-case-classification.md",
+      "skos:altLabel": [
+        "Einstein Classification Apps",
+        "Einstein Classification",
+        "Einstein Case Wrap-Up",
+        "Einstein Case Routing"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:assignment-rules"
+        },
+        {
+          "@id": "kt:omni-channel"
+        },
+        {
+          "@id": "kt:machine-learning"
+        },
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:field-dependencies"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:case-object"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:einstein-prediction-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-conversation-insights",
       "@type": "kto:Feature",
       "skos:prefLabel": "Conversation Intelligence",
