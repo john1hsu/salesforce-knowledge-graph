@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:sales-cloud]
-related: [kt:activity-data-model, kt:pipeline-inspection, kt:sales-engagement, kt:agentforce-sdr, kt:einstein-conversation-insights]
+related: [kt:activity-data-model, kt:pipeline-inspection, kt:sales-engagement, kt:agentforce-sdr, kt:einstein-conversation-insights, kt:microsoft-graph]
 relations:
   - {predicate: partOf, object: kt:sales-cloud}
   - {predicate: replaces, object: kt:lightning-sync}
