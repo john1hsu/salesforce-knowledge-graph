@@ -16,15 +16,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:utilization-management` | `kt:health-cloud` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
-| `kt:contact-hierarchy` | `kt:account-hierarchy` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
@@ -62,8 +61,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
-| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:salesforce-contracts` | `kt:contracts` |
@@ -76,8 +75,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
-| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
+| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -85,7 +84,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
@@ -94,6 +92,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:action-launcher` | `kt:service-process-studio` |
+| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |

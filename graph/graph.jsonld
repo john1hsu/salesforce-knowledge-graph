@@ -35388,6 +35388,114 @@
       ]
     },
     {
+      "@id": "kt:contact-hierarchy",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Contact Hierarchy",
+      "skos:definition": "The native view of who reports to whom among a customer's people, built from the Reports To (ReportsToId) lookup from one Contact to another and shown as an expandable list in Lightning Experience or an org chart in Salesforce Classic.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Contact Hierarchy in Lightning Experience",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=contacts_hierarchy_lex.htm&type=0",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Display Contacts in an Org Chart in Salesforce Classic",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=contacts_hierarchy_classic.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Field Reference Guide: Contact",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/field-reference/references/field-reference/salesforce-field-reference-contact.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Object Reference: Contact",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-contact.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Setting Up Person Accounts (Winter '27 implementation guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/impl_person_accounts.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Relationship Query Limitations (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-query-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Contact Hierarchy: Where the Native Field Stops and an Org Chart Starts",
+          "dcterms:publisher": "ARPEDIO",
+          "schema:url": "https://arpedio.com/resources/blog/salesforce-contact-hierarchy-org-chart",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/data-model/contact-hierarchy.md",
+      "skos:altLabel": [
+        "contact hierarchies",
+        "View Contact Hierarchy",
+        "contact org chart",
+        "View Org Chart",
+        "Reports To field",
+        "Contact.ReportsToId"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:self-relationships"
+        },
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:account-hierarchy"
+        },
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        },
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:object-manager"
+        },
+        {
+          "@id": "kt:page-layouts"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:person-accounts"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:contact-roles"
+        },
+        {
+          "@id": "kt:hierarchical-relationships"
+        }
+      ]
+    },
+    {
       "@id": "kt:contact-roles",
       "@type": "kto:Feature",
       "skos:prefLabel": "Contact Roles",

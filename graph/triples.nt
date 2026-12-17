@@ -5904,6 +5904,38 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-engagement> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://purl.org/dc/terms/created> "2026-12-17" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2000/01/rdf-schema#label> "Contact Hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "Contact.ReportsToId" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "Reports To field" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "View Contact Hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "View Org Chart" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "contact hierarchies" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#altLabel> "contact org chart" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/self-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#definition> "The native view of who reports to whom among a customer's people, built from the Reports To (ReportsToId) lookup from one Contact to another and shown as an expandable list in Lightning Experience or an org chart in Salesforce Classic." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Contact Hierarchy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-hierarchy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-manager> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/page-layouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hierarchical-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://purl.org/dc/terms/created> "2026-12-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2000/01/rdf-schema#label> "Contact Roles" .
@@ -33650,6 +33682,41 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-builder/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-builder/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-builder/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-contact-management/manage-contact-data" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s1> <http://purl.org/dc/terms/title> "Set Up Contact Hierarchy in Lightning Experience" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=contacts_hierarchy_lex.htm&type=0" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s2> <http://purl.org/dc/terms/title> "Display Contacts in an Org Chart in Salesforce Classic" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=contacts_hierarchy_classic.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s3> <http://purl.org/dc/terms/title> "Salesforce Field Reference Guide: Contact" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/field-reference/references/field-reference/salesforce-field-reference-contact.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s4> <http://purl.org/dc/terms/title> "Object Reference: Contact" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-contact.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s5> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s5> <http://purl.org/dc/terms/title> "Setting Up Person Accounts (Winter '27 implementation guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s5> <https://schema.org/url> "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/impl_person_accounts.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s6> <http://purl.org/dc/terms/title> "Understanding Relationship Query Limitations (SOQL and SOSL Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-query-limits.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> <http://purl.org/dc/terms/publisher> "ARPEDIO" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> <http://purl.org/dc/terms/title> "Salesforce Contact Hierarchy: Where the Native Field Stops and an Org Chart Starts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> <https://schema.org/url> "https://arpedio.com/resources/blog/salesforce-contact-hierarchy-org-chart" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://purl.org/dc/terms/title> "Considerations for Using Contact Roles" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
