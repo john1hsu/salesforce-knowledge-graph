@@ -28,9 +28,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
-| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
@@ -50,6 +50,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
+| `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
@@ -62,8 +63,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
-| `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
-| `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |

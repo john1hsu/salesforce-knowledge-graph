@@ -86503,6 +86503,102 @@
       ]
     },
     {
+      "@id": "kt:data-protection-impact-assessment",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Data Protection Impact Assessment (DPIA)",
+      "skos:definition": "The documented risk analysis that GDPR Article 35 requires a controller to complete before processing personal data in ways likely to put people's rights and freedoms at high risk; for a Salesforce org the customer owns it, and Salesforce, as processor, supplies supporting information.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Regulation (EU) 2016/679 (GDPR), Articles 35 and 36",
+          "dcterms:publisher": "legislation.gov.uk (The National Archives)",
+          "schema:url": "https://legislation.gov.uk/eur/2016/679/chapter/IV/section/3/adopted?view=plain",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "When do we need to do a DPIA?",
+          "dcterms:publisher": "UK Information Commissioner's Office",
+          "schema:url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "How do we do a DPIA?",
+          "dcterms:publisher": "UK Information Commissioner's Office",
+          "schema:url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/how-do-we-do-a-dpia",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Template [2026] for Data Protection Impact Assessment: Explainer (version 1.0)",
+          "dcterms:publisher": "European Data Protection Board",
+          "schema:url": "https://www.edpb.europa.eu/system/files/2026-04/edpb_dpia_template_explainer_2026_v1_en.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Data Protection Impact Assessments & Salesforce Services (updated June 2025)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/dpia-and-salesforce-services.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Processing Addendum (revision April 2026)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/wp-content/uploads/sites/4/documents/legal/Agreements/data-processing-addendum.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Agentforce Privacy FAQ (June 2025)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/agentforce-privacy-FAQ.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Implement a GDPR Compliance Program",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/european-union-privacy-law-basics/implement-a-gdpr-compliance-program",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/data-protection-impact-assessment.md",
+      "skos:altLabel": [
+        "DPIA",
+        "GDPR Article 35 assessment",
+        "Article 35 DPIA"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:general-data-protection-regulation"
+        },
+        {
+          "@id": "kt:risk-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-classification"
+        },
+        {
+          "@id": "kt:gdpr-international-transfers"
+        },
+        {
+          "@id": "kt:shared-responsibility-model"
+        },
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:einstein-trust-layer"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:privacy-impact-assessment"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-residency",
       "@type": "kto:Concept",
       "skos:prefLabel": "Data Residency",
