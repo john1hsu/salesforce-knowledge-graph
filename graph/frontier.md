@@ -34,8 +34,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:scope-creep` | `kt:change-order-process` |
+| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
@@ -57,13 +57,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:slds-validator` | `kt:slds-linter` |
+| `kt:trusted-urls-for-redirects` | `kt:open-redirect` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:rebate-management` | `kt:manufacturing-cloud` |
-| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
+| `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |

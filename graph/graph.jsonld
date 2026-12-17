@@ -98150,6 +98150,97 @@
       ]
     },
     {
+      "@id": "kt:open-redirect",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Open Redirect",
+      "skos:definition": "A web vulnerability in which an application sends the browser to a destination taken from user-controlled input without validating it, so a trusted link can land on an attacker's site. On Salesforce it arises in Visualforce, Aura and LWC navigation code, and is limited by the Trusted URLs for Redirects allowlist.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Protect Your App from Open Redirect Vulnerabilities (Secure Coding Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/secure-coding/guide/security-protect-from-open-redirect-vulnerabilities.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ISVforce Guide: Open Redirects",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/isvforce/guide/secure-code-violation-open-redirects.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "External Redirection Restrictions in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.security_trusted_urls_external_redirections_understand.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Secure External Redirections from Hyperlinks in Salesforce",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.security_trusted_urls_external_redirections_secure.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+          "dcterms:publisher": "MITRE",
+          "schema:url": "https://cwe.mitre.org/data/definitions/601.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Unvalidated Redirects and Forwards Cheat Sheet",
+          "dcterms:publisher": "OWASP Cheat Sheet Series",
+          "schema:url": "https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/open-redirect.md",
+      "skos:altLabel": [
+        "open redirect vulnerability",
+        "unvalidated redirect",
+        "arbitrary redirect",
+        "URL redirection to untrusted site",
+        "CWE-601"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:secure-coding"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:lightning-navigation-service"
+        },
+        {
+          "@id": "kt:session-settings"
+        },
+        {
+          "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:appexchange-security-review"
+        },
+        {
+          "@id": "kt:trusted-urls-for-redirects"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:phishing"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:csrf-protection"
+        }
+      ]
+    },
+    {
       "@id": "kt:opportunity-teams",
       "@type": "kto:Feature",
       "skos:prefLabel": "Opportunity Teams",
@@ -100130,6 +100221,9 @@
         },
         {
           "@id": "kt:appexchange-security-review"
+        },
+        {
+          "@id": "kt:open-redirect"
         }
       ],
       "kto:hasPart": [

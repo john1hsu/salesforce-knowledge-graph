@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:shared-responsibility-model, kt:salesforce-platform]
-related: [kt:apex-user-mode, kt:apex-security-with-sharing, kt:appexchange-security-review]
+related: [kt:apex-user-mode, kt:apex-security-with-sharing, kt:appexchange-security-review, kt:open-redirect]
 relations:
   - {predicate: hasPart, object: kt:soql-injection}
   - {predicate: hasPart, object: kt:cross-site-scripting}

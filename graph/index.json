@@ -17171,6 +17171,31 @@
     ]
   },
   {
+    "id": "kt:open-redirect",
+    "title": "Open Redirect",
+    "aliases": [
+      "open redirect vulnerability",
+      "unvalidated redirect",
+      "arbitrary redirect",
+      "URL redirection to untrusted site",
+      "CWE-601"
+    ],
+    "type": "Concept",
+    "domain": "security-and-sharing",
+    "file": "articles/security-and-sharing/open-redirect.md",
+    "created": "2026-12-17",
+    "release": "Winter '27",
+    "status": "concept",
+    "source_urls": [
+      "https://developer.salesforce.com/docs/platform/secure-coding/guide/security-protect-from-open-redirect-vulnerabilities.html",
+      "https://developer.salesforce.com/docs/platform/isvforce/guide/secure-code-violation-open-redirects.html",
+      "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.security_trusted_urls_external_redirections_understand.htm&type=5",
+      "https://help.salesforce.com/s/articleView?language=en_US&id=sf.security_trusted_urls_external_redirections_secure.htm&type=5",
+      "https://cwe.mitre.org/data/definitions/601.html",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html"
+    ]
+  },
+  {
     "id": "kt:openid-connect",
     "title": "OpenID Connect",
     "aliases": [
