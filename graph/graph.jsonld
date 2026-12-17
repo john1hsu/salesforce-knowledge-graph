@@ -44190,6 +44190,109 @@
       ]
     },
     {
+      "@id": "kt:apex-formula-evaluation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Formula Evaluation in Apex",
+      "skos:definition": "An Apex capability, exposed through the FormulaEval namespace, that builds, validates and evaluates formula expressions supplied as strings against an in-memory SObject or global Apex object, without a formula field or DML.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Formula Evaluation in Apex (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_formulaeval.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FormulaBuilder Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_class_formulaeval_FormulaBuilder.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FormulaInstance Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_class_formulaeval_FormulaInstance.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Formula Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_System_Formula.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Spring '25 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/01/spring25-developers",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Summer '25 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/05/summer25-developers",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Evaluate Dynamic Formulas in Apex GA",
+          "dcterms:publisher": "Bob Buzzard Blog",
+          "schema:url": "https://bobbuzzard.blogspot.com/2025/02/evaluate-dynamic-formulas-in-apex-ga.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Evaluate Dynamic Formulas in Apex in Summer '25",
+          "dcterms:publisher": "Bob Buzzard Blog",
+          "schema:url": "https://bobbuzzard.blogspot.com/2025/04/evaluate-dynamic-formulas-in-apex-in.html?m=1",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/development/apex-formula-evaluation.md",
+      "skos:altLabel": [
+        "FormulaEval namespace",
+        "dynamic formulas in Apex",
+        "FormulaBuilder class",
+        "FormulaInstance class",
+        "Formula.builder",
+        "Apex formula template mode"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:validation-rules"
+        },
+        {
+          "@id": "kt:custom-metadata-types"
+        },
+        {
+          "@id": "kt:dynamic-soql"
+        },
+        {
+          "@id": "kt:polymorphic-relationships"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:formula-fields"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:formula-field-compile-size-limit"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-access-modifiers"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-inheritance-and-virtual-classes",
       "@type": "kto:Concept",
       "skos:prefLabel": "Apex Inheritance and Virtual Classes",
