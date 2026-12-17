@@ -15,8 +15,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
+| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -28,14 +28,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
-| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
@@ -52,6 +52,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
+| `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
@@ -64,8 +65,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:salesforce-contracts` | `kt:contracts` |
-| `kt:b2c-cli` | `kt:managed-runtime-api` |
-| `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |

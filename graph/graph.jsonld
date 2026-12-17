@@ -83715,6 +83715,92 @@
       ]
     },
     {
+      "@id": "kt:runtime-admin",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Runtime Admin",
+      "skos:definition": "The web console at runtime.commercecloud.com where B2C Commerce teams manage Managed Runtime organizations, projects, user permissions, certificates, redirects, notifications and bundle deployments for headless storefronts.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Managed Runtime Overview",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/mrt-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Managed Runtime Administration",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/managed-runtime-administration",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Managed Runtime Administration in Runtime Admin and Business Manager",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-mrt-administration.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Managed Runtime Overview for Business Manager",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-mrt-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deploy Your Code",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/sfra/guide/pushing-and-deploying-bundles.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/runtime-admin.md",
+      "skos:altLabel": [
+        "Runtime Admin console",
+        "MRT console",
+        "Managed Runtime console",
+        "runtime.commercecloud.com"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:managed-runtime"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:pwa-kit"
+        },
+        {
+          "@id": "kt:storefront-next"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:managed-runtime"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:managed-runtime-api"
+        },
+        {
+          "@id": "kt:business-manager"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:account-manager"
+        },
+        {
+          "@id": "kt:role-based-access-control"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-archive",
       "@type": "kto:Product",
       "skos:prefLabel": "Salesforce Archive",
