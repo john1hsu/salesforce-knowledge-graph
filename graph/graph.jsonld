@@ -74863,6 +74863,94 @@
       ]
     },
     {
+      "@id": "kt:outlook-integration",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Outlook Integration",
+      "skos:definition": "A Salesforce add-in for Microsoft Outlook that shows Salesforce records in a side pane next to email and calendar items, and lets reps log emails and events to records without leaving Outlook.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Outlook Integration Implementation Guide (Winter '27)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/sales_outlook_integration_impl_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Microsoft Updating Salesforce Outlook Integration 2024/2025",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=002723592&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce for Outlook Retirement",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000393445&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up the Outlook Integration and Einstein Activity Capture",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/outlook_integration/outlook_integration_unit_3",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Turbo Charge Your Sales Reps with Inbox Features",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/outlook_integration/outlook_integration_unit_4",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "New Nested App Authentication for Office Add-ins",
+          "dcterms:publisher": "Microsoft 365 Developer Blog",
+          "schema:url": "https://devblogs.microsoft.com/microsoft365dev/new-nested-app-authentication-for-office-add-ins-legacy-exchange-tokens-off-by-default-in-october-2024/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/integration/outlook-integration.md",
+      "skos:altLabel": [
+        "Salesforce Outlook integration",
+        "Salesforce add-in for Outlook",
+        "Outlook side panel"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-sync"
+        },
+        {
+          "@id": "kt:activity-data-model"
+        },
+        {
+          "@id": "kt:email-templates"
+        },
+        {
+          "@id": "kt:my-domain"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:einstein-activity-capture"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ],
+      "kto:replaces": [
+        {
+          "@id": "kt:salesforce-for-outlook"
+        }
+      ]
+    },
+    {
       "@id": "kt:platform-event-allocations",
       "@type": "kto:Limit",
       "skos:prefLabel": "Platform Event Allocations",
