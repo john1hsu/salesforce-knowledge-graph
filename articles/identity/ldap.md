@@ -12,7 +12,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:integration-security]
-related: [kt:salesforce-identity, kt:user-management]
+related: [kt:salesforce-identity, kt:user-management, kt:kerberos]
 relations:
   - {predicate: consumedBy, object: kt:identity-connect}
   - {predicate: consumedBy, object: kt:delegated-authentication}

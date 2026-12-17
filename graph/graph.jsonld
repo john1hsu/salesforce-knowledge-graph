@@ -63964,6 +63964,115 @@
       ]
     },
     {
+      "@id": "kt:kerberos",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Kerberos",
+      "skos:definition": "The IETF standards-track network authentication protocol (Version 5, RFC 4120) in which a trusted key distribution center issues time-limited tickets; in the Salesforce ecosystem it signs users in silently on the corporate network ahead of SAML, and supports Tableau Server sign-in and delegation and MuleSoft proxy authentication.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 4120: The Kerberos Network Authentication Service (V5)",
+          "dcterms:publisher": "IETF",
+          "schema:url": "https://datatracker.ietf.org/doc/html/rfc4120",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Kerberos Authentication Overview",
+          "dcterms:publisher": "Microsoft Learn",
+          "schema:url": "https://learn.microsoft.com/windows-server/security/kerberos/kerberos-authentication-overview",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Identity Connect: Consider Other Features",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/identity_connect/units/identity_connect_other",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Identity Connect 7.1 Implementation Guide",
+          "dcterms:publisher": "ForgeRock",
+          "schema:url": "https://backstage.forgerock.com/docs/identity-connect/7.1/implementation-guide",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Kerberos Requirements (Tableau Server on Windows)",
+          "dcterms:publisher": "Tableau Help",
+          "schema:url": "https://help.tableau.com/current/server/en-us/kerberos_requ.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enable Kerberos Delegation (Tableau Server on Linux)",
+          "dcterms:publisher": "Tableau Help",
+          "schema:url": "https://help.tableau.com/current/server-linux/en-us/kerberos_delegation.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Kerberos Module 1.0",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/kerberos-module/latest",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Kerberos Module Release Notes",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/release-notes/connector/kerberos-module",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Detecting and Mitigating Active Directory Compromises (September 2024)",
+          "dcterms:publisher": "ASD, CISA, NSA and partner agencies",
+          "schema:url": "https://media.defense.gov/2024/Sep/25/2003553985/-1/-1/0/CTR-Detecting-and-Mitigating-AD-Compromises.PDF",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/identity/kerberos.md",
+      "skos:altLabel": [
+        "Kerberos V5",
+        "krb5",
+        "Kerberos protocol",
+        "Kerberos authentication",
+        "Kerberos Network Authentication Service"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:ldap"
+        },
+        {
+          "@id": "kt:single-sign-on-saml"
+        },
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:delegated-authentication"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:identity-connect"
+        },
+        {
+          "@id": "kt:tableau"
+        },
+        {
+          "@id": "kt:mule-runtime-engine"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:saml-2-0"
+        }
+      ]
+    },
+    {
       "@id": "kt:ldap",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Lightweight Directory Access Protocol (LDAP)",
@@ -64022,6 +64131,9 @@
         },
         {
           "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:kerberos"
         }
       ],
       "kto:consumedBy": [

@@ -15713,6 +15713,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/kanban> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "architecture-practice" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/kanban> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/kanban> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://purl.org/dc/terms/created> "2026-12-17" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2000/01/rdf-schema#label> "Kerberos" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#altLabel> "Kerberos Network Authentication Service" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#altLabel> "Kerberos V5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#altLabel> "Kerberos authentication" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#altLabel> "Kerberos protocol" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#altLabel> "krb5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#definition> "The IETF standards-track network authentication protocol (Version 5, RFC 4120) in which a trusted key distribution center issues time-limited tickets; in the Salesforce ecosystem it signs users in silently on the corporate network ahead of SAML, and supports Tableau Server sign-in and delegation and MuleSoft proxy authentication." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kerberos" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/delegated-authentication> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/my-domain> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/single-sign-on-saml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s8> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s9> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/identity-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tableau> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/saml-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/key-security-indicators> <http://purl.org/dc/terms/created> "2026-11-24" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/key-security-indicators> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/key-security-indicators> <http://www.w3.org/2000/01/rdf-schema#label> "Key Security Indicators" .
@@ -15847,6 +15878,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#definition> "The IETF standards-track protocol (LDAPv3, RFC 4510–4519, June 2006) that clients use to bind to, search and update X.500-style directory services such as Active Directory; in the Salesforce ecosystem it is the language of the corporate directory that Identity Connect reads users and groups from and that custom password-validation services may consult." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#prefLabel> "Lightweight Directory Access Protocol (LDAP)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/kerberos> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-identity> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/user-management> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ldap> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ldap/s1> .
@@ -43586,6 +43618,51 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kanban/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kanban/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kanban/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/leads_opportunities_lightning_experience/visualize-success-with-path-and-kanban" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s1> <http://purl.org/dc/terms/publisher> "IETF" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s1> <http://purl.org/dc/terms/title> "RFC 4120: The Kerberos Network Authentication Service (V5)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s1> <https://schema.org/url> "https://datatracker.ietf.org/doc/html/rfc4120" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s2> <http://purl.org/dc/terms/publisher> "Microsoft Learn" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s2> <http://purl.org/dc/terms/title> "Kerberos Authentication Overview" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s2> <https://schema.org/url> "https://learn.microsoft.com/windows-server/security/kerberos/kerberos-authentication-overview" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s3> <http://purl.org/dc/terms/title> "Identity Connect: Consider Other Features" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s3> <https://schema.org/url> "https://trailhead.salesforce.com/modules/identity_connect/units/identity_connect_other" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s4> <http://purl.org/dc/terms/publisher> "ForgeRock" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s4> <http://purl.org/dc/terms/title> "Identity Connect 7.1 Implementation Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s4> <https://schema.org/url> "https://backstage.forgerock.com/docs/identity-connect/7.1/implementation-guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s5> <http://purl.org/dc/terms/publisher> "Tableau Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s5> <http://purl.org/dc/terms/title> "Kerberos Requirements (Tableau Server on Windows)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s5> <https://schema.org/url> "https://help.tableau.com/current/server/en-us/kerberos_requ.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s6> <http://purl.org/dc/terms/publisher> "Tableau Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s6> <http://purl.org/dc/terms/title> "Enable Kerberos Delegation (Tableau Server on Linux)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s6> <https://schema.org/url> "https://help.tableau.com/current/server-linux/en-us/kerberos_delegation.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s7> <http://purl.org/dc/terms/publisher> "MuleSoft Documentation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s7> <http://purl.org/dc/terms/title> "Kerberos Module 1.0" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s7> <https://schema.org/url> "https://docs.mulesoft.com/kerberos-module/latest" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s8> <http://purl.org/dc/terms/publisher> "MuleSoft Documentation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s8> <http://purl.org/dc/terms/title> "Kerberos Module Release Notes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s8> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s8> <https://schema.org/url> "https://docs.mulesoft.com/release-notes/connector/kerberos-module" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s9> <http://purl.org/dc/terms/publisher> "ASD, CISA, NSA and partner agencies" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s9> <http://purl.org/dc/terms/title> "Detecting and Mitigating Active Directory Compromises (September 2024)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s9> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/kerberos/s9> <https://schema.org/url> "https://media.defense.gov/2024/Sep/25/2003553985/-1/-1/0/CTR-Detecting-and-Mitigating-AD-Compromises.PDF" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/key-security-indicators/s1> <http://purl.org/dc/terms/publisher> "FedRAMP (GSA)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/key-security-indicators/s1> <http://purl.org/dc/terms/title> "Key Security Indicators - FedRAMP Consolidated Rules for 2026 (providers)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/key-security-indicators/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
