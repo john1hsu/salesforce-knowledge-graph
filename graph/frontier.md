@@ -22,7 +22,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
-| `kt:lwc-light-dom` | `kt:shadow-dom` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
@@ -36,8 +35,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
 | `kt:decision-matrices` | `kt:decision-tables` |
-| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:scope-creep` | `kt:change-order-process` |
+| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
@@ -48,8 +47,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
-| `kt:service-territories` | `kt:operating-hours` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
+| `kt:service-territories` | `kt:operating-hours` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
@@ -73,8 +72,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
+| `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
@@ -83,10 +82,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
-| `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
-| `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
+| `kt:data-protection-impact-assessment` | `kt:privacy-impact-assessment` |
+| `kt:e-government-act` | `kt:privacy-impact-assessment` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
@@ -94,14 +93,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:database-querylocator` | `kt:apex-custom-iterators` |
-| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
+| `kt:database-querylocator` | `kt:apex-custom-iterators` |
+| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
