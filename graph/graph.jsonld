@@ -53748,6 +53748,9 @@
         },
         {
           "@id": "kt:tooling-api"
+        },
+        {
+          "@id": "kt:package-migrations"
         }
       ],
       "kto:replacedBy": [
@@ -55195,6 +55198,143 @@
       "kto:contrastsWith": [
         {
           "@id": "kt:package-uninstall"
+        }
+      ]
+    },
+    {
+      "@id": "kt:package-migrations",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Package Migrations (1GP to 2GP)",
+      "skos:definition": "The two-step path that moves an ISV's managed 1GP package to managed 2GP: convert a released 1GP version into an identical 2GP version with Salesforce CLI, then install that version over the 1GP package in each subscriber org.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "About Package Conversion and Package Migration",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/migration-get-started.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Convert Your Managed 1GP Package to 2GP",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/migration-conversion-workflow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Migrate Your Subscribers from 1GP to 2GP",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/migration-pkg-migration-workflow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Package Migrations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/migrations-known-limitations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Plan Your Package Migration",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/migration-planning.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Three Phases of Package Migration Development",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/migration-three-stages.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Complete the Move to 2GP Package Development",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/migration-move-to-2gp-workflow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Before You Begin Package Migrations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/migration-prerequistes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "package convert (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_package_convert.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Managed 2GP with Package Migrations Is Now Generally Available",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/06/move-to-managed-2gp-with-package-migrations",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "package push-upgrade schedule (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_package_push-upgrade_schedule.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Move to 2GP: Migrate Your Managed Packages with Ease",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/move-to-second-gen-pkg.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/package-migrations.md",
+      "skos:altLabel": [
+        "package migration",
+        "package conversion",
+        "sf package convert",
+        "convert managed 1GP to 2GP",
+        "Move to 2GP",
+        "migrate-to-2gp"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:second-generation-managed-packages"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:first-generation-managed-packages"
+        },
+        {
+          "@id": "kt:push-upgrades"
+        },
+        {
+          "@id": "kt:package-dependencies"
+        },
+        {
+          "@id": "kt:package-versioning-and-ancestry"
+        },
+        {
+          "@id": "kt:package-installation"
+        },
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:dev-hub"
+        },
+        {
+          "@id": "kt:namespace-registry"
+        },
+        {
+          "@id": "kt:metadata-coverage-report"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
         }
       ]
     },
@@ -57737,6 +57877,9 @@
         },
         {
           "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:package-migrations"
         }
       ],
       "kto:dependsOn": [

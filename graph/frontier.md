@@ -35,8 +35,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
 | `kt:decision-matrices` | `kt:decision-tables` |
-| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
+| `kt:scope-creep` | `kt:change-order-process` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
 | `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
@@ -54,9 +54,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
@@ -69,9 +69,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-for-outlook` | `kt:lightning-sync` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
+| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |

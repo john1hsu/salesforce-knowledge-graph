@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:application-lifecycle-management, kt:salesforce-dx]
-related: [kt:scratch-orgs, kt:apex-testing, kt:code-analyzer]
+related: [kt:scratch-orgs, kt:apex-testing, kt:code-analyzer, kt:package-migrations]
 relations:
   - {predicate: dependsOn, object: kt:dev-hub}
   - {predicate: configuredVia, object: kt:salesforce-cli}

@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:application-lifecycle-management]
-related: [kt:appexchange-security-review, kt:tooling-api]
+related: [kt:appexchange-security-review, kt:tooling-api, kt:package-migrations]
 relations:
   - {predicate: replacedBy, object: kt:second-generation-managed-packages}
   - {predicate: contrastsWith, object: kt:package-dependencies}
