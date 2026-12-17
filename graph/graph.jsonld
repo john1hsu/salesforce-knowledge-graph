@@ -62644,6 +62644,96 @@
       ]
     },
     {
+      "@id": "kt:json-web-encryption",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "JSON Web Encryption",
+      "skos:definition": "The IETF standard (RFC 7516) for encrypting and integrity-protecting content in JSON-based structures; it keeps token claims confidential, and Salesforce Apex reads and writes it through the Crypto class using ECDH-ES key agreement with AES Key Wrap.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 7516: JSON Web Encryption (JWE)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc7516.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 7518: JSON Web Algorithms (JWA)",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc7518.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 8725: JSON Web Token Best Current Practices",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://rfc-editor.org/rfc/rfc8725.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "RFC 7519: JSON Web Token (JWT)",
+          "dcterms:publisher": "IETF",
+          "schema:url": "https://datatracker.ietf.org/doc/html/rfc7519.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Apex Reference Guide: Crypto Class",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-classes-restful-crypto.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OAuth 2.0 JWE access token enforcement - API Policy (Anypoint Exchange)",
+          "dcterms:publisher": "MuleSoft",
+          "schema:url": "https://anypoint.mulesoft.com/exchange/68ef9520-24e9-4cf2-b2f5-620025690913/oauth-20-jwe-access-token-enforcement--api-policy/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/json-web-encryption.md",
+      "skos:altLabel": [
+        "JWE",
+        "RFC 7516",
+        "JWE Compact Serialization",
+        "encrypted JWT"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        },
+        {
+          "@id": "kt:cryptography"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:openid-connect"
+        },
+        {
+          "@id": "kt:transport-layer-security"
+        },
+        {
+          "@id": "kt:anypoint-api-manager"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:json-web-token"
+        },
+        {
+          "@id": "kt:apex-crypto-class"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:json-web-signature"
+        },
+        {
+          "@id": "kt:shield-platform-encryption"
+        }
+      ]
+    },
+    {
       "@id": "kt:json-web-signature",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "JSON Web Signature",
@@ -62707,6 +62797,9 @@
         },
         {
           "@id": "kt:token-exchange-flow"
+        },
+        {
+          "@id": "kt:json-web-encryption"
         }
       ],
       "kto:dependsOn": [
@@ -62804,6 +62897,9 @@
         },
         {
           "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:json-web-encryption"
         }
       ],
       "kto:consumedBy": [

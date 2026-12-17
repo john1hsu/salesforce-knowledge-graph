@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:integration-security]
-related: [kt:oauth-2-0, kt:salesforce-identity, kt:certificate-and-key-management, kt:external-client-apps]
+related: [kt:oauth-2-0, kt:salesforce-identity, kt:certificate-and-key-management, kt:external-client-apps, kt:json-web-encryption]
 relations:
   - {predicate: consumedBy, object: kt:jwt-bearer-flow}
   - {predicate: consumedBy, object: kt:openid-connect}

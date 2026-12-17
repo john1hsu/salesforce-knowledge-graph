@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:integration-security]
-related: [kt:json-web-token, kt:jwt-bearer-flow, kt:openid-connect, kt:token-exchange-flow]
+related: [kt:json-web-token, kt:jwt-bearer-flow, kt:openid-connect, kt:token-exchange-flow, kt:json-web-encryption]
 relations:
   - {predicate: dependsOn, object: kt:certificate-and-key-management}
   - {predicate: consumedBy, object: kt:jwt-bearer-flow}
