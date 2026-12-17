@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-shield]
-related: [kt:field-audit-trail, kt:shield-platform-encryption, kt:big-objects]
+related: [kt:field-audit-trail, kt:threat-detection, kt:shield-platform-encryption, kt:big-objects]
 relations:
   - {predicate: requiresLicense, object: kt:salesforce-shield}
   - {predicate: queriedWith, object: kt:soql}

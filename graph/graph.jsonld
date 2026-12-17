@@ -95747,6 +95747,9 @@
           "@id": "kt:field-audit-trail"
         },
         {
+          "@id": "kt:threat-detection"
+        },
+        {
           "@id": "kt:shield-platform-encryption"
         },
         {
@@ -100354,6 +100357,132 @@
       ]
     },
     {
+      "@id": "kt:threat-detection",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Threat Detection",
+      "skos:definition": "The Real-Time Event Monitoring capability that uses statistical and machine-learning methods to flag session hijacking, credential stuffing and unusual report, API, login or guest user activity, publishing each finding as an event that teams can stream, store and triage. Needs Salesforce Shield or the Event Monitoring add-on.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "View Events and Provide Feedback",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.real_time_em_td_ui_view_and_feedback.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Review Threat Detection Events",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xcloud.security_center_threat_detection_events.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "An Architect's Guide to Event Monitoring",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/architect-guide-event-monitoring/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "SessionHijackingEvent (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_sessionhijackingevent.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CredentialStuffingEvent (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_credentialstuffingevent.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ReportAnomalyEvent (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_reportanomalyevent.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "UniversalAnomalyEvent (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/sforce-api-objects-universalanomalyevent.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Real-Time Events and Transaction Security",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/realtime-event-monitoring/get-to-know-realtime-events-and-transaction-security",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/threat-detection.md",
+      "skos:altLabel": [
+        "Salesforce Threat Detection",
+        "Threat Detection app",
+        "anomaly detection events",
+        "SessionHijackingEvent",
+        "CredentialStuffingEvent",
+        "ReportAnomalyEvent",
+        "ApiAnomalyEvent",
+        "GuestUserAnomalyEvent",
+        "LoginAnomalyEvent",
+        "UniversalAnomalyEvent"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:event-monitoring"
+        },
+        {
+          "@id": "kt:salesforce-shield"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:loginevent"
+        },
+        {
+          "@id": "kt:session-management"
+        },
+        {
+          "@id": "kt:guest-user-record-access"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:salesforce-shield"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:event-monitoring"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:account-takeover"
+        },
+        {
+          "@id": "kt:data-breach-risk"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:pub-sub-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:transaction-security-policies"
+        },
+        {
+          "@id": "kt:security-center"
+        }
+      ]
+    },
+    {
       "@id": "kt:transaction-security-policies",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Transaction Security Policies",
@@ -100419,6 +100548,9 @@
       "skos:related": [
         {
           "@id": "kt:session-security-levels"
+        },
+        {
+          "@id": "kt:threat-detection"
         },
         {
           "@id": "kt:login-flows"

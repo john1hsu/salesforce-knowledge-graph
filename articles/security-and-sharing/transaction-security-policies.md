@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:event-monitoring, kt:salesforce-shield]
-related: [kt:session-security-levels, kt:login-flows, kt:account-takeover, kt:integration-security]
+related: [kt:session-security-levels, kt:threat-detection, kt:login-flows, kt:account-takeover, kt:integration-security]
 relations:
   - {predicate: requiresLicense, object: kt:salesforce-shield}
   - {predicate: dependsOn, object: kt:event-monitoring}

@@ -25082,6 +25082,38 @@
     ]
   },
   {
+    "id": "kt:threat-detection",
+    "title": "Threat Detection",
+    "aliases": [
+      "Salesforce Threat Detection",
+      "Threat Detection app",
+      "anomaly detection events",
+      "SessionHijackingEvent",
+      "CredentialStuffingEvent",
+      "ReportAnomalyEvent",
+      "ApiAnomalyEvent",
+      "GuestUserAnomalyEvent",
+      "LoginAnomalyEvent",
+      "UniversalAnomalyEvent"
+    ],
+    "type": "SecurityControl",
+    "domain": "security-and-sharing",
+    "file": "articles/security-and-sharing/threat-detection.md",
+    "created": "2026-12-17",
+    "release": "Winter '27",
+    "status": "current",
+    "source_urls": [
+      "https://help.salesforce.com/s/articleView?id=xcloud.real_time_em_td_ui_view_and_feedback.htm&type=5",
+      "https://help.salesforce.com/s/articleView?id=xcloud.security_center_threat_detection_events.htm&language=en_US&type=5",
+      "https://www.salesforce.com/blog/architect-guide-event-monitoring/",
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_sessionhijackingevent.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_credentialstuffingevent.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/sforce_api_objects_reportanomalyevent.htm",
+      "https://developer.salesforce.com/docs/platform/platform-events/guide/sforce-api-objects-universalanomalyevent.html",
+      "https://trailhead.salesforce.com/content/learn/modules/realtime-event-monitoring/get-to-know-realtime-events-and-transaction-security"
+    ]
+  },
+  {
     "id": "kt:time-based-one-time-password",
     "title": "Time-Based One-Time Password",
     "aliases": [
