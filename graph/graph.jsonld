@@ -22164,6 +22164,120 @@
       ]
     },
     {
+      "@id": "kt:product-catalog-management",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Product Catalog Management",
+      "skos:definition": "The shared product model of Agentforce Revenue Management, where teams define catalogs, categories, reusable attributes, product classifications, simple products and bundles, plus the qualification rules that decide who can see each offer.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Product Catalog Management (Revenue Management Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.revenue_lifecycle_management_dev_guide.meta/revenue_lifecycle_management_dev_guide/pcm_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Discover Product Catalog Management",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/product-catalog-management-quick-look/discover-product-catalog-management",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Your Product Offerings (Agentforce Revenue Management Design)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/revenue-cloud-design/set-up-your-product-offerings",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create a Product Bundle",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/product-catalog-management-with-revenue-cloud/create-a-product-bundle",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Product Catalog Management Limits",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.product_catalog_product_catalog_management_limits.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Products and Product Bundles in Revenue Management",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=ind.product_catalog_products.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Product Catalog Management Objects (Revenue Management Deployment)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/revenue/revenue-management/guide/deployment-product-catalog-management-objects.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Certified Revenue Management Consultant Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298978&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Build a Simple Product",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/product-catalog-management-with-revenue-cloud/build-a-simple-product",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/product-catalog-management.md",
+      "skos:altLabel": [
+        "PCM",
+        "Revenue Cloud product catalog",
+        "Agentforce Revenue Management catalog",
+        "product classifications",
+        "dynamic attributes"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:revenue-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:price-books"
+        },
+        {
+          "@id": "kt:quotes-and-quote-line-items"
+        },
+        {
+          "@id": "kt:dynamic-revenue-orchestrator"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:products-and-product-families"
+        },
+        {
+          "@id": "kt:decision-tables"
+        },
+        {
+          "@id": "kt:context-service"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:product-configurator"
+        },
+        {
+          "@id": "kt:salesforce-pricing"
+        }
+      ],
+      "kto:coveredBy": [
+        {
+          "@id": "kt:revenue-management-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:product-configurator",
       "@type": "kto:Feature",
       "skos:prefLabel": "Product Configurator",
