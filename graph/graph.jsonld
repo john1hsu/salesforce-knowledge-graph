@@ -6078,6 +6078,96 @@
       ]
     },
     {
+      "@id": "kt:scope-creep",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Scope Creep",
+      "skos:definition": "The growth of a project's features, requirements or work without authorization or an assessment of the effect on time, cost and resources. On Salesforce implementations it erodes the signed statement of work, and it is countered by a clear scope boundary, traceable requirements and a working change process.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Gather Requirements (Best Practices for Project Management)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/best-practices-for-project-management/gather-requirements",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use Project Management Plan Lite",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/project-management-plan-lite/use-pm-plan-lite",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Execute the Project and Manage Your Budget (Project Management Essentials)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/technical-project-manager-responsibilities/execute-the-project-and-manage-your-budget",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Top Five Causes of Scope Creep",
+          "dcterms:publisher": "Richard Larson and Elizabeth Larson, Project Management Institute",
+          "schema:url": "https://www.pmi.org/learning/library/top-five-causes-scope-creep-6675",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Requirements Change: What's the Alternative?",
+          "dcterms:publisher": "Alan M. Davis et al., IEEE COMPSAC 2008 (University of Technology Sydney repository)",
+          "schema:url": "https://opus.lib.uts.edu.au/bitstream/10453/10742/1/2008000737.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Weapon System Requirements: Detailed Systems Engineering Prior to Product Development Positions Programs for Success (GAO-17-77)",
+          "dcterms:publisher": "U.S. Government Accountability Office",
+          "schema:url": "https://www.gao.gov/products/gao-17-77",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/scope-creep.md",
+      "skos:altLabel": [
+        "requirements creep",
+        "feature creep",
+        "uncontrolled scope growth",
+        "unauthorized scope change"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:project-management-plan"
+        },
+        {
+          "@id": "kt:project-charter"
+        },
+        {
+          "@id": "kt:work-breakdown-structure"
+        },
+        {
+          "@id": "kt:requirements-traceability-matrix"
+        },
+        {
+          "@id": "kt:product-backlog-management"
+        },
+        {
+          "@id": "kt:minimum-viable-product"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:change-order-process"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:statement-of-work"
+        }
+      ]
+    },
+    {
       "@id": "kt:scrum",
       "@type": "kto:Concept",
       "skos:prefLabel": "Scrum",
