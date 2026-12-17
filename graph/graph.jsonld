@@ -9216,6 +9216,106 @@
       ]
     },
     {
+      "@id": "kt:bulk-screen-flows-from-list-views",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Bulk Screen Flows from List Views",
+      "skos:definition": "The ways to launch a flow on several records a user selects in a list view or related list: a Winter '27 mass quick action of type Flow that opens a screen flow in a modal, or the older custom list button that calls the flow's URL. Both pass the selected record Ids into a text collection input variable named ids.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Run a Flow from a Custom List View Button",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.automate_flow_distribute_internal_url_list_button.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Mass Quick Action Considerations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=mass_quick_actions_considerations.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Jen's Top Winter '27 Release Features For Admins",
+          "dcterms:publisher": "Salesforce Admins Blog (Jennifer W. Lee)",
+          "schema:url": "https://admin.salesforce.com/blog/2026/jens-top-winter-27-release-features-for-admins",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Winter '27 Release: Trigger Salesforce Flows With Multiple Records",
+          "dcterms:publisher": "Salesforce Ben (Tim Combridge)",
+          "schema:url": "https://www.salesforceben.com/winter-27-release-trigger-salesforce-flows-with-multiple-records/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Passing Multiple Records to Flow",
+          "dcterms:publisher": "Salesforce Time (Yumi Ibrahimzade)",
+          "schema:url": "https://salesforcetime.com/2021/05/13/passing-multiple-records-to-flow/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Using Flow to Delete Multiple Records from a List View",
+          "dcterms:publisher": "Salesforce Time (Yumi Ibrahimzade)",
+          "schema:url": "https://salesforcetime.com/2022/12/08/using-flow-to-delete-multiple-records-from-a-list-view/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/bulk-screen-flows-from-list-views.md",
+      "skos:altLabel": [
+        "screen flow mass quick action",
+        "mass quick action screen flow",
+        "run a flow on selected list view records",
+        "flow list view button",
+        "multi-record screen flow",
+        "ids collection variable"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        },
+        {
+          "@id": "kt:flow-distribution"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-table-screen-component"
+        },
+        {
+          "@id": "kt:get-records-element"
+        },
+        {
+          "@id": "kt:flow-bulkification"
+        },
+        {
+          "@id": "kt:list-views"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:flow-variables"
+        },
+        {
+          "@id": "kt:quick-actions"
+        },
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:custom-buttons-and-links"
+        }
+      ]
+    },
+    {
       "@id": "kt:business-hours",
       "@type": "kto:Feature",
       "skos:prefLabel": "Business Hours",

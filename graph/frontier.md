@@ -15,8 +15,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -50,8 +50,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
-| `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
+| `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
@@ -71,8 +71,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
+| `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
@@ -81,11 +81,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
-| `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
@@ -97,6 +95,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
+| `kt:action-launcher` | `kt:service-process-studio` |
+| `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:custom-buttons-and-links` | `kt:bulk-screen-flows-from-list-views` |
+| `kt:list-views` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
