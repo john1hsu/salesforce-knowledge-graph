@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:apex]
-related: [kt:upsert, kt:merge-records, kt:recycle-bin, kt:lead-conversion, kt:mixed-dml-error, kt:bulkification]
+related: [kt:dml-statement-limits, kt:upsert, kt:merge-records, kt:recycle-bin, kt:lead-conversion, kt:mixed-dml-error, kt:bulkification]
 relations:
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: dependsOn, object: kt:transaction-control}

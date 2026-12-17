@@ -48,8 +48,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
-| `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:service-territories` | `kt:operating-hours` |
+| `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:outlook-integration` | `kt:lightning-sync` |
@@ -62,14 +62,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:rebate-management` | `kt:manufacturing-cloud` |
-| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
+| `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
-| `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
+| `kt:runtime-admin` | `kt:managed-runtime-api` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:iso-iec-29100` | `kt:iso-iec-27018` |
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |

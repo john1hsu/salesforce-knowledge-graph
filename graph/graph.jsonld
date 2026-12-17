@@ -43324,6 +43324,9 @@
       ],
       "skos:related": [
         {
+          "@id": "kt:dml-statement-limits"
+        },
+        {
           "@id": "kt:upsert"
         },
         {
@@ -78471,6 +78474,114 @@
       "kto:hasPart": [
         {
           "@id": "kt:cap-theorem"
+        }
+      ]
+    },
+    {
+      "@id": "kt:dml-statement-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "DML Statement Limits",
+      "skos:definition": "The two per-transaction governors on database writes: at most 150 DML statements issued and 10,000 records processed, in synchronous and asynchronous Apex alike, shared by all code and flows in the transaction.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-gov-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limits Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Running Apex within Governor Execution Limits (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-limits-tips.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Transaction Control (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/langcon-apex-transaction-control.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Per-Transaction Flow Limits",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.flow_considerations_limit_transaction.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Avoid Flow Limits (Flow Implementation module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-implementation-1/avoid-flow-limits",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "LimitException: Too many DML statements: 151 during CPQ Order Creation",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000394004&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Certified Platform Developer Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298965&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/dml-statement-limits.md",
+      "skos:altLabel": [
+        "Too many DML statements: 151",
+        "Too many DML rows",
+        "DML rows limit",
+        "150 DML statement limit",
+        "DML governor limits"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-dml"
+        },
+        {
+          "@id": "kt:bulkification"
+        },
+        {
+          "@id": "kt:flow-bulkification"
+        },
+        {
+          "@id": "kt:limit-exception"
+        },
+        {
+          "@id": "kt:per-namespace-governor-limits"
+        },
+        {
+          "@id": "kt:batch-apex"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:limits-class"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transaction-control"
+        }
+      ],
+      "kto:coveredBy": [
+        {
+          "@id": "kt:platform-developer-certification"
         }
       ]
     },
