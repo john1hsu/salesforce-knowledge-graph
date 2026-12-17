@@ -6330,6 +6330,111 @@
       ]
     },
     {
+      "@id": "kt:stage-gate-review",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Stage-Gate Review",
+      "skos:definition": "A formal decision point between two project phases, where named gatekeepers compare finished deliverables with agreed exit criteria and decide whether the project advances, advances with conditions, pauses or stops; on Salesforce programs it is how sponsors control plan-driven or hybrid delivery.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Enterprise Performance Life Cycle Framework, Overview Document (July 18, 2012)",
+          "dcterms:publisher": "U.S. Department of Health and Human Services",
+          "schema:url": "https://www.hhs.gov/sites/default/files/ocio/eplc-lifecycle-framework.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Assurance and approvals for agile delivery of digital services, v1.3 (August 2026)",
+          "dcterms:publisher": "UK National Infrastructure and Service Transformation Authority",
+          "schema:url": "https://assets.publishing.service.gov.uk/media/6a846dabc9205b515d421e3b/Guide_on_Assurance_for_Agile_Delivery_of_Digital_Services_August_2026.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Manage the Launch and Post-Launch Activities",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cc-project-mgmt/cc-launch-and-post-launch",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Plan the B2C Commerce Implementation",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/cc-project-mgmt/cc-plan",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Managing the Hybrid Organization: How Can Agile and Traditional Project Management Coexist? (Zasa, Patrucco and Pellizzoni, 2021, post-print)",
+          "dcterms:publisher": "Research-Technology Management",
+          "schema:url": "https://re.public.polimi.it/bitstream/11311/1160935/3/PostPrint.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Block 7, Management of Innovation (course slides, 2023-2024)",
+          "dcterms:publisher": "University of Trieste",
+          "schema:url": "https://moodle2.units.it/pluginfile.php/590250/mod_resource/content/1/BLOCK_7.pdf",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/stage-gate-review.md",
+      "skos:altLabel": [
+        "stage gate",
+        "phase gate",
+        "phase-gate review",
+        "phase gate review",
+        "gate review",
+        "Stage-Gate process"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hybrid-delivery"
+        },
+        {
+          "@id": "kt:project-closure"
+        },
+        {
+          "@id": "kt:business-case"
+        },
+        {
+          "@id": "kt:design-authority"
+        },
+        {
+          "@id": "kt:solution-design-document"
+        },
+        {
+          "@id": "kt:authority-to-operate"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:steering-committee"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:go-live-readiness-assessment"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:waterfall-delivery"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:definition-of-done"
+        },
+        {
+          "@id": "kt:change-control-board"
+        }
+      ]
+    },
+    {
       "@id": "kt:stakeholder-mapping",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Stakeholder Mapping",
