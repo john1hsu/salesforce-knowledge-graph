@@ -21364,6 +21364,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/harvest-now-decrypt-later> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://purl.org/dc/terms/created> "2026-12-17" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2000/01/rdf-schema#label> "Post to Chatter Action (Flow)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#altLabel> "Post to Chatter action" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#altLabel> "Post to Chatter core action" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#altLabel> "chatterPost" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#altLabel> "flow Chatter post" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/process-automation> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#definition> "The standard Flow action (API name chatterPost) that publishes a plain-text message, with optional mentions and topics, to the Chatter feed of a record, a user or a group, and returns the ID of the new feed item." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#prefLabel> "Post to Chatter Action (Flow)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/chatter> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-notifications> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-triggered-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/slack-actions-in-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-text-templates> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "automation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/invocable-actions-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/post-to-chatter-action> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/postgresql> <http://purl.org/dc/terms/created> "2026-12-12" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/postgresql> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/postgresql> <http://www.w3.org/2000/01/rdf-schema#label> "PostgreSQL" .
@@ -49013,6 +49041,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-quantum-cryptography/s5> <https://schema.org/url> "https://compliance.salesforce.com/en/documents/a00Kd00000z7HMjIAM" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s1> <http://purl.org/dc/terms/title> "Post to Chatter Actions (Actions Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-action/guide/actions-obj-post-to-chatter.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s2> <http://purl.org/dc/terms/title> "Data and Actions in Flows: Communicate Using the Action Element" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/data-and-actions-in-flows/communicate-with-users-flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s3> <http://purl.org/dc/terms/title> "Chatter Is Turned Off by Default in New Orgs Beginning in Summer '26 (Salesforce Help)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=experience.collab_chatter_default_off.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s4> <http://purl.org/dc/terms/title> "FeedItem (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_feeditem.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s5> <http://purl.org/dc/terms/publisher> "Salesforce Time" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s5> <http://purl.org/dc/terms/title> "Different Ways to Post to Chatter Using Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s5> <https://schema.org/url> "https://salesforcetime.com/2023/07/20/different-ways-to-post-to-chatter-using-flow/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s6> <http://purl.org/dc/terms/publisher> "Automation Champion" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s6> <http://purl.org/dc/terms/title> "@Mention a Related User In a Post to Chatter Action" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/post-to-chatter-action/s6> <https://schema.org/url> "https://automationchampion.com/2022/04/04/mention-a-related-user-in-a-post-to-chatter-action-3/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/postgresql/s1> <http://purl.org/dc/terms/publisher> "The PostgreSQL Global Development Group" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/postgresql/s1> <http://purl.org/dc/terms/title> "About PostgreSQL" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/postgresql/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
