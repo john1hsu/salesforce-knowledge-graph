@@ -88816,6 +88816,101 @@
       ]
     },
     {
+      "@id": "kt:iso-iec-29100",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "ISO/IEC 29100",
+      "skos:definition": "The ISO/IEC privacy framework: a common vocabulary for personally identifiable information (PII), four actor roles (PII principal, controller, processor and third party) and eleven privacy principles that later ISO/IEC privacy standards build on; the second edition (2024) is current.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ISO/IEC 29100:2024 Information technology — Security techniques — Privacy framework",
+          "dcterms:publisher": "ISO",
+          "schema:url": "https://www.iso.org/standard/85938.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ISO/IEC 29100:2024 (catalogue record and preview of the standard's text)",
+          "dcterms:publisher": "iTeh Standards",
+          "schema:url": "https://standards.iteh.ai/catalog/standards/iso/68c5a927-d825-428e-902d-644b5ddac8fc/iso-iec-29100-2024",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Privacy Design Strategies",
+          "dcterms:publisher": "Jaap-Henk Hoepman (TNO and Radboud University Nijmegen), arXiv",
+          "schema:url": "https://arxiv.org/pdf/1210.6621",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Standardization landscape for privacy: Part 2 — ISO/IEC",
+          "dcterms:publisher": "IAPP",
+          "schema:url": "https://www.iapp.org/news/a/standardization-landscape-for-privacy-part-2-iso-iec",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "ISO/IEC 27701:2025 (preview)",
+          "dcterms:publisher": "ISO, via ANSI Webstore",
+          "schema:url": "https://webstore.ansi.org/preview-pages/ISO/preview_ISO+IEC+27701-2025.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Data Processing Addendum (Revision April 2026)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/wp-content/uploads/sites/4/documents/legal/Agreements/data-processing-addendum.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Protection Impact Assessments & Salesforce Services",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/dpia-and-salesforce-services.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/iso-iec-29100.md",
+      "skos:altLabel": [
+        "ISO 29100",
+        "ISO/IEC 29100:2024",
+        "ISO/IEC 29100:2011",
+        "ISO privacy framework",
+        "ISO/IEC privacy framework"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:general-data-protection-regulation"
+        },
+        {
+          "@id": "kt:privacy-impact-assessment"
+        },
+        {
+          "@id": "kt:privacy-center"
+        },
+        {
+          "@id": "kt:shared-responsibility-model"
+        },
+        {
+          "@id": "kt:iso-iec-27001"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:iso-iec-27018"
+        },
+        {
+          "@id": "kt:iso-iec-27701"
+        }
+      ]
+    },
+    {
       "@id": "kt:it-governance",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "IT Governance",
