@@ -53089,6 +53089,91 @@
       ]
     },
     {
+      "@id": "kt:decomposed-metadata-types",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Decomposed Metadata Types",
+      "skos:definition": "The way a Salesforce DX project splits large metadata XML files into smaller files by subtype: always for custom objects and their translations, and by beta opt-in for permission sets, custom labels, sharing rules, workflows and external services.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Decomposed Metadata Types (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-decomposed-md-types.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce DX Project Structure and Source Format (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-file-format.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce DX Project Configuration (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-config.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "project convert source-behavior (Beta) (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_convert_source-behavior.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Multiple Package Directories (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-mpd.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce source format vs metadata format: what they are and why they matter",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://gearset.com/blog/salesforce-source-format-vs-metadata-format/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/decomposed-metadata-types.md",
+      "skos:altLabel": [
+        "metadata decomposition",
+        "sourceBehaviorOptions",
+        "project convert source-behavior",
+        "decomposed source format",
+        "decomposePermissionSetBeta2"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-dx"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:source-tracking"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:custom-objects"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:dependency-api",
       "@type": "kto:API",
       "skos:prefLabel": "Dependency API",
@@ -57629,6 +57714,9 @@
         },
         {
           "@id": "kt:metadata-string-replacement"
+        },
+        {
+          "@id": "kt:decomposed-metadata-types"
         }
       ],
       "kto:hasPart": [

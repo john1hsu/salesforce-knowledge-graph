@@ -8703,6 +8703,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/connect-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://purl.org/dc/terms/created> "2026-12-17" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2000/01/rdf-schema#label> "Decomposed Metadata Types" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#altLabel> "decomposePermissionSetBeta2" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#altLabel> "decomposed source format" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#altLabel> "metadata decomposition" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#altLabel> "project convert source-behavior" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#altLabel> "sourceBehaviorOptions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#definition> "The way a Salesforce DX project splits large metadata XML files into smaller files by subtype: always for custom objects and their translations, and by beta opt-in for permission sets, custom labels, sharing rules, workflows and external services." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#prefLabel> "Decomposed Metadata Types" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source-tracking> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/version-control-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/definition-of-done> <http://purl.org/dc/terms/created> "2026-12-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/definition-of-done> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/definition-of-done> <http://www.w3.org/2000/01/rdf-schema#label> "Definition of Done" .
@@ -24464,6 +24490,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> <http://www.w3.org/2004/02/skos/core#definition> "Salesforce's developer tooling for source-driven development across the app lifecycle: a local project kept in version control as the source of truth, worked on with Salesforce CLI, scratch orgs, a Dev Hub and packaging." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> <http://www.w3.org/2004/02/skos/core#prefLabel> "Salesforce DX" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/decomposed-metadata-types> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-center> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-string-replacement> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-dx> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-extensions-for-vs-code> .
@@ -36437,6 +36464,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s7> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/business-rules-engine/build-decisions-with-lookup-tables" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s1> <http://purl.org/dc/terms/title> "Decomposed Metadata Types (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-decomposed-md-types.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s2> <http://purl.org/dc/terms/title> "Salesforce DX Project Structure and Source Format (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-file-format.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s3> <http://purl.org/dc/terms/title> "Salesforce DX Project Configuration (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-config.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s4> <http://purl.org/dc/terms/title> "project convert source-behavior (Beta) (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_convert_source-behavior.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s5> <http://purl.org/dc/terms/title> "Multiple Package Directories (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-mpd.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s6> <http://purl.org/dc/terms/publisher> "Gearset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s6> <http://purl.org/dc/terms/title> "Salesforce source format vs metadata format: what they are and why they matter" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decomposed-metadata-types/s6> <https://schema.org/url> "https://gearset.com/blog/salesforce-source-format-vs-metadata-format/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/definition-of-done/s1> <http://purl.org/dc/terms/publisher> "Ken Schwaber and Jeff Sutherland (Scrum Guides)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/definition-of-done/s1> <http://purl.org/dc/terms/title> "The 2020 Scrum Guide" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/definition-of-done/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
