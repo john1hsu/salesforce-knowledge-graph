@@ -15657,6 +15657,43 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://purl.org/dc/terms/created> "2026-12-17" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2000/01/rdf-schema#label> "Lead Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Lead standard object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Lead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#altLabel> "LeadStatus" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Leads" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce lead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#definition> "The standard object that stores an unqualified prospect as one record holding both person and company details, with a Status picklist and conversion fields that link to the account, contact and opportunity it becomes." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#prefLabel> "Lead Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-lead-scoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/queues> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/web-to-lead> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s10> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s8> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s9> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#coveredBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-administrator-certification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#coveredBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud-consultant-certification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/business-processes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/assignment-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/legacy-named-credentials> <http://purl.org/dc/terms/created> "2026-11-19" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/legacy-named-credentials> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/legacy-named-credentials> <http://www.w3.org/2000/01/rdf-schema#label> "Legacy Named Credentials" .
@@ -43055,6 +43092,56 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-conversion/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-conversion/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-conversion/s6> <https://schema.org/url> "https://trailhead.salesforce.com/en/content/learn/modules/leads_opportunities_lightning_experience/create-and-convert-leads-lightning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s10> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s10> <http://purl.org/dc/terms/title> "Salesforce Certified Agentforce Sales Consultant Exam Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s10> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s10> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=005298976&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s1> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: Lead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-lead.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s2> <http://purl.org/dc/terms/title> "Salesforce Field Reference: Lead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/field-reference/references/field-reference/salesforce-field-reference-lead.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s3> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: LeadStatus" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_leadstatus.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s4> <http://purl.org/dc/terms/title> "Change Data Capture Developer Guide: Change Events for Lead Conversion" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-standard-objects-lead-conversion.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s5> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s5> <http://purl.org/dc/terms/title> "Considerations for Converting Leads" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sales.leads_notes.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s6> <http://purl.org/dc/terms/title> "Guidelines for Mapping Custom Lead Fields for Lead Conversion" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sales.customize_mapleads_guidelines.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s7> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s7> <http://purl.org/dc/terms/title> "Planning Your Leads Implementation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s7> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sales.leads_plan_implementation.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s8> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s8> <http://purl.org/dc/terms/title> "Track Prospects with Salesforce Leads" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s8> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s8> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/prospect-tracking-with-salesforce-leads-quick-look/track-prospects-with-salesforce-leads" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s9> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s9> <http://purl.org/dc/terms/title> "Salesforce Certified Platform Administrator Exam Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s9> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lead-object/s9> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=005298966&language=en_US&type=1" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/legacy-named-credentials/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/legacy-named-credentials/s1> <http://purl.org/dc/terms/title> "Understand Legacy Named Credentials" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/legacy-named-credentials/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

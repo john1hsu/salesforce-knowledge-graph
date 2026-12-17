@@ -38586,6 +38586,140 @@
       ]
     },
     {
+      "@id": "kt:lead-object",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Lead Object",
+      "skos:definition": "The standard object that stores an unqualified prospect as one record holding both person and company details, with a Status picklist and conversion fields that link to the account, contact and opportunity it becomes.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-17",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: Lead",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-lead.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Field Reference: Lead",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/field-reference/references/field-reference/salesforce-field-reference-lead.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: LeadStatus",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_leadstatus.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Change Data Capture Developer Guide: Change Events for Lead Conversion",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-standard-objects-lead-conversion.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Converting Leads",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sales.leads_notes.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Guidelines for Mapping Custom Lead Fields for Lead Conversion",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.customize_mapleads_guidelines.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Planning Your Leads Implementation",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sales.leads_plan_implementation.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Track Prospects with Salesforce Leads",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/prospect-tracking-with-salesforce-leads-quick-look/track-prospects-with-salesforce-leads",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certified Platform Administrator Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298966&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certified Agentforce Sales Consultant Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298976&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/lead-object.md",
+      "skos:altLabel": [
+        "Lead",
+        "Leads",
+        "Salesforce lead",
+        "Lead standard object",
+        "LeadStatus"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lead-conversion"
+        },
+        {
+          "@id": "kt:web-to-lead"
+        },
+        {
+          "@id": "kt:queues"
+        },
+        {
+          "@id": "kt:merge-records"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:einstein-lead-scoring"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:business-processes"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:assignment-rules"
+        },
+        {
+          "@id": "kt:campaigns-and-campaign-members"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:coveredBy": [
+        {
+          "@id": "kt:platform-administrator-certification"
+        },
+        {
+          "@id": "kt:sales-cloud-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:lookup-filters",
       "@type": "kto:Feature",
       "skos:prefLabel": "Lookup Filters",
