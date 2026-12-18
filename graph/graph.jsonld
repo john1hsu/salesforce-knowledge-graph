@@ -77076,6 +77076,85 @@
       ]
     },
     {
+      "@id": "kt:salesforce-for-outlook",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Salesforce for Outlook",
+      "skos:definition": "A retiring Windows desktop application that syncs contacts, events and tasks between Microsoft Outlook and Salesforce, adds Outlook emails to Salesforce records and shows related records in an Outlook side panel.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Getting Microsoft Outlook and Salesforce in Sync (Winter '27)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/sfo_getting_started_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce for Outlook (Retiring)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000199252",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Email and Calendar Integrations: Quick Look — Learn About Email and Calendar Integration Tools",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/email-and-calendar-integrations-quick-look/learn-about-email-and-calendar-integration-tools",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Every Salesforce Deadline Admins Can't Miss Before Summer '27",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/every-salesforce-deadline-admins-cant-miss-before-summer-27/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/integration/salesforce-for-outlook.md",
+      "skos:altLabel": [
+        "SFO",
+        "Salesforce for Outlook (Retiring)",
+        "Connect for Outlook"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-sync"
+        },
+        {
+          "@id": "kt:activity-data-model"
+        },
+        {
+          "@id": "kt:delegated-authentication"
+        },
+        {
+          "@id": "kt:login-ip-ranges-and-trusted-ip-ranges"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:outlook-integration"
+        },
+        {
+          "@id": "kt:einstein-activity-capture"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-hosted-mcp-servers",
       "@type": "kto:Feature",
       "skos:prefLabel": "Salesforce Hosted MCP Servers",

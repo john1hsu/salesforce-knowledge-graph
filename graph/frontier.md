@@ -7,15 +7,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dynamic-revenue-orchestrator` | `kt:product-catalog-management`, `kt:revenue-cloud` |
 | `kt:revenue-management-consultant-certification` | `kt:product-catalog-management`, `kt:revenue-cloud` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
-| `kt:salesforce-for-outlook` | `kt:lightning-sync`, `kt:outlook-integration` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-architecture-program` | `kt:salesforce-architecture-center` |
 | `kt:salesforce-administrator` | `kt:salesforce-ecosystem-roles` |
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
+| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -59,8 +58,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
@@ -79,8 +78,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
@@ -88,7 +87,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
-| `kt:open-cti` | `kt:canvas-apps` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:chatter` | `kt:post-to-chatter-action` |
@@ -98,6 +96,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:list-views` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
+| `kt:open-cti` | `kt:canvas-apps` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
