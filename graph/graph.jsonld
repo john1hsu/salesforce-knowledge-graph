@@ -88001,6 +88001,82 @@
       ]
     },
     {
+      "@id": "kt:e-government-act",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "E-Government Act of 2002",
+      "skos:definition": "The US federal law enacted on 17 December 2002 that created the Office of Electronic Government in OMB, set a framework for delivering government services online, and, through Section 208, requires agencies to run and publish privacy impact assessments before building or buying IT that handles identifiable information; its Title III is the original FISMA, so it underpins how agencies assess and approve Salesforce-based systems.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Public Law 107-347, E-Government Act of 2002",
+          "dcterms:publisher": "U.S. Government Publishing Office (govinfo)",
+          "schema:url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "M-03-22, OMB Guidance for Implementing the Privacy Provisions of the E-Government Act of 2002",
+          "dcterms:publisher": "Office of Management and Budget (archived)",
+          "schema:url": "https://georgewbush-whitehouse.archives.gov/omb/memoranda/m03-22.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Privacy Impact Assessments",
+          "dcterms:publisher": "Federal Privacy Council",
+          "schema:url": "https://www.fpc.gov/elements-of-federal-privacy-program/privacy-impact-assessments",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "E-Gov Act of 2002",
+          "dcterms:publisher": "Digital.gov (GSA)",
+          "schema:url": "https://digital.gov/resources/e-gov-act-of-2002",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Salesforce Platform (Cloud Environment) v.2 Privacy Impact Assessment",
+          "dcterms:publisher": "Consumer Financial Protection Bureau",
+          "schema:url": "https://files.consumerfinance.gov/f/documents/cfpb_salesforce-platform-cloud-environment_pia_2025-08.pdf",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/e-government-act.md",
+      "skos:altLabel": [
+        "E-Government Act",
+        "E-Gov Act",
+        "Public Law 107-347",
+        "Pub. L. 107-347",
+        "E-Government Act Section 208"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fedramp"
+        },
+        {
+          "@id": "kt:government-cloud-plus"
+        },
+        {
+          "@id": "kt:privacy-act-of-1974"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:fisma"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:privacy-impact-assessment"
+        }
+      ]
+    },
+    {
       "@id": "kt:en-301-549",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "EN 301 549",
