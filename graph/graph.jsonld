@@ -51591,6 +51591,98 @@
       ]
     },
     {
+      "@id": "kt:sql-for-crm-analytics",
+      "@type": "kto:Language",
+      "skos:prefLabel": "SQL for CRM Analytics",
+      "skos:definition": "The ANSI-style SQL dialect that CRM Analytics accepts alongside SAQL for querying its datasets, usable in a lens's Query Mode and through the Analytics REST Query API by setting the query language to SQL.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SQL vs SAQL (SQL for Analytics Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/bi-dev-guide-sql/guide/bi-sql-vs-saql.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Quick Start: Run Your First Query (SQL for Analytics Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/bi-dev-guide-sql/guide/bi-sql-quick-start.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SELECT Clause (SQL for Analytics Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/bi-dev-guide-sql/guide/bi-sql-select.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Date Functions (SQL for Analytics Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/bi-dev-guide-sql/guide/bi-sql-date-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "UNION Operator (SQL for Analytics Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/bi-dev-guide-sql/guide/bi-sql-union.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Query CRM Analytics Data with the Query API (CRM Analytics REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.bi_dev_guide_rest.meta/bi_dev_guide_rest/bi_rest_api_query_data.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/sql-for-crm-analytics.md",
+      "skos:altLabel": [
+        "SQL for Analytics",
+        "CRM Analytics SQL",
+        "Analytics SQL",
+        "Tableau CRM SQL"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:sql"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:saql"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:salesforce-analytics"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:saql"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:crm-analytics-rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:sql",
       "@type": "kto:Language",
       "skos:prefLabel": "SQL",
