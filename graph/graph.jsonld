@@ -33005,6 +33005,96 @@
       ]
     },
     {
+      "@id": "kt:einstein-work-summaries",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Work Summaries",
+      "skos:definition": "A generative AI Service Cloud feature, part of Einstein for Service, that drafts a summary, issue and resolution at the end of a voice call, messaging session, chat or email so service reps can review and save it to record fields.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get to Know the Future of Service and Generative AI",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-work-summaries-service/get-to-know-future-of-service-and-generative-ai",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Configure and Activate Work Summaries",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-work-summaries-service/configure-activate-work-summaries",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Einstein Work Summaries",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/customer-service-replies-and-work-summaries/set-up-einstein-work-summaries",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Setting Up Work Summaries",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.work_summaries_set_up.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Give Service Reps Access to Work Summaries",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=service.cc_generative_ai_work_summaries_give_agents_access.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Customize the Work Summaries for Enhanced Messaging Prompt Template",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=service.work_summaries_messaging_prompt_template.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-work-summaries.md",
+      "skos:altLabel": [
+        "Work Summaries",
+        "Service Work Summaries",
+        "Einstein Email Summaries",
+        "Conversation Catch-Up"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:generative-ai"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-case-classification"
+        },
+        {
+          "@id": "kt:salesforce-voice"
+        },
+        {
+          "@id": "kt:messaging-for-in-app-and-web"
+        },
+        {
+          "@id": "kt:lightning-service-console"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:prompt-builder"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-generative-ai-setup"
+        },
+        {
+          "@id": "kt:permission-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:generative-ai-audit-and-feedback-data",
       "@type": "kto:Feature",
       "skos:prefLabel": "Generative AI Audit and Feedback Data",
