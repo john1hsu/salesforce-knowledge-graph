@@ -67894,6 +67894,112 @@
       ]
     },
     {
+      "@id": "kt:privileged-access-management",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Privileged Access Management",
+      "skos:definition": "The identity-security discipline of controlling, limiting in time, and monitoring the accounts that can change systems or see their most sensitive data; in Salesforce it covers admins and users holding powers such as Modify All Data, View All Data and Manage Users, plus integration users.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Manage Privileged Users (Privileged User Responsibilities)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/privileged-user-responsibilities/manage-privileged-users",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prevent Privileged Access Vulnerabilities (Privileged User Responsibilities)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/privileged-user-responsibilities/prevent-privileged-access-vulnerabilities",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Hands-On With Permission Set Expiration",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/platform-app-builder-certification-maintenance-winter-23/get-hands-on-with-permission-set-expiration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "PermissionSetAssignment (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-permissionsetassignment.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Trust (Well-Architected Framework)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/well-architected/guide/trust.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Privileged Account Management for the Financial Services Sector",
+          "dcterms:publisher": "NIST National Cybersecurity Center of Excellence",
+          "schema:url": "https://www.nccoe.nist.gov/financial-services/privileged-account-management",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/identity/privileged-access-management.md",
+      "skos:altLabel": [
+        "PAM",
+        "privileged account management",
+        "privileged user management",
+        "admin access management"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:permission-set-groups"
+        },
+        {
+          "@id": "kt:view-all-and-modify-all-permissions"
+        },
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:separation-of-duties"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:account-takeover"
+        },
+        {
+          "@id": "kt:data-breach-risk"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multi-factor-authentication"
+        },
+        {
+          "@id": "kt:event-monitoring"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:zero-trust-architecture"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:user-access-policies"
+        }
+      ]
+    },
+    {
       "@id": "kt:proof-key-for-code-exchange",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Proof Key for Code Exchange (PKCE)",
