@@ -18871,6 +18871,92 @@
       ]
     },
     {
+      "@id": "kt:dynamic-revenue-orchestrator",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Dynamic Revenue Orchestrator",
+      "skos:definition": "The order-to-cash fulfillment engine of Agentforce Revenue Management. It decomposes a submitted order into technical fulfillment lines and generates an orchestration plan of steps (auto tasks, callouts, manual tasks, milestones, pauses) with dependencies, SLA jeopardy tracking and fallout handling.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore Order Orchestration (Dynamic Revenue Orchestrator Foundations)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/dynamic-revenue-orchestrator-foundations/explore-order-orchestration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover Order Decomposition (Dynamic Revenue Orchestrator Foundations)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/dynamic-revenue-orchestrator-foundations/discover-order-decomposition",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Define an Order Decomposition (Complex Order Decomposition and Orchestration with Revenue Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/complex-order-decomposition-and-orchestration-with-revenue-cloud/define-an-order-decomposition",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Configure and Execute a Simple Order Orchestration (Simple Order Orchestration with Revenue Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/simple-order-orchestration-with-revenue-cloud/configure-and-execute-a-simple-order-orchestration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Define Dependencies and Fulfillment Scenarios (Complex Order Decomposition and Orchestration with Revenue Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/complex-order-decomposition-and-orchestration-with-revenue-cloud/define-dependencies-and-fulfillment-scenarios",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Dynamic Revenue Orchestrator (DRO): Fulfillment Data Model",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/data-models/guide/dro-fulfillment.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+      "skos:altLabel": [
+        "DRO",
+        "Revenue Cloud order orchestration",
+        "order decomposition and orchestration",
+        "Agentforce Revenue Management order orchestration"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:revenue-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:orders"
+        },
+        {
+          "@id": "kt:quotes-and-quote-line-items"
+        },
+        {
+          "@id": "kt:queues"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:product-catalog-management"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:autolaunched-flow"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:flow-orchestrator"
+        }
+      ]
+    },
+    {
       "@id": "kt:education-cloud",
       "@type": "kto:Product",
       "skos:prefLabel": "Education Cloud",
