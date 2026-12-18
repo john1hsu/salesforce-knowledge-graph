@@ -35275,6 +35275,86 @@
       ]
     },
     {
+      "@id": "kt:campaign-influence",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Customizable Campaign Influence",
+      "skos:definition": "The Salesforce feature that attributes opportunity revenue to the campaigns that influenced it, storing one CampaignInfluence record per campaign, opportunity and model, with a Primary Campaign Source default model plus optional first-touch, last-touch, even-distribution and custom models.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Campaign Influence (implementation guide, Winter '27)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/campaign_influence_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: CampaignInfluence",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-campaigninfluence.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: CampaignInfluenceModel",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-campaigninfluencemodel.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Metadata API Developer Guide: CampaignInfluenceModel",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_campaigninfluencemodel.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/campaign-influence.md",
+      "skos:altLabel": [
+        "Campaign Influence",
+        "CampaignInfluence object",
+        "CampaignInfluenceModel",
+        "campaign influence models",
+        "Campaign Influence 1.0"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:campaigns-and-campaign-members"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:report-types"
+        },
+        {
+          "@id": "kt:salesforce-classic"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:contact-roles"
+        },
+        {
+          "@id": "kt:permission-set-licenses"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:campaigns-and-campaign-members",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "Campaigns and Campaign Members",

@@ -41,7 +41,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
-| `kt:campaign-influence` | `kt:campaigns-and-campaign-members` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
@@ -58,9 +57,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
+| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
@@ -77,10 +76,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
-| `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
+| `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
@@ -88,6 +86,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:action-launcher` | `kt:service-process-studio` |
+| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
