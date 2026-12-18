@@ -5328,6 +5328,99 @@
       ]
     },
     {
+      "@id": "kt:salesforce-administrator",
+      "@type": "kto:Role",
+      "skos:prefLabel": "Salesforce Administrator",
+      "skos:definition": "The operational Salesforce ecosystem role that builds and manages solutions on the Salesforce Platform with clicks-not-code configuration: it owns users, data, security, analytics and the org as a product, acting as the bridge between business needs and platform capabilities; the role is validated by the Platform Administrator credentials.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Admin Quick Look: Learn About the Salesforce Admin Role",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-admin-quick-look/learn-about-the-salesforce-admin-role",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Administrator Career Path",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/career-path/admin",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "What Is a Salesforce Admin?",
+          "dcterms:publisher": "Salesforce (Rebecca Saar)",
+          "schema:url": "https://www.salesforce.com/blog/what-is-a-salesforce-admin/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Essential Habits for Salesforce Admins: Learn About Admin Core Responsibilities",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/essential-habits-for-salesforce-admins/learn-about-admin-habits",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Introducing the New Salesforce Admin Skills Kit",
+          "dcterms:publisher": "Salesforce Admins (Gillian Bruce)",
+          "schema:url": "https://admin.salesforce.com/blog/2022/introducing-the-new-salesforce-admin-skills-kit",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Administrator Certification Prep: Get Started with Administrator Certification Prep",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/administrator-certification-prep-setup-and-objects/get-started-with-administrator-certification-prep",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Build Your Admin Skills: Project Management, Business Analysis, and Product Management",
+          "dcterms:publisher": "Salesforce Admins (Gillian Bruce)",
+          "schema:url": "https://admin.salesforce.com/blog/2023/build-your-admin-skills-project-management-business-analysis-and-product-management",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/salesforce-administrator.md",
+      "skos:altLabel": [
+        "Salesforce Admin",
+        "Salesforce admin role",
+        "Salesforce system administrator role"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-ecosystem-roles"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:platform-administrator-ii-certification"
+        },
+        {
+          "@id": "kt:business-analyst"
+        },
+        {
+          "@id": "kt:salesforce-architect"
+        },
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:data-management"
+        },
+        {
+          "@id": "kt:reports-and-dashboards"
+        },
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "kto:coveredBy": [
+        {
+          "@id": "kt:platform-administrator-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-architect",
       "@type": "kto:Role",
       "skos:prefLabel": "Salesforce Architect",
