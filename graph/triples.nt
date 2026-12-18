@@ -12568,6 +12568,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/first-generation-managed-packages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#replacedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/second-generation-managed-packages> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/first-generation-managed-packages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/first-generation-managed-packages> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://purl.org/dc/terms/created> "2026-12-18" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2000/01/rdf-schema#label> "Fiscal Years" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#altLabel> "FiscalYearSettings" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#altLabel> "Period object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#altLabel> "custom fiscal years" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#altLabel> "fiscal periods" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#altLabel> "fiscal year settings" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#altLabel> "standard fiscal year" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#definition> "The org-level setting that defines how Salesforce divides time into fiscal years, quarters and periods, either as a standard Gregorian-based year with a chosen start month or as custom fiscal years, stored in the FiscalYearSettings and Period objects and used by reporting, forecasting, SOQL and CRM Analytics." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fiscal Years" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/date-and-date-time-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/reports-and-dashboards> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sql-for-crm-analytics> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/collaborative-forecasts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/crm-analytics> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/fiscal-years> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/fisma> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/fisma> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/fisma> <http://www.w3.org/2000/01/rdf-schema#label> "FISMA" .
@@ -41104,6 +41131,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/first-generation-managed-packages/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/first-generation-managed-packages/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/first-generation-managed-packages/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/cumulusci-for-managed-packages/create-a-packaging-org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s1> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s1> <http://purl.org/dc/terms/title> "Customize Company-Wide Org Settings: Configure Regional Settings (Trailhead)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/company_wide_org_settings/org_settings_regional" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s2> <http://purl.org/dc/terms/title> "FiscalYearSettings — Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-fiscalyearsettings.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s3> <http://purl.org/dc/terms/title> "Period — Object Reference for the Salesforce Platform" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-period.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s4> <http://purl.org/dc/terms/title> "Date Formats and Date Literals in WHERE — SOQL and SOSL Reference" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_dateformats.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s5> <http://purl.org/dc/terms/title> "Date Functions — SOQL and SOSL Reference" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_date_functions.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s6> <http://purl.org/dc/terms/title> "Group by a Custom Fiscal Year — CRM Analytics SAQL Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fiscal-years/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-cfy.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fisma/s1> <http://purl.org/dc/terms/publisher> "Cybersecurity and Infrastructure Security Agency (CISA)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fisma/s1> <http://purl.org/dc/terms/title> "Federal Information Security Modernization Act" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/fisma/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

@@ -39675,6 +39675,92 @@
       ]
     },
     {
+      "@id": "kt:fiscal-years",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Fiscal Years",
+      "skos:definition": "The org-level setting that defines how Salesforce divides time into fiscal years, quarters and periods, either as a standard Gregorian-based year with a chosen start month or as custom fiscal years, stored in the FiscalYearSettings and Period objects and used by reporting, forecasting, SOQL and CRM Analytics.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Customize Company-Wide Org Settings: Configure Regional Settings (Trailhead)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/company_wide_org_settings/org_settings_regional",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "FiscalYearSettings — Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-fiscalyearsettings.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Period — Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-period.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Date Formats and Date Literals in WHERE — SOQL and SOSL Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_dateformats.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Date Functions — SOQL and SOSL Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_date_functions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Group by a Custom Fiscal Year — CRM Analytics SAQL Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/bi-dev-guide-saql/guide/bi-saql-cfy.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/fiscal-years.md",
+      "skos:altLabel": [
+        "fiscal year settings",
+        "custom fiscal years",
+        "standard fiscal year",
+        "FiscalYearSettings",
+        "Period object",
+        "fiscal periods"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:date-and-date-time-fields"
+        },
+        {
+          "@id": "kt:reports-and-dashboards"
+        },
+        {
+          "@id": "kt:sql-for-crm-analytics"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:collaborative-forecasts"
+        },
+        {
+          "@id": "kt:crm-analytics"
+        }
+      ]
+    },
+    {
       "@id": "kt:formula-field-compile-size-limit",
       "@type": "kto:Limit",
       "skos:prefLabel": "Formula Field Compile Size Limit",
