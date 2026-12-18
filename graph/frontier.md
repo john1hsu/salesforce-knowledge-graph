@@ -78,15 +78,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:auth-token-class` | `kt:third-party-account-links` |
-| `kt:configurable-self-registration` | `kt:contactless-users` |
-| `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
+| `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:chatter` | `kt:post-to-chatter-action` |
+| `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
+| `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:custom-buttons-and-links` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
@@ -95,6 +94,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:github-actions` | `kt:jenkins` |
 | `kt:list-views` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
+| `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |

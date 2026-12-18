@@ -65437,6 +65437,108 @@
       ]
     },
     {
+      "@id": "kt:microsoft-entra-id",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Microsoft Entra ID",
+      "skos:definition": "Microsoft's cloud identity and access management service, formerly Azure Active Directory; in Salesforce projects it most often acts as the SAML identity provider for single sign-on and as the source system that provisions and updates Salesforce users.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "New name for Azure Active Directory",
+          "dcterms:publisher": "Microsoft Learn",
+          "schema:url": "https://learn.microsoft.com/en-us/entra/fundamentals/new-name",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Tutorial: Microsoft Entra single sign-on (SSO) integration with Salesforce",
+          "dcterms:publisher": "Microsoft Learn",
+          "schema:url": "https://learn.microsoft.com/en-us/entra/identity/saas-apps/salesforce-tutorial",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Tutorial: Configure Salesforce for automatic user provisioning",
+          "dcterms:publisher": "Microsoft Learn",
+          "schema:url": "https://learn.microsoft.com/sk-sk/entra/identity/saas-apps/salesforce-provisioning-tutorial",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Set Up Single Sign-On for Your Internal Users (User Authentication module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_sso",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "login() (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_login.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Discover What's New with Platform Integration for Winter '27",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/de/content/learn/modules/salesforce-architect-certification-maintenance-winter-27/discover-whats-new-with-platform-integration-for-winter-27",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/identity/microsoft-entra-id.md",
+      "skos:altLabel": [
+        "Entra ID",
+        "Azure Active Directory",
+        "Azure AD",
+        "AAD",
+        "ME-ID",
+        "Microsoft Entra"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:federation-id"
+        },
+        {
+          "@id": "kt:just-in-time-provisioning"
+        },
+        {
+          "@id": "kt:user-provisioning"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        },
+        {
+          "@id": "kt:identity-connect"
+        },
+        {
+          "@id": "kt:microsoft-graph"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:saml-2-0"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:my-domain"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:mobile-app-security-policies",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Mobile App Security Policies",
