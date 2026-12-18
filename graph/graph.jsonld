@@ -31713,6 +31713,108 @@
       ]
     },
     {
+      "@id": "kt:einstein-behavior-scoring",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Behavior Scoring",
+      "skos:definition": "A machine learning feature of Marketing Cloud Account Engagement (formerly Pardot) that gives each prospect a 0 to 100 score for how ready to buy their engagement makes them look, with positive and negative reasons for the score.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Einstein Behavior Scoring",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=pardot_einstein_behavior_scoring.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Behavior Scoring",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=pardot_einstein_behavior_scoring_considerations.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How Behavior Scoring Works",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=pardot_einstein_behavior_score_how_it_works.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enable Einstein Behavior Scoring",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.pardot_einstein_behavior_scoring_setup.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Einstein Behavior and Lead Scoring Overview",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lead-scoring-and-grading-in-account-engagement/einstein-scoring-in-account-engagement",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Machine Learning Driven Sales and Marketing for Everyone with Einstein Behavior Scoring (Part 1)",
+          "dcterms:publisher": "Salesforce Engineering Blog",
+          "schema:url": "https://engineering.salesforce.com/machine-learning-driven-sales-and-marketing-for-everyone-with-einstein-behavior-scoring-part-1-afdb76a5a480/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Einstein Behavior Scoring Dashboard for B2B Marketing Analytics",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.pardot_b2bma_einstein_behavior_scoring_dashboard.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-behavior-scoring.md",
+      "skos:altLabel": [
+        "Einstein Behavior Score",
+        "Pardot Einstein Behavior Scoring",
+        "Behavior Score"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        },
+        {
+          "@id": "kt:machine-learning"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-lead-scoring"
+        },
+        {
+          "@id": "kt:einstein-engagement-scoring"
+        },
+        {
+          "@id": "kt:einstein-opportunity-scoring"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:engagement-studio"
+        },
+        {
+          "@id": "kt:b2b-marketing-analytics"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:prospect-scoring-and-grading"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-bots",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Bots",
