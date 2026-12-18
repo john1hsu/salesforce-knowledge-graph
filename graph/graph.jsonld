@@ -19179,6 +19179,101 @@
       ]
     },
     {
+      "@id": "kt:energy-and-utilities-cloud",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Energy and Utilities Cloud",
+      "skos:definition": "Salesforce's industry cloud for electric, gas and water utilities and energy retailers, which adds a utility data model (premises, service points, billing accounts, service agreements, outages and programs), a contact-center console, self-service and contractor portals, and clean energy program management to the Salesforce platform.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Energy and Utilities Cloud Standard Objects (Energy and Utilities Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.eu_developer_guide.meta/eu_developer_guide/eu_objects_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ServicePoint (Energy and Utilities Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.eu_developer_guide.meta/eu_developer_guide/sforce_api_objects_servicepoint.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tackle Industry Challenges with Salesforce (Energy & Utilities Cloud Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/energy-utilities-cloud-basics/tackle-industry-challenges-with-salesforce",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Manage Programs and Operations Efficiently (Energy & Utilities Cloud Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/energy-utilities-cloud-basics/manage-programs-and-operations-efficiently",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover How Data Integration Enhances Energy & Utilities Cloud Operations",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/legacy-data-systems-integration-for-utility-admins/discover-how-data-integration-enhances-energy-utilities-cloud-operations",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Announces Clean Energy Program Management to Help Utilities Build a Sustainable Future",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/uk/news/stories/salesforce-announces-clean-energy-program-management-to-help-utilities-build-a-sustainable-future/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/energy-and-utilities-cloud.md",
+      "skos:altLabel": [
+        "Energy & Utilities Cloud",
+        "E&U Cloud",
+        "Salesforce Energy and Utilities Cloud",
+        "Clean Energy Program Management"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-industries"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:field-service"
+        },
+        {
+          "@id": "kt:net-zero-cloud"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:omnistudio"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:identity-verification"
+        }
+      ]
+    },
+    {
       "@id": "kt:engagement-studio",
       "@type": "kto:Feature",
       "skos:prefLabel": "Engagement Studio",

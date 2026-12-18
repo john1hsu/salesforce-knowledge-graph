@@ -22,8 +22,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
-| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
+| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
@@ -60,8 +60,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
-| `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
@@ -78,15 +78,15 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
-| `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:action-launcher` | `kt:service-process-studio` |
