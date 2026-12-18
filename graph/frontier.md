@@ -4,14 +4,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:revenue-management-consultant-certification` | `kt:product-catalog-management`, `kt:revenue-cloud` |
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:salesforce-administrator` | `kt:salesforce-ecosystem-roles` |
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
-| `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
+| `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -21,8 +20,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
-| `kt:ui-api` | `kt:field-dependencies` |
 | `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:einstein-behavior-scoring` | `kt:einstein-lead-scoring` |
@@ -46,9 +45,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:trusted-urls-for-redirects` | `kt:open-redirect` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
-| `kt:trusted-urls-for-redirects` | `kt:open-redirect` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |

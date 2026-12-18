@@ -23118,6 +23118,91 @@
       ]
     },
     {
+      "@id": "kt:revenue-management-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Revenue Management Consultant Certification",
+      "skos:definition": "Salesforce's consultant-level credential (formerly Revenue Cloud Consultant) for practitioners who design and implement Agentforce Revenue Management on core across the product-to-cash lifecycle; launched in September 2025 as a 60-question, 105-minute exam with a 62% passing score.",
+      "kto:domain": "clouds-and-products",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Revenue Management Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/revenuemanagementconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare for Your Salesforce Revenue Management Consultant Certification",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-salesforce-revenue-cloud-consultant-exam",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Maintain Your Revenue Management Consultant Certification (Summer '26)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/revenue-management-consultant-certification-maintenance-summer-26/maintain-your-revenue-management-consultant-certification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Why the Salesforce Certified Revenue Cloud Consultant Certification is Next Level",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/revenue-cloud-consultant-certification/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Certification - Consultant Overview",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/consultantoverview",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Launches New Revenue Cloud Consultant Certification: What You Need to Know",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforce-launches-new-revenue-cloud-consultant-certification-what-you-need-to-know/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/clouds-and-products/revenue-management-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Revenue Management Consultant",
+        "Revenue Cloud Consultant Certification",
+        "Salesforce Certified Revenue Cloud Consultant",
+        "Rev-Con-201"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:revenue-cloud"
+        },
+        {
+          "@id": "kt:product-configurator"
+        },
+        {
+          "@id": "kt:product-catalog-management"
+        },
+        {
+          "@id": "kt:salesforce-pricing"
+        },
+        {
+          "@id": "kt:dynamic-revenue-orchestrator"
+        },
+        {
+          "@id": "kt:omnistudio-consultant-certification"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:salesforce-cpq"
+        }
+      ]
+    },
+    {
       "@id": "kt:sales-cloud-consultant-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Agentforce Sales Consultant Certification",
