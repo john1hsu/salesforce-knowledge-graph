@@ -13889,6 +13889,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/get-records-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/get-records-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/get-records-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://purl.org/dc/terms/created> "2026-12-18" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2000/01/rdf-schema#label> "GitHub Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#altLabel> "GitHub Actions CI" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#altLabel> "GitHub Actions workflows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#altLabel> "GitHub workflow YAML" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-integration-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#definition> "GitHub's built-in automation service, which runs YAML-defined workflows of jobs and steps on runners when repository events occur; Salesforce teams use it as a hosted CI server that installs Salesforce CLI, authorizes an org headlessly from repository secrets, and validates, tests and scans changes on every pull request." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#prefLabel> "GitHub Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apexguru> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/jenkins> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-orgs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/version-control-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-center> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/jwt-bearer-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/code-analyzer> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/go-live-readiness-assessment> <http://purl.org/dc/terms/created> "2026-11-25" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/go-live-readiness-assessment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/go-live-readiness-assessment> <http://www.w3.org/2000/01/rdf-schema#label> "Go-Live Readiness Assessment" .
@@ -42363,6 +42389,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/get-records-element/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/get-records-element/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/get-records-element/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/ai/loan-agent/guide/create-flow-element-to-get-contact-id.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> <http://purl.org/dc/terms/title> "Authenticate a Salesforce Org for GitHub Actions (Salesforce Code Analyzer)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/authenticate-sforg.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s2> <http://purl.org/dc/terms/title> "Set Up Continuous Integration for Your Salesforce Projects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s2> <https://schema.org/url> "https://developer.salesforce.com/blogs/2022/01/set-up-continuous-integration-for-your-salesforce-projects.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s3> <http://purl.org/dc/terms/publisher> "GitHub" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s3> <http://purl.org/dc/terms/title> "About workflows (GitHub Docs)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s3> <https://schema.org/url> "https://docs.github.com/en/enterprise-server@3.13/actions/concepts/workflows-and-actions/about-workflows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s4> <http://purl.org/dc/terms/publisher> "GitHub" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s4> <http://purl.org/dc/terms/title> "Workflow syntax for GitHub Actions (GitHub Docs)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s4> <https://schema.org/url> "https://docs.github.com/en/enterprise-server%40latest/actions/reference/workflow-syntax-for-github-actions" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/go-live-readiness-assessment/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/go-live-readiness-assessment/s1> <http://purl.org/dc/terms/title> "Prepare to Launch (B2C Commerce Site Readiness Assessment)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/go-live-readiness-assessment/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

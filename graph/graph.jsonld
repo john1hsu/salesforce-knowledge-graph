@@ -56008,6 +56008,91 @@
       ]
     },
     {
+      "@id": "kt:github-actions",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "GitHub Actions",
+      "skos:definition": "GitHub's built-in automation service, which runs YAML-defined workflows of jobs and steps on runners when repository events occur; Salesforce teams use it as a hosted CI server that installs Salesforce CLI, authorizes an org headlessly from repository secrets, and validates, tests and scans changes on every pull request.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Authenticate a Salesforce Org for GitHub Actions (Salesforce Code Analyzer)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/authenticate-sforg.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Continuous Integration for Your Salesforce Projects",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/01/set-up-continuous-integration-for-your-salesforce-projects.html",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "About workflows (GitHub Docs)",
+          "dcterms:publisher": "GitHub",
+          "schema:url": "https://docs.github.com/en/enterprise-server@3.13/actions/concepts/workflows-and-actions/about-workflows",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Workflow syntax for GitHub Actions (GitHub Docs)",
+          "dcterms:publisher": "GitHub",
+          "schema:url": "https://docs.github.com/en/enterprise-server%40latest/actions/reference/workflow-syntax-for-github-actions",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/github-actions.md",
+      "skos:altLabel": [
+        "GitHub Actions workflows",
+        "GitHub Actions CI",
+        "GitHub workflow YAML"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:jenkins"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        },
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:apexguru"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-cli"
+        },
+        {
+          "@id": "kt:jwt-bearer-flow"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ]
+    },
+    {
       "@id": "kt:install-request-approvals",
       "@type": "kto:Feature",
       "skos:prefLabel": "Install Request Approvals",
