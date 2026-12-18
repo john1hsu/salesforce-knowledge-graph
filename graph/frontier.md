@@ -21,8 +21,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
-| `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
+| `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
@@ -39,10 +39,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:service-territories` | `kt:operating-hours` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:e-government-act` | `kt:privacy-impact-assessment` |
@@ -51,8 +51,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:trusted-urls-for-redirects` | `kt:open-redirect` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
@@ -92,6 +92,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
+| `kt:github-actions` | `kt:jenkins` |
 | `kt:list-views` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:open-cti` | `kt:canvas-apps` |

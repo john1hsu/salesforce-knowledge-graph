@@ -55273,6 +55273,92 @@
       ]
     },
     {
+      "@id": "kt:jenkins",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Jenkins",
+      "skos:definition": "An open-source, self-hosted automation server whose Pipeline plugins let teams define build, test and deploy stages as code in a Jenkinsfile; Salesforce documents a reference Jenkins pipeline that drives Salesforce CLI to test changes in scratch orgs and build package versions.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Configure Your Environment for Jenkins (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ci-jenkins-config-env.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Jenkinsfile Walkthrough (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ci-jenkins-sample-walkthrough.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sample Jenkinsfile (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ci-jenkins-code.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Pipeline (Jenkins User Handbook)",
+          "dcterms:publisher": "Jenkins project",
+          "schema:url": "https://www.jenkins.io/doc/book/pipeline/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/jenkins.md",
+      "skos:altLabel": [
+        "Jenkins CI",
+        "Jenkins Pipeline",
+        "Jenkinsfile",
+        "Jenkins automation server"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:scratch-orgs"
+        },
+        {
+          "@id": "kt:dev-hub"
+        },
+        {
+          "@id": "kt:github-actions"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:forceignore-file"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-cli"
+        },
+        {
+          "@id": "kt:jwt-bearer-flow"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:unlocked-packages"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ]
+    },
+    {
       "@id": "kt:license-management-app",
       "@type": "kto:Tool",
       "skos:prefLabel": "License Management App",
