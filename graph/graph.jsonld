@@ -32820,6 +32820,98 @@
       ]
     },
     {
+      "@id": "kt:machine-learning",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Machine Learning",
+      "skos:definition": "The branch of artificial intelligence in which systems learn patterns from historical data to make predictions, instead of following hand-written rules; in Salesforce it powers predictive features such as Einstein Discovery and the no-code predictive models built in Data 360 AI Models (formerly Einstein Studio).",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Turn Data into Models (Artificial Intelligence Fundamentals)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/artificial-intelligence-fundamentals/turn-data-into-models",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore Machine Learning Predictions (Machine Learning Predictions Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/machine-learning-predictions-quick-look/explore-machine-learning-predictions",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Machine Learning (ML) - Glossary",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/glossary/term/ml",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Machine Learning and Random Forest Classification",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/12/machine-learning-and-random-forest-classification",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Build a Predictive Model in Model Builder (Predictive Outputs from Model Builder)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/predictive-outputs-from-model-builder/build-a-predictive-model-in-model-builder",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Einstein Discovery (Einstein Discovery Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-discovery-basics/get-to-know-einstein-discovery",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/machine-learning.md",
+      "skos:altLabel": [
+        "ML",
+        "predictive machine learning",
+        "supervised learning",
+        "unsupervised learning"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:artificial-intelligence"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-prediction-builder"
+        },
+        {
+          "@id": "kt:generative-ai"
+        },
+        {
+          "@id": "kt:einstein-case-classification"
+        },
+        {
+          "@id": "kt:einstein-lead-scoring"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:artificial-intelligence"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:einstein-discovery"
+        },
+        {
+          "@id": "kt:ai-models"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:natural-language-processing"
+        }
+      ]
+    },
+    {
       "@id": "kt:model-context-protocol-in-agentforce",
       "@type": "kto:Feature",
       "skos:prefLabel": "MCP for Agentforce",
