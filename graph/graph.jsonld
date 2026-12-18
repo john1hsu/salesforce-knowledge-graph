@@ -10381,6 +10381,99 @@
       ]
     },
     {
+      "@id": "kt:display-text-and-image-screen-components",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Display Text and Display Image Screen Components",
+      "skos:definition": "Two standard screen flow components for showing content rather than collecting it: Display Text renders rich, merge-field-driven text (and inline images), and Display Image renders a .png or .jpg static resource with optional size, alignment, CSS and alt text.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Display Text Screen Output Component",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.flow_ref_elements_screencmp_display_text.htm&language=en&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Display Image Screen Input Component",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.flow_ref_elements_screencmp_display_image.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Standard Flow Screen Components",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.flow_ref_elements_screencmp.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Build a No-Code Image Component With Flow Builder",
+          "dcterms:publisher": "Salesforce Admins Blog (LeeAnne Rimel)",
+          "schema:url": "https://admin.salesforce.com/blog/2019/build-a-no-code-image-component-with-flow-builder",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Improve Screens: Buttons, Layouts, and Data Quality",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/screen-flows/improve-the-look-and-feel-of-your-screens",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Meet the Flow Message Screen Component (and Why You'll Use It Everywhere)",
+          "dcterms:publisher": "Salesforce Ben (Christine Marshall)",
+          "schema:url": "https://www.salesforceben.com/meet-the-flow-message-screen-component-and-why-youll-use-it-everywhere/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/display-text-and-image-screen-components.md",
+      "skos:altLabel": [
+        "Display Text component",
+        "Display Image component",
+        "flow Display Text",
+        "flow Display Image",
+        "screen flow text and images"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:reactive-screen-components"
+        },
+        {
+          "@id": "kt:flow-screen-sections-and-columns"
+        },
+        {
+          "@id": "kt:flow-screen-component-visibility"
+        },
+        {
+          "@id": "kt:flow-formula-resources"
+        },
+        {
+          "@id": "kt:message-screen-component"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:static-resources"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:custom-flow-screen-components"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-next-best-action",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Next Best Action",
@@ -16429,6 +16522,9 @@
         },
         {
           "@id": "kt:flow-screen-input-validation"
+        },
+        {
+          "@id": "kt:display-text-and-image-screen-components"
         }
       ],
       "kto:integratesWith": [
