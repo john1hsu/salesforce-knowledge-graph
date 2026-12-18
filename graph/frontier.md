@@ -12,8 +12,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -40,8 +40,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
-| `kt:service-territories` | `kt:operating-hours` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
+| `kt:service-territories` | `kt:operating-hours` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
@@ -54,8 +54,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |

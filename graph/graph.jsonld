@@ -82782,6 +82782,81 @@
       ]
     },
     {
+      "@id": "kt:maximum-transaction-execution-time",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Maximum Transaction Execution Time",
+      "skos:definition": "The per-transaction Apex governor that caps the elapsed (wall-clock) run time of any single Apex transaction at 10 minutes, for both synchronous and asynchronous Apex; unlike the CPU time limit it counts database and callout waits.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Reference Guide, Winter '27, API 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_gov_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Script Limits, Begone!",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2013/09/script-limits-begone",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Concurrent Long-Running Apex Limit Event Type (Object Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_eventlogfile_concurrentlongrunningapexlimit.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Concurrency unit (Trailhead module: App Development Without Limits)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-concurrency",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/maximum-transaction-execution-time.md",
+      "skos:altLabel": [
+        "maximum execution time for each Apex transaction",
+        "Apex transaction timeout",
+        "10-minute transaction timeout",
+        "long-running transaction timeout"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-cpu-time-limit"
+        },
+        {
+          "@id": "kt:concurrent-long-running-apex-limit"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:batch-apex"
+        },
+        {
+          "@id": "kt:asynchronous-apex"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:apex-cpu-time-limit"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multitenancy"
+        }
+      ]
+    },
+    {
       "@id": "kt:metadata-driven-architecture",
       "@type": "kto:Concept",
       "skos:prefLabel": "Metadata-Driven Architecture",

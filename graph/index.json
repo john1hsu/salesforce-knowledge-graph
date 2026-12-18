@@ -15571,6 +15571,28 @@
     ]
   },
   {
+    "id": "kt:maximum-transaction-execution-time",
+    "title": "Maximum Transaction Execution Time",
+    "aliases": [
+      "maximum execution time for each Apex transaction",
+      "Apex transaction timeout",
+      "10-minute transaction timeout",
+      "long-running transaction timeout"
+    ],
+    "type": "Limit",
+    "domain": "platform-architecture",
+    "file": "articles/platform-architecture/maximum-transaction-execution-time.md",
+    "created": "2026-12-18",
+    "release": "Winter '27",
+    "status": "current",
+    "source_urls": [
+      "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_gov_limits.htm",
+      "https://developer.salesforce.com/blogs/engineering/2013/09/script-limits-begone",
+      "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_eventlogfile_concurrentlongrunningapexlimit.htm",
+      "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-concurrency"
+    ]
+  },
+  {
     "id": "kt:merge-records",
     "title": "Merge Records",
     "aliases": [

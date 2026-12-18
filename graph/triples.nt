@@ -17807,6 +17807,30 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://purl.org/dc/terms/created> "2026-12-18" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2000/01/rdf-schema#label> "Maximum Transaction Execution Time" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#altLabel> "10-minute transaction timeout" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex transaction timeout" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#altLabel> "long-running transaction timeout" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#altLabel> "maximum execution time for each Apex transaction" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#definition> "The per-transaction Apex governor that caps the elapsed (wall-clock) run time of any single Apex transaction at 10 minutes, for both synchronous and asynchronous Apex; unlike the CPU time limit it counts database and callout waits." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#prefLabel> "Maximum Transaction Execution Time" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/asynchronous-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-long-running-apex-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/multitenancy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/maximum-transaction-execution-time> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://purl.org/dc/terms/created> "2026-12-05" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/merge-records> <http://www.w3.org/2000/01/rdf-schema#label> "Merge Records" .
@@ -46118,6 +46142,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mass-transfer-records/s7> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.admin_divisionchange.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s1> <http://purl.org/dc/terms/title> "Execution Governors and Limits (Apex Reference Guide, Winter '27, API 68.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_gov_limits.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s2> <http://purl.org/dc/terms/title> "Script Limits, Begone!" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s2> <https://schema.org/url> "https://developer.salesforce.com/blogs/engineering/2013/09/script-limits-begone" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s3> <http://purl.org/dc/terms/title> "Concurrent Long-Running Apex Limit Event Type (Object Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_eventlogfile_concurrentlongrunningapexlimit.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s4> <http://purl.org/dc/terms/title> "Concurrency unit (Trailhead module: App Development Without Limits)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/maximum-transaction-execution-time/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-concurrency" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://purl.org/dc/terms/title> "Merging Records — Apex Developer Guide" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/merge-records/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
