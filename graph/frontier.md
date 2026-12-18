@@ -53,8 +53,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
+| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
@@ -64,10 +65,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:notes-and-attachments` | `kt:content-document-model` |
-| `kt:privacy-act-of-1974` | `kt:e-government-act` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
+| `kt:privacy-act-of-1974` | `kt:e-government-act` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
@@ -94,6 +94,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
+| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

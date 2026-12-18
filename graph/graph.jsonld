@@ -98300,6 +98300,87 @@
       ]
     },
     {
+      "@id": "kt:file-upload-and-download-security",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "File Upload and Download Security",
+      "skos:definition": "The Setup page where admins choose, per file type, whether Salesforce forces files to download, renders them in the browser, or uses a hybrid of the two, and optionally blocks HTML-type uploads as attachments and documents.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Configure File Upload and Download Security Settings",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=experience.admin_files_type_security.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Salesforce Files Sync (implementation guide, PDF)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_file_sync_impl_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Secure Coding Guide: Platform Security FAQs",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.secure_coding_guide.meta/secure_coding_guide/secure_coding_platform_securityFAQs.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "File Upload Cheat Sheet",
+          "dcterms:publisher": "OWASP Cheat Sheet Series",
+          "schema:url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "CWE-434: Unrestricted Upload of File with Dangerous Type",
+          "dcterms:publisher": "MITRE",
+          "schema:url": "https://cwe.mitre.org/data/definitions/434",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/file-upload-and-download-security.md",
+      "skos:altLabel": [
+        "File Upload and Download Security Settings",
+        "file download behavior",
+        "Don't allow HTML uploads as attachments or document records"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:secure-coding"
+        },
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:content-document-model"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:email-templates"
+        },
+        {
+          "@id": "kt:content-security-policy"
+        },
+        {
+          "@id": "kt:file-upload-screen-component"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:cross-site-scripting"
+        },
+        {
+          "@id": "kt:unrestricted-file-upload"
+        }
+      ]
+    },
+    {
       "@id": "kt:guest-user-record-access",
       "@type": "kto:SecurityControl",
       "skos:prefLabel": "Guest User Record Access",
