@@ -37229,6 +37229,98 @@
       ]
     },
     {
+      "@id": "kt:custom-buttons-and-links",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Custom Buttons and Links",
+      "skos:definition": "Admin-defined buttons and links on an object that open a URL or a Visualforce page from a record detail page, related list or list view, using merge fields to pass record data; placed through page layouts and, in Lightning Experience, shown as actions.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Customize Buttons and Links (Lightning Experience Customization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_customization/lex_customization_buttons_links",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Define Custom Buttons and Links to Visualforce Pages",
+          "dcterms:publisher": "Salesforce Developers (Visualforce Developer Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.pages.meta/pages/pages_controller_define_custom_buttons.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use Quick Actions, Custom Buttons, or Apex (JavaScript Button Alternatives)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/modules/lex_javascript_button_migration/units/javascript_button_alternatives",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Embrace Lightning and Leave JavaScript Buttons Behind",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/modules/lex_javascript_button_migration/units/lex_javascript_button_migration_intro",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/custom-buttons-and-links.md",
+      "skos:altLabel": [
+        "custom button",
+        "custom link",
+        "detail page button",
+        "detail page link",
+        "list button",
+        "URL button",
+        "WebLink",
+        "JavaScript buttons"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:page-layouts"
+        },
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:dynamic-forms"
+        },
+        {
+          "@id": "kt:bulk-screen-flows-from-list-views"
+        },
+        {
+          "@id": "kt:formula-fields"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:quick-actions"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:page-layouts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:lightning-web-security"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:visualforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:custom-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Custom Fields",
@@ -41686,6 +41778,9 @@
         },
         {
           "@id": "kt:compact-layouts"
+        },
+        {
+          "@id": "kt:custom-buttons-and-links"
         }
       ],
       "kto:configuredVia": [

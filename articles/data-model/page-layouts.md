@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:metadata-driven-architecture]
-related: [kt:record-types, kt:profiles, kt:business-processes, kt:lightning-app-builder, kt:compact-layouts]
+related: [kt:record-types, kt:profiles, kt:business-processes, kt:lightning-app-builder, kt:compact-layouts, kt:custom-buttons-and-links]
 relations:
   - {predicate: configuredVia, object: kt:metadata-api}
   - {predicate: contrastsWith, object: kt:field-level-security}
