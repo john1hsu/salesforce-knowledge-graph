@@ -34,7 +34,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:soql-for-loops` | `kt:apex-heap-size-limit` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:sql-for-crm-analytics` | `kt:saql` |
 | `kt:fiscal-years` | `kt:date-and-date-time-fields` |
@@ -82,8 +81,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:database-querylocator` | `kt:apex-custom-iterators` |
-| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
@@ -92,6 +89,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:custom-buttons-and-links` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
+| `kt:database-querylocator` | `kt:apex-custom-iterators` |
+| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:list-views` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |

@@ -50438,6 +50438,86 @@
       ]
     },
     {
+      "@id": "kt:soql-for-loops",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "SOQL For Loops",
+      "skos:definition": "An Apex for-loop form that iterates directly over a SOQL query, either one sObject at a time or in lists of 200, fetching rows in chunks through query and queryMore so large result sets don't blow the heap limit; the list form is the recommended pattern when the loop body performs DML.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-18",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SOQL For Loops (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_loops_for_SOQL.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Working with Very Large SOQL Queries (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_SOQL_VLSQ.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Cursors (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_cursors.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/development/soql-for-loops.md",
+      "skos:altLabel": [
+        "SOQL for loop",
+        "SOQL query for loop",
+        "list-batch SOQL for loop",
+        "Apex SOQL loop"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:static-soql"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:bulkification"
+        },
+        {
+          "@id": "kt:apex-dml"
+        },
+        {
+          "@id": "kt:apex-cursors"
+        },
+        {
+          "@id": "kt:batch-apex"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:apex-heap-size-limit"
+        },
+        {
+          "@id": "kt:apex-cpu-time-limit"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-cursors"
+        }
+      ]
+    },
+    {
       "@id": "kt:soql-injection",
       "@type": "kto:Concept",
       "skos:prefLabel": "SOQL Injection",

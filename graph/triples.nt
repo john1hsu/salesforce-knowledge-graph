@@ -28056,6 +28056,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/solution-design-tradeoffs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/solution-design-tradeoffs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#usedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-architect> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/solution-design-tradeoffs> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://purl.org/dc/terms/created> "2026-12-18" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2000/01/rdf-schema#label> "SOQL For Loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex SOQL loop" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#altLabel> "SOQL for loop" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#altLabel> "SOQL query for loop" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#altLabel> "list-batch SOQL for loop" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/static-soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#definition> "An Apex for-loop form that iterates directly over a SOQL query, either one sObject at a time or in lists of 200, fetching rows in chunks through query and queryMore so large result sets don't blow the heap limit; the list form is the recommended pattern when the loop body performs DML." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#prefLabel> "SOQL For Loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulkification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cpu-time-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-heap-size-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-injection> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-injection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-injection> <http://www.w3.org/2000/01/rdf-schema#label> "SOQL Injection" .
@@ -56160,6 +56186,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/solution-design-tradeoffs/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/solution-design-tradeoffs/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/solution-design-tradeoffs/s6> <https://schema.org/url> "https://www.salesforceben.com/how-to-make-salesforce-architecture-decisions-that-actually-last/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> <http://purl.org/dc/terms/title> "SOQL For Loops (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_loops_for_SOQL.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s2> <http://purl.org/dc/terms/title> "Working with Very Large SOQL Queries (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexcode.meta/apexcode/langCon_apex_SOQL_VLSQ.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s3> <http://purl.org/dc/terms/title> "Apex Cursors (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_cursors.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-injection/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-injection/s1> <http://purl.org/dc/terms/title> "SOQL Injection (Apex Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-injection/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
