@@ -94863,6 +94863,89 @@
       ]
     },
     {
+      "@id": "kt:sec-rule-17a-4",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "SEC Rule 17a-4",
+      "skos:definition": "U.S. Securities Exchange Act rule that sets how broker-dealers preserve their books, records and business communications; since amendments adopted in October 2022 (compliance date May 3, 2023), electronic records must be kept either in WORM form or in a system with a complete, time-stamped audit trail that can recreate any altered record.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SEC Adopts Rule Amendments to Modernize How Broker-Dealers Preserve Electronic Records and Enhance the Electronic Recordkeeping Requirements for Security-Based Swap Entities",
+          "dcterms:publisher": "U.S. Securities and Exchange Commission",
+          "schema:url": "https://www.sec.gov/news/press-release/2022-187",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Amendments to Electronic Recordkeeping Requirements for Broker-Dealers (Small Entity Compliance Guide)",
+          "dcterms:publisher": "U.S. Securities and Exchange Commission",
+          "schema:url": "https://sec.gov/investment/amendments-electronic-recordkeeping-requirements-broker-dealers",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "4511. General Requirements",
+          "dcterms:publisher": "FINRA",
+          "schema:url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4511",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Books and Records — 2026 FINRA Annual Regulatory Oversight Report",
+          "dcterms:publisher": "FINRA",
+          "schema:url": "https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/books-and-records",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Field Audit Trail — Field Audit Trail Implementation Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/field-history-retention/guide/field-audit-trail.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/sec-rule-17a-4.md",
+      "skos:altLabel": [
+        "Rule 17a-4",
+        "SEA Rule 17a-4",
+        "Exchange Act Rule 17a-4",
+        "17a-4(f)",
+        "SEC 17a-4 electronic recordkeeping"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:records-management"
+        },
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:financial-services-cloud"
+        },
+        {
+          "@id": "kt:field-audit-trail"
+        },
+        {
+          "@id": "kt:salesforce-archive"
+        },
+        {
+          "@id": "kt:archiving-strategy"
+        },
+        {
+          "@id": "kt:shared-responsibility-model"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:nydfs-cybersecurity-regulation"
+        },
+        {
+          "@id": "kt:gramm-leach-bliley-act"
+        }
+      ]
+    },
+    {
       "@id": "kt:section-508-accessibility",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Section 508 Accessibility",
