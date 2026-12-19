@@ -59,11 +59,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
+| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:sfcc-ci` | `kt:b2c-cli` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
@@ -75,8 +74,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
-| `kt:open-cti` | `kt:canvas-apps` |
-| `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
@@ -86,6 +83,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
+| `kt:open-cti` | `kt:canvas-apps` |
+| `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:radio-buttons-screen-component` | `kt:visual-picker-screen-component` |
 | `kt:resource-capacity-planning` | `kt:critical-path-method` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
