@@ -39,9 +39,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:b2c-cli` | `kt:managed-runtime-api` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:trusted-urls-for-redirects` | `kt:open-redirect` |
@@ -50,8 +50,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
-| `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring` |

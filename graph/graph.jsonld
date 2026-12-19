@@ -87580,6 +87580,89 @@
       ]
     },
     {
+      "@id": "kt:soql-query-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "SOQL Query Limits",
+      "skos:definition": "The caps on SOQL: per Apex transaction at most 100 queries (200 in async) and 50,000 retrieved rows, plus per-statement limits such as 100,000 characters, 55 child-to-parent and 20 parent-to-child relationships, a 2,000-row OFFSET and a 2,000-row API batch.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_gov_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOQL and SOSL Limits for Search Queries (Salesforce Developer Limits and Allocations Quick Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-soslsoql.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOQL Object Limits and Limitations (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Running Apex within Governor Execution Limits (Apex Developer Guide, Winter '27)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_limits_tips.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/soql-query-limits.md",
+      "skos:altLabel": [
+        "Too many SOQL queries: 101",
+        "SOQL governor limits",
+        "100 SOQL query limit",
+        "SOQL row limit"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:soql-for-loops"
+        },
+        {
+          "@id": "kt:bulkification"
+        },
+        {
+          "@id": "kt:limit-exception"
+        },
+        {
+          "@id": "kt:batch-apex"
+        },
+        {
+          "@id": "kt:spanning-relationships-limit"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:limits-class"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:per-namespace-governor-limits"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:custom-metadata-types"
+        }
+      ]
+    },
+    {
       "@id": "kt:system-overview-page",
       "@type": "kto:Tool",
       "skos:prefLabel": "System Overview Page",
