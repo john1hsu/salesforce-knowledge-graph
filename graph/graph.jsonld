@@ -94396,6 +94396,92 @@
       ]
     },
     {
+      "@id": "kt:privacy-act-of-1974",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Privacy Act of 1974",
+      "skos:definition": "The US federal statute (5 U.S.C. § 552a) that sets fair information practices for federal executive-branch agencies: it limits disclosure of records kept in a \"system of records\", gives individuals rights to see and correct their records, and requires agencies to publish system of records notices; it applies to agency systems that contractors such as Salesforce operate, so federal Salesforce orgs holding retrievable personal data must be covered by a SORN.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "5 U.S. Code § 552a - Records maintained on individuals",
+          "dcterms:publisher": "Legal Information Institute, Cornell Law School",
+          "schema:url": "https://www.law.cornell.edu/uscode/text/5/552a?DB=uscode",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Overview of the Privacy Act of 1974 (2020 Edition): Introduction",
+          "dcterms:publisher": "U.S. Department of Justice, Office of Privacy and Civil Liberties",
+          "schema:url": "https://www.justice.gov/opcl/overview-privacy-act-1974-2020-edition/introduction",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Privacy Act of 1974: Policy Objectives",
+          "dcterms:publisher": "U.S. Department of Justice, Office of Privacy and Civil Liberties (archived)",
+          "schema:url": "https://www.justice.gov/opcl/policy-objectives",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "OMB Circular A-108: Federal Agency Responsibilities for Review, Reporting, and Publication under the Privacy Act",
+          "dcterms:publisher": "Office of Management and Budget",
+          "schema:url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/circulars/A108/omb_circular_a_108_12_12_16.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Privacy Impact Assessment for the VA IT System: Salesforce VA Privacy Service Customer Support (SF-VAPSCS)",
+          "dcterms:publisher": "U.S. Department of Veterans Affairs",
+          "schema:url": "https://department.va.gov/privacy/wp-content/uploads/sites/5/2025/06/FY25SalesforceVAPrivacyServiceCustomerSupportSFVAPSCSPIA.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Privacy Impact Assessment: HRSA National Practitioner Data Bank Salesforce",
+          "dcterms:publisher": "U.S. Department of Health and Human Services",
+          "schema:url": "https://www.hhs.gov/sites/default/files/pia-hrsa-national-practitioner-data-bank-salesforce.pdf",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/privacy-act-of-1974.md",
+      "skos:altLabel": [
+        "Privacy Act",
+        "5 U.S.C. 552a",
+        "5 U.S.C. § 552a",
+        "Pub. L. 93-579",
+        "US Privacy Act",
+        "federal Privacy Act"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:security-compliance-frameworks"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:e-government-act"
+        },
+        {
+          "@id": "kt:privacy-impact-assessment"
+        },
+        {
+          "@id": "kt:government-cloud-plus"
+        },
+        {
+          "@id": "kt:records-management"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:system-of-records-notice"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:general-data-protection-regulation"
+        }
+      ]
+    },
+    {
       "@id": "kt:privacy-impact-assessment",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Privacy Impact Assessment (PIA)",
