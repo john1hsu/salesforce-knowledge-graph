@@ -73943,6 +73943,101 @@
       ]
     },
     {
+      "@id": "kt:crm-analytics-rest-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "CRM Analytics REST API",
+      "skos:definition": "The REST API under /services/data/vXX.X/wave that lets external apps and scripts work with CRM Analytics programmatically: run SAQL or SQL queries against datasets, manage dashboards, lenses, apps and templates, and run, schedule and sync dataflows, recipes and data connections.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "CRM Analytics REST API Overview (CRM Analytics REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/crm-analytics/guide/bi-rest-overview",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CRM Analytics REST API Resources Overview (Winter '27, API version 68.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.bi_dev_guide_rest.meta/bi_dev_guide_rest/bi_rest_resources_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Query CRM Analytics Data with the Query API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/crm-analytics/guide/bi-rest-api-query-data",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run, Schedule, and Sync CRM Analytics Data with REST APIs",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/crm-analytics/guide/bi-run-schedule-sync-data",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CRM Analytics REST API Quick Start",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.bi_dev_guide_rest.meta/bi_dev_guide_rest/crma_rest_api_quick_start.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/crm-analytics-rest-api.md",
+      "skos:altLabel": [
+        "Wave REST API",
+        "Tableau CRM REST API",
+        "Einstein Analytics REST API",
+        "CRM Analytics wave resources"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:rest-api"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-discovery-rest-api"
+        },
+        {
+          "@id": "kt:reports-and-dashboards-rest-api"
+        },
+        {
+          "@id": "kt:api-version-lifecycle"
+        },
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:crm-analytics"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:connect-api"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:saql"
+        },
+        {
+          "@id": "kt:sql-for-crm-analytics"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-integration",
       "@type": "kto:Concept",
       "skos:prefLabel": "Data Integration",
