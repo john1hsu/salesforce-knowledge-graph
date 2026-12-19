@@ -97544,6 +97544,92 @@
       ]
     },
     {
+      "@id": "kt:crypto-agility",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Crypto Agility",
+      "skos:definition": "The set of capabilities that let an organization replace and adapt cryptographic algorithms in its protocols, applications, software, hardware and infrastructure without breaking security or operations. NIST treats it as the prerequisite for migrating to post-quantum cryptography and for every algorithm transition after it.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "CSWP 39 upd1: Considerations for Achieving Crypto Agility: Strategies and Practices",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST CSWP 39: Considerations for Achieving Crypto Agility (December 2025 edition, PDF)",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.39.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NIST Publishes CSWP 39: Considerations for Achieving Crypto Agility",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nist.gov/news-events/news/2025/12/nist-publishes-cswp-39-considerations-achieving-crypto-agility",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "CISA, NSA and NIST Publish New Resource for Migrating to Post-Quantum Cryptography",
+          "dcterms:publisher": "CISA",
+          "schema:url": "https://cisa.gov/news-events/news/cisa-nsa-and-nist-publish-new-resource-migrating-post-quantum-cryptography",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Salesforce Recommends Transitioning from RSA Key Exchanges to TLS 1.3",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/rsa-key-exchange/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Post-Quantum Cryptography (Salesforce Compliance Site)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://compliance.salesforce.com/en/documents/a00Kd00000z7HMjIAM",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/crypto-agility.md",
+      "skos:altLabel": [
+        "cryptographic agility",
+        "crypto-agility",
+        "algorithm agility"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cryptography"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:post-quantum-cryptography"
+        },
+        {
+          "@id": "kt:transport-layer-security"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        },
+        {
+          "@id": "kt:fips-140-3"
+        },
+        {
+          "@id": "kt:zero-trust-architecture"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:harvest-now-decrypt-later"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:cryptographic-inventory"
+        }
+      ]
+    },
+    {
       "@id": "kt:cryptography",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Cryptography",

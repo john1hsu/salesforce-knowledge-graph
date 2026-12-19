@@ -5,6 +5,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
+| `kt:harvest-now-decrypt-later` | `kt:crypto-agility`, `kt:post-quantum-cryptography` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
@@ -47,9 +48,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
-| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
+| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring` |
@@ -57,15 +58,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:list-views` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
-| `kt:crypto-agility` | `kt:post-quantum-cryptography` |
-| `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:privacy-act-of-1974` | `kt:e-government-act` |
+| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:sfcc-ci` | `kt:b2c-cli` |
+| `kt:cryptographic-inventory` | `kt:crypto-agility` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
@@ -78,7 +78,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
-| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
@@ -92,3 +91,4 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
+| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
