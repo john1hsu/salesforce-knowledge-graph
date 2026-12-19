@@ -51341,6 +51341,76 @@
       ]
     },
     {
+      "@id": "kt:soql-aggregate-functions",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "SOQL Aggregate Functions",
+      "skos:definition": "The SOQL functions AVG, COUNT, COUNT_DISTINCT, MIN, MAX and SUM, used with the GROUP BY, GROUP BY ROLLUP and HAVING clauses to summarize Salesforce records in the query itself instead of looping over rows in code.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Aggregate Functions (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_agg_functions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "GROUP BY ROLLUP (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_groupby_rollup.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "HAVING (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.256.0.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_having.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use Bind Variables and Aggregate Functions (SOQL for Admins)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/soql-for-admins/use-bind-variables-and-aggregate-functions",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/development/soql-aggregate-functions.md",
+      "skos:altLabel": [
+        "SOQL aggregate queries",
+        "SOQL GROUP BY",
+        "SOQL HAVING clause",
+        "GROUP BY ROLLUP",
+        "COUNT_DISTINCT"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:static-soql"
+        },
+        {
+          "@id": "kt:dynamic-soql"
+        },
+        {
+          "@id": "kt:reports-and-dashboards"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:roll-up-summary-field"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:soql-for-loops",
       "@type": "kto:Feature",
       "skos:prefLabel": "SOQL For Loops",

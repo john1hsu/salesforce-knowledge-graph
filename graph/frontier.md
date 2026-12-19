@@ -27,8 +27,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
-| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:document-checklist-items` | `kt:action-plans` |
@@ -47,8 +47,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
-| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
@@ -76,8 +76,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:database-querylocator` | `kt:apex-custom-iterators` |
-| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
@@ -87,6 +85,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
+| `kt:database-querylocator` | `kt:apex-custom-iterators` |
+| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
