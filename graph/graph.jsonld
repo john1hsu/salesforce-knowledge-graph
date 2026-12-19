@@ -89700,6 +89700,94 @@
       ]
     },
     {
+      "@id": "kt:cryptographic-inventory",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Cryptographic Inventory",
+      "skos:definition": "A maintained record of where an organization uses cryptography (which algorithms, key lengths, services, software, hosting and data lifetimes), built to find the systems a cryptographically relevant quantum computer could break. US law and OMB memos require federal agencies to keep one as the first step of the post-quantum migration.",
+      "kto:domain": "public-sector-and-compliance",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "M-23-02, Migrating to Post-Quantum Cryptography",
+          "dcterms:publisher": "Office of Management and Budget (The White House)",
+          "schema:url": "https://www.whitehouse.gov/wp-content/uploads/2022/11/M-23-02-M-Memo-on-Migrating-to-Post-Quantum-Cryptography.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "6 U.S. Code § 1526 - Inventory of cryptographic systems; migration to post-quantum cryptography",
+          "dcterms:publisher": "Cornell Law School Legal Information Institute",
+          "schema:url": "https://www.law.cornell.edu/uscode/text/6/1526",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Strategy for Migrating to Automated Post-Quantum Cryptography Discovery and Inventory Tools",
+          "dcterms:publisher": "Cybersecurity and Infrastructure Security Agency (CISA)",
+          "schema:url": "https://cisa.gov/sites/default/files/2024-09/Strategy-for-Migrating-to-Automated-PQC-Discovery-and-Inventory-Tools.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "M-26-15, Execution of the Migration to Post-Quantum Cryptography",
+          "dcterms:publisher": "Office of Management and Budget (The White House)",
+          "schema:url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Quantum-Readiness: Migration to Post-Quantum Cryptography",
+          "dcterms:publisher": "Cybersecurity and Infrastructure Security Agency (CISA)",
+          "schema:url": "https://cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Salesforce Recommends Transitioning from RSA Key Exchanges to TLS 1.3",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/rsa-key-exchange/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/public-sector-and-compliance/cryptographic-inventory.md",
+      "skos:altLabel": [
+        "cryptography inventory",
+        "inventory of cryptographic systems",
+        "cryptographic discovery and inventory",
+        "PQC inventory",
+        "quantum-vulnerable systems inventory"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:post-quantum-cryptography"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:fisma"
+        },
+        {
+          "@id": "kt:fips-199"
+        },
+        {
+          "@id": "kt:continuous-monitoring"
+        },
+        {
+          "@id": "kt:transport-layer-security"
+        },
+        {
+          "@id": "kt:login-history"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:crypto-agility"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:harvest-now-decrypt-later"
+        }
+      ]
+    },
+    {
       "@id": "kt:csa-star-and-cloud-controls-matrix",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "CSA STAR and Cloud Controls Matrix",

@@ -6609,6 +6609,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/crypto-agility> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/harvest-now-decrypt-later> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/crypto-agility> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/crypto-agility> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://purl.org/dc/terms/created> "2026-12-19" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2000/01/rdf-schema#label> "Cryptographic Inventory" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#altLabel> "PQC inventory" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#altLabel> "cryptographic discovery and inventory" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#altLabel> "cryptography inventory" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#altLabel> "inventory of cryptographic systems" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#altLabel> "quantum-vulnerable systems inventory" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-quantum-cryptography> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#definition> "A maintained record of where an organization uses cryptography (which algorithms, key lengths, services, software, hosting and data lifetimes), built to find the systems a cryptographically relevant quantum computer could break. US law and OMB memos require federal agencies to keep one as the first step of the post-quantum migration." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#prefLabel> "Cryptographic Inventory" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-monitoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/fips-199> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/fisma> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transport-layer-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "public-sector-and-compliance" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#enables> <https://github.com/john1hsu/salesforce-knowledge-graph/id/crypto-agility> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/harvest-now-decrypt-later> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptographic-inventory> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://purl.org/dc/terms/created> "2026-12-11" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cryptography> <http://www.w3.org/2000/01/rdf-schema#label> "Cryptography" .
@@ -35664,6 +35691,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/crypto-agility/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/crypto-agility/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/crypto-agility/s6> <https://schema.org/url> "https://compliance.salesforce.com/en/documents/a00Kd00000z7HMjIAM" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s1> <http://purl.org/dc/terms/publisher> "Office of Management and Budget (The White House)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s1> <http://purl.org/dc/terms/title> "M-23-02, Migrating to Post-Quantum Cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s1> <https://schema.org/url> "https://www.whitehouse.gov/wp-content/uploads/2022/11/M-23-02-M-Memo-on-Migrating-to-Post-Quantum-Cryptography.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s2> <http://purl.org/dc/terms/publisher> "Cornell Law School Legal Information Institute" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s2> <http://purl.org/dc/terms/title> "6 U.S. Code § 1526 - Inventory of cryptographic systems; migration to post-quantum cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s2> <https://schema.org/url> "https://www.law.cornell.edu/uscode/text/6/1526" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s3> <http://purl.org/dc/terms/publisher> "Cybersecurity and Infrastructure Security Agency (CISA)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s3> <http://purl.org/dc/terms/title> "Strategy for Migrating to Automated Post-Quantum Cryptography Discovery and Inventory Tools" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s3> <https://schema.org/url> "https://cisa.gov/sites/default/files/2024-09/Strategy-for-Migrating-to-Automated-PQC-Discovery-and-Inventory-Tools.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s4> <http://purl.org/dc/terms/publisher> "Office of Management and Budget (The White House)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s4> <http://purl.org/dc/terms/title> "M-26-15, Execution of the Migration to Post-Quantum Cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s4> <https://schema.org/url> "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s5> <http://purl.org/dc/terms/publisher> "Cybersecurity and Infrastructure Security Agency (CISA)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s5> <http://purl.org/dc/terms/title> "Quantum-Readiness: Migration to Post-Quantum Cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s5> <https://schema.org/url> "https://cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s6> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s6> <http://purl.org/dc/terms/title> "Salesforce Recommends Transitioning from RSA Key Exchanges to TLS 1.3" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptographic-inventory/s6> <https://schema.org/url> "https://www.salesforce.com/blog/rsa-key-exchange/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> <http://purl.org/dc/terms/publisher> "NIST" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> <http://purl.org/dc/terms/title> "SP 800-175B Rev. 1: Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cryptography/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

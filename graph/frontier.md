@@ -33,7 +33,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
+| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:project-manager` | `kt:project-status-reporting` |
+| `kt:threat-modeling` | `kt:harvest-now-decrypt-later` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -43,10 +45,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:cryptographic-inventory` | `kt:crypto-agility` |
 | `kt:salesforce-files` | `kt:data-export-service` |
-| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
-| `kt:threat-modeling` | `kt:harvest-now-decrypt-later` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
@@ -55,9 +54,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring` |
-| `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
+| `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:sales-programs` | `kt:sales-planning` |
@@ -67,8 +66,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
-| `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
+| `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
