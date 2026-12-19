@@ -26,11 +26,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
-| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
+| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
@@ -48,8 +48,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:threat-modeling` | `kt:harvest-now-decrypt-later` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
-| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
+| `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
@@ -64,6 +64,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:sfcc-ci` | `kt:b2c-cli` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
+| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
@@ -74,8 +75,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
-| `kt:database-querylocator` | `kt:apex-custom-iterators` |
-| `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:partner-connect` | `kt:salesforce-to-salesforce` |
@@ -85,6 +84,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
+| `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:radio-buttons-screen-component` | `kt:visual-picker-screen-component` |
@@ -94,3 +94,4 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
+| `kt:xml` | `kt:apex-xml-processing` |

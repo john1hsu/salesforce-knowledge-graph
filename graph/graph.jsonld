@@ -47276,6 +47276,92 @@
       ]
     },
     {
+      "@id": "kt:apex-xml-processing",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex XML Processing",
+      "skos:definition": "Apex's built-in XML support: the Dom namespace (Dom.Document and Dom.XmlNode) for reading and building XML as an in-memory tree, and the XmlStreamReader and XmlStreamWriter classes for forward-only, event-based reading and writing, typically of HTTP callout bodies.",
+      "kto:domain": "development",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "XML Support (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_xml_support.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Reading and Writing XML Using the DOM (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apex/apex_xml_dom.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Reading XML Using Streams (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apex/apex_xml_streaming_reading.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Writing XML Using Streams (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_xml_streaming_writing.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "XmlStreamWriter Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_xml_XmlStream_writer.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Namespaces in XML 1.0 (Second Edition)",
+          "dcterms:publisher": "W3C",
+          "schema:url": "https://www.w3.org/TR/2006/REC-xml-names-20060816/",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/development/apex-xml-processing.md",
+      "skos:altLabel": [
+        "Apex XML support",
+        "Dom.Document",
+        "Dom.XmlNode",
+        "XmlStreamReader",
+        "XmlStreamWriter",
+        "Apex DOM classes"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-json-serialization"
+        },
+        {
+          "@id": "kt:apex-soap-web-services"
+        },
+        {
+          "@id": "kt:dataweave-in-apex"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:xml"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex",
       "@type": "kto:Language",
       "skos:prefLabel": "Apex",
