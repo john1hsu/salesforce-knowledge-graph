@@ -56213,6 +56213,75 @@
       ]
     },
     {
+      "@id": "kt:dora-metrics",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "DORA Metrics",
+      "skos:definition": "The software delivery performance measures defined by Google Cloud's DORA research program: throughput (change lead time, deployment frequency, failed deployment recovery time) and instability (change fail rate, deployment rework rate), used by Salesforce teams to baseline and improve their release pipelines.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "DORA's software delivery performance metrics",
+          "dcterms:publisher": "DORA (Google Cloud)",
+          "schema:url": "https://dora.dev/guides/dora-metrics/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "DORA Accelerate State of DevOps 2024 Report",
+          "dcterms:publisher": "Google Research",
+          "schema:url": "https://research.google/pubs/dora-accelerate-state-of-devops-2024-report/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "5 Important DevOps Metrics and KPIs to Measure",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/platform/devops-tools/what-is-devops/metrics",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/dora-metrics.md",
+      "skos:altLabel": [
+        "DORA software delivery performance metrics",
+        "four key metrics",
+        "DORA four keys",
+        "DevOps Research and Assessment metrics"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        },
+        {
+          "@id": "kt:success-metrics-and-kpis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:deployment-validation-and-quick-deploy"
+        },
+        {
+          "@id": "kt:devops-testing"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:dora"
+        }
+      ]
+    },
+    {
       "@id": "kt:entitlement-process-metadata",
       "@type": "kto:MetadataType",
       "skos:prefLabel": "EntitlementProcess Metadata Type",
