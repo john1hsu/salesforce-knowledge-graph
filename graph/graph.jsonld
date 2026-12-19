@@ -100528,6 +100528,82 @@
       ]
     },
     {
+      "@id": "kt:harvest-now-decrypt-later",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Harvest Now, Decrypt Later",
+      "skos:definition": "A threat in which an adversary records encrypted traffic or data today and stores it until a cryptographically relevant quantum computer can break the public-key key exchange that protected it. It makes long-lived sensitive data a present risk, drives NIST, NCSC and Europol advice to prioritise post-quantum key establishment, and is the stated reason Salesforce is rolling post-quantum cryptography across its services.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Timelines for migration to post-quantum cryptography",
+          "dcterms:publisher": "UK National Cyber Security Centre",
+          "schema:url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines?googsrc=ai-uk",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Harvest now, decrypt later",
+          "dcterms:publisher": "Europol",
+          "schema:url": "https://www.europol.europa.eu/cms/sites/default/files/documents/Harvest-now-decrypt-later.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "On the Practical Feasibility of Harvest-Now, Decrypt-Later Attacks",
+          "dcterms:publisher": "arXiv (Universidad Carlos III de Madrid)",
+          "schema:url": "https://arxiv.org/pdf/2603.01091",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Salesforce Post-Quantum Cryptography",
+          "dcterms:publisher": "Salesforce Compliance Site",
+          "schema:url": "https://compliance.salesforce.com/en/documents/a00Kd00000z7HMjIAM",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/harvest-now-decrypt-later.md",
+      "skos:altLabel": [
+        "HNDL",
+        "store now decrypt later",
+        "SNDL",
+        "harvest-now-decrypt-later attack"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cryptography"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:post-quantum-cryptography"
+        },
+        {
+          "@id": "kt:crypto-agility"
+        },
+        {
+          "@id": "kt:transport-layer-security"
+        },
+        {
+          "@id": "kt:data-classification"
+        },
+        {
+          "@id": "kt:threat-modeling"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:forward-secrecy"
+        }
+      ]
+    },
+    {
       "@id": "kt:high-volume-experience-cloud-users",
       "@type": "kto:Concept",
       "skos:prefLabel": "High-Volume Experience Cloud Users",

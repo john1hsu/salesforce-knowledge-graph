@@ -5,7 +5,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:science` | `kt:business-administration`, `kt:computer-science` |
-| `kt:harvest-now-decrypt-later` | `kt:crypto-agility`, `kt:post-quantum-cryptography` |
 | `kt:service-setup-assistant` | `kt:service-cloud` |
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
@@ -32,8 +31,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
@@ -44,13 +43,16 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:cryptographic-inventory` | `kt:crypto-agility` |
 | `kt:salesforce-files` | `kt:data-export-service` |
+| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
+| `kt:threat-modeling` | `kt:harvest-now-decrypt-later` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
-| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
+| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring` |
@@ -64,7 +66,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:sfcc-ci` | `kt:b2c-cli` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:cryptographic-inventory` | `kt:crypto-agility` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
@@ -86,7 +87,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
-| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
@@ -94,3 +94,4 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:resource-capacity-planning` | `kt:critical-path-method` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
+| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
