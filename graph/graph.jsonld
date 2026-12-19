@@ -54047,6 +54047,109 @@
       ]
     },
     {
+      "@id": "kt:b2c-cli",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "B2C CLI",
+      "skos:definition": "Salesforce's open-source command-line interface for B2C Commerce, the `b2c` binary from the `@salesforce/b2c-cli` npm package, which scripts code deploys, jobs, WebDAV, On-Demand Sandboxes, Managed Runtime, SLAS, eCDN and Account Manager administration, and replaces the deprecated sfcc-ci tool.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Agentic B2C Developer Toolkit",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-developer-tooling.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introducing the B2C Commerce CLI and On-Demand Sandbox Cloning",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/04/introducing-the-b2c-commerce-cli-and-on-demand-sandbox-cloning",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "CLI Reference (Agentic B2C Developer Toolkit)",
+          "dcterms:publisher": "Salesforce Commerce Cloud (GitHub)",
+          "schema:url": "https://salesforcecommercecloud.github.io/b2c-developer-tooling/cli/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Migrating from sfcc-ci (Agentic B2C Developer Toolkit)",
+          "dcterms:publisher": "Salesforce Commerce Cloud (GitHub)",
+          "schema:url": "https://salesforcecommercecloud.github.io/b2c-developer-tooling/guide/sfcc-ci-migration.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introduction (Agentic B2C Developer Toolkit)",
+          "dcterms:publisher": "Salesforce Commerce Cloud (GitHub)",
+          "schema:url": "https://salesforcecommercecloud.github.io/b2c-developer-tooling/guide/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/b2c-cli.md",
+      "skos:altLabel": [
+        "B2C Commerce CLI",
+        "@salesforce/b2c-cli",
+        "b2c command-line interface",
+        "Agentic B2C Developer Toolkit CLI"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-cli"
+        },
+        {
+          "@id": "kt:salesforce-dx-mcp-server"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:composable-storefront"
+        },
+        {
+          "@id": "kt:business-manager"
+        },
+        {
+          "@id": "kt:sandbox-cloning"
+        }
+      ],
+      "kto:replaces": [
+        {
+          "@id": "kt:sfcc-ci"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:account-manager"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:managed-runtime-api"
+        },
+        {
+          "@id": "kt:salesforce-commerce-api"
+        },
+        {
+          "@id": "kt:model-context-protocol"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ]
+    },
+    {
       "@id": "kt:branching-strategy",
       "@type": "kto:Concept",
       "skos:prefLabel": "Branching Strategy",

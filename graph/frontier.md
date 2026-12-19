@@ -38,12 +38,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
-| `kt:b2c-cli` | `kt:managed-runtime-api` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:trusted-urls-for-redirects` | `kt:open-redirect` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
@@ -62,11 +61,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:crypto-agility` | `kt:post-quantum-cryptography` |
 | `kt:harvest-now-decrypt-later` | `kt:post-quantum-cryptography` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:privacy-act-of-1974` | `kt:e-government-act` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
+| `kt:sfcc-ci` | `kt:b2c-cli` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
