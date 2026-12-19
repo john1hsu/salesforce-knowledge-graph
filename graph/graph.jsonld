@@ -17266,6 +17266,93 @@
       ]
     },
     {
+      "@id": "kt:visual-picker-screen-component",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Visual Picker Screen Component",
+      "skos:definition": "A standard screen flow input component, added in Summer '25, that shows a set of Choice resources as clickable tiles with SLDS icons instead of a dropdown or radio list. It works only with plain Choice resources, not record or picklist choice sets.",
+      "kto:domain": "automation",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Accelerate Automation With Summer '25 Flow Features | Be Release Ready",
+          "dcterms:publisher": "Salesforce Admins Blog (Aleksandra Radovanovic)",
+          "schema:url": "https://admin.salesforce.com/blog/2025/accelerate-automation-with-summer-25-flow-features-be-release-ready",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Jen's Top Summer '25 Features for Admins",
+          "dcterms:publisher": "Salesforce Admins Blog (Jennifer W. Lee)",
+          "schema:url": "https://admin.salesforce.com/blog/2025/jens-top-summer-25-features-for-admins",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Give Users a Choice (Screen Flows module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/screen-flows/give-users-a-choice",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Summer '25 Release: Visual Picker Component for Screen Flows",
+          "dcterms:publisher": "Salesforce Ben (Tim Combridge)",
+          "schema:url": "https://www.salesforceben.com/summer-25-release-visual-picker-component-for-screen-flows/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "10 New Salesforce Flow Features in Summer '25",
+          "dcterms:publisher": "Salesforce Ben (Tim Combridge)",
+          "schema:url": "https://www.salesforceben.com/10-new-salesforce-flow-features-in-summer-25/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "#SalesforceSummer25 – Display Flow Choices Visually with the New Visual Picker Component",
+          "dcterms:publisher": "asagarwal.com",
+          "schema:url": "https://www.asagarwal.com/?p=32999",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/automation/visual-picker-screen-component.md",
+      "skos:altLabel": [
+        "Visual Picker",
+        "flow Visual Picker",
+        "Visual Picker Screen Input Component",
+        "icon tiles in screen flows"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:screen-flow"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:flow-choice-resources"
+        },
+        {
+          "@id": "kt:reactive-screen-components"
+        },
+        {
+          "@id": "kt:flow-screen-component-visibility"
+        },
+        {
+          "@id": "kt:lightning-record-picker"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:flow-choice-resources"
+        },
+        {
+          "@id": "kt:salesforce-lightning-design-system"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:radio-buttons-screen-component"
+        }
+      ]
+    },
+    {
       "@id": "kt:wait-elements",
       "@type": "kto:Feature",
       "skos:prefLabel": "Wait Elements",
