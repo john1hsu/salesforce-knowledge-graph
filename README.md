@@ -19,7 +19,7 @@ python3 scripts/site.py && python3 -m http.server -d _site 8000
 | Nodes | One Markdown article per entity, with YAML frontmatter holding its id, class, hierarchy, typed edges, lifecycle status, the release it was verified against, and per-article provenance | `articles/<domain>/` |
 | Graph exports | Linked-data exports regenerated on every commit: JSON-LD, N-Triples, an index | `graph/graph.jsonld`, `graph/triples.nt`, `graph/index.json` |
 | Analytics | PageRank centrality, Louvain communities, connected components, coverage by type, domain, release and status | `graph/stats.md` |
-| Frontier | Nodes existing articles point to but nobody has written yet; ranked by referrer count, then referrer centrality; the hourly run alternates between expanding this (depth) and the least-covered domain (breadth) | `graph/frontier.md` |
+| Frontier | Nodes existing articles point to but nobody has written yet; ranked by referrer count, then referrer centrality; the hourly run alternates between expanding this (depth) and the domain furthest below its weighted target (breadth); weights in `topics/seeds.yaml` are set for the CTA Review Board | `graph/frontier.md` |
 
 ## Guarantees enforced by `scripts/kg.py`
 

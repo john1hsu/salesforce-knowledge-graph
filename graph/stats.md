@@ -60,20 +60,22 @@
 - StandardObject: 19
 - Tool: 99
 
-## By domain
+## By domain (weighted targets from topics/seeds.yaml)
 
-- architecture-practice: 99
-- automation: 99
-- clouds-and-products: 99
-- data-cloud-and-ai: 99
-- data-model: 99
-- development: 99
-- devops-and-alm: 99
-- identity: 98
-- integration: 99
-- platform-architecture: 98
-- public-sector-and-compliance: 99
-- security-and-sharing: 99
+| Domain | Written | Target | Gap |
+|---|---|---|---|
+| integration | 99 | 182 | +83 |
+| devops-and-alm | 99 | 146 | +47 |
+| data-model | 99 | 128 | +29 |
+| architecture-practice | 99 | 128 | +29 |
+| platform-architecture | 98 | 109 | +11 |
+| data-cloud-and-ai | 99 | 109 | +10 |
+| security-and-sharing | 99 | 82 | -17 (over target: depth runs skip it) |
+| clouds-and-products | 99 | 73 | -26 (over target: depth runs skip it) |
+| identity | 98 | 64 | -34 (over target: depth runs skip it) |
+| development | 99 | 64 | -35 (over target: depth runs skip it) |
+| automation | 99 | 64 | -35 (over target: depth runs skip it) |
+| public-sector-and-compliance | 99 | 36 | -63 (over target: depth runs skip it) |
 
 ## Unwritten seeds by domain (add more below 3)
 

@@ -1,6 +1,6 @@
 # Domains the hourly run draws from. Edit freely: add domains, remove ones you
 # don't want, or add seed topics to steer what gets written next. The run picks
-# the least-covered domain for breadth runs and works the frontier for depth runs.
+# the domain furthest below its weighted target (see weights) for breadth runs and works the frontier for depth runs.
 # Seeds are suggestions, not a queue: skip any that already exist.
 # Mix of foundations and CTA-level depth.
 # A seed is a starting point, not a title: confirm the current official name before writing
@@ -8,6 +8,34 @@
 # under another name. Seeds ending in -certification exist so articles can link to the exam
 # with `coveredBy`; write the certification node before linking to it.
 # Keep at least a few unwritten seeds per domain: `python3 scripts/kg.py seeds` lists what is left.
+
+# Domain weights: each domain's target share of the graph. Breadth runs fill the domain
+# furthest below its target; depth runs skip frontier nodes in domains already at or over it.
+# Set for the CTA Review Board, which scores 7 sections that must each be passed (no section
+# counts more than another): System Architecture, Security, Data, Solution Architecture,
+# Integration, Development Lifecycle and Deployment Planning, and Communication. Each section
+# gets 1 point, split across the domains that cover it; Communication gets 0.5 because it is
+# mostly a presentation skill. A domain missing here gets weight 1.0.
+#   System Architecture  1.0 = platform-architecture 0.6 + clouds-and-products 0.4
+#   Security             1.0 = security-and-sharing 0.45 + identity 0.35 + public-sector-and-compliance 0.2
+#   Data                 1.0 = data-model 0.7 + data-cloud-and-ai 0.3
+#   Solution Arch.       1.0 = automation 0.35 + development 0.35 + data-cloud-and-ai 0.3
+#   Integration          1.0 = integration 1.0
+#   Dev Lifecycle        1.0 = devops-and-alm 0.8 + architecture-practice 0.2
+#   Communication        0.5 = architecture-practice 0.5
+weights:
+  platform-architecture: 0.6
+  clouds-and-products: 0.4
+  security-and-sharing: 0.45
+  identity: 0.35
+  public-sector-and-compliance: 0.2
+  data-model: 0.7
+  data-cloud-and-ai: 0.6
+  automation: 0.35
+  development: 0.35
+  integration: 1.0
+  devops-and-alm: 0.8
+  architecture-practice: 0.7
 
 domains:
   platform-architecture: [multitenancy, metadata-driven-architecture, order-of-execution, governor-limits, record-locking, transaction-control, hyperforce, sandbox-types, org-strategy, large-data-volumes, query-optimizer-selectivity, skinny-tables, salesforce-edge-network, trust-and-status-site, instance-refresh-and-org-migration, apex-cursors, bulkification, pod-and-instance-architecture, salesforce-seasonal-releases, lightning-experience-performance, disaster-recovery-and-site-switching, sandbox-preview, api-version-lifecycle, planned-maintenance-windows, patch-releases, salesforce-functions, asynchronous-processing-architecture, read-only-mode, concurrent-long-running-apex-limit, lightning-usage-app, apex-cpu-time-limit, apex-heap-size-limit, daily-asynchronous-apex-execution-limit, salesforce-classic, lightning-experience-transition-assistant, system-overview-page, org-health-and-usage-dashboard, per-namespace-governor-limits, lightning-experience-configuration-converter, query-plan-tool, email-limits, soql-query-limits, dml-statement-limits, maximum-transaction-execution-time, static-apex-limits, apex-code-character-limit, sosl-query-limits, apex-callout-limits]
