@@ -65466,6 +65466,87 @@
       ]
     },
     {
+      "@id": "kt:json-web-key-set",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "JSON Web Key Set",
+      "skos:definition": "The IETF format (RFC 7517) for publishing cryptographic keys as JSON: a JWK Set is an object whose \"keys\" array holds JSON Web Keys. Salesforce publishes its login public keys at /id/keys, and B2C Commerce SLAS exposes a JWKS endpoint so APIs can verify tokens by matching the token's kid.",
+      "kto:domain": "identity",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 7517: JSON Web Key (JWK)",
+          "dcterms:publisher": "IETF",
+          "schema:url": "https://datatracker.ietf.org/doc/html/rfc7517",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "OpenID Connect Discovery 1.0 (incorporating errata set 2)",
+          "dcterms:publisher": "OpenID Foundation",
+          "schema:url": "https://openid.net/specs/openid-connect-discovery-1_0-35.txt",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Salesforce OpenID Provider Configuration (login.salesforce.com)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://login.salesforce.com/.well-known/openid-configuration",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Validate SLAS JWTs",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/slas-validate-jwt-with-jwks.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/identity/json-web-key-set.md",
+      "skos:altLabel": [
+        "JWKS",
+        "JWK Set",
+        "JSON Web Key",
+        "JWK",
+        "RFC 7517",
+        "jwks_uri"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        },
+        {
+          "@id": "kt:json-web-token"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:json-web-signature"
+        },
+        {
+          "@id": "kt:json-web-encryption"
+        },
+        {
+          "@id": "kt:openid-connect"
+        },
+        {
+          "@id": "kt:certificate-and-key-management"
+        },
+        {
+          "@id": "kt:jwt-bearer-flow"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:openid-connect"
+        },
+        {
+          "@id": "kt:shopper-login-and-api-access-service"
+        },
+        {
+          "@id": "kt:json-web-signature"
+        }
+      ]
+    },
+    {
       "@id": "kt:json-web-signature",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "JSON Web Signature",

@@ -15961,6 +15961,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-encryption> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-encryption> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-encryption> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://purl.org/dc/terms/created> "2026-12-19" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2000/01/rdf-schema#label> "JSON Web Key Set" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#altLabel> "JSON Web Key" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#altLabel> "JWK Set" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#altLabel> "JWK" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#altLabel> "JWKS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 7517" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#altLabel> "jwks_uri" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-token> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#definition> "The IETF format (RFC 7517) for publishing cryptographic keys as JSON: a JWK Set is an object whose \"keys\" array holds JSON Web Keys. Salesforce publishes its login public keys at /id/keys, and B2C Commerce SLAS exposes a JWKS endpoint so APIs can verify tokens by matching the token's kid." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#prefLabel> "JSON Web Key Set" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-encryption> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-signature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/jwt-bearer-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-signature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shopper-login-and-api-access-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "identity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-key-set> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-signature> <http://purl.org/dc/terms/created> "2026-11-27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-signature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-signature> <http://www.w3.org/2000/01/rdf-schema#label> "JSON Web Signature" .
@@ -44713,6 +44741,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-encryption/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-encryption/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-encryption/s6> <https://schema.org/url> "https://anypoint.mulesoft.com/exchange/68ef9520-24e9-4cf2-b2f5-620025690913/oauth-20-jwe-access-token-enforcement--api-policy/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s1> <http://purl.org/dc/terms/publisher> "IETF" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s1> <http://purl.org/dc/terms/title> "RFC 7517: JSON Web Key (JWK)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s1> <https://schema.org/url> "https://datatracker.ietf.org/doc/html/rfc7517" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s2> <http://purl.org/dc/terms/publisher> "OpenID Foundation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s2> <http://purl.org/dc/terms/title> "OpenID Connect Discovery 1.0 (incorporating errata set 2)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s2> <https://schema.org/url> "https://openid.net/specs/openid-connect-discovery-1_0-35.txt" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s3> <http://purl.org/dc/terms/title> "Salesforce OpenID Provider Configuration (login.salesforce.com)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s3> <https://schema.org/url> "https://login.salesforce.com/.well-known/openid-configuration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s4> <http://purl.org/dc/terms/title> "Validate SLAS JWTs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-key-set/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/slas-validate-jwt-with-jwks.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-signature/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-signature/s1> <http://purl.org/dc/terms/title> "RFC 7515: JSON Web Signature (JWS)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-signature/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

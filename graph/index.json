@@ -13974,6 +13974,30 @@
     ]
   },
   {
+    "id": "kt:json-web-key-set",
+    "title": "JSON Web Key Set",
+    "aliases": [
+      "JWKS",
+      "JWK Set",
+      "JSON Web Key",
+      "JWK",
+      "RFC 7517",
+      "jwks_uri"
+    ],
+    "type": "ExternalConcept",
+    "domain": "identity",
+    "file": "articles/identity/json-web-key-set.md",
+    "created": "2026-12-19",
+    "release": "Winter '27",
+    "status": "concept",
+    "source_urls": [
+      "https://datatracker.ietf.org/doc/html/rfc7517",
+      "https://openid.net/specs/openid-connect-discovery-1_0-35.txt",
+      "https://login.salesforce.com/.well-known/openid-configuration",
+      "https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/slas-validate-jwt-with-jwks.html"
+    ]
+  },
+  {
     "id": "kt:json-web-signature",
     "title": "JSON Web Signature",
     "aliases": [
