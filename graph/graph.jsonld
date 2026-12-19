@@ -31963,6 +31963,82 @@
       ]
     },
     {
+      "@id": "kt:einstein-article-recommendations",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Einstein Article Recommendations",
+      "skos:definition": "A predictive Service Cloud Einstein feature that learns from closed cases and the Knowledge articles attached to them, then recommends the most relevant published articles to agents working a case in the Lightning console.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "How Does Einstein Article Recommendations Work?",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=service.einstein_article_recommendations_how.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Einstein Article Recommendations",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-article-recommendations-for-service/get-to-know-einstein-article-recommendations",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Start Using Article Recommendations",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-article-recommendations-for-service/start-using-article-recommendations",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn About Model Quality and Improve Recommendations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.einstein_article_recommendations_scorecard.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/einstein-article-recommendations.md",
+      "skos:altLabel": [
+        "Einstein Article Recommendation",
+        "Einstein knowledge article recommendations"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:knowledge-base"
+        },
+        {
+          "@id": "kt:einstein-case-classification"
+        },
+        {
+          "@id": "kt:lightning-service-console"
+        },
+        {
+          "@id": "kt:natural-language-processing"
+        },
+        {
+          "@id": "kt:machine-learning"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:case-object"
+        },
+        {
+          "@id": "kt:knowledge-base"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:suggested-articles"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-behavior-scoring",
       "@type": "kto:Feature",
       "skos:prefLabel": "Einstein Behavior Scoring",
