@@ -41,9 +41,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
+| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
-| `kt:slds-validator` | `kt:slds-linter` |
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
@@ -55,7 +55,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring` |
-| `kt:list-views` | `kt:bulk-screen-flows-from-list-views` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
@@ -71,8 +70,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
