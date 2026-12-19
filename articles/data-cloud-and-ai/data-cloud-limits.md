@@ -20,7 +20,7 @@ sources:
     publisher: Salesforce Help
     url: https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-19
   - id: s2
     title: "Data 360 Usage and Access Changes"
     publisher: Salesforce Help
@@ -32,7 +32,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360a-api-get-started.html
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-19
   - id: s4
     title: "Query Data 360 Data using Query API"
     publisher: Salesforce Developers
@@ -62,24 +62,13 @@ table before designing to a ceiling.
 
 ## Key limits (Customer Data Platform license)
 
-- **Objects and streams.** Up to 5,000 data streams, 5,000 data lake objects and 7,500 data model objects. A data
-  stream or DMO can have 1,050 fields in total, with at most 800 of any single field type, and a DMO can have 25
-  custom relationships.[^s1]
-- **Bulk file ingestion (S3, GCS, Azure).** Up to 1,000 files per scheduled run; a compressed CSV can be up to
-  250 MB, an uncompressed CSV up to 200 GB, and one cell up to 70,000 characters. SFTP files are capped at 2 GB
-  each and 30 GB per stream run.[^s1]
-- **Identity resolution.** Two rulesets per primary DMO per data space, up to 10 match rules per ruleset with 10
-  criteria each, scheduled at most once a day and run at most 4 times in 24 hours. One unified profile can merge
-  up to 50,000 source profiles.[^s1]
-- **Segmentation.** 9,950 active segments, 100 filters per segment (up to 50 each in Include and Exclude), 50
-  standard concurrent publishes, and at most 2 scheduled publishes per standard segment per day. Standard segments
-  query 24 months of events; rapid segments query 7 days and can publish up to 24 times a day.[^s1]
-- **Calculated insights.** 300 per tenant, 10 dimensions and 50 measures each, nesting up to 4 deep, a 2-hour
-  maximum execution time and 30 manual runs per insight per 24 hours.[^s1]
-- **Activation.** 300 activation targets, 100 attributes, and a scheduled publish frequency between 12 and 24
-  hours. Activations can use up to 300 related attributes across no more than 4 DMOs.[^s1]
-- **Data graphs and shares.** 2 data graphs per org on this license, with up to 25 objects each; 20 data shares,
-  5 share targets and 250 objects per share.[^s1]
+- **Objects and streams.** Up to 5,000 data streams, 5,000 data lake objects and 7,500 data model objects. A data stream or DMO can have 1,050 fields in total, with at most 800 of any single field type, and a DMO can have 25 custom relationships.[^s1]
+- **Bulk file ingestion (S3, GCS, Azure).** Up to 1,000 files per scheduled run; a compressed CSV can be up to 250 MB, an uncompressed CSV up to 200 GB, and one cell up to 70,000 characters. SFTP files are capped at 2 GB each and 30 GB per stream run.[^s1]
+- **Identity resolution.** Two rulesets per primary DMO per data space, up to 10 match rules per ruleset with 10 criteria each, scheduled at most once a day and run at most 4 times in 24 hours. One unified profile can merge up to 50,000 source profiles.[^s1]
+- **Segmentation.** 9,950 active segments, 100 filters per segment (up to 50 each in Include and Exclude), 50 standard concurrent publishes, and at most 2 scheduled publishes per standard segment per day. Standard segments query 24 months of events; rapid segments query 7 days and can publish up to 24 times a day.[^s1]
+- **Calculated insights.** 300 per tenant, 10 dimensions and 50 measures each, nesting up to 4 deep, a 2-hour maximum execution time and 30 manual runs per insight per 24 hours.[^s1]
+- **Activation.** 300 activation targets, 100 attributes, and a scheduled publish frequency between 12 and 24 hours. Activations can use up to 300 related attributes across no more than 4 DMOs.[^s1]
+- **Data graphs and shares.** 2 data graphs per org on this license, with up to 25 objects each; 20 data shares, 5 share targets and 250 objects per share.[^s1]
 
 ## API limits
 
@@ -99,8 +88,7 @@ without further consumption charges, so paging through stored rows is cheaper th
 - **License matters.** The changelog says connected CRM orgs no longer have a limit as of April 28, 2026, while the
   Customer Data Platform table still lists 5 connected CRM orgs, which shows how values differ between license
   tables.[^s1][^s2]
-- **Throttling.** An HTTP 429 from the Ingestion API means back off and retry later; Salesforce gives no fixed
-  retry interval.[^s3]
+- **Throttling.** An HTTP 429 from the Ingestion API means too many requests; implement a back-off policy, as Salesforce gives no fixed retry interval.[^s3]
 
 ## Connections
 
@@ -113,7 +101,7 @@ Knowing where these ceilings sit is part of the `kt:data-cloud-consultant-certif
 
 ## Sources
 
-[^s1]: Salesforce Help, "Customer Data Platform Limits and Guidelines". https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5 (accessed 2026-11-08)
+[^s1]: Salesforce Help, "Customer Data Platform Limits and Guidelines". https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5 (accessed 2026-12-19)
 [^s2]: Salesforce Help, "Data 360 Usage and Access Changes". https://help.salesforce.com/s/articleView?id=sf.c360_a_changelog_usage_and_access.htm&language=en_US&type=5 (accessed 2026-11-08)
-[^s3]: Salesforce Developers, "Get Started with Ingestion API". https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360a-api-get-started.html (accessed 2026-11-08)
+[^s3]: Salesforce Developers, "Get Started with Ingestion API". https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360a-api-get-started.html (accessed 2026-12-19)
 [^s4]: Salesforce Developers, "Query Data 360 Data using Query API". https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-queryservices-overview.html (accessed 2026-11-08)

@@ -26,35 +26,41 @@ sources:
     type: official-docs
     accessed: 2026-11-03
   - id: s2
-    title: "Identity Resolution Match Rule Terminology"
+    title: "Identity Resolution Match Rules"
     publisher: Salesforce Help
-    url: https://help.salesforce.com/apex/HTViewHelpDoc?id=data.c360_a_identity_resolution_match_rule_terms.htm
+    url: https://help.salesforce.com/s/articleView?language=en_US&id=data.c360_a_match_rules.htm&type=5
     type: official-docs
-    accessed: 2026-11-03
+    accessed: 2026-12-19
   - id: s3
     title: "Configure Identity Resolution Rulesets (Data and Identity in Data Cloud)"
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/data-and-identity-in-salesforce-cdp/configure-identity-resolution-rules
     type: official-learning
-    accessed: 2026-11-03
+    accessed: 2026-12-19
   - id: s4
     title: "Unify Your Data (Explore Data Cloud Core Functionality)"
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/unify-your-data
     type: official-learning
-    accessed: 2026-11-03
+    accessed: 2026-12-19
   - id: s5
     title: "Data Cloud and Identity Resolution"
     publisher: Salesforce Developers Blog
     url: https://developer.salesforce.com/blogs/2024/10/data-cloud-and-identity-resolution
     type: official-blog
-    accessed: 2026-11-03
+    accessed: 2026-12-19
   - id: s6
     title: "Real-Time Identity Resolution"
     publisher: Salesforce Blog
     url: https://www.salesforce.com/blog/real-time-identity-resolution/
     type: official-blog
-    accessed: 2026-11-03
+    accessed: 2026-12-19
+  - id: s7
+    title: "Identity Resolution Match Methods"
+    publisher: Salesforce Help
+    url: https://help.salesforce.com/s/articleView?language=en_US&id=data.c360_a_match_rules_criteria_fuzzy_normalized.htm&type=5
+    type: official-docs
+    accessed: 2026-12-19
 created: 2026-11-03
 ---
 
@@ -73,16 +79,9 @@ object, producing unified individuals from attributes such as names, or the Acco
 from business name, location and type.[^s1] Rulesets are created on the Identity Resolutions tab, where you choose
 the primary DMO, a name and an optional ruleset ID.[^s3]
 
-- **Match rules** decide which source records link. A record only has to satisfy one rule in the ruleset, but it
-  must meet every criterion inside that rule, so adding rules raises the consolidation rate while adding criteria
-  to a rule lowers it.[^s2]
-- **Match methods** transform values before comparison. Exact and Exact Normalized are strict; fuzzy methods are
-  more permissive; you can select up to five methods, and not every method fits every object and field.[^s2] A
-  typical rule set pairs a fuzzy first name with an exact normalized email, phone or address, or with an exact
-  party identifier such as a loyalty number.[^s3]
-- **Reconciliation rules** choose which value fills a single-value field, such as First Name, when matched sources
-  disagree: the most recent value, the most frequent value, or a ranked source priority.[^s4] Contact points are
-  handled differently: unified contact point objects keep every unique email, phone or address from all sources.[^s1]
+- **Match rules** decide which source records link. A unified profile is created when any single match rule in the ruleset is satisfied, but a rule is satisfied only when all of its criteria are; adding criteria keeps profiles more likely to stay separate, while adding match rules raises the consolidation rate.[^s2][^s3]
+- **Match methods** transform values before comparison. Up to five match methods are available for custom match rule criteria: Exact works on all objects and fields, Exact Normalized only on specific Contact Point Email, Phone and Address fields, and Fuzzy on most fields but not Account fields.[^s7] Salesforce's sample rules pair fuzzy first name with an exact normalized address or an exact party identifier, or exact first name with an exact normalized email or phone.[^s3]
+- **Reconciliation rules** choose which value fills a single-value field, such as First Name, when matched sources disagree: by recency, by frequency, or by the source it came from.[^s4] Contact points are handled differently: unified contact point objects keep every unique email, phone or address from all sources.[^s1]
 
 A **ruleset job** processes source profiles using the data mappings and both rule types; it runs at least once a
 day per ruleset and is skipped when nothing has changed.[^s1] Output lands in three object families: unified
@@ -91,18 +90,12 @@ link objects** that bridge each unified profile back to its source records.[^s1]
 
 ## Limits and gotchas
 
-- Data mapping comes first. Source data must be mapped to the Individual and contact point DMOs before rulesets
-  are built, and unmapped required fields show as warnings in the ruleset.[^s5][^s4]
-- The Trailhead module states an org can create up to two identity resolution rulesets, often used to A/B test a
-  candidate configuration against the live one, and that a ruleset ID is at most four characters and cannot be
-  changed once set.[^s3]
+- Data mapping comes first. Source data must be mapped to the Individual and contact point DMOs before rulesets are built, and unmapped required fields show as warnings in the ruleset.[^s5][^s4]
+- The Trailhead module states an org can create up to two identity resolution rulesets, often used to A/B test a candidate configuration against the live one, and that a ruleset ID is at most four characters and cannot be changed once set.[^s3]
 - After the first publish, unified profiles appear within 24 hours, and later rule changes are processed daily.[^s3]
   Hands-on exercises switch off automatic runs to control job costs.[^s4]
-- **Real-time** matching for Web and Mobile SDK data evaluates in milliseconds but treats fuzzy criteria as
-  exact; other sources still wait for batch resolution and Data Graph rebuilds, which can take hours.[^s6] In
-  real-time matching, phone and email criteria use Exact Normalized and other criteria use Exact.[^s2]
-- Unified profiles are only as reliable as their inputs: know which source holds the freshest data before writing
-  match and reconciliation rules, and monitor consolidation rates over time.[^s3]
+- **Real-time** matching for Web and Mobile SDK data returns results in milliseconds but evaluates fuzzy match rules as exact matches; other sources still wait for batch resolution and Data Graph rebuilds, which can take hours.[^s6]
+- Unified profiles are only as reliable as their inputs: know which source holds the freshest data before writing match and reconciliation rules, and monitor consolidation rates over time.[^s3]
 
 ## When to use it (and when not)
 
@@ -125,8 +118,9 @@ decisions about how a customer's unified profile is assembled from source system
 ## Sources
 
 [^s1]: Salesforce Help, "Identity Resolution Terminology". https://help.salesforce.com/apex/HTViewHelpDoc?id=data.c360_a_identity_resolution_terms.htm (accessed 2026-11-03)
-[^s2]: Salesforce Help, "Identity Resolution Match Rule Terminology". https://help.salesforce.com/apex/HTViewHelpDoc?id=data.c360_a_identity_resolution_match_rule_terms.htm (accessed 2026-11-03)
-[^s3]: Trailhead, "Configure Identity Resolution Rulesets". https://trailhead.salesforce.com/content/learn/modules/data-and-identity-in-salesforce-cdp/configure-identity-resolution-rules (accessed 2026-11-03)
-[^s4]: Trailhead, "Unify Your Data". https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/unify-your-data (accessed 2026-11-03)
-[^s5]: Salesforce Developers Blog, "Data Cloud and Identity Resolution". https://developer.salesforce.com/blogs/2024/10/data-cloud-and-identity-resolution (accessed 2026-11-03)
-[^s6]: Salesforce Blog, "Real-Time Identity Resolution". https://www.salesforce.com/blog/real-time-identity-resolution/ (accessed 2026-11-03)
+[^s2]: Salesforce Help, "Identity Resolution Match Rules". https://help.salesforce.com/s/articleView?language=en_US&id=data.c360_a_match_rules.htm&type=5 (accessed 2026-12-19)
+[^s3]: Trailhead, "Configure Identity Resolution Rulesets". https://trailhead.salesforce.com/content/learn/modules/data-and-identity-in-salesforce-cdp/configure-identity-resolution-rules (accessed 2026-12-19)
+[^s4]: Trailhead, "Unify Your Data". https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/unify-your-data (accessed 2026-12-19)
+[^s5]: Salesforce Developers Blog, "Data Cloud and Identity Resolution". https://developer.salesforce.com/blogs/2024/10/data-cloud-and-identity-resolution (accessed 2026-12-19)
+[^s6]: Salesforce Blog, "Real-Time Identity Resolution". https://www.salesforce.com/blog/real-time-identity-resolution/ (accessed 2026-12-19)
+[^s7]: Salesforce Help, "Identity Resolution Match Methods". https://help.salesforce.com/s/articleView?language=en_US&id=data.c360_a_match_rules_criteria_fuzzy_normalized.htm&type=5 (accessed 2026-12-19)
