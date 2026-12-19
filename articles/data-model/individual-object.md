@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:standard-objects]
-related: [kt:privacy-center, kt:consent-management-in-data-cloud, kt:person-accounts, kt:general-data-protection-regulation, kt:ccpa-and-cpra]
+related: [kt:privacy-center, kt:consent-management-in-data-cloud, kt:person-accounts, kt:general-data-protection-regulation, kt:ccpa-and-cpra, kt:consent-data-model]
 relations:
   - {predicate: consumedBy, object: kt:privacy-center}
   - {predicate: integratesWith, object: kt:change-data-capture}

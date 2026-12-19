@@ -29,7 +29,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:consent-data-model` | `kt:consent-management-in-data-cloud` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
@@ -39,6 +38,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:data-360-sql` | `kt:data-360-query-editor` |
+| `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
+| `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
@@ -46,8 +47,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-files` | `kt:data-export-service` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:threat-modeling` | `kt:harvest-now-decrypt-later` |
-| `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
-| `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:notes-and-attachments` | `kt:content-document-model` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:reporting-snapshots` | `kt:historical-trending` |
@@ -56,8 +55,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring` |
-| `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
+| `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
 | `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
@@ -66,13 +65,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sfcc-ci` | `kt:b2c-cli` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
-| `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
+| `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
-| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
@@ -82,6 +80,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:action-launcher` | `kt:service-process-studio` |
+| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |

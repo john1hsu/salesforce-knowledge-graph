@@ -36893,6 +36893,105 @@
       ]
     },
     {
+      "@id": "kt:consent-data-model",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Consent Data Model",
+      "skos:definition": "The family of Salesforce platform standard objects that records who consented to what, for which purpose and through which channel: Individual at the top, then Contact Point Type Consent, Contact Point Consent and Communication Subscription Consent, tied to Data Use Purpose, Engagement Channel Type and contact point records.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Privacy Consent (Platform Data Model Gallery)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/data-models/guide/privacy-consent.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Privacy Overview Data Model (Data 360 Data Model Gallery)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/data-models/guide/privacy-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContactPointTypeConsent (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-contactpointtypeconsent.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContactPointConsent (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-contactpointconsent.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CommSubscriptionConsent (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_commsubscriptionconsent.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Consent Management (Life Sciences Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.258.0.life_sciences_dev_guide.meta/life_sciences_dev_guide/life_sciences_consent_management.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/consent-data-model.md",
+      "skos:altLabel": [
+        "platform consent data model",
+        "privacy consent data model",
+        "consent management objects",
+        "ContactPointTypeConsent",
+        "ContactPointConsent",
+        "CommSubscriptionConsent"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:privacy-center"
+        },
+        {
+          "@id": "kt:consent-management-in-data-cloud"
+        },
+        {
+          "@id": "kt:polymorphic-relationships"
+        },
+        {
+          "@id": "kt:general-data-protection-regulation"
+        },
+        {
+          "@id": "kt:person-accounts"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:individual-object"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:life-sciences-cloud"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:data-model-objects"
+        }
+      ]
+    },
+    {
       "@id": "kt:contact-hierarchy",
       "@type": "kto:Feature",
       "skos:prefLabel": "Contact Hierarchy",
@@ -40606,6 +40705,9 @@
         },
         {
           "@id": "kt:ccpa-and-cpra"
+        },
+        {
+          "@id": "kt:consent-data-model"
         }
       ],
       "kto:consumedBy": [
