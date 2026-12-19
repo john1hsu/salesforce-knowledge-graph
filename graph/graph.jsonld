@@ -104452,6 +104452,84 @@
       ]
     },
     {
+      "@id": "kt:trusted-urls-for-redirects",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Trusted URLs for Redirects",
+      "skos:definition": "The org-level allowlist of destinations that Salesforce treats as safe redirect targets. Redirects to other Salesforce orgs, and, under the Classic warning or block setting, to outside sites, are allowed only when the host is on the list; it is stored as RedirectWhitelistUrl records and metadata.",
+      "kto:domain": "security-and-sharing",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RedirectWhitelistUrl (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-redirectwhitelisturl.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RedirectWhitelistUrl (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_redirectwhitelisturl.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SecuritySettings (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_securitysettings.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Protect Your App from Open Redirect Vulnerabilities (Secure Coding Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/secure-coding/guide/security-protect-from-open-redirect-vulnerabilities.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/security-and-sharing/trusted-urls-for-redirects.md",
+      "skos:altLabel": [
+        "RedirectWhitelistUrl",
+        "redirect allowlist",
+        "trusted redirect URLs",
+        "external redirection allowlist"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:session-settings"
+        },
+        {
+          "@id": "kt:secure-coding"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:open-redirect"
+        },
+        {
+          "@id": "kt:content-security-policy"
+        },
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:salesforce-classic"
+        },
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:phishing"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:user-access-policies",
       "@type": "kto:Feature",
       "skos:prefLabel": "User Access Policies",

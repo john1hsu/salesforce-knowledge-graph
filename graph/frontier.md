@@ -41,7 +41,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:slds-validator` | `kt:slds-linter` |
-| `kt:trusted-urls-for-redirects` | `kt:open-redirect` |
 | `kt:earned-value-management` | `kt:project-status-reporting` |
 | `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:salesforce-files` | `kt:data-export-service` |
@@ -69,12 +68,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sfcc-ci` | `kt:b2c-cli` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
-| `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
+| `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |
@@ -82,6 +80,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:dataweave` | `kt:dataweave-in-apex` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:open-cti` | `kt:canvas-apps` |
+| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
