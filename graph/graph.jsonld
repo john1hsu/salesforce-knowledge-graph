@@ -79238,6 +79238,86 @@
       ]
     },
     {
+      "@id": "kt:salesforce-to-salesforce",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Salesforce to Salesforce",
+      "skos:definition": "A legacy declarative feature that shares records between two Salesforce orgs through an invitation-based connection, where one org publishes objects and fields and the other subscribes and maps them; Salesforce is retiring it with the Spring '27 release.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Replace Salesforce to Salesforce Before Its Spring '27 Retirement",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-to-salesforce-replacement-architecture/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "PartnerNetworkConnection — Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_partnernetworkconnection.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "PartnerNetworkRecordConnection — Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_partnernetworkrecordconnection.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sync to a Secondary Salesforce Organization (Spring '17)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://resources.docs.salesforce.com/206/latest/en-us/sfdc/pdf/organization_sync.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/salesforce-to-salesforce.md",
+      "skos:altLabel": [
+        "S2S",
+        "Salesforce-to-Salesforce",
+        "PartnerNetworkConnection"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-integration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:batch-data-synchronization"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:salesforce-connect"
+        },
+        {
+          "@id": "kt:partner-connect"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:mulesoft-for-flow-integration"
+        },
+        {
+          "@id": "kt:data-cloud-one"
+        },
+        {
+          "@id": "kt:platform-events"
+        }
+      ]
+    },
+    {
       "@id": "kt:service-oriented-architecture",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Service-Oriented Architecture",
