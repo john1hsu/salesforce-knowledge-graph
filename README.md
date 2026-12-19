@@ -26,6 +26,7 @@ python3 scripts/site.py && python3 -m http.server -d _site 8000
 - **Cited:** at least 3 sources per article, at least 2 strong and at least 1 official Salesforce source (docs or Trailhead); every source is cited, and every substantive paragraph and long list item carries a citation (list items are a warning on older articles until their next refresh). A weekly workflow (`.github/workflows/linkcheck.yml`, `scripts/linkcheck.py`) requests every cited URL and keeps one `link-rot` issue listing the dead ones.
 - **Current:** each node records the Salesforce release it was verified against and its lifecycle status; deprecated or retired features must point to their replacement.
 - **Unique:** no duplicate ids, titles or aliases (former product names count); near-paraphrase titles and overlapping text are rejected.
+- **In scope:** new articles must be Salesforce-specific or an outside standard a Salesforce architect applies on the platform; an `ExternalConcept` must cite a Salesforce source, and ids under `out_of_scope` in `topics/seeds.yaml` are rejected and dropped from the frontier.
 - **Well-formed:** classes and predicates must exist in the ontology, and predicates with a declared range (`governedBy`, `usedBy`, `coveredBy`, …) must point at a node of that class.
 
 ```bash
@@ -34,6 +35,7 @@ python3 scripts/kg.py check              # validate
 python3 scripts/kg.py build              # validate + regenerate graph/
 python3 scripts/kg.py check --warnings   # also list every non-blocking warning
 python3 scripts/kg.py similar "Topic"    # check a candidate for duplicates
+python3 scripts/kg.py backlog            # next maintenance batch: uncited bullets, then exam links
 python3 scripts/kg.py seeds              # unwritten seed topics per domain
 python3 scripts/linkcheck.py             # request every cited source URL (slow)
 ```

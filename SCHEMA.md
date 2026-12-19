@@ -27,6 +27,7 @@ sources:                               # >= 3 total, >= 2 strong, >= 1 official 
     type: official-docs
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2026-12-20                # optional: date the exam guides were checked for coveredBy edges
 ---
 
 # Platform Events
@@ -75,3 +76,7 @@ How this node relates to its neighbours, in prose, with citations.[^s3]
 | news | no | reputable press, for announcements only |
 
 Never cite Wikipedia, content farms, exam-dump sites, or AI-generated pages.
+
+## Scope
+
+Articles created on or after `SCOPE_ENFORCED_FROM` in `scripts/kg.py` must be in scope: Salesforce-specific, or an outside standard or concept a Salesforce architect applies directly on the platform. `kg.py` rejects ids listed under `out_of_scope` in `topics/seeds.yaml`, and an `ExternalConcept` must cite at least one Salesforce source (`official-docs`, `official-learning` or `official-blog`) showing how it applies.

@@ -4,7 +4,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:science` | `kt:business-administration`, `kt:computer-science` |
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
@@ -16,7 +15,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
-| `kt:lean-thinking` | `kt:value-stream-mapping` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
@@ -32,8 +30,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:earned-value-management` | `kt:project-status-reporting` |
-| `kt:project-manager` | `kt:project-status-reporting` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:threat-modeling` | `kt:harvest-now-decrypt-later` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
@@ -57,7 +53,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
-| `kt:software-architecture` | `kt:domain-driven-design` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
@@ -74,7 +69,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
-| `kt:resource-capacity-planning` | `kt:critical-path-method` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
@@ -92,4 +86,3 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:radio-buttons-screen-component` | `kt:visual-picker-screen-component` |
-| `kt:xml` | `kt:apex-xml-processing` |

@@ -79,16 +79,16 @@
 
 ## Unwritten seeds by domain (add more below 3)
 
-- architecture-practice: 5
+- architecture-practice: 4
 - automation: 7
 - clouds-and-products: 3
-- data-cloud-and-ai: 2 (running low)
+- data-cloud-and-ai: 3
 - data-model: 4
 - development: 4
-- devops-and-alm: 4
+- devops-and-alm: 8
 - identity: 3
-- integration: 3
-- platform-architecture: 5
+- integration: 8
+- platform-architecture: 6
 - public-sector-and-compliance: 6
 - security-and-sharing: 4
 
