@@ -1900,6 +1900,96 @@
       ]
     },
     {
+      "@id": "kt:critical-path-method",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Critical Path Method",
+      "skos:definition": "A network scheduling technique that uses forward and backward passes over the project's activities and their dependencies to find the longest chain of work, which sets the shortest possible project duration, and the float available on every other activity; used to plan and protect the timeline of a Salesforce implementation.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-19",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Execute the Project and Manage Your Budget (Project Management Essentials)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/technical-project-manager-responsibilities/execute-the-project-and-manage-your-budget",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Plan the Activities, Schedule, and Cost (Best Practices for Project Management)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/best-practices-for-project-management/plan-the-activities-schedule-and-cost",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Follow the yellow brick road (the critical path)",
+          "dcterms:publisher": "Project Management Institute (PMI Global Congress 2011 paper, W. J. Scott)",
+          "schema:url": "https://www.pmi.org/learning/library/critical-path-scheduling-work-breakdown-6212",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Fundamental Scheduling Procedures (Project Management for Construction, ch. 10)",
+          "dcterms:publisher": "Carnegie Mellon University",
+          "schema:url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "5.6. Managing the Schedule (Essentials of Project Management)",
+          "dcterms:publisher": "eCampusOntario Pressbooks",
+          "schema:url": "https://ecampusontario.pressbooks.pub/essentialsofprojectmanagement/chapter/5-6-managing-the-schedule/",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "8.3 Critical Path and Float (Project Management for Instructional Designers)",
+          "dcterms:publisher": "Pressbooks (Wiley et al., Brigham Young University)",
+          "schema:url": "https://pressbooks.pub/pm4id/chapter/8-3-critical-path-and-float/",
+          "kto:sourceType": "textbook"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/critical-path-method.md",
+      "skos:altLabel": [
+        "CPM",
+        "critical path",
+        "critical path scheduling",
+        "total float"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:project-management-plan"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:work-breakdown-structure"
+        },
+        {
+          "@id": "kt:project-estimation"
+        },
+        {
+          "@id": "kt:minimum-viable-product"
+        },
+        {
+          "@id": "kt:project-status-reporting"
+        },
+        {
+          "@id": "kt:cutover-plan"
+        },
+        {
+          "@id": "kt:resource-capacity-planning"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:work-breakdown-structure"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:kanban"
+        }
+      ]
+    },
+    {
       "@id": "kt:cta-review-board",
       "@type": "kto:Certification",
       "skos:prefLabel": "CTA Review Board",
