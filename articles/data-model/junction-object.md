@@ -24,21 +24,21 @@ sources:
   - id: s2
     title: "Considerations for Object Relationships"
     publisher: Salesforce Help
-    url: https://help.salesforce.com/s/articleView?language=en_US&id=sf.relationships_considerations.htm&type=5
+    url: https://help.salesforce.com/s/articleView?id=platform.relationships_considerations.htm&type=5
     type: official-docs
-    accessed: 2026-11-01
+    accessed: 2026-12-20
   - id: s3
     title: "Relationships Among Standard Objects and Fields"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/relationships_among_objects.htm
     type: official-docs
-    accessed: 2026-11-01
+    accessed: 2026-12-20
   - id: s4
     title: "Build a Data Model for a Recruiting App: Create a Junction Object for Job Postings"
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/projects/build-a-data-model-for-a-recruiting-app/junction-object-job-postings
     type: official-learning
-    accessed: 2026-11-01
+    accessed: 2026-12-20
   - id: s5
     title: "How Salesforce Uses Junction Objects to Enrich Reporting"
     publisher: Salesforce Admins Blog
@@ -64,12 +64,12 @@ The junction is a full-featured object: roll-up summary fields can be defined on
 
 These rules were checked against Help for Winter '27:[^s2]
 
-- A custom object can have at most 2 master-detail relationships, so a junction object uses up its whole allowance.
-- A custom junction object cannot itself be the master of another master-detail relationship, so it cannot have detail objects.
-- A many-to-many self-relationship is not allowed; the two master-detail fields cannot point at the same master object.
-- When either master record is deleted, its junction records are deleted to the Recycle Bin; when both masters are deleted, the junction record is removed permanently.
-- A parent with more than 200 junction records cannot be deleted while the junction has a roll-up summary field rolling up to the other parent; junction records must be deleted first.
-- As a best practice, keep a master-detail relationship under 10,000 child records, and note that a master-detail field cannot be added to an object that already holds data unless you start with a populated lookup and convert it.
+- A custom object can have at most 2 master-detail relationships, so a junction object uses up its whole allowance.[^s2]
+- A custom junction object cannot itself be the master of another master-detail relationship, so it cannot have detail objects.[^s2]
+- A many-to-many self-relationship is not allowed; the two master-detail fields cannot point at the same master object.[^s2]
+- When either master record is deleted, its junction records are deleted to the Recycle Bin; when both masters are deleted, the junction record is removed permanently.[^s2]
+- A parent with more than 200 junction records cannot be deleted while the junction has a roll-up summary field rolling up to the other parent; junction records must be deleted first.[^s2]
+- As a best practice, keep a master-detail relationship to 10,000 child records or fewer, and note that a master-detail field cannot be added to an object that already holds data unless you start with a populated lookup and convert it.[^s2]
 - Standard objects cannot be the detail side of a custom object, and some standard objects, including Lead, Product2 and User, cannot be the master.[^s3]
 
 ## When to use it (and when not)
@@ -83,7 +83,7 @@ The junction object is a specialisation of **object relationships** and **depend
 ## Sources
 
 [^s1]: Salesforce Help, "Create a Many-to-Many Object Relationship". https://help.salesforce.com/s/articleView?language=en_US&id=sf.relationships_manytomany.htm&type=5 (accessed 2026-11-01)
-[^s2]: Salesforce Help, "Considerations for Object Relationships". https://help.salesforce.com/s/articleView?language=en_US&id=sf.relationships_considerations.htm&type=5 (accessed 2026-11-01)
-[^s3]: Salesforce Developers, "Relationships Among Standard Objects and Fields". https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/relationships_among_objects.htm (accessed 2026-11-01)
-[^s4]: Trailhead, "Build a Data Model for a Recruiting App: Create a Junction Object for Job Postings". https://trailhead.salesforce.com/content/learn/projects/build-a-data-model-for-a-recruiting-app/junction-object-job-postings (accessed 2026-11-01)
+[^s2]: Salesforce Help, "Considerations for Object Relationships". https://help.salesforce.com/s/articleView?id=platform.relationships_considerations.htm&type=5 (accessed 2026-12-20)
+[^s3]: Salesforce Developers, "Relationships Among Standard Objects and Fields". https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/relationships_among_objects.htm (accessed 2026-12-20)
+[^s4]: Trailhead, "Build a Data Model for a Recruiting App: Create a Junction Object for Job Postings". https://trailhead.salesforce.com/content/learn/projects/build-a-data-model-for-a-recruiting-app/junction-object-job-postings (accessed 2026-12-20)
 [^s5]: Salesforce Admins Blog, "How Salesforce Uses Junction Objects to Enrich Reporting". https://admin.salesforce.com/blog/2022/how-salesforce-uses-junction-objects-to-enrich-reporting (accessed 2026-11-01)

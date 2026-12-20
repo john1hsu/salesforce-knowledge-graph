@@ -29,25 +29,25 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-zoominfo-data-stream.html
     type: official-docs
-    accessed: 2026-11-09
+    accessed: 2026-12-20
   - id: s3
     title: "DataStreamTemplate (Metadata API Developer Guide)"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_datastreamtemplate.htm
     type: official-docs
-    accessed: 2026-11-09
+    accessed: 2026-12-20
   - id: s4
     title: "Create a Web or Mobile App Data Stream"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mobile-web-datastream.html
     type: official-docs
-    accessed: 2026-11-09
+    accessed: 2026-12-20
   - id: s5
     title: "Upsert Records (Ingestion API Reference)"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-insert-records.html
     type: official-docs
-    accessed: 2026-11-09
+    accessed: 2026-12-20
 created: 2026-11-09
 ---
 
@@ -82,15 +82,10 @@ The refresh mode decides what a new load does to data already in the lake. The m
 `FULL_REFRESH`, `UPSERT`, `INCREMENTAL`, `REPLACE`, `NEAR_REAL_TIME_INCREMENTAL`, `PARTIAL_UPDATE` and `STREAMING`,
 but each connector offers only some of these.[^s3]
 
-- **Full refresh** deletes the previous data and replaces it with the new load. It is the default for the ZoomInfo
-  connector.[^s2]
-- **Incremental** (web and mobile profile streams) writes fields that have new values and blanks out fields that
-  didn't change. **Partial** writes only the changed fields and keeps everything else.[^s4]
-- **Upsert vs. append.** Upsert-mode engagement streams merge records by primary key, so they don't create
-  duplicates. Append-mode streams deliver at least once and don't deduplicate, so retries can produce duplicate
-  rows.[^s4]
-- **Ingestion API streaming** loads by upsert. To send partial updates you must select Partial as the stream's
-  refresh mode, and each payload carries the primary key and a newer record-modified value.[^s5]
+- **Full refresh** deletes the previous data and replaces it with the new load. It is the default for the ZoomInfo connector.[^s2]
+- **Incremental** (web and mobile profile streams) writes fields that have new values and blanks out fields that didn't change. **Partial** writes only the changed fields and keeps everything else.[^s4]
+- **Upsert vs. append.** Upsert-mode engagement streams merge records by primary key, so they don't create duplicates. Append-mode streams deliver at least once and don't deduplicate, so retries can produce duplicate rows.[^s4]
+- **Ingestion API streaming** loads by upsert. To send partial updates you must select Partial as the stream's refresh mode, and each payload carries the primary key and a newer record-modified value.[^s5]
 
 Schedules depend on the connector. ZoomInfo streams refresh daily, weekly or monthly and can also be refreshed by
 hand.[^s2] The metadata frequency values range from `MINUTES_5` through hourly, every 4 or 12 hours, daily, weekly
@@ -98,15 +93,11 @@ and monthly, plus `STREAMING`.[^s3]
 
 ## Limits and gotchas
 
-- **Latency.** Web and mobile streams ingest engagement data every 15 minutes and profile data every hour.[^s4] An
-  Ingestion API call returns HTTP 202 with `accepted: true`. That means only that the request was queued; processing
-  is asynchronous.[^s5]
-- **Wrong refresh mode loses data.** Incremental mode blanks unchanged fields. If a source sends only deltas, choose
-  Partial.[^s4]
+- **Latency.** Web and mobile streams ingest engagement data every 15 minutes and profile data every hour.[^s4] An Ingestion API call returns HTTP 202 with `accepted: true`. That means only that the request was queued; processing is asynchronous.[^s5]
+- **Wrong refresh mode loses data.** Incremental mode blanks unchanged fields. If a source sends only deltas, choose Partial.[^s4]
 - **Duplicates in append mode.** Count engagement events in queries with deduplication, or use upsert mode.[^s4]
 - **Permissions.** Creating a web or mobile app stream needs the Data Cloud Architect permission.[^s4]
-- The pages used here state no per-org cap on the number of streams. Check the Data 360 limits documentation
-  instead of assuming one.[^s2][^s3]
+- The pages used here state no per-org cap on the number of streams. Check the Data 360 limits documentation instead of assuming one.[^s2][^s3]
 
 ## When to use it (and when not)
 
@@ -128,7 +119,7 @@ alternative to copying-free `kt:zero-copy-data-federation`. Building streams is 
 ## Sources
 
 [^s1]: Trailhead, "Create a Data Stream". https://trailhead.salesforce.com/content/learn/projects/create-a-data-stream-in-data-cloud/create-a-data-stream (accessed 2026-11-09)
-[^s2]: Salesforce Developers, "Create a ZoomInfo Data Stream". https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-zoominfo-data-stream.html (accessed 2026-11-09)
-[^s3]: Salesforce Developers, "DataStreamTemplate" (Metadata API Developer Guide). https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_datastreamtemplate.htm (accessed 2026-11-09)
-[^s4]: Salesforce Developers, "Create a Web or Mobile App Data Stream". https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mobile-web-datastream.html (accessed 2026-11-09)
-[^s5]: Salesforce Developers, "Upsert Records" (Ingestion API Reference). https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-insert-records.html (accessed 2026-11-09)
+[^s2]: Salesforce Developers, "Create a ZoomInfo Data Stream". https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-zoominfo-data-stream.html (accessed 2026-12-20)
+[^s3]: Salesforce Developers, "DataStreamTemplate" (Metadata API Developer Guide). https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_datastreamtemplate.htm (accessed 2026-12-20)
+[^s4]: Salesforce Developers, "Create a Web or Mobile App Data Stream". https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mobile-web-datastream.html (accessed 2026-12-20)
+[^s5]: Salesforce Developers, "Upsert Records" (Ingestion API Reference). https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-insert-records.html (accessed 2026-12-20)
