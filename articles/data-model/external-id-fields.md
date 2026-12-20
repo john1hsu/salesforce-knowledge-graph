@@ -23,19 +23,19 @@ sources:
     publisher: Salesforce Help
     url: https://help.salesforce.com/apex/HTViewSolution?id=000005081
     type: official-docs
-    accessed: 2026-11-04
+    accessed: 2026-12-20
   - id: s2
     title: "upsert() — SOAP API Developer Guide"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_upsert.htm
     type: official-docs
-    accessed: 2026-11-04
+    accessed: 2026-12-20
   - id: s3
     title: "Insert or Update (Upsert) a Record Using an External ID — REST API Developer Guide"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/platform/api-rest/guide/dome-upsert.html
     type: official-docs
-    accessed: 2026-11-04
+    accessed: 2026-12-20
   - id: s4
     title: "Custom Fields — Object Reference for the Salesforce Platform (API 68.0)"
     publisher: Salesforce Developers
@@ -75,19 +75,12 @@ without a lookup-and-replace step in between.
 
 ## Limits and gotchas
 
-- **Per-object allocation.** The default is 25 external ID fields per object, raised only through a Support case;
-  because they are indexed, they draw on the same default of 25 custom indexes per object.[^s1]
-- **Uniqueness and case.** External ID does not imply Unique. Matching is case-insensitive only when the field is
-  also Unique and set to treat "ABC" and "abc" as duplicates; otherwise it is case-sensitive, so review existing
-  values before switching.[^s2] The `unique` and `caseSensitive` attributes cannot be changed through data API
-  calls.[^s4]
-- **Permissions.** Upserting on a non-unique external ID requires the View All Data permission; a unique one needs
-  nothing special.[^s2]
-- **Duplicates in one batch.** If two records in the same SOAP call share an external ID value, all of them fail and
-  none is created; a SOAP upsert also accepts at most 200 records of one object type.[^s2]
+- **Per-object allocation.** The default is 25 external ID fields per object, raised only through a Support case.[^s1] Each one is indexed, and the default allocation of custom indexes per object is also 25, so plan the two together.[^s1]
+- **Uniqueness and case.** External ID does not imply Unique. Matching is case-insensitive only when the field is also Unique and set to treat "ABC" and "abc" as duplicates.[^s2] Otherwise it is case-sensitive, so review existing values before switching.[^s2] The `unique` and `caseSensitive` attributes cannot be changed through data API calls.[^s4]
+- **Permissions.** Upserting on a non-unique external ID requires the View All Data permission; a unique one needs nothing special.[^s2]
+- **Duplicates in one batch.** If two records in the same SOAP call share an external ID value, those records are marked as errors and none of them is created.[^s2] A SOAP upsert also accepts at most 200 records per call.[^s2]
 - **Not for merge.** External IDs cannot be used to identify records in the merge call.[^s2]
-- **Master-detail.** Pointing an existing child at a different parent through an external ID fails with
-  `INVALID_FIELD_FOR_INSERT_UPDATE` when the master-detail relationship does not allow reparenting.[^s3]
+- **Master-detail.** Pointing an existing child at a different parent through an external ID fails with `INVALID_FIELD_FOR_INSERT_UPDATE` when the master-detail relationship does not allow reparenting.[^s3]
 
 ## When to use it (and when not)
 
@@ -109,7 +102,7 @@ selective filters depend on indexed fields.[^s1] In the graph it is linked as **
 Architect certification (`kt:platform-data-architect-certification`).
 
 ## Sources
-[^s1]: Salesforce Help, "How Many External ID Fields Can I Create Per Object in Salesforce". https://help.salesforce.com/apex/HTViewSolution?id=000005081 (accessed 2026-11-04)
-[^s2]: Salesforce Developers, "upsert()", SOAP API Developer Guide. https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_upsert.htm (accessed 2026-11-04)
-[^s3]: Salesforce Developers, "Insert or Update (Upsert) a Record Using an External ID", REST API Developer Guide. https://developer.salesforce.com/docs/platform/api-rest/guide/dome-upsert.html (accessed 2026-11-04)
+[^s1]: Salesforce Help, "How Many External ID Fields Can I Create Per Object in Salesforce". https://help.salesforce.com/apex/HTViewSolution?id=000005081 (accessed 2026-12-20)
+[^s2]: Salesforce Developers, "upsert()", SOAP API Developer Guide. https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_upsert.htm (accessed 2026-12-20)
+[^s3]: Salesforce Developers, "Insert or Update (Upsert) a Record Using an External ID", REST API Developer Guide. https://developer.salesforce.com/docs/platform/api-rest/guide/dome-upsert.html (accessed 2026-12-20)
 [^s4]: Salesforce Developers, "Custom Fields", Object Reference for the Salesforce Platform (API 68.0). https://developer.salesforce.com/docs/atlas.en-us.264.0.object_reference.meta/object_reference/custom_fields.htm (accessed 2026-11-04)

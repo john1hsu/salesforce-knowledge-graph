@@ -23,13 +23,13 @@ sources:
     publisher: Salesforce Help
     url: https://help.salesforce.com/s/articleView?language=en_US&id=platform.custom_field_allocations.htm&type=5
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s2
     title: "Custom Field Types"
     publisher: Salesforce Help
     url: https://help.salesforce.com/s/articleView?language=en_US&id=platform.custom_field_types.htm&type=5
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s3
     title: "Create a Custom Field"
     publisher: Salesforce Help
@@ -41,7 +41,7 @@ sources:
     publisher: Salesforce Help
     url: https://help.salesforce.com/s/articleView?language=en_US&id=platform.fields_managing_deleted_fields.htm&type=5
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s5
     title: "Understanding Relationship Names, Custom Objects, and Custom Fields — SOQL and SOSL Reference"
     publisher: Salesforce Developers
@@ -90,23 +90,11 @@ to a large object can touch many records, so big requests are queued and the adm
 
 ## Limits and gotchas
 
-- **Allocations by edition.** Custom fields per object range from a handful in the smallest editions to 500 in
-  Enterprise and Developer and 800 in Unlimited and Performance.[^s1] Fields from an AppExchange-certified managed
-  package can exceed the edition allocation up to the object's hard limit: 900 for objects such as Account, Contact,
-  Case, Lead, Opportunity and custom objects, 800 for most others, and 50 for PriceBookEntry. If the package
-  expires, its fields count against the edition allocation again.[^s1]
-- **Compound fields count more than once.** A geolocation field consumes three custom fields and a custom address
-  field nine.[^s1]
-- **Long and rich text.** There is no per-object count limit on these, but all of an object's long and rich text
-  area fields share a budget of 1,638,400 characters; reports display only the first 255 characters of such custom
-  fields.[^s1][^s2]
-- **Activities.** Up to 300 custom activity fields are allowed while the org has fewer than 700 million tasks and
-  events; past that threshold, orgs with more than 100 fields cannot add more until activities are archived and
-  deleted.[^s1]
-- **Deleting is not instant.** A deleted field and its data are kept for up to 15 days and keep counting against
-  both the overall field allocation and the allocation for its type until hard-deleted. Restored fields keep a
-  `_del` suffix on the developer name, and restored formulas come back disabled until re-saved. Erase, or Purge in
-  Performance and Unlimited, starts the hard delete sooner.[^s4]
+- **Allocations by edition.** Custom fields per object range from a handful in the smallest editions to 500 in Enterprise and Developer and 800 in Unlimited and Performance.[^s1] Fields from an AppExchange-certified managed package can exceed the edition allocation up to the object's hard limit: 900 for objects such as Account, Contact, Case, Lead, Opportunity and custom objects, 800 for most others, and 50 for PriceBookEntry. If the package expires, its fields count against the edition allocation again.[^s1]
+- **Compound fields count more than once.** A geolocation field consumes three custom fields and a custom address field nine.[^s1]
+- **Long and rich text.** There is no per-object count limit on these, but all of an object's long and rich text area fields share a budget of 1,638,400 characters.[^s1] Reports display only the first 255 characters of such custom fields.[^s2]
+- **Activities.** Up to 300 custom activity fields are allowed while the org has fewer than 700 million tasks and events.[^s1] Past that threshold, orgs with more than 100 fields cannot add more until activities are archived and deleted.[^s1]
+- **Deleting is not instant.** A deleted field and its data are kept for up to 15 days and keep counting against both the overall field allocation and the allocation for its type until hard-deleted.[^s4] Restored fields keep a `_del` suffix on the developer name, and restored formulas come back disabled until re-saved. In Performance and Unlimited, Purge starts the hard delete immediately.[^s4]
 
 ## When to use it (and when not)
 
@@ -128,9 +116,9 @@ Fields are addressed in `kt:soql` by their `__c` and `__r` names and their defin
 as the CustomField type of the `kt:metadata-api`;[^s5][^s6] they are core material for the `kt:platform-app-builder-certification`.
 
 ## Sources
-[^s1]: Salesforce Help, "Custom Fields Allowed Per Object". https://help.salesforce.com/s/articleView?language=en_US&id=platform.custom_field_allocations.htm&type=5 (accessed 2026-11-08)
-[^s2]: Salesforce Help, "Custom Field Types". https://help.salesforce.com/s/articleView?language=en_US&id=platform.custom_field_types.htm&type=5 (accessed 2026-11-08)
+[^s1]: Salesforce Help, "Custom Fields Allowed Per Object". https://help.salesforce.com/s/articleView?language=en_US&id=platform.custom_field_allocations.htm&type=5 (accessed 2026-12-20)
+[^s2]: Salesforce Help, "Custom Field Types". https://help.salesforce.com/s/articleView?language=en_US&id=platform.custom_field_types.htm&type=5 (accessed 2026-12-20)
 [^s3]: Salesforce Help, "Create a Custom Field". https://help.salesforce.com/s/articleView?language=en_US&id=sf.adding_fields.htm&type=5 (accessed 2026-11-08)
-[^s4]: Salesforce Help, "Manage Deleted Custom Fields". https://help.salesforce.com/s/articleView?language=en_US&id=platform.fields_managing_deleted_fields.htm&type=5 (accessed 2026-11-08)
+[^s4]: Salesforce Help, "Manage Deleted Custom Fields". https://help.salesforce.com/s/articleView?language=en_US&id=platform.fields_managing_deleted_fields.htm&type=5 (accessed 2026-12-20)
 [^s5]: Salesforce Developers, "Understanding Relationship Names, Custom Objects, and Custom Fields", SOQL and SOSL Reference. https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-and-custom-objects.html (accessed 2026-11-08)
 [^s6]: Salesforce Developers, "CustomField", Metadata API Developer Guide. https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/customfield.htm (accessed 2026-11-08)

@@ -29,7 +29,7 @@ sources:
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/change-data-capture/learn-change-data-capture-characteristics
     type: official-learning
-    accessed: 2026-10-31
+    accessed: 2026-12-20
   - id: s3
     title: "Change Data Capture Allocations"
     publisher: Salesforce Developers
@@ -41,7 +41,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_trigger_intro.htm
     type: official-docs
-    accessed: 2026-10-31
+    accessed: 2026-12-20
   - id: s5
     title: "Subscribe to Change Events (Change Data Capture Developer Guide)"
     publisher: Salesforce Developers
@@ -53,7 +53,7 @@ sources:
     publisher: Salesforce Developers Blog
     url: https://developer.salesforce.com/blogs/2022/10/design-considerations-for-change-data-capture-and-platform-events
     type: official-blog
-    accessed: 2026-10-31
+    accessed: 2026-12-20
 created: 2026-10-31
 ---
 
@@ -96,17 +96,11 @@ and **10,000** (Developer Edition); orgs can create up to 100 custom channels.[^
 and can be replayed by Replay ID from Pub/Sub API or CometD after a subscriber reconnects.[^s3] The CDC add-on removes
 the entity cap and adds 100,000 delivered events per day (3 million per month) plus a grace allocation.[^s3]
 
-- **Gap and overflow events.** When Salesforce cannot generate a normal event, it sends a gap event with the record ID
-  but no field data; very large change volumes produce overflow events, also without record data. Subscribers must
-  re-query the source record in both cases.[^s2]
-- **Null semantics in Apex.** Unchanged fields arrive as null in change event triggers, so use `nulledFields` to tell
-  "set to null" from "unchanged"; large text fields can arrive as a diff flagged in `diffFields`.[^s4]
-- **Security model.** Field-level security limits which fields a subscriber sees, but sharing settings are not
-  applied.[^s2]
-- **Debugging.** Trigger logs belong to Automated Process, so you need a trace flag on that entity; audit fields on
-  records the trigger writes also reference Automated Process.[^s4]
-- **Bulk loads.** Batch Apex, ETL jobs and data loads publish every changed record and can exhaust delivery allocations;
-  channel filters reduce what subscribers receive but not what is published.[^s6]
+- **Gap and overflow events.** When Salesforce cannot generate a normal event, it sends a gap event with the record ID but no field data, so the subscriber can re-query the record.[^s2] Very large change volumes produce overflow events, which also carry no record data.[^s2]
+- **Null semantics in Apex.** Unchanged fields arrive as null in change event triggers, so use `nulledFields` to tell "set to null" from "unchanged".[^s4] Large text fields can arrive as a diff flagged in `diffFields`.[^s4]
+- **Security model.** Field-level security limits which fields a subscriber sees, but sharing settings are not applied.[^s2]
+- **Debugging.** Trigger logs belong to Automated Process, so you need a trace flag on that entity.[^s4] Audit fields on records the trigger processes also reference Automated Process.[^s4]
+- **Bulk loads.** Batch Apex, ETL jobs and data loads publish every changed record and can exhaust delivery allocations.[^s6] Channel filters reduce what subscribers receive but not what is published.[^s6]
 
 ## When to use it (and when not)
 
@@ -129,8 +123,8 @@ option that removes the need for polling or scheduled exports, it is an alternat
 ## Sources
 
 [^s1]: Salesforce Developers, "What Is Change Data Capture?". https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_what.htm (accessed 2026-10-31)
-[^s2]: Trailhead, "Change Data Capture: Learn Change Data Capture Characteristics". https://trailhead.salesforce.com/content/learn/modules/change-data-capture/learn-change-data-capture-characteristics (accessed 2026-10-31)
+[^s2]: Trailhead, "Change Data Capture: Learn Change Data Capture Characteristics". https://trailhead.salesforce.com/content/learn/modules/change-data-capture/learn-change-data-capture-characteristics (accessed 2026-12-20)
 [^s3]: Salesforce Developers, "Change Data Capture Allocations". https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-allocations.html (accessed 2026-10-31)
-[^s4]: Salesforce Developers, "Change Event Triggers". https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_trigger_intro.htm (accessed 2026-10-31)
+[^s4]: Salesforce Developers, "Change Event Triggers". https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_trigger_intro.htm (accessed 2026-12-20)
 [^s5]: Salesforce Developers, "Subscribe to Change Events". https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_subscribe.htm (accessed 2026-10-31)
-[^s6]: Salesforce Developers Blog, "Design Considerations for Change Data Capture and Platform Events". https://developer.salesforce.com/blogs/2022/10/design-considerations-for-change-data-capture-and-platform-events (accessed 2026-10-31)
+[^s6]: Salesforce Developers Blog, "Design Considerations for Change Data Capture and Platform Events". https://developer.salesforce.com/blogs/2022/10/design-considerations-for-change-data-capture-and-platform-events (accessed 2026-12-20)
