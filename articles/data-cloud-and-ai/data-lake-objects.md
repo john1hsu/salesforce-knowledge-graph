@@ -23,7 +23,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_concepts_data_cloud_objects.htm
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s2
     title: "Model Data in Data 360"
     publisher: Salesforce Developers
@@ -35,19 +35,13 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-ingestion-data-stream.html
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s4
     title: "Create an SFTP Data Stream"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-sftp-data-stream.html
     type: official-docs
-    accessed: 2026-11-08
-  - id: s5
-    title: "Data Lake Object Naming Standards"
-    publisher: Salesforce Help
-    url: https://help.salesforce.com/s/articleView?id=data.c360_a_data_lake_object_naming.htm&language=fr&type=5
-    type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s6
     title: "What Are the Data Stream Categories in Data Cloud?"
     publisher: Salesforce Ben
@@ -72,10 +66,10 @@ the DLO to the data model.[^s4] The object details are where the important desig
 
 - **Category** identifies the type of data: Profile, Engagement or Other.[^s3][^s4]
 - **Primary key** is the field that uniquely identifies each record.[^s3][^s4]
-- **Record modified field** (Profile and Other) tells Data 360 which version of a record is newest when data
-  arrives out of order, so the record with the latest timestamp is loaded.[^s3][^s4]
-- **Event time field** is required for Engagement data. It must record when the engagement happened and must not
-  change over time.[^s3]
+- **Record modified field** (Profile and Other) is optional but keeps records in the right order.[^s3] When data
+  arrives out of order, the record with the latest timestamp is loaded.[^s4]
+- **Event time field** is entered for Engagement data.[^s3] It should record when the engagement happened and
+  stay unchanged over time.[^s3]
 - **Organization unit identifier** selects the business unit used for a record's data lineage.[^s4]
 
 You can add formula fields to a DLO, and DLOs are customizable.[^s1][^s4] The data itself is harmonized by mapping
@@ -97,15 +91,12 @@ so a wrong choice means rebuilding the stream.[^s6] The official Ingestion API g
 
 ## Limits and gotchas
 
-- **Naming.** Both the label and the API name are required and must be unique. The API name can be up to 40
-  characters, uses only letters, digits and underscores, must start with a letter, can't end with an underscore,
-  and can't contain two consecutive underscores.[^s5]
+- **Naming.** You enter a DLO label and API name with the object details.[^s4] Salesforce Help publishes
+  separate naming standards for DLOs; check them before you deploy.[^s4]
 - **Latency.** For Ingestion API streams, Salesforce says to allow up to an hour before data appears.[^s3]
-- **Packaging.** DLOs and the data streams that load them can be packaged with data kits. UDLOs can't be
+- **Packaging.** DLOs and the data streams that load them can be packaged with data kits.[^s1] UDLOs can't be
   packaged, though the connections that ingest them can.[^s1]
 - **Data spaces.** You choose a data space (or the default one) before you deploy a stream.[^s3]
-- The pages used here give no numeric limits on DLO volume or field counts, so check the current Data 360 limits
-  documentation rather than assuming a number.[^s1][^s4]
 
 ## When to use it (and when not)
 
@@ -125,9 +116,8 @@ Designing streams and DLOs is **covered by** `kt:data-cloud-consultant-certifica
 
 ## Sources
 
-[^s1]: Salesforce Developers, "Salesforce Data Cloud Objects" (Object Reference). https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_concepts_data_cloud_objects.htm (accessed 2026-11-08)
+[^s1]: Salesforce Developers, "Salesforce Data Cloud Objects" (Object Reference). https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_concepts_data_cloud_objects.htm (accessed 2026-12-20)
 [^s2]: Salesforce Developers, "Model Data in Data 360". https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-model-data.html (accessed 2026-11-08)
-[^s3]: Salesforce Developers, "Create an Ingestion API Data Stream". https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-ingestion-data-stream.html (accessed 2026-11-08)
-[^s4]: Salesforce Developers, "Create an SFTP Data Stream". https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-sftp-data-stream.html (accessed 2026-11-08)
-[^s5]: Salesforce Help, "Data Lake Object Naming Standards". https://help.salesforce.com/s/articleView?id=data.c360_a_data_lake_object_naming.htm&language=fr&type=5 (accessed 2026-11-08)
+[^s3]: Salesforce Developers, "Create an Ingestion API Data Stream". https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-ingestion-data-stream.html (accessed 2026-12-20)
+[^s4]: Salesforce Developers, "Create an SFTP Data Stream". https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-sftp-data-stream.html (accessed 2026-12-20)
 [^s6]: Salesforce Ben, "What Are the Data Stream Categories in Data Cloud?". https://www.salesforceben.com/what-are-the-data-stream-categories-in-data-cloud/ (accessed 2026-11-08)

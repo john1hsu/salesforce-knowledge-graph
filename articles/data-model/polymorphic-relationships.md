@@ -21,13 +21,13 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-and-polymorph-keys.html
     type: official-docs
-    accessed: 2026-11-07
+    accessed: 2026-12-20
   - id: s2
     title: "TYPEOF (SOQL and SOSL Reference)"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-select-typeof.html
     type: official-docs
-    accessed: 2026-11-07
+    accessed: 2026-12-20
   - id: s3
     title: "Working with Polymorphic Relationships in SOQL Queries (Apex Developer Guide)"
     publisher: Salesforce Developers
@@ -62,9 +62,9 @@ reads such a field cannot assume which object it will get back.
 Three relationship names cover most real-world cases.[^s1]
 
 - **Owner** — on Task and Event the owner can be a User or a Calendar.[^s1]
-- **Who** (API field `WhoId`, UI label *Name*) — the person an activity is about, typically a Lead or a Contact.
-- **What** (API field `WhatId`, UI label *Related To*) — the non-person record an activity is about, such as an
-  Account, an Opportunity, a Campaign or a Solution.
+- **Who** (API field `WhoId`, UI label *Name*) — the person an activity is about, typically a Lead or a Contact.[^s1]
+- **What** (API field `WhatId`, UI label *Related To*) — the non-person record an activity is about,[^s1] such as
+  an Account, an Opportunity, a Campaign or a Solution.[^s1]
 
 In SOQL you traverse these through the relationship name (`Who`, `What`, `Owner`), not the `Id` field name, exactly as
 with a normal parent lookup.[^s1] Shared Activities widens the person side of the model: once an admin enables it, a
@@ -83,13 +83,14 @@ generated client code such as Java stubs.[^s1]
 
 Two SOQL tools handle the "which object is it?" problem.[^s1][^s2]
 
-- **The `Type` qualifier** returns the referenced object's type as a string (`Who.Type`) and can filter in `WHERE`,
+- **The `Type` qualifier** returns the referenced object's type as a string (`Who.Type`),[^s1] and can filter in `WHERE`,
   for example `WHERE What.Type IN ('Account', 'Opportunity')`. Because it is a string, operators such as `=` and
   `LIKE` work.[^s1]
-- **`TYPEOF`** picks different fields per type inside `SELECT`: `TYPEOF What WHEN Account THEN Phone WHEN
+- **`TYPEOF`** picks different fields per type inside `SELECT`:[^s1][^s2] `TYPEOF What WHEN Account THEN Phone WHEN
   Opportunity THEN Amount ELSE Name END`. Any number of `WHEN` branches is allowed and one `SELECT` may hold several
   `TYPEOF` expressions. Without an `ELSE`, unmatched types return null; when a `WHERE ... Type IN` filter already
-  limits the types, an `ELSE` is ignored at run time. `TYPEOF` has been generally available since API 46.0.
+  limits the types, an `ELSE` is ignored at run time. `TYPEOF` is available from API 46.0; earlier versions offered
+  it only as a Developer Preview.[^s1][^s2]
 
 In Apex, the same queries run inline, and code then branches with `instanceof` (for example
 `myEvent.What instanceof Account`) and assigns the value to a variable of the concrete type before passing it to
@@ -103,10 +104,10 @@ possible types.[^s4]
 `TYPEOF` is narrower than ordinary SOQL. Verified against the Winter '27 reference, it:[^s2]
 
 - works only in the `SELECT` clause, and only on fields whose `namePointing` and `relationshipName` qualify;[^s2]
-- is not allowed with `COUNT()` or other queries that don't return objects, nor with `GROUP BY`, `ROLLUP`, `CUBE`
-  or `HAVING`, nor alongside functions such as `FORMAT` in `SELECT`;
-- cannot be nested, cannot appear inside a semi-join subquery's `SELECT` (the outer query is fine), and cannot be
-  used in Bulk API queries or Streaming API PushTopic queries.
+- is not allowed with `COUNT()` or other queries that don't return objects,[^s2] nor with `GROUP BY`, `ROLLUP`,
+  `CUBE` or `HAVING`, nor alongside functions such as `FORMAT` in `SELECT`;[^s2]
+- cannot be nested, cannot appear inside a semi-join subquery's `SELECT` (the outer query is fine),[^s2] and cannot
+  be used in Bulk API queries or Streaming API PushTopic queries.[^s2]
 
 The documented workaround for the function restriction is a two-step query: fetch IDs with `TYPEOF`, then run the
 function query filtered on those IDs.[^s2] Because `ELSE` field lists may only use fields
@@ -124,8 +125,8 @@ correctly is part of the **Platform Developer certification** skill set.
 
 ## Sources
 
-[^s1]: Salesforce Developers, "Understanding Relationship Fields and Polymorphic Fields". https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-and-polymorph-keys.html (accessed 2026-11-07)
-[^s2]: Salesforce Developers, "TYPEOF". https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-select-typeof.html (accessed 2026-11-07)
+[^s1]: Salesforce Developers, "Understanding Relationship Fields and Polymorphic Fields". https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-and-polymorph-keys.html (accessed 2026-12-20)
+[^s2]: Salesforce Developers, "TYPEOF". https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-select-typeof.html (accessed 2026-12-20)
 [^s3]: Salesforce Developers, "Working with Polymorphic Relationships in SOQL Queries". https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/langCon_apex_SOQL_polymorphic_relationships.htm (accessed 2026-11-07)
 [^s4]: Salesforce Developers, "Polymorphic Relationship Filters". https://developer.salesforce.com/docs/platform/graphql/guide/filter-polymorphic.md (accessed 2026-11-07)
 [^s5]: Trailhead, "Maximize Sales Productivity: Shared Activities". https://trailhead.salesforce.com/modules/sales_admin_maximize_productivity/units/sales_admin_maximize_productivity_unit_1 (accessed 2026-11-07)

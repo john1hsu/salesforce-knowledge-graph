@@ -25,13 +25,13 @@ sources:
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/advanced-segmentation-in-data-360/match-segment-types-to-your-use-case
     type: official-learning
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s2
     title: "Manage Segment Lookback, Schedules, and Publish (Advanced Segmentation in Data 360)"
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/advanced-segmentation-in-data-360/manage-segment-lookback-schedules-and-publish
     type: official-learning
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s3
     title: "Navigate Data Cloud Segmentation"
     publisher: Trailhead
@@ -49,7 +49,7 @@ sources:
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/data-cloud-query-and-segment/run-queries-and-personalize-engagement-with-segmentation
     type: official-learning
-    accessed: 2026-11-08
+    accessed: 2026-12-20
 created: 2026-11-08
 ---
 
@@ -82,19 +82,19 @@ on a container overrides the segment's window for that criterion.[^s2]
 
 ## Segment types
 
-- **Standard:** built on a DMO with include and exclude criteria and the full set of refinements. Publishes manually
+- **Standard:** built on a DMO with include and exclude criteria and the full set of refinements.[^s1] Publishes manually
   or on a daily, weekly or monthly schedule, for example every 12 or 24 hours, to any supported target. Standard
   segments can overlap, so one customer can land in several of them.[^s1][^s2]
-- **Rapid publish:** refreshes every 1 or 4 hours, looks only at the past 7 days of engagement data, and activates
+- **Rapid publish:** refreshes every 1 or 4 hours and looks only at the past 7 days of engagement data.[^s1][^s2] It activates
   only to Marketing Cloud Engagement and cloud file storage. Up to 20 rapid segments are allowed, and a standard segment
   can't be switched to rapid after creation.[^s2]
-- **Waterfall:** an ordered list of up to 20 active segments that share the same Segment On entity. Each person is
+- **Waterfall:** an ordered list of up to 20 active segments that share the same Segment On entity.[^s1] Each person is
   placed in the first segment they match, which makes the buckets mutually exclusive. Waterfalls can't contain nested
   segments and use standard publish only.[^s1]
-- **Dynamic:** uses standard filters with parameterized values that an external service supplies through the API at
-  request time. It has no stored membership and no UI schedule.[^s1]
-- **Real-time:** evaluated in milliseconds against a real-time data graph, with no exclusions, no nested batch
-  segments, no counts and no manual publish.[^s1][^s5]
+- **Dynamic:** uses standard filters with parameterized values,[^s1] which an external service supplies through the
+  API at request time. It has no stored membership and no UI schedule.[^s1]
+- **Real-time:** evaluated in milliseconds against a real-time data graph,[^s1][^s5] with no exclusions, no nested
+  batch segments, no counts and no manual publish.[^s1]
 
 ## Publishing and gotchas
 
@@ -125,8 +125,8 @@ classes.[^s4] Segmentation is **covered by** `kt:data-cloud-consultant-certifica
 
 ## Sources
 
-[^s1]: Trailhead, "Match Segment Types to Your Use Case (Advanced Segmentation in Data 360)". https://trailhead.salesforce.com/content/learn/modules/advanced-segmentation-in-data-360/match-segment-types-to-your-use-case (accessed 2026-11-08)
-[^s2]: Trailhead, "Manage Segment Lookback, Schedules, and Publish (Advanced Segmentation in Data 360)". https://trailhead.salesforce.com/content/learn/modules/advanced-segmentation-in-data-360/manage-segment-lookback-schedules-and-publish (accessed 2026-11-08)
+[^s1]: Trailhead, "Match Segment Types to Your Use Case (Advanced Segmentation in Data 360)". https://trailhead.salesforce.com/content/learn/modules/advanced-segmentation-in-data-360/match-segment-types-to-your-use-case (accessed 2026-12-20)
+[^s2]: Trailhead, "Manage Segment Lookback, Schedules, and Publish (Advanced Segmentation in Data 360)". https://trailhead.salesforce.com/content/learn/modules/advanced-segmentation-in-data-360/manage-segment-lookback-schedules-and-publish (accessed 2026-12-20)
 [^s3]: Trailhead, "Navigate Data Cloud Segmentation". https://trailhead.salesforce.com/content/learn/modules/customer-360-audiences-segmentation/navigate-customer-360-audiences-segmentation- (accessed 2026-11-08)
 [^s4]: Salesforce Developers, "CdpSegment Class (Apex Reference Guide)". https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_ConnectAPI_CdpSegment_static_methods.htm (accessed 2026-11-08)
-[^s5]: Trailhead, "Run Queries and Personalize Engagement with Segmentation". https://trailhead.salesforce.com/content/learn/modules/data-cloud-query-and-segment/run-queries-and-personalize-engagement-with-segmentation (accessed 2026-11-08)
+[^s5]: Trailhead, "Run Queries and Personalize Engagement with Segmentation". https://trailhead.salesforce.com/content/learn/modules/data-cloud-query-and-segment/run-queries-and-personalize-engagement-with-segmentation (accessed 2026-12-20)
