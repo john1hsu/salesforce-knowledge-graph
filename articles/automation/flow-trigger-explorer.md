@@ -25,9 +25,9 @@ sources:
   - id: s2
     title: "Define the Run Order of Record-Triggered Flows for an Object"
     publisher: Salesforce Help
-    url: https://help.salesforce.com/apex/HTViewHelpDoc?id=platform.flow_task_trigger_run_order.htm
+    url: https://help.salesforce.com/s/articleView?id=sf.flow_task_trigger_run_order.htm&language=en_US&type=5
     type: official-docs
-    accessed: 2026-11-05
+    accessed: 2026-12-20
   - id: s3
     title: "Introducing Flow Trigger Explorer: View All Your Triggered Automation in One Place"
     publisher: Salesforce Admins Blog
@@ -61,8 +61,8 @@ To reorder, click **Edit Order** in a section, drag flows into place by their ha
 
 The trigger order the explorer manages follows rules set in Salesforce Help:[^s2]
 
-- Values range from 1 to 2,000 and apply only to before-save and after-save flows. Flows numbered 1–1,000 run first in ascending order. Flows with no value run next, ordered by activation date. Flows numbered 1,001–2,000 run last. Flows that share a value run alphabetically by API name.
-- Ordering only compares flows on the same object with the same trigger type. It can't override the order of execution: an after-save flow will never run ahead of a before-save flow or an Apex trigger, whatever its number.
+- Values range from 1 to 2,000 and apply only to before-save and after-save flows. Flows numbered 1–1,000 run first in ascending order. Flows with no value run next, ordered by activation date. Flows numbered 1,001–2,000 run last. Flows that share a value run alphabetically by API name.[^s2]
+- Ordering only compares flows on the same object with the same trigger type. It can't override the order of execution: an after-save flow will never run ahead of a before-save flow or an Apex trigger, whatever its number.[^s2]
 - Order values have no effect on asynchronous or scheduled paths. Trailhead adds that flows in the Run Asynchronously group can't be guaranteed to run in the listed order.[^s2][^s1]
 - Activating, deactivating or reordering one flow can automatically shift the order of others, so review the whole section after any change.[^s2]
 - Flows created in Winter '22 or earlier have no order value until you assign one, so they fall into the activation-date band.[^s2]
@@ -81,6 +81,6 @@ Flow Trigger Explorer is a management surface around **Flow Builder** and exists
 ## Sources
 
 [^s1]: Trailhead, "Meet Flow Trigger Explorer (Record-Triggered Flows module)". https://trailhead.salesforce.com/content/learn/modules/record-triggered-flows/meet-flow-trigger-explorer (accessed 2026-11-05)
-[^s2]: Salesforce Help, "Define the Run Order of Record-Triggered Flows for an Object". https://help.salesforce.com/apex/HTViewHelpDoc?id=platform.flow_task_trigger_run_order.htm (accessed 2026-11-05)
+[^s2]: Salesforce Help, "Define the Run Order of Record-Triggered Flows for an Object". https://help.salesforce.com/s/articleView?id=sf.flow_task_trigger_run_order.htm&language=en_US&type=5 (accessed 2026-12-20)
 [^s3]: Salesforce Admins Blog, "Introducing Flow Trigger Explorer: View All Your Triggered Automation in One Place". https://admin.salesforce.com/blog/2022/introducing-flow-trigger-explorer-view-all-your-triggered-automation-in-one-place (accessed 2026-11-05)
 [^s4]: Salesforce Admins Blog, "Use Flow Trigger Explorer to Easily View All of Your Record-Triggered Flows". https://admin.salesforce.com/blog/2022/use-flow-trigger-explorer-to-easily-view-all-of-your-record-triggered-flows (accessed 2026-11-05)

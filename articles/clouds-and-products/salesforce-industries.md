@@ -36,7 +36,7 @@ sources:
     publisher: Salesforce Architects
     url: https://medium.com/salesforce-architects/introducing-salesforce-industries-and-omnistudio-for-architects-d0063f4a6cb8
     type: official-blog
-    accessed: 2026-11-09
+    accessed: 2026-12-20
   - id: s4
     title: "Get to Know Omnistudio and Its Features (Omnistudio Development Essentials)"
     publisher: Trailhead
@@ -66,8 +66,8 @@ Salesforce Industries is the umbrella for Salesforce's vertical clouds. These ar
 
 Salesforce Architects describe the offering as layers on top of the core platform and standard object model:[^s3]
 
-- **Industry data models.** Sector-specific objects that are additive. They extend standard objects or add new ones rather than duplicating existing entities. The insurance model, for example, covers producers, products, rating and quoting, policies and claims.
-- **Industry processes.** Prebuilt solutions for sector workflows and their regulatory and security requirements.
+- **Industry data models.** Sector-specific objects that are additive. They extend standard objects or add new ones rather than duplicating existing entities. The insurance model, for example, covers producers, products, rating and quoting, policies and claims.[^s3]
+- **Industry processes.** Industry-specific business processes, tailored to each sector's legal, regulatory and security requirements.[^s3]
 - **Omnistudio.** A declarative toolkit for guided, multichannel experiences.[^s3]
 
 Underneath sits a set of **Industries common features**. Salesforce defines these as features included in more than one Industries product. They are documented once in the Industries Common Resources Developer Guide, which covers their data model, APIs, Apex and invocable actions. Product-specific behaviour stays in each cloud's own guide.[^s1] The common features include:
@@ -106,7 +106,7 @@ Salesforce Industries has a **broader** node, `kt:salesforce-platform`, because 
 ## Sources
 [^s1]: Salesforce, "Get Started with Industries Common Developer Resources", Industries Common Resources Developer Guide. https://developer.salesforce.com/docs/atlas.en-us.industries_reference.meta/industries_reference/salesforce_industries_dev_guide.htm (accessed 2026-11-09)
 [^s2]: Salesforce, "Vlocity: Powering the Future of Salesforce Industries". https://www.salesforce.com/news/stories/vlocity-powering-the-future-of-salesforce-industries/ (accessed 2026-11-09)
-[^s3]: Salesforce Architects, "Introducing Salesforce Industries and OmniStudio for Architects". https://medium.com/salesforce-architects/introducing-salesforce-industries-and-omnistudio-for-architects-d0063f4a6cb8 (accessed 2026-11-09)
+[^s3]: Salesforce Architects, "Introducing Salesforce Industries and OmniStudio for Architects". https://medium.com/salesforce-architects/introducing-salesforce-industries-and-omnistudio-for-architects-d0063f4a6cb8 (accessed 2026-12-20)
 [^s4]: Trailhead, "Get to Know Omnistudio and Its Features". https://trailhead.salesforce.com/content/learn/modules/omnistudio-development-essentials/get-to-know-omnistudio-and-its-features (accessed 2026-11-09)
 [^s5]: Salesforce Developers Blog, "Migrate from Managed Package Runtime to the Omnistudio Standard Runtime". https://developer.salesforce.com/blogs/2026/08/migrate-from-managed-package-runtime-to-the-omnistudio-standard-runtime (accessed 2026-11-09)
 [^s6]: Salesforce, "Omnistudio", Industries Common Resources Developer Guide. https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-overview.html (accessed 2026-11-09)
