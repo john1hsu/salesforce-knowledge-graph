@@ -4,6 +4,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
+| `kt:heroku-fir` | `kt:heroku-architect-certification`, `kt:twelve-factor-app` |
 | `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
@@ -19,8 +20,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
-| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
+| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
@@ -46,24 +47,22 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
-| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
-| `kt:heroku-fir` | `kt:heroku-architect-certification` |
-| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:partner-connect` | `kt:salesforce-to-salesforce` |
+| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
-| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |

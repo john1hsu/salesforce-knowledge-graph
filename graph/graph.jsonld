@@ -7931,6 +7931,90 @@
       ]
     },
     {
+      "@id": "kt:twelve-factor-app",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Twelve-Factor App",
+      "skos:definition": "A methodology of twelve practices for building software-as-a-service apps that deploy cleanly to cloud platforms and scale without retooling; written at Heroku by co-founder Adam Wiggins, open-sourced in 2024, and the design contract that Heroku apps (and Salesforce architects designing on Heroku) are expected to follow.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The Twelve-Factor App",
+          "dcterms:publisher": "12factor.net (Adam Wiggins)",
+          "schema:url": "https://12factor.net/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Twelve-Factor App Methodology is now Open Source",
+          "dcterms:publisher": "12factor.net blog (Yehuda Katz)",
+          "schema:url": "https://12factor.net/blog/open-source-announcement",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Heroku Open Sources the Twelve-Factor App Definition",
+          "dcterms:publisher": "Heroku Blog (Salesforce)",
+          "schema:url": "https://www.heroku.com/blog/heroku-open-sources-twelve-factor-app-definition/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Architecting Applications for Heroku",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/architecting-apps",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Your App (Introduction to Node.js on Heroku)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/introduction-to-nodejs-on-heroku/configure-your-app",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/twelve-factor-app.md",
+      "skos:altLabel": [
+        "Twelve-Factor App methodology",
+        "12-factor app",
+        "twelve factor",
+        "12factor"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:heroku"
+        },
+        {
+          "@id": "kt:heroku-architect-certification"
+        },
+        {
+          "@id": "kt:heroku-fir"
+        },
+        {
+          "@id": "kt:microservices-architecture"
+        },
+        {
+          "@id": "kt:application-containers"
+        },
+        {
+          "@id": "kt:environment-strategy"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:heroku"
+        }
+      ]
+    },
+    {
       "@id": "kt:user-acceptance-testing",
       "@type": "kto:Concept",
       "skos:prefLabel": "User Acceptance Testing",
