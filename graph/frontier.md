@@ -39,7 +39,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:salesforce-files` | `kt:data-export-service` |
-| `kt:reporting-snapshots` | `kt:historical-trending` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
@@ -59,8 +58,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:open-cti` | `kt:canvas-apps` |
 | `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |

@@ -44071,6 +44071,90 @@
       ]
     },
     {
+      "@id": "kt:reporting-snapshots",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Reporting Snapshots",
+      "skos:definition": "A reports feature that runs a custom tabular or summary report on a daily, weekly or monthly schedule and loads its results as new records into a custom target object, so admins can report and build dashboards on how data looked at past points in time.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Report on Historical Data with Reporting Snapshots",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=analytics.data_about_analytic_snap.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Define a Reporting Snapshot",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=analytics.data_defining_analytic_snap.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Schedule and Run a Reporting Snapshot",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.data_scheduling_analytic_snap.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Map Reporting Snapshot Fields",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=data_mapping_analytic_snap.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Mappable Field Data Types for Reporting Snapshots",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005232625&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Reporting Snapshots",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=analytics.data_managing_analytic_snap.htm&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/reporting-snapshots.md",
+      "skos:altLabel": [
+        "analytic snapshots",
+        "analytic snapshot",
+        "report snapshots",
+        "Salesforce reporting snapshot"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:reports-and-dashboards"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:report-types"
+        },
+        {
+          "@id": "kt:field-history-tracking"
+        },
+        {
+          "@id": "kt:apex-triggers"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:custom-objects"
+        },
+        {
+          "@id": "kt:view-all-data-and-modify-all-data"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:historical-trending"
+        }
+      ]
+    },
+    {
       "@id": "kt:rich-text-area-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Rich Text Area Fields",
