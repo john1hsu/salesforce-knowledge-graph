@@ -39,7 +39,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_sandbox_definition.htm
     type: official-docs
-    accessed: 2026-11-09
+    accessed: 2026-12-20
   - id: s5
     title: "Sandbox Templates and a New Look"
     publisher: Salesforce Developers Blog
@@ -93,10 +93,7 @@ cases unreadable in Classic.[^s3]
 - A template is mandatory for Partial Copy, optional for Full and unavailable for Developer and Developer Pro.[^s4]
 - Up to 10,000 sampled records per selected object in Partial Copy, inside 5 GB of data storage.[^s2][^s3]
 - Big object definitions are copied but their records never are, whatever the template says.[^s1]
-- Field history and Chatter copy options belong to Full sandboxes; `historyDays` takes -1 (all history) or one of a fixed set
-  of values from 0 to 180, and is Full-only.[^s4]
-- Sampling does not guarantee referential completeness for plain lookups, so test data may need a post-refresh
-  seeding step.[^s2]
+- `historyDays` (days of object history to copy) is Full-only and takes -1 (all), 0 (default), 10, 20, 30, 60, 90, 120, 150 or 180; copying archived activities is also Full-only.[^s4]
 
 ## When to use it
 
@@ -119,5 +116,5 @@ needs), `kt:big-objects` (never copied) and `kt:field-history-tracking` (history
 [^s1]: Salesforce, "Salesforce Sandboxes: Staging Environments for Customizing and Testing" (Summer '23 PDF). https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/deploy_sandboxes.pdf (accessed 2026-11-09)
 [^s2]: Salesforce Help, "Which Records Are Copied When You Refresh a Salesforce Partial Data Sandbox". https://help.salesforce.com/s/articleView?id=000386381&language=en_US&type=1 (accessed 2026-11-09)
 [^s3]: Salesforce Help, "Guidance for Partial Copy Salesforce Sandbox Creation and Refreshes". https://help.salesforce.com/s/articleView?id=000381868&language=en_US&type=1 (accessed 2026-11-09)
-[^s4]: Salesforce Developers, "Create a Sandbox Definition File". https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_sandbox_definition.htm (accessed 2026-11-09)
+[^s4]: Salesforce Developers, "Create a Sandbox Definition File". https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_sandbox_definition.htm (accessed 2026-12-20)
 [^s5]: Salesforce Developers Blog, "Sandbox Templates and a New Look" (May 2013). https://developer.salesforce.com/blogs/2013/05/sandbox-templates-and-a-new-look (accessed 2026-11-09)

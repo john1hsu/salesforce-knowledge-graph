@@ -37,7 +37,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-ci-call-overview.html
     type: official-docs
-    accessed: 2026-11-03
+    accessed: 2026-12-20
   - id: s4
     title: "Create Insights in Data 360"
     publisher: Trailhead
@@ -50,6 +50,12 @@ sources:
     url: https://trailhead.salesforce.com/content/learn/modules/customer-data-platform-insights/use-insights-in-customer-data-platform
     type: official-learning
     accessed: 2026-11-03
+  - id: s6
+    title: "Customer Data Platform Limits and Guidelines"
+    publisher: Salesforce Help
+    url: https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5
+    type: official-docs
+    accessed: 2026-12-20
 created: 2026-11-03
 ---
 
@@ -86,16 +92,10 @@ data action's target starts receiving events in less than 15 minutes.[^s5]
 
 From the Data 360 Limits and Guidelines page, checked against Winter '27:[^s2]
 
-- **Calculated insights:** up to 10 dimensions and 50 measures each. A new insight can use up to 4 existing
-  insights. A tenant can have 300 insights in total, including inactive and draft ones. Each insight can run for up to
-  2 hours before it may be terminated, and you can process it manually 30 times in any 24-hour period.
-- **Refresh:** system-managed insights process multiple times a day, and scheduled ones run on the schedule you set.
-  An insight is skipped when its source data, mappings and configuration haven't changed.
-- **Streaming insights:** 20 per tenant, with windows from 1 minute to 24 hours. Each can have up to 10 dimensions,
-  and the required window start and window end fields count toward that limit. Each is limited to 5 measures, which
-  can only use Count or Sum.
-- **Query API:** each call to the calculated-insights endpoint returns at most 4,999 rows, so page through results
-  with `limit` and `offset`.[^s3]
+- **Calculated insights:** up to 10 dimensions and 50 measures each, up to 4 nested insights, and 300 insights per tenant. An insight running longer than 2 hours may be terminated, and each can be processed manually 30 times in any 24-hour period.[^s6]
+- **Refresh:** insights process from once to several times a day, depending on data volume and query complexity, and an insight is skipped when its source data, mappings and configuration haven't changed.[^s6]
+- **Streaming insights:** windows from 1 minute to 24 hours, with up to 10 dimensions and 5 measures each. The Customer Data Platform license table allows 5 per tenant (only the first 5 run), so check your license's table.[^s6]
+- **Query API:** each call to the calculated-insights endpoint returns at most 4,999 rows, so page through results with `limit` and `offset`.[^s3]
 
 For segmentation, the most common mistake is grouping only by a business key. A segment-ready insight must join the
 object you segment on, such as Unified Individual, and include that object's primary key as a dimension.[^s1][^s4]
@@ -124,6 +124,7 @@ by** `kt:data-cloud-consultant-certification`.
 
 [^s1]: Salesforce Help, "Use SQL to Create Insights (Data 360)". https://help.salesforce.com/s/articleView?id=data.c360_a_create_a_calculated_insights_sql_function.htm&language=en_US&type=5 (accessed 2026-11-03)
 [^s2]: Salesforce Help, "Data 360 Limits and Guidelines". https://help.salesforce.com/s/articleView?id=c360_a_calculated_insights_limits.htm&language=en_US&type=5 (accessed 2026-11-03)
-[^s3]: Salesforce Developers, "Query Calculated Insights". https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-ci-call-overview.html (accessed 2026-11-03)
+[^s3]: Salesforce Developers, "Query Calculated Insights". https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-ci-call-overview.html (accessed 2026-12-20)
 [^s4]: Trailhead, "Create Insights in Data 360". https://trailhead.salesforce.com/content/learn/modules/customer-data-platform-insights/create-insights-in-customer-data-platform (accessed 2026-11-03)
 [^s5]: Trailhead, "Use Data Insights for Segmentation". https://trailhead.salesforce.com/content/learn/modules/customer-data-platform-insights/use-insights-in-customer-data-platform (accessed 2026-11-03)
+[^s6]: Salesforce Help, "Customer Data Platform Limits and Guidelines". https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5 (accessed 2026-12-20)

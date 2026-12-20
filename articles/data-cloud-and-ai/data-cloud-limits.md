@@ -20,13 +20,13 @@ sources:
     publisher: Salesforce Help
     url: https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5
     type: official-docs
-    accessed: 2026-12-19
+    accessed: 2026-12-20
   - id: s2
     title: "Data 360 Usage and Access Changes"
     publisher: Salesforce Help
     url: https://help.salesforce.com/s/articleView?id=sf.c360_a_changelog_usage_and_access.htm&language=en_US&type=5
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s3
     title: "Get Started with Ingestion API"
     publisher: Salesforce Developers
@@ -82,12 +82,8 @@ without further consumption charges, so paging through stored rows is cheaper th
 
 ## Gotchas
 
-- **Limits move.** The changelog records frequent changes in 2026: data graphs per org rose from 10 to 25 (April),
-  search indexes per instance from 25 to 100 (May), and data shares per org from 10 to 20 while share targets
-  fell from 20 to 5 (August).[^s2] A design note citing an old number can be wrong in either direction.
-- **License matters.** The changelog says connected CRM orgs no longer have a limit as of April 28, 2026, while the
-  Customer Data Platform table still lists 5 connected CRM orgs, which shows how values differ between license
-  tables.[^s1][^s2]
+- **Limits move.** The changelog records frequent changes in 2026: data graphs per org rose from 10 to 25 (April), search indexes per instance from 25 to 100 (May), and data shares per org from 10 to 20 while share targets fell from 20 to 5 (August). A design note citing an old number can be wrong in either direction.[^s2]
+- **License matters.** The changelog says connected CRM orgs no longer have a limit as of April 28, 2026, while the Customer Data Platform table still lists 5 connected CRM orgs, which shows how values differ between license tables.[^s1][^s2]
 - **Throttling.** An HTTP 429 from the Ingestion API means too many requests; implement a back-off policy, as Salesforce gives no fixed retry interval.[^s3]
 
 ## Connections
@@ -101,7 +97,7 @@ Knowing where these ceilings sit is part of the `kt:data-cloud-consultant-certif
 
 ## Sources
 
-[^s1]: Salesforce Help, "Customer Data Platform Limits and Guidelines". https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5 (accessed 2026-12-19)
-[^s2]: Salesforce Help, "Data 360 Usage and Access Changes". https://help.salesforce.com/s/articleView?id=sf.c360_a_changelog_usage_and_access.htm&language=en_US&type=5 (accessed 2026-11-08)
+[^s1]: Salesforce Help, "Customer Data Platform Limits and Guidelines". https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5 (accessed 2026-12-20)
+[^s2]: Salesforce Help, "Data 360 Usage and Access Changes". https://help.salesforce.com/s/articleView?id=sf.c360_a_changelog_usage_and_access.htm&language=en_US&type=5 (accessed 2026-12-20)
 [^s3]: Salesforce Developers, "Get Started with Ingestion API". https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360a-api-get-started.html (accessed 2026-12-19)
 [^s4]: Salesforce Developers, "Query Data 360 Data using Query API". https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-queryservices-overview.html (accessed 2026-11-08)
