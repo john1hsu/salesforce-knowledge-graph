@@ -22,25 +22,25 @@ sources:
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2
     type: official-learning
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s2
     title: "DuplicateRule — Metadata API Developer Guide"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_duplicaterule.htm
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s3
     title: "FindDuplicates Class — Apex Reference Guide"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexcode/apex_class_Datacloud_FindDuplicates.htm
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
   - id: s4
     title: "DuplicateRecordSet — Object Reference for the Salesforce Platform"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_duplicaterecordset.htm
     type: official-docs
-    accessed: 2026-11-08
+    accessed: 2026-12-20
 created: 2026-11-08
 ---
 
@@ -76,14 +76,13 @@ Duplicate Record Items to review saves where warnings were ignored.[^s1]
 
 ## Limits and gotchas
 
-- A duplicate rule can reference up to **3** matching rules, and an object can have up to **5** active matching
-  rules.[^s1]
-- The `securityOption` field matters: `EnforceSharingRules` means a duplicate the user cannot see will not block
-  their save, while `BypassSharingRules` ignores sharing (other access restrictions still apply) so hidden duplicates
-  are still caught.[^s2]
+- A duplicate rule can reference up to **3** matching rules, and an object can have up to **5** active matching rules.[^s1]
+- The `securityOption` field matters. With `EnforceSharingRules`, a hidden duplicate doesn't block a save.[^s2]
+  `BypassSharingRules` ignores sharing (other access restrictions still apply), so hidden duplicates are still
+  caught.[^s2]
 - Standard matching rules do not consider custom fields; you need a custom matching rule for that.[^s3]
-- In Apex, `Datacloud.FindDuplicates.findDuplicates()` checks a list of unsaved sObjects against the object's active
-  duplicate rules. It accepts at most 50 records per call, all of one object type, and throws an exception when the
+- In Apex, `Datacloud.FindDuplicates.findDuplicates()` runs the active duplicate rules on unsaved sObjects.[^s3]
+  It accepts at most 50 records per call, all of one object type, and throws an exception when the
   object has no active duplicate rule. Results come back in input order, nested as one `DuplicateResult` per
   duplicate rule and one `MatchResult` per matching rule; custom fields are not returned by default.[^s3]
 - Matching rules themselves cannot be configured through the Datacloud Apex API; that is Setup or metadata work.[^s3]
@@ -112,7 +111,7 @@ account for active rules, and duplicate rules are core admin territory tested in
 `kt:platform-administrator-certification`, the audience of the Trailhead admin module.[^s1]
 
 ## Sources
-[^s1]: Trailhead, "Resolve and Prevent Duplicate Data in Salesforce". https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2 (accessed 2026-11-08)
-[^s2]: Salesforce Developers, "DuplicateRule — Metadata API Developer Guide". https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_duplicaterule.htm (accessed 2026-11-08)
-[^s3]: Salesforce Developers, "FindDuplicates Class — Apex Reference Guide". https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexcode/apex_class_Datacloud_FindDuplicates.htm (accessed 2026-11-08)
-[^s4]: Salesforce Developers, "DuplicateRecordSet — Object Reference". https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_duplicaterecordset.htm (accessed 2026-11-08)
+[^s1]: Trailhead, "Resolve and Prevent Duplicate Data in Salesforce". https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2 (accessed 2026-12-20)
+[^s2]: Salesforce Developers, "DuplicateRule — Metadata API Developer Guide". https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_duplicaterule.htm (accessed 2026-12-20)
+[^s3]: Salesforce Developers, "FindDuplicates Class — Apex Reference Guide". https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexcode/apex_class_Datacloud_FindDuplicates.htm (accessed 2026-12-20)
+[^s4]: Salesforce Developers, "DuplicateRecordSet — Object Reference". https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_duplicaterecordset.htm (accessed 2026-12-20)

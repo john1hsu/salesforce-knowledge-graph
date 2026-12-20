@@ -22,7 +22,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_soslsoql.htm
     type: official-docs
-    accessed: 2026-11-02
+    accessed: 2026-12-20
   - id: s2
     title: "SOQL and SOSL Reference: Using Relationship Queries"
     publisher: Salesforce Developers
@@ -72,11 +72,11 @@ Security context matters. The Winter '27 (API 68.0) Apex Developer Guide says da
 
 Statement-level limits from the Developer Limits Quick Reference:[^s1]
 
-- A SOQL statement can be up to 100,000 characters by default. Complex queries, such as those with many formula or currency fields, can still fail with `QUERY_TOO_COMPLICATED` below that size.
+- A SOQL statement can be up to 100,000 characters by default.[^s1] Complex queries, such as those with many formula or currency fields, can still fail with `QUERY_TOO_COMPLICATED` below that size.
 - Each string in a `WHERE` clause is capped at 4,000 characters.
-- A query can specify up to 55 child-to-parent relationships and 20 parent-to-child relationships. Polymorphic fields can count more than once.
+- A query can specify up to 55 child-to-parent relationships and 20 parent-to-child relationships.[^s1] Polymorphic fields can count more than once.
 - Child-to-parent paths can be five levels deep. Parent-to-child nesting is up to five levels (the root counts as level one) in API 58.0 and later through REST, SOAP and Apex, but not for big objects, external objects or Bulk API.[^s1][^s2]
-- `OFFSET` tops out at 2,000 rows. A request returns up to 2,000 results by default from API 28.0 onward. A query gets 2 minutes to execute and 30 minutes to process results.
+- `OFFSET` tops out at 2,000 rows.[^s1] A request returns up to 2,000 results by default from API 28.0 onward. A query gets 2 minutes to execute and 30 minutes to process results.
 
 Per-transaction Apex governor limits:[^s3]
 
@@ -95,7 +95,7 @@ SOQL is part of the **Salesforce Platform**, its broader node. It is **used by A
 
 ## Sources
 
-[^s1]: Salesforce Developers, "Salesforce Developer Limits and Allocations Quick Reference: SOQL and SOSL Limits for Search Queries". https://developer.salesforce.com/docs/atlas.en-us.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_soslsoql.htm (accessed 2026-11-02)
+[^s1]: Salesforce Developers, "Salesforce Developer Limits and Allocations Quick Reference: SOQL and SOSL Limits for Search Queries". https://developer.salesforce.com/docs/atlas.en-us.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_soslsoql.htm (accessed 2026-12-20)
 [^s2]: Salesforce Developers, "SOQL and SOSL Reference: Using Relationship Queries". https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_relationships_query_using.htm (accessed 2026-11-02)
 [^s3]: Salesforce Developers, "Apex Developer Guide: Execution Governors and Limits". https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm (accessed 2026-11-02)
 [^s4]: Salesforce Developers, "Apex Developer Guide: Using Apex Variables in SOQL and SOSL Queries" (Winter '27, API 68.0). https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/langCon_apex_SOQL_variables.htm (accessed 2026-11-02)
