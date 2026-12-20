@@ -84251,6 +84251,88 @@
       ]
     },
     {
+      "@id": "kt:heroku-fir",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Heroku Fir",
+      "skos:definition": "Heroku's next-generation platform, built on Kubernetes, OCI images, Cloud Native Buildpacks and OpenTelemetry and offered as Fir Private Spaces; generally available since April 2025 and recommended for new apps, while the older Cedar generation still runs the Common Runtime and Cedar Private Spaces.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Heroku Generations",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/generations",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Fir: Heroku's next generation platform is now generally available",
+          "dcterms:publisher": "Heroku Dev Center changelog (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/changelog-items/3188",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Heroku Fir: Dive into the New Platform Capabilities",
+          "dcterms:publisher": "Heroku Blog (Salesforce)",
+          "schema:url": "https://www.heroku.com/blog/heroku-fir-generally-available-new-platform-capabilities/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Planting New Platform Roots in Cloud Native with Fir",
+          "dcterms:publisher": "Heroku Blog (Salesforce)",
+          "schema:url": "https://www.heroku.com/blog/planting-new-platform-roots-cloud-native-fir/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "heroku run is now available for Fir-generation apps",
+          "dcterms:publisher": "Heroku Dev Center changelog (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/changelog-items/3322",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/heroku-fir.md",
+      "skos:altLabel": [
+        "Fir generation",
+        "Fir Private Spaces",
+        "Heroku Fir generation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:heroku"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:twelve-factor-app"
+        },
+        {
+          "@id": "kt:heroku-architect-certification"
+        },
+        {
+          "@id": "kt:application-containers"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:heroku"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:kubernetes"
+        },
+        {
+          "@id": "kt:cloud-native-buildpacks"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:opentelemetry"
+        }
+      ]
+    },
+    {
       "@id": "kt:hyperforce-assistant",
       "@type": "kto:Tool",
       "skos:prefLabel": "Hyperforce Assistant",
