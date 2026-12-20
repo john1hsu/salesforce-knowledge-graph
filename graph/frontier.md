@@ -28,7 +28,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
-| `kt:prompt-engineering` | `kt:large-language-models` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:threat-modeling` | `kt:harvest-now-decrypt-later` |
@@ -59,8 +58,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |
-| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
+| `kt:twelve-factor-app` | `kt:heroku-architect-certification` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:custom-object-truncation` | `kt:mass-delete-records` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |

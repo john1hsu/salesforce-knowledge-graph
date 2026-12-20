@@ -34714,6 +34714,93 @@
       ]
     },
     {
+      "@id": "kt:prompt-engineering",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Prompt Engineering",
+      "skos:definition": "The practice of structuring and iterating the instructions, context, examples and constraints given to a large language model so it returns accurate, consistent output; on Salesforce it is applied mainly when writing Prompt Builder templates and Agentforce instructions grounded in CRM data.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with Prompts (Prompt Fundamentals)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/prompt-fundamentals/get-started-with-prompts",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Write Better Prompts (Prompt Fundamentals)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/prompt-fundamentals/write-better-prompts",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Improve Prompts Using Different Prompt Techniques (Prompt Engineering Techniques)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/prompt-engineering-techniques/improve-prompts-using-different-prompt-techniques",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Applying Fundamentals of Prompt Engineering with Prompt Builder",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/07/applying-fundamentals-of-prompt-engineering-with-prompt-builder",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Prompt Engineering for Salesforce Developers",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/12/prompt-engineering-for-salesforce-developers",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Prompt Like a Pro: AI Prompt Writing for Salesforce Admins",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2025/prompt-like-a-pro-ai-prompt-writing-for-salesforce-admins",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/prompt-engineering.md",
+      "skos:altLabel": [
+        "prompt design",
+        "prompt writing",
+        "prompting techniques",
+        "few-shot prompting",
+        "chain-of-thought prompting"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:generative-ai"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:large-language-models"
+        },
+        {
+          "@id": "kt:retrieval-augmented-generation-in-salesforce"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:prompt-builder"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-trust-layer"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:prompt-injection"
+        }
+      ]
+    },
+    {
       "@id": "kt:retrieval-augmented-generation-in-salesforce",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Retrieval Augmented Generation in Salesforce",

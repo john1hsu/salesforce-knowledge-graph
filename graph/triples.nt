@@ -23147,6 +23147,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://purl.org/dc/terms/created> "2026-12-20" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2000/01/rdf-schema#label> "Prompt Engineering" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#altLabel> "chain-of-thought prompting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#altLabel> "few-shot prompting" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#altLabel> "prompt design" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#altLabel> "prompt writing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#altLabel> "prompting techniques" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/generative-ai> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#definition> "The practice of structuring and iterating the instructions, context, examples and constraints given to a large language model so it returns accurate, consistent output; on Salesforce it is applied mainly when writing Prompt Builder templates and Agentforce instructions grounded in CRM data." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#prefLabel> "Prompt Engineering" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-language-models> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/retrieval-augmented-generation-in-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-trust-layer> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-injection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-engineering> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-injection> <http://purl.org/dc/terms/created> "2026-11-17" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-injection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-injection> <http://www.w3.org/2000/01/rdf-schema#label> "Prompt Injection" .
@@ -52335,6 +52361,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-builder/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-builder/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-builder/s7> <https://schema.org/url> "https://admin.salesforce.com/blog/2026/jens-top-winter-27-release-features-for-admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s1> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s1> <http://purl.org/dc/terms/title> "Get Started with Prompts (Prompt Fundamentals)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/prompt-fundamentals/get-started-with-prompts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s2> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s2> <http://purl.org/dc/terms/title> "Write Better Prompts (Prompt Fundamentals)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/prompt-fundamentals/write-better-prompts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s3> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s3> <http://purl.org/dc/terms/title> "Improve Prompts Using Different Prompt Techniques (Prompt Engineering Techniques)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/prompt-engineering-techniques/improve-prompts-using-different-prompt-techniques" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s4> <http://purl.org/dc/terms/title> "Applying Fundamentals of Prompt Engineering with Prompt Builder" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/07/applying-fundamentals-of-prompt-engineering-with-prompt-builder" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s5> <http://purl.org/dc/terms/title> "Prompt Engineering for Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s5> <https://schema.org/url> "https://developer.salesforce.com/blogs/2023/12/prompt-engineering-for-salesforce-developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s6> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s6> <http://purl.org/dc/terms/title> "Prompt Like a Pro: AI Prompt Writing for Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-engineering/s6> <https://schema.org/url> "https://admin.salesforce.com/blog/2025/prompt-like-a-pro-ai-prompt-writing-for-salesforce-admins" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-injection/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers (ISVforce Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-injection/s1> <http://purl.org/dc/terms/title> "Secure Your Agentforce Prompts" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/prompt-injection/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
