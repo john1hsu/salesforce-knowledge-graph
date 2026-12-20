@@ -61628,6 +61628,97 @@
       ]
     },
     {
+      "@id": "kt:sfcc-ci",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "sfcc-ci",
+      "skos:definition": "The open-source, OCAPI-based command-line tool long used to script B2C Commerce deployments, data imports, jobs and On-Demand Sandboxes in CI pipelines; Salesforce now marks it deprecated in favour of the B2C CLI (`@salesforce/b2c-cli`).",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Migrating from sfcc-ci (Agentic B2C Developer Toolkit)",
+          "dcterms:publisher": "Salesforce Commerce Cloud (GitHub)",
+          "schema:url": "https://salesforcecommercecloud.github.io/b2c-developer-tooling/guide/sfcc-ci-migration.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introducing the B2C Commerce CLI and On-Demand Sandbox Cloning",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/04/introducing-the-b2c-commerce-cli-and-on-demand-sandbox-cloning",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Develop With Your On-Demand Sandbox (B2C Commerce)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-develop-with-on-demand-sandbox.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Automate Data Import and Upload in Integration Process",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/es/content/learn/modules/b2c-build-processes-and-tests-for-technical-architects/b2c-automate-import-and-upload-during-integration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understanding Continuous Integration and Its Benefits",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/es-MX/content/learn/modules/b2c-build-processes-and-tests-for-technical-architects/b2c-explore-continuous-integration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "sfcc-ci (npm package README)",
+          "dcterms:publisher": "npm",
+          "schema:url": "https://www.npmjs.com/package/sfcc-ci",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/sfcc-ci.md",
+      "skos:altLabel": [
+        "SFCC-CI",
+        "Salesforce Commerce Cloud CLI",
+        "sfcc-ci CLI"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:business-manager"
+        },
+        {
+          "@id": "kt:storefront-reference-architecture"
+        },
+        {
+          "@id": "kt:sandbox-cloning"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:b2c-cli"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:account-manager"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:open-commerce-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:signup-request-api",
       "@type": "kto:API",
       "skos:prefLabel": "SignupRequest API",
