@@ -24,8 +24,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
-| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:prompt-engineering` | `kt:large-language-models` |
@@ -37,7 +37,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:data-360-sql` | `kt:data-360-query-editor` |
 | `kt:slds-validator` | `kt:slds-linter` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
@@ -51,12 +50,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:salesforce-health-insights` | `kt:org-health-assessment` |
+| `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:sales-programs` | `kt:sales-planning` |
-| `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:sfcc-ci` | `kt:b2c-cli` |
+| `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:heroku-fir` | `kt:heroku-architect-certification` |

@@ -30312,6 +30312,102 @@
       ]
     },
     {
+      "@id": "kt:data-360-sql",
+      "@type": "kto:Language",
+      "skos:prefLabel": "Data 360 SQL",
+      "skos:definition": "The SQL dialect used to query data in Data 360 (formerly Data Cloud). It reads data lake objects, data model objects and calculated insight objects, supports joins, CTEs, subqueries, window functions and aggregations, and is shared by Query Editor, the Query APIs, Apex (sfsqlquery), JDBC/ODBC tools and the Tableau Hyper API.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Data 360 SQL and Tableau Hyper API (Data 360 SQL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/data-cloud-sql-context.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Syntax (Data 360 SQL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/syntax.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FROM Clause (Data 360 SQL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/select-from.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data 360 SQL Query APIs (Data 360 Query Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/guide/dc-sql-query-apis.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Write Simple Data 360 SQL Queries",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-exploration-with-data-360-sql-queries/write-simple-data-360-sql-queries",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Query Data 360 Data with Apex (Data 360 Query Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/guide/dc-apex-query.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/data-360-sql.md",
+      "skos:altLabel": [
+        "Data Cloud SQL",
+        "CDP SQL",
+        "Data 360 SQL dialect"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:sql"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-360-query-editor"
+        },
+        {
+          "@id": "kt:data-lake-objects"
+        },
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:calculated-insights"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:sql-for-crm-analytics"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-360-query-api"
+        },
+        {
+          "@id": "kt:data-360-query-editor"
+        },
+        {
+          "@id": "kt:apex"
+        },
+        {
+          "@id": "kt:tableau"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-360-tagging-and-classification",
       "@type": "kto:Feature",
       "skos:prefLabel": "Data 360 Tagging and Classification",
