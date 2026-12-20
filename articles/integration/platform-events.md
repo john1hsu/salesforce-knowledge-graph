@@ -34,7 +34,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-limits-common.html
     type: official-docs
-    accessed: 2026-10-31
+    accessed: 2026-12-20
   - id: s4
     title: "Configure the User and Batch Size for Your Platform Event Trigger with PlatformEventSubscriberConfig"
     publisher: Salesforce Developers
@@ -74,8 +74,8 @@ Platform events are Salesforce's built-in publish/subscribe messages. A publishe
 
 Allocations verified against the Winter '27 documentation:[^s3]
 
-- Event definitions per org: 100 in Performance and Unlimited, 50 in Enterprise, 5 in Developer and Professional (with API add-on). Events from installed managed packages share this allocation.
-- Concurrent CometD clients: 2,000 (Performance/Unlimited), 1,000 (Enterprise), 20 (Developer/Professional). Apex triggers and flows do not count against it.
+- Event definitions per org: 100 in Performance and Unlimited, 50 in Enterprise, 5 in Developer and Professional (with API add-on). Events from installed managed packages share this allocation.[^s3]
+- Concurrent CometD clients: 2,000 (Performance/Unlimited), 1,000 (Enterprise), 20 (Developer/Professional). Apex triggers and flows do not count against it.[^s3]
 - Maximum event message size: 1 MB in every edition.
 - In Apex, Publish After Commit calls count against the DML statement limit, while Publish Immediately calls have a separate cap of 150 `EventBus.publish()` calls per transaction.[^s2]
 

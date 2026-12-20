@@ -20,7 +20,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_gov_limits.htm
     type: official-docs
-    accessed: 2026-10-30
+    accessed: 2026-12-20
   - id: s2
     title: "Apex Reference Guide: Limits Class"
     publisher: Salesforce Developers
@@ -67,7 +67,7 @@ The Winter '27 (API 68.0) Apex Developer Guide lists these values, synchronous /
 - CPU time: 10,000 ms / 60,000 ms; heap size: 10 MB / 25 MB.
 - Callouts: 100, with a cumulative callout timeout of 120 seconds.
 - SOSL queries: 20; `sendEmail` calls: 10; trigger recursion stack depth: 16.
-- Jobs queued with `System.enqueueJob`: 50 / 1; `future` calls: 50 synchronously, 0 in batch and future contexts.
+- Jobs queued with `System.enqueueJob`: 50 / 1; `future` calls: 50 synchronously, 0 in batch and future contexts.[^s1]
 - Maximum execution time per transaction: 10 minutes.[^s1]
 
 In Batch Apex the limits reset for each `execute` batch, and each test method gets its own allocation.[^s1] Beyond per-transaction caps, the org-wide `DailyAsyncApexExecutions` limit allows the greater of 250,000 or 200 times the number of applicable user licenses in 24 hours, shared by batch, queueable, scheduled and future Apex.[^s1]
