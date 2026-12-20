@@ -60654,6 +60654,103 @@
       ]
     },
     {
+      "@id": "kt:salesforce-health-insights",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Salesforce Health Insights",
+      "skos:definition": "A Salesforce-native app, launched with Winter '27 for Signature Success Plan customers, that scans an org's configuration and runtime telemetry against Salesforce standards and returns ranked, AI-assisted recommendations on product adoption and implementation health (such as security and process automation).",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Health Insights: Know What to Fix First",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/blog/salesforce-health-insights",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Get to Know Salesforce Health Insights (Trailhead)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-health-insights/get-to-know-salesforce-health-insights",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Turn Recommendations into Action with Health Insights (Trailhead)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-health-insights/turn-recommendations-into-action",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How Metadata and Runtime Telemetry Reveal Which Enterprise System Problems to Fix First",
+          "dcterms:publisher": "Salesforce Engineering",
+          "schema:url": "https://engineering.salesforce.com/?p=9038",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/salesforce-health-insights.md",
+      "skos:altLabel": [
+        "Health Insights",
+        "Health Insights app"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:org-health-assessment"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:security-health-check"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        },
+        {
+          "@id": "kt:dkim-keys"
+        },
+        {
+          "@id": "kt:technical-debt-in-salesforce"
+        },
+        {
+          "@id": "kt:signature-success-plan"
+        },
+        {
+          "@id": "kt:app-launcher"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-optimizer"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:org-check"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:well-architected-framework"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-hosted-mcp-servers"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-optimizer",
       "@type": "kto:Tool",
       "skos:prefLabel": "Salesforce Optimizer",
