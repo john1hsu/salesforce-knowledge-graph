@@ -38235,6 +38235,97 @@
       ]
     },
     {
+      "@id": "kt:custom-object-truncation",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Custom Object Truncation",
+      "skos:definition": "A Setup feature that permanently removes every record of a custom object in one step while keeping the object definition and its metadata, also wiping those records from the Recycle Bin along with their history and related activities; it must first be enabled in User Interface settings and is blocked for objects other objects depend on.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Truncate Custom Objects",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.dev_object_trunc.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Truncating Custom Objects",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=dev_object_trunc_overview.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "User Interface Settings",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.customize_ui_settings.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Perform Data Deletes and Extracts (Optimize Data Management with Bulk API module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/large-data-volumes/perform-data-deletes-and-extracts",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/custom-object-truncation.md",
+      "skos:altLabel": [
+        "truncate custom objects",
+        "Enable Custom Object Truncate",
+        "custom object truncate",
+        "Truncate button"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-management"
+        },
+        {
+          "@id": "kt:custom-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mass-delete-records"
+        },
+        {
+          "@id": "kt:recycle-bin"
+        },
+        {
+          "@id": "kt:field-history-tracking"
+        },
+        {
+          "@id": "kt:large-data-volumes"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:bulk-api-2"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:mass-delete-records"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        },
+        {
+          "@id": "kt:skinny-tables"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:object-limits-and-allocations"
+        }
+      ]
+    },
+    {
       "@id": "kt:custom-objects",
       "@type": "kto:Concept",
       "skos:prefLabel": "Custom Objects",
