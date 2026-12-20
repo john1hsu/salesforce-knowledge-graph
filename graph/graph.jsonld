@@ -7666,6 +7666,99 @@
       ]
     },
     {
+      "@id": "kt:threat-modeling",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Threat Modeling",
+      "skos:definition": "A structured, design-time practice for finding what can go wrong in a system: describe it with a data-flow diagram and trust boundaries, enumerate threats (often with STRIDE), and decide and track mitigations. Salesforce teaches it on Trailhead and asks AppExchange partners to build it into the design phase of their lifecycle.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn Threat Modeling Fundamentals (Threat Modeling for Developers)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/threat-modeling-fundamentals/learn-threat-modeling-fundamentals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create a Threat Model (Threat Modeling for Developers)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/threat-modeling-fundamentals/create-a-threat-model",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Spot the Threats (Threat Modeling for Developers)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ja/content/learn/modules/threat-modeling-fundamentals/spot-the-threats",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Developing Securely for AppExchange",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/06/developing-securely-for-appexchange",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Threat Modeling Cheat Sheet",
+          "dcterms:publisher": "OWASP Cheat Sheet Series",
+          "schema:url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Secure By Design (SDL practice: perform secure design review and threat modeling)",
+          "dcterms:publisher": "Microsoft Security Engineering",
+          "schema:url": "https://www.microsoft.com/en-us/securityengineering/sdl/practices/secure-by-design",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/threat-modeling.md",
+      "skos:altLabel": [
+        "threat model",
+        "threat modelling",
+        "STRIDE threat modeling",
+        "secure design review"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:information-security"
+        },
+        {
+          "@id": "kt:risk-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:secure-coding"
+        },
+        {
+          "@id": "kt:appexchange-security-review"
+        },
+        {
+          "@id": "kt:prompt-injection"
+        },
+        {
+          "@id": "kt:harvest-now-decrypt-later"
+        },
+        {
+          "@id": "kt:salesforce-diagrams"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:data-breach-risk"
+        }
+      ]
+    },
+    {
       "@id": "kt:togaf",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "TOGAF",
