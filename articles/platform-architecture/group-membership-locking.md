@@ -21,31 +21,31 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/platform/draes/guide/draes-group-membership-locking.html
     type: official-docs
-    accessed: 2026-11-10
+    accessed: 2026-12-20
   - id: s2
     title: "Group Membership Operation Already in Progress: Managing Group Membership Locks for Success"
     publisher: Salesforce Developers Blog
     url: https://developer.salesforce.com/blogs/2012/09/group-membership-operation-already-in-progress-managing-group-membership-locks-for-success
     type: official-blog
-    accessed: 2026-11-10
+    accessed: 2026-12-20
   - id: s3
     title: "Salesforce Group Membership and Sharing for Peak Performance"
     publisher: Salesforce Developers Blog
     url: https://developer.salesforce.com/blogs/2013/01/salesforce-group-membership-sharing-for-peak-performance
     type: official-blog
-    accessed: 2026-11-10
+    accessed: 2026-12-20
   - id: s4
     title: "Force.com Record Locking Cheatsheet"
     publisher: Salesforce Developers Blog
     url: https://developer.salesforce.com/blogs/2014/07/record-locking-cheat-sheet
     type: official-blog
-    accessed: 2026-11-10
+    accessed: 2026-12-20
   - id: s5
     title: "Deferred Sharing Calculations (Designing Record Access for Enterprise Scale)"
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/platform/draes/guide/draes-tools-deferred-sharing-maintenance.html
     type: official-docs
-    accessed: 2026-11-10
+    accessed: 2026-12-20
 created: 2026-11-10
 ---
 
@@ -89,17 +89,10 @@ Experience Cloud user provisioning can run with any group membership operation.[
 
 ## Limits and gotchas
 
-- **Typical triggers.** Large data loads or integrations that change roles, groups or user assignments; an admin
-  editing a role or a new external user being provisioned while those run; end-of-quarter or year-end realignments;
-  and deployments or Apex tests that update group membership.[^s1]
-- **Deferral does not remove it.** Deferring sharing calculations suspends sharing rule and group membership
-  calculation, but group membership locking can still occur while calculations are deferred.[^s5]
-- **Dynamic groups hurt.** Highly dynamic group membership raises contention; for high-volume automated movement of
-  users, sharing directly to records can scale better than churning group membership.[^s3]
-- **Mitigation.** Schedule group maintenance jobs so they do not overlap, build retry logic into integrations, and fall
-  back to serial processing if parallel loads collide.[^s1] Keep lock-holding transactions lean, tune batch sizes so a
-  lock is never held beyond the wait window, and run large changes in maintenance windows.[^s2] Group maintenance
-  updates in particular should run serially.[^s4]
+- **Typical triggers.** Large data loads or integrations that change roles, groups or user assignments; an admin editing a role or a new external user being provisioned while those run; end-of-quarter or year-end realignments; and deployments or Apex tests that update group membership.[^s1]
+- **Deferral does not remove it.** Deferring sharing calculations suspends sharing rule and group membership calculation, but group membership locking can still occur while calculations are deferred.[^s5]
+- **Dynamic groups hurt.** Highly dynamic group membership raises contention; for high-volume automated movement of users, sharing directly to records can scale better than churning group membership.[^s3]
+- **Mitigation.** Schedule group maintenance jobs so they do not overlap, build retry logic into integrations, and fall back to serial processing if parallel loads collide.[^s1] Keep lock-holding transactions lean, tune batch sizes so a lock is never held beyond the wait window, and run large changes in maintenance windows.[^s2] Most group maintenance updates should run serially.[^s4]
 
 ## When to design for it
 
@@ -116,8 +109,8 @@ volume** orgs with huge share tables, and the access-design trade-offs it forces
 Visibility Architect certification**.[^s3][^s5]
 
 ## Sources
-[^s1]: Salesforce Developers, "Group Membership Locking (Designing Record Access for Enterprise Scale)". https://developer.salesforce.com/docs/platform/draes/guide/draes-group-membership-locking.html (accessed 2026-11-10)
-[^s2]: Salesforce Developers Blog, "Group Membership Operation Already in Progress: Managing Group Membership Locks for Success". https://developer.salesforce.com/blogs/2012/09/group-membership-operation-already-in-progress-managing-group-membership-locks-for-success (accessed 2026-11-10)
-[^s3]: Salesforce Developers Blog, "Salesforce Group Membership and Sharing for Peak Performance". https://developer.salesforce.com/blogs/2013/01/salesforce-group-membership-sharing-for-peak-performance (accessed 2026-11-10)
-[^s4]: Salesforce Developers Blog, "Force.com Record Locking Cheatsheet". https://developer.salesforce.com/blogs/2014/07/record-locking-cheat-sheet (accessed 2026-11-10)
-[^s5]: Salesforce Developers, "Deferred Sharing Calculations (Designing Record Access for Enterprise Scale)". https://developer.salesforce.com/docs/platform/draes/guide/draes-tools-deferred-sharing-maintenance.html (accessed 2026-11-10)
+[^s1]: Salesforce Developers, "Group Membership Locking (Designing Record Access for Enterprise Scale)". https://developer.salesforce.com/docs/platform/draes/guide/draes-group-membership-locking.html (accessed 2026-12-20)
+[^s2]: Salesforce Developers Blog, "Group Membership Operation Already in Progress: Managing Group Membership Locks for Success". https://developer.salesforce.com/blogs/2012/09/group-membership-operation-already-in-progress-managing-group-membership-locks-for-success (accessed 2026-12-20)
+[^s3]: Salesforce Developers Blog, "Salesforce Group Membership and Sharing for Peak Performance". https://developer.salesforce.com/blogs/2013/01/salesforce-group-membership-sharing-for-peak-performance (accessed 2026-12-20)
+[^s4]: Salesforce Developers Blog, "Force.com Record Locking Cheatsheet". https://developer.salesforce.com/blogs/2014/07/record-locking-cheat-sheet (accessed 2026-12-20)
+[^s5]: Salesforce Developers, "Deferred Sharing Calculations (Designing Record Access for Enterprise Scale)". https://developer.salesforce.com/docs/platform/draes/guide/draes-tools-deferred-sharing-maintenance.html (accessed 2026-12-20)
