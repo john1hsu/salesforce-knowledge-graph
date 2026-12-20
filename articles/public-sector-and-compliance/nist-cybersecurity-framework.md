@@ -26,7 +26,7 @@ sources:
     publisher: NIST
     url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
     type: standards-body
-    accessed: 2026-11-07
+    accessed: 2026-12-20
   - id: s3
     title: "History and Creation of the CSF 1.1"
     publisher: NIST
@@ -66,9 +66,9 @@ The framework began with Executive Order 13636, signed on 12 February 2013, whic
 
 The framework has three parts. The **CSF Core** is a hierarchy of Functions, Categories and Subcategories; 2.0 defines 22 Categories across six Functions.[^s2]
 
-- **Govern (GV)** — set, communicate and monitor risk strategy, expectations and policy.
-- **Identify (ID)** — understand current risks to assets, suppliers and the organization.
-- **Protect (PR)** — apply safeguards that lower the likelihood and impact of events.
+- **Govern (GV)** — set, communicate and monitor risk strategy, expectations and policy.[^s2]
+- **Identify (ID)** — understand current risks to assets, suppliers and the organization.[^s2]
+- **Protect (PR)** — apply safeguards that lower the likelihood and impact of events.[^s2]
 - **Detect (DE)** — find and analyze possible attacks and compromises.
 - **Respond (RS)** — act on detected incidents to contain their effects.
 - **Recover (RC)** — restore affected assets and operations.[^s2]
@@ -90,7 +90,7 @@ The CSF sits under security compliance frameworks (`kt:security-compliance-frame
 
 ## Sources
 [^s1]: NIST CSRC, "CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0". https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final (accessed 2026-11-07)
-[^s2]: NIST, "The NIST Cybersecurity Framework (CSF) 2.0 (NIST CSWP 29, PDF)". https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf (accessed 2026-11-07)
+[^s2]: NIST, "The NIST Cybersecurity Framework (CSF) 2.0 (NIST CSWP 29, PDF)". https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf (accessed 2026-12-20)
 [^s3]: NIST, "History and Creation of the CSF 1.1". https://www.nist.gov/cyberframework/history-and-creation-framework (accessed 2026-11-07)
 [^s4]: NIST CSRC, "CSWP 6, Framework for Improving Critical Infrastructure Cybersecurity, Version 1.1". https://csrc.nist.gov/pubs/cswp/6/cybersecurity-framework-v11/final (accessed 2026-11-07)
 [^s5]: Salesforce, "Salesforce, Inc. response to NIST RFI on evaluating and improving the Cybersecurity Framework". https://www.nist.gov/document/salesforce-inc-csf-20-response (accessed 2026-11-07)
