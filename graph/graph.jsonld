@@ -61541,6 +61541,109 @@
       ]
     },
     {
+      "@id": "kt:slds-validator",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "SLDS Validator",
+      "skos:definition": "A Salesforce VS Code extension, shipped in the Salesforce Extension Pack, that checks HTML, CSS and component markup inline against Salesforce Lightning Design System (SLDS 1 and SLDS 2) guidelines, offering quick fixes, autocomplete, mobile-readiness checks and SARIF reports; Salesforce now recommends SLDS Linter for SLDS 2 work.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-20",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SLDS Validator Overview",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-validator/guide/overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up SLDS Validator",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-validator/guide/set-up.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Scan Your Code with SLDS Validator",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-validator/guide/scan-your-code.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Customize SLDS Validator",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-validator/guide/customize.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Interpret Your Results (SLDS Validator)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-validator/guide/interpret-your-results.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SLDS Validator Release Notes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-validator/guide/release-notes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use Mobile Validation with Salesforce Lightning Design System",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-offline/guide/ux-extensions-slds-validation.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with SLDS Linter",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/slds-linter/guide/get-started-intro.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/slds-validator.md",
+      "skos:altLabel": [
+        "Salesforce Lightning Design System Validator",
+        "SLDS Validator for VS Code",
+        "Lightning Design System Validator"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        },
+        {
+          "@id": "kt:salesforce-lightning-design-system"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:aura-components"
+        },
+        {
+          "@id": "kt:salesforce-dx"
+        },
+        {
+          "@id": "kt:salesforce-mobile-app"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:slds-linter"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ]
+    },
+    {
       "@id": "kt:source-tracking",
       "@type": "kto:Feature",
       "skos:prefLabel": "Source Tracking",
