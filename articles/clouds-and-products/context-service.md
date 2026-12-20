@@ -31,7 +31,7 @@ sources:
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/context-service-basics/explore-context-service-components-and-processes
     type: official-learning
-    accessed: 2026-11-09
+    accessed: 2026-12-20
   - id: s3
     title: "Get to Know Context Service (Context Service Basics)"
     publisher: Trailhead
@@ -69,7 +69,7 @@ Context Service is a generic module shared by Salesforce's industry clouds. It s
 
 - **Nodes**: hierarchical containers.
 - **Attributes**: individual typed values that live inside nodes.
-- **Context tags**: short aliases that consuming applications use to query nodes and attributes directly.
+- **Context tags**: short aliases that consuming applications use to query nodes and attributes directly.[^s2]
 - **Context mappings**: links from nodes to Salesforce objects or Data Model Objects, and from attributes to fields.[^s2]
 
 The design-time sequence is: create the definition, add the structure, tag it, then map it.[^s2] In the Business Rules Engine Trailhead project, a custom `SalesTransaction` definition has an Opportunity node whose attributes are marked INPUT or INPUT OUTPUT. A default mapping (`ContextMap`) binds those attributes to Opportunity fields, reaching Account.Rating through the AccountId lookup. The definition must be **activated** before Business Rules Engine can use it.[^s6]
@@ -87,7 +87,7 @@ A Business Object Transformation capability converts one business object into an
 
 Industry clouds ship *standard* definitions, and you can't modify their components. You have three options instead:
 
-- **Extend** a standard definition. It inherits the standard nodes, attributes and mappings as read-only and receives Industry Cloud updates automatically. If an automatic update fails, you update it manually.
+- **Extend** a standard definition. It inherits the standard nodes, attributes and mappings as read-only and receives Industry Cloud updates automatically. If an automatic update fails, you have the option to update it manually.[^s2]
 - **Clone** a standard or custom definition into a fully editable copy.
 - **Build** a custom definition from scratch.[^s2]
 
@@ -122,7 +122,7 @@ Context Service is a common capability of `kt:salesforce-industries` (its **broa
 
 ## Sources
 [^s1]: Salesforce, "Context Service Overview", Industries Common Resources Developer Guide. https://developer.salesforce.com/docs/atlas.en-us.264.0.industries_reference.meta/industries_reference/context_service_overview.htm (accessed 2026-11-09)
-[^s2]: Trailhead, "Explore Context Service Components and Processes". https://trailhead.salesforce.com/content/learn/modules/context-service-basics/explore-context-service-components-and-processes (accessed 2026-11-09)
+[^s2]: Trailhead, "Explore Context Service Components and Processes". https://trailhead.salesforce.com/content/learn/modules/context-service-basics/explore-context-service-components-and-processes (accessed 2026-12-20)
 [^s3]: Trailhead, "Get to Know Context Service". https://trailhead.salesforce.com/es/content/learn/modules/context-service-basics/get-to-know-context-service (accessed 2026-11-09)
 [^s4]: Salesforce, "Context Service Tooling API Objects", Industries Common Resources Developer Guide. https://developer.salesforce.com/docs/atlas.en-us.262.0.industries_reference.meta/industries_reference/context_service_tooling_api_parent.htm (accessed 2026-11-09)
 [^s5]: Salesforce, "Context Definition (GET, POST)", Industries Common Resources Developer Guide. https://developer.salesforce.com/docs/atlas.en-us.industries_reference.meta/industries_reference/connect_resources_context_definition.htm (accessed 2026-11-09)
