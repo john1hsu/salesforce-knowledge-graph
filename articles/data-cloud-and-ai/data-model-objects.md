@@ -42,19 +42,19 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_concepts_data_cloud_objects.htm
     type: official-docs
-    accessed: 2026-11-03
+    accessed: 2026-12-20
   - id: s5
     title: "Get to Know Data Model Objects (Customer 360 Data Model for Data Cloud)"
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/customer-360-data-model-for-customer-data-platform/get-to-know-data-model-objects
     type: official-learning
-    accessed: 2026-11-03
+    accessed: 2026-12-20
   - id: s6
     title: "Map Your Data and Define the Data Model"
     publisher: Trailhead
     url: https://trailhead.salesforce.com/content/learn/modules/customer-360-audiences-data-ingestion-and-modeling/map-your-data-and-define-the-data-model
     type: official-learning
-    accessed: 2026-11-03
+    accessed: 2026-12-20
 created: 2026-11-03
 ---
 
@@ -96,14 +96,10 @@ preview that may change, so confirm against your org before building on the newe
 
 ## Limits and gotchas
 
-- **Primary key design.** Each DMO's primary key must identify exactly one record. In Trailhead's Contact Point
-  Email example, someone with several addresses needs a key that combines the person and the email.[^s5][^s6]
-- **Model with intent.** If you only know a city, store it as an Individual attribute, not as a partial Contact
-  Point Address.[^s6]
-- **Packaging.** Data kits are the recommended way to package DMOs. Managed and unmanaged packages support data
-  kits only from the default data space, though a kit can be deployed to any data space.[^s4]
-- The documentation pages used here give no numeric DMO limits, so check current Data 360 limits documentation
-  rather than assuming one.[^s4]
+- **Primary key design.** Each DMO's primary key must identify exactly one record.[^s5][^s6] In Trailhead's Contact Point Email example, someone with several addresses needs a key that combines the person and the email.[^s6]
+- **Model with intent.** If you only know a city, store it as an Individual attribute, not as a partial Contact Point Address.[^s6]
+- **Packaging.** Data kits are the recommended way to package DMOs.[^s4] Managed and unmanaged packages support data kits only from the default data space, though a kit can be deployed to any data space.[^s4]
+- The documentation pages used here give no numeric DMO limits, so check current Data 360 limits documentation rather than assuming one.[^s4]
 
 ## When to use it (and when not)
 
@@ -128,6 +124,6 @@ with.[^s4][^s6] Designing DMO mappings is **covered by** `kt:data-cloud-consulta
 [^s1]: Salesforce Developers, "Object Model in Data 360". https://developer.salesforce.com/docs/data/data-cloud-dev/guide/dc-object-model.html (accessed 2026-11-03)
 [^s2]: Salesforce Developers, "Model Data in Data 360". https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-model-data.html (accessed 2026-11-03)
 [^s3]: Salesforce Developers, "Standard DMOs". https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-entity-interface-dmos-introduction.html (accessed 2026-11-03)
-[^s4]: Salesforce Developers, "Salesforce Data Cloud Objects" (Object Reference). https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_concepts_data_cloud_objects.htm (accessed 2026-11-03)
-[^s5]: Trailhead, "Get to Know Data Model Objects". https://trailhead.salesforce.com/content/learn/modules/customer-360-data-model-for-customer-data-platform/get-to-know-data-model-objects (accessed 2026-11-03)
-[^s6]: Trailhead, "Map Your Data and Define the Data Model". https://trailhead.salesforce.com/content/learn/modules/customer-360-audiences-data-ingestion-and-modeling/map-your-data-and-define-the-data-model (accessed 2026-11-03)
+[^s4]: Salesforce Developers, "Salesforce Data Cloud Objects" (Object Reference). https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_concepts_data_cloud_objects.htm (accessed 2026-12-20)
+[^s5]: Trailhead, "Get to Know Data Model Objects". https://trailhead.salesforce.com/content/learn/modules/customer-360-data-model-for-customer-data-platform/get-to-know-data-model-objects (accessed 2026-12-20)
+[^s6]: Trailhead, "Map Your Data and Define the Data Model". https://trailhead.salesforce.com/content/learn/modules/customer-360-audiences-data-ingestion-and-modeling/map-your-data-and-define-the-data-model (accessed 2026-12-20)

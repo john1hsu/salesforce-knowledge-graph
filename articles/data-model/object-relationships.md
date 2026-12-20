@@ -23,13 +23,13 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/relationships_among_objects.htm
     type: official-docs
-    accessed: 2026-11-02
+    accessed: 2026-12-20
   - id: s2
     title: "Data Modeling: Create Object Relationships (unit)"
     publisher: Trailhead
     url: https://trailhead.salesforce.com/en/modules/data_modeling/units/object_relationships
     type: official-learning
-    accessed: 2026-11-02
+    accessed: 2026-12-20
   - id: s3
     title: "Understanding Relationship Names, Custom Objects, and Custom Fields"
     publisher: Salesforce Developers (SOQL and SOSL Reference)
@@ -61,16 +61,10 @@ and least reversible data-model decisions.[^s1][^s2]
 
 ## The relationship types
 
-- **Lookup** — a loosely coupled one-to-one or one-to-many link. It does not affect deletion or record security, and the
-  field is not required unless you make it so; use it when the two objects are only sometimes related and each can stand
-  on its own with its own tab.[^s1][^s2]
-- **Master-detail** — a tightly coupled parent-child link in which the master controls behaviours of the detail, such as
-  who can see it, and deleting the master deletes its details. The field always lives on the detail object.[^s1][^s2]
-- **Many-to-many** — not a separate field type but a pattern: a custom junction object holding two master-detail fields,
-  one to each related object. For Task and Event, API version 34.0 added the JunctionIdList field type so the many-to-many
-  link can be managed without touching junction records directly; such fields are read-only in Apex.[^s1]
-- **Hierarchical** — a special lookup that exists only on the User object, used to model chains of users such as
-  manager relationships.[^s2]
+- **Lookup** — a loosely coupled one-to-one or one-to-many link.[^s2] It does not affect deletion or record security, and the field is not required unless you make it so.[^s1] Use it when the two objects are only sometimes related; such objects usually stand alone with their own tabs.[^s2]
+- **Master-detail** — a tightly coupled parent-child link in which the master controls behaviours of the detail, such as who can see it.[^s1][^s2] Deleting the master deletes its details, and the field always lives on the detail object.[^s1][^s2]
+- **Many-to-many** — not a separate field type but a pattern: a custom junction object holding two master-detail fields, one to each related object.[^s1] For Task and Event, API version 34.0 added the JunctionIdList field type so the link can be managed without touching junction records directly; such fields are read-only in Apex.[^s1]
+- **Hierarchical** — a special lookup that exists only on the User object, used to build management chains between users.[^s2]
 - **External lookup and indirect lookup** — the extra kinds offered for external objects, alongside standard lookup.[^s1]
   An external lookup links to an external object whose data lives outside Salesforce; an indirect lookup lets an external
   object act as the child of a standard or custom object, matching on a unique external ID field on the parent rather
@@ -118,8 +112,8 @@ keys.[^s2]
 
 ## Sources
 
-[^s1]: Salesforce Developers, "Object Reference: Relationships Among Standard Objects and Fields". https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/relationships_among_objects.htm (accessed 2026-11-02)
-[^s2]: Trailhead, "Data Modeling: Create Object Relationships". https://trailhead.salesforce.com/en/modules/data_modeling/units/object_relationships (accessed 2026-11-02)
+[^s1]: Salesforce Developers, "Object Reference: Relationships Among Standard Objects and Fields". https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/relationships_among_objects.htm (accessed 2026-12-20)
+[^s2]: Trailhead, "Data Modeling: Create Object Relationships". https://trailhead.salesforce.com/en/modules/data_modeling/units/object_relationships (accessed 2026-12-20)
 [^s3]: Salesforce Developers, "Understanding Relationship Names, Custom Objects, and Custom Fields". https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-relationships-and-custom-objects.html (accessed 2026-11-02)
 [^s4]: Salesforce Developers, "Understanding Relationship Query Limitations". https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_relationships_query_limits.htm (accessed 2026-11-02)
 [^s5]: Packt via O'Reilly, "Salesforce Platform App Builder Certification Handbook — External lookups". https://www.oreilly.com/library/view/salesforce-platform-app/9781785283697/ch02s04.html (accessed 2026-11-02)
