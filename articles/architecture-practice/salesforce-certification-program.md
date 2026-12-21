@@ -22,9 +22,9 @@ sources:
   - id: s1
     title: "Salesforce Certification Maintenance Schedule"
     publisher: Salesforce Help
-    url: https://help.salesforce.com/s/articleView?id=005298922&type=1
+    url: https://help.salesforce.com/s/articleView?id=005298922&language=en_US&type=1
     type: official-docs
-    accessed: 2026-11-06
+    accessed: 2026-12-21
   - id: s2
     title: "Salesforce Certification Name Changes FAQ"
     publisher: Salesforce Help
@@ -64,7 +64,7 @@ Salesforce describes the portfolio as a managed lifecycle with four phases. It *
 
 Every certification needs **one maintenance badge per year**, completed on Trailhead. Badges are released at the start of the Spring, Summer and Winter release cycles. Each badge is due roughly a year after release.[^s1] On the current schedule, the Winter '26 badges are due December 4, 2026, the Spring '26 badges April 16, 2027, and the Summer '26 badges August 20, 2027 (Pacific Time, subject to change).[^s1] Some credentials stack badges:
 
-- Application Architect and Technical Architect each need the Platform App Builder, Platform Developer and Architect badges.
+- Application Architect and Technical Architect each need the Platform App Builder, Platform Developer and Architect badges.[^s1]
 - System Architect needs the Platform Developer and Architect badges.
 - The single Architect badge maintains the five domain architect credentials: Data, Development Lifecycle and Deployment, Identity and Access Management, Integration, and Sharing and Visibility.[^s1]
 
@@ -90,7 +90,7 @@ For architects, the program sets the ladder toward Certified Technical Architect
 - **related → `kt:salesforce-inc`**: the program is run by Salesforce's certification organization.[^s5]
 
 ## Sources
-[^s1]: Salesforce Help, "Salesforce Certification Maintenance Schedule". https://help.salesforce.com/s/articleView?id=005298922&type=1 (accessed 2026-11-06)
+[^s1]: Salesforce Help, "Salesforce Certification Maintenance Schedule". https://help.salesforce.com/s/articleView?id=005298922&language=en_US&type=1 (accessed 2026-12-21)
 [^s2]: Salesforce Help, "Salesforce Certification Name Changes FAQ". https://help.salesforce.com/s/articleView?id=005298915&language=en_US&type=1 (accessed 2026-11-06)
 [^s3]: Salesforce Help, "2027 Salesforce Certification Retirements FAQ". https://help.salesforce.com/s/articleView?id=005360289&type=1 (accessed 2026-11-06)
 [^s4]: Trailhead, "Certification - Administrator Overview". https://trailhead.salesforce.com/credentials/administratoroverview (accessed 2026-11-06)

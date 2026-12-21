@@ -22,7 +22,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-infrastructure-skinny-tables.html
     type: official-docs
-    accessed: 2026-11-06
+    accessed: 2026-12-21
   - id: s2
     title: "Large Data Volumes: Conduct Data Queries and Searches"
     publisher: Trailhead
@@ -58,7 +58,7 @@ Verified against the current Large Data Volumes guide for Winter '27:[^s1]
 
 - **Objects:** custom objects plus Account, Contact, Opportunity, Lead and Case.
 - **Columns:** a maximum of 200. Older guidance from 2013 cited 100 fields, so check the current guide rather than older blog posts.[^s3]
-- **Field types:** checkbox, currency, date, date/time, email, number, percent, phone, multi-select picklist, text, text area, long text area and URL. Skinny tables and skinny indexes can hold encrypted data.
+- **Field types:** checkbox, currency, date, date/time, email, number, percent, phone, multi-select picklist, text, text area, long text area and URL. Skinny tables and skinny indexes can hold encrypted data.[^s1]
 - **No cross-object fields:** a skinny table can't include fields from other objects. The 2013 engineering guidance also excluded formula fields and lookup-derived values.[^s3]
 - **Sandboxes:** skinny tables are copied to Full sandboxes only; for other sandbox types, Support must activate them. This differs from the 2013 guidance, which said they were not copied to sandboxes at all.[^s1][^s3]
 - **Overhead:** keeping a second copy of live data has a cost, and using a skinny table in the wrong context can make performance worse.[^s1]
@@ -73,6 +73,6 @@ Skinny tables are one of the main tools in **large data volumes** work, alongsid
 
 ## Sources
 
-[^s1]: Salesforce Developers, "Best Practices for Deployments with Large Data Volumes: Skinny Tables". https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-infrastructure-skinny-tables.html (accessed 2026-11-06)
+[^s1]: Salesforce Developers, "Best Practices for Deployments with Large Data Volumes: Skinny Tables". https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-infrastructure-skinny-tables.html (accessed 2026-12-21)
 [^s2]: Trailhead, "Large Data Volumes: Conduct Data Queries and Searches". https://trailhead.salesforce.com/modules/large-data-volumes/units/conduct-data-queries-and-searches (accessed 2026-11-06)
 [^s3]: Salesforce Developers Blog, "Long- and Short-Term Approaches for Tuning Force.com Performance" (2013). https://developer.salesforce.com/blogs/engineering/2013/03/long-and-short-term-approaches-for-tuning-force-com-performance (accessed 2026-11-06)

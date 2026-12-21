@@ -71,7 +71,7 @@ LONG_BULLET_CHARS = 80      # list items longer than this make a claim and need 
 # Articles created on or after this date must cite every long bullet (an error); older articles
 # only get a warning until a refresh adds the citations. Once `check` prints no bullet warnings,
 # set this to an early date so the rule is enforced everywhere.
-BULLET_CITATIONS_ENFORCED_FROM = "2026-11-12"
+BULLET_CITATIONS_ENFORCED_FROM = "2000-01-01"
 # Articles created on or after this date must pass the scope rule: their id may not be listed in
 # `out_of_scope` in topics/seeds.yaml, and an ExternalConcept must cite at least one Salesforce
 # source (docs, Trailhead or a Salesforce blog) that shows how it applies on the platform.
