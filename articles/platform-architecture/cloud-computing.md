@@ -10,7 +10,7 @@ summary: >-
   essential characteristics, three service models (SaaS, PaaS, IaaS) and four deployment models.
 release: "Winter '27"
 status: concept
-broader: [kt:distributed-computing]
+broader: []
 related: [kt:multitenancy, kt:hyperforce, kt:shared-responsibility-model, kt:salesforce-platform, kt:fedramp]
 relations:
   - {predicate: hasPart, object: kt:software-as-a-service}

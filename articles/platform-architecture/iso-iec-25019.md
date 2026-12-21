@@ -10,7 +10,7 @@ summary: >-
   stakeholders when used in a specified context, as opposed to the properties of the product itself.
 release: "Winter '27"
 status: concept
-broader: [kt:software-engineering]
+broader: []
 related: [kt:non-functional-requirements, kt:user-acceptance-testing, kt:success-metrics-and-kpis, kt:well-architected-framework]
 relations:
   - {predicate: contrastsWith, object: kt:iso-iec-25010}
@@ -87,7 +87,7 @@ In practice, 25019 is a checklist for the outcome side of a project. Write accep
 
 ## Connections
 
-ISO/IEC 25019 is a narrower part of `kt:software-engineering`, alongside the rest of SQuaRE.[^s1] It **contrasts with** `kt:iso-iec-25010`, which describes product quality, while 25019 describes the effects of use; the two are often confused because they were one standard until 2023.[^s4] It is related to `kt:non-functional-requirements` and `kt:user-acceptance-testing`, where quality-in-use requirements become acceptance criteria.[^s1] It is related to `kt:success-metrics-and-kpis`, which measure outcomes after go-live.[^s3] It is related to `kt:well-architected-framework`, whose Fairness and Trust pillars cover overlapping concerns.[^s5] It is **used by** `kt:salesforce-architect` when framing outcome-based quality goals.[^s1]
+ISO/IEC 25019 is a narrower part of software engineering, alongside the rest of SQuaRE.[^s1] It **contrasts with** `kt:iso-iec-25010`, which describes product quality, while 25019 describes the effects of use; the two are often confused because they were one standard until 2023.[^s4] It is related to `kt:non-functional-requirements` and `kt:user-acceptance-testing`, where quality-in-use requirements become acceptance criteria.[^s1] It is related to `kt:success-metrics-and-kpis`, which measure outcomes after go-live.[^s3] It is related to `kt:well-architected-framework`, whose Fairness and Trust pillars cover overlapping concerns.[^s5] It is **used by** `kt:salesforce-architect` when framing outcome-based quality goals.[^s1]
 
 ## Sources
 [^s1]: International Organization for Standardization, "ISO/IEC 25019:2023 Systems and software engineering — SQuaRE — Quality-in-use model". https://www.iso.org/standard/78177.html (accessed 2026-12-07)

@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:salesforce-governance]
-related: [kt:salesforce-center-of-excellence, kt:design-authority, kt:risk-and-assumption-logs, kt:statement-of-work, kt:agentforce]
+related: [kt:salesforce-center-of-excellence, kt:design-authority, kt:risk-and-assumption-logs, kt:agentforce]
 relations:
   - {predicate: usedBy, object: kt:salesforce-architect}
   - {predicate: contrastsWith, object: kt:architecture-decision-records}
@@ -87,7 +87,7 @@ Salesforce's own Center of Excellence guidance does not prescribe a RACI, but it
 
 ## Connections
 
-The matrix sits under `kt:salesforce-governance` because it records who holds which decision rights. It is a working tool of a `kt:salesforce-center-of-excellence` and of the `kt:design-authority`, whose approval and review duties map directly onto Accountable and Consulted cells.[^s6] It is **used by** the `kt:salesforce-architect`, who usually owns data model and integration decisions.[^s5] It **contrasts with** `kt:architecture-decision-records`: an ADR records what was decided and why, while a RACI records who decides. Risk owners on a `kt:risk-and-assumption-logs` register and client-versus-partner duties in a `kt:statement-of-work` are often taken from the RACI. For `kt:agentforce` work, PMI's advice applies: an agent can do the task, but a named human stays Accountable.[^s4]
+The matrix sits under `kt:salesforce-governance` because it records who holds which decision rights. It is a working tool of a `kt:salesforce-center-of-excellence` and of the `kt:design-authority`, whose approval and review duties map directly onto Accountable and Consulted cells.[^s6] It is **used by** the `kt:salesforce-architect`, who usually owns data model and integration decisions.[^s5] It **contrasts with** `kt:architecture-decision-records`: an ADR records what was decided and why, while a RACI records who decides. Risk owners on a `kt:risk-and-assumption-logs` register and client-versus-partner duties in a statement of work are often taken from the RACI. For `kt:agentforce` work, PMI's advice applies: an agent can do the task, but a named human stays Accountable.[^s4]
 
 ## Sources
 

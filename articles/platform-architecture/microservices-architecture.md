@@ -10,7 +10,7 @@ summary: >-
   in the Salesforce ecosystem such services typically run off-platform and connect through MuleSoft APIs and events.
 release: "Winter '27"
 status: concept
-broader: [kt:distributed-computing, kt:cloud-computing]
+broader: [kt:cloud-computing]
 related: [kt:service-oriented-architecture, kt:event-driven-architecture, kt:kubernetes, kt:domain-driven-design]
 relations:
   - {predicate: contrastsWith, object: kt:enterprise-service-bus}

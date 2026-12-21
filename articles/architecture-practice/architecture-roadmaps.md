@@ -15,7 +15,6 @@ related: [kt:capability-maps, kt:togaf, kt:salesforce-center-of-excellence, kt:s
 relations:
   - {predicate: usedBy, object: kt:salesforce-architect}
   - {predicate: dependsOn, object: kt:capability-maps}
-  - {predicate: contrastsWith, object: kt:statement-of-work}
 sources:
   - id: s1
     title: "Architect's Guide to Effective Roadmaps"
@@ -93,7 +92,7 @@ In a Salesforce Center of Excellence, the roadmap belongs to the transformation-
 
 ## Connections
 
-A roadmap **depends on** `kt:capability-maps`. The capability map and its gap analysis set the phasing, and `kt:fit-gap-analysis` supplies the solution-level gaps that become work packages.[^s1][^s4] TOGAF's Architecture Roadmap and Transition Architectures come from `kt:togaf`, part of the wider `kt:enterprise-architecture` discipline.[^s4][^s5] Roadmaps are drawn with the templates of `kt:salesforce-diagrams` and owned by the `kt:salesforce-center-of-excellence`, whose schedule drives `kt:release-management`.[^s2][^s6] The roadmap is **used by** the `kt:salesforce-architect`. It **contrasts with** a `kt:statement-of-work`, which binds delivery scope, whereas a roadmap stays a strategic, phased view.[^s1]
+A roadmap **depends on** `kt:capability-maps`. The capability map and its gap analysis set the phasing, and `kt:fit-gap-analysis` supplies the solution-level gaps that become work packages.[^s1][^s4] TOGAF's Architecture Roadmap and Transition Architectures come from `kt:togaf`, part of the wider `kt:enterprise-architecture` discipline.[^s4][^s5] Roadmaps are drawn with the templates of `kt:salesforce-diagrams` and owned by the `kt:salesforce-center-of-excellence`, whose schedule drives `kt:release-management`.[^s2][^s6] The roadmap is **used by** the `kt:salesforce-architect`. It **contrasts with** a statement of work, which binds delivery scope, whereas a roadmap stays a strategic, phased view.[^s1]
 
 ## Sources
 

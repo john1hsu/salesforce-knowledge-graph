@@ -11,8 +11,8 @@ summary: >-
   then carry out for one platform.
 release: "Winter '27"
 status: concept
-broader: [kt:organizational-governance]
-related: [kt:corporate-governance, kt:governance-risk-and-compliance, kt:salesforce-center-of-excellence, kt:nist-cybersecurity-framework, kt:cobit]
+broader: []
+related: [kt:governance-risk-and-compliance, kt:salesforce-center-of-excellence, kt:nist-cybersecurity-framework, kt:cobit]
 relations:
   - {predicate: hasPart, object: kt:salesforce-governance}
   - {predicate: hasPart, object: kt:security-governance}
@@ -81,7 +81,7 @@ The usual operating vehicle is a Center of Excellence. Trailhead describes it as
 
 ## Connections
 
-IT governance sits under `kt:organizational-governance` (broader). It is the IT-focused sibling of `kt:corporate-governance`, which governs the company as a whole, and the "G" in `kt:governance-risk-and-compliance`.[^s1][^s2] It has two parts in this graph: `kt:salesforce-governance`, its platform-specific application, and `kt:security-governance`, the security slice that NIST CSF 2.0 now treats as its own Govern function (`kt:nist-cybersecurity-framework`).[^s4][^s5] `kt:salesforce-center-of-excellence` is the body that carries it out for Salesforce.[^s6] `kt:cobit` is the operational framework most often used to put it in place.[^s3] It contrasts with `kt:data-governance`: data governance sets policy for the data itself, while IT governance sets direction and accountability for the technology portfolio that holds that data.[^s2][^s5]
+IT governance sits under organizational governance (broader). It is the IT-focused sibling of corporate governance, which governs the company as a whole, and the "G" in `kt:governance-risk-and-compliance`.[^s1][^s2] It has two parts in this graph: `kt:salesforce-governance`, its platform-specific application, and `kt:security-governance`, the security slice that NIST CSF 2.0 now treats as its own Govern function (`kt:nist-cybersecurity-framework`).[^s4][^s5] `kt:salesforce-center-of-excellence` is the body that carries it out for Salesforce.[^s6] `kt:cobit` is the operational framework most often used to put it in place.[^s3] It contrasts with `kt:data-governance`: data governance sets policy for the data itself, while IT governance sets direction and accountability for the technology portfolio that holds that data.[^s2][^s5]
 
 ## Sources
 

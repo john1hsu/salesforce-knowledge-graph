@@ -10,7 +10,7 @@ summary: >-
   the general technique underneath Agentforce, Prompt Builder and retrieval augmented generation in Salesforce.
 release: "Winter '27"
 status: concept
-broader: [kt:artificial-intelligence, kt:computer-science]
+broader: []
 related: [kt:retrieval-augmented-generation-in-salesforce, kt:einstein-trust-layer, kt:prompt-injection, kt:ai-models]
 relations:
   - {predicate: hasPart, object: kt:large-language-models}
@@ -72,7 +72,7 @@ Use generative AI for open-ended language tasks: drafting replies, summarising r
 
 ## Connections
 
-Generative AI is a subfield of `kt:artificial-intelligence` and, more broadly, of `kt:computer-science`, and **has part** `kt:large-language-models`, the transformer-based models that dominate the field.[^s2][^s5] On the Salesforce Platform it is **consumed by** `kt:agentforce` and `kt:prompt-builder`, and `kt:ai-models` is where customers connect or bring their own models. `kt:retrieval-augmented-generation-in-salesforce` is the Salesforce form of grounding generation in retrieved data. The data-exposure concern Trailhead raises is the one the `kt:einstein-trust-layer` is designed to address,[^s4] while `kt:prompt-injection` is a security risk specific to systems that act on model prompts, falling under NIST's information-security category.[^s1]
+Generative AI is a subfield of artificial intelligence and, more broadly, of computer science, and **has part** `kt:large-language-models`, the transformer-based models that dominate the field.[^s2][^s5] On the Salesforce Platform it is **consumed by** `kt:agentforce` and `kt:prompt-builder`, and `kt:ai-models` is where customers connect or bring their own models. `kt:retrieval-augmented-generation-in-salesforce` is the Salesforce form of grounding generation in retrieved data. The data-exposure concern Trailhead raises is the one the `kt:einstein-trust-layer` is designed to address,[^s4] while `kt:prompt-injection` is a security risk specific to systems that act on model prompts, falling under NIST's information-security category.[^s1]
 
 ## Sources
 

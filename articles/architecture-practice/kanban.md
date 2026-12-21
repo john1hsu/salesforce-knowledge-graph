@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:agile-delivery]
-related: [kt:product-backlog-management, kt:value-stream-mapping, kt:lessons-learned-retrospective, kt:user-stories, kt:path, kt:hypercare]
+related: [kt:product-backlog-management, kt:value-stream-mapping, kt:user-stories, kt:path, kt:hypercare]
 relations:
   - {predicate: alternativeTo, object: kt:scrum}
 sources:
@@ -91,7 +91,7 @@ The platform applies the same board metaphor to records. Kanban views are availa
 
 ## Connections
 
-Kanban is one method within **agile delivery** (`kt:agile-delivery`) and the main alternative to Scrum (`kt:scrum`).[^s2][^s4] It consumes the same ordered queue as **product backlog management** (`kt:product-backlog-management`), with the product owner prioritizing and items often written as `kt:user-stories`.[^s2] Setting up a board starts from **value stream mapping** (`kt:value-stream-mapping`), and WIP limits are tuned in retrospectives (`kt:lessons-learned-retrospective`).[^s4][^s1] Trailhead positions Kanban for operations teams that support production issues, the same kind of work as a post-go-live `kt:hypercare` queue.[^s1] In the product, Kanban views sit beside `kt:path`, which an admin enables and configures to guide records through stages.[^s6]
+Kanban is one method within **agile delivery** (`kt:agile-delivery`) and the main alternative to Scrum (`kt:scrum`).[^s2][^s4] It consumes the same ordered queue as **product backlog management** (`kt:product-backlog-management`), with the product owner prioritizing and items often written as `kt:user-stories`.[^s2] Setting up a board starts from **value stream mapping** (`kt:value-stream-mapping`), and WIP limits are tuned in retrospectives.[^s4][^s1] Trailhead positions Kanban for operations teams that support production issues, the same kind of work as a post-go-live `kt:hypercare` queue.[^s1] In the product, Kanban views sit beside `kt:path`, which an admin enables and configures to guide records through stages.[^s6]
 
 ## Sources
 

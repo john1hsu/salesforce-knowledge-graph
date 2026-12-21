@@ -10,12 +10,10 @@ summary: >-
   Salesforce implementations it links the work breakdown structure to the statement of work, schedule and budget.
 release: "Winter '27"
 status: concept
-broader: [kt:project-management-plan]
-related: [kt:rough-order-of-magnitude-estimate, kt:story-point-estimation, kt:life-cycle-cost-estimate, kt:risk-and-assumption-logs, kt:change-order-process, kt:lessons-learned-retrospective]
+broader: []
+related: [kt:risk-and-assumption-logs]
 relations:
-  - {predicate: dependsOn, object: kt:work-breakdown-structure}
   - {predicate: dependsOn, object: kt:requirements-gathering}
-  - {predicate: enables, object: kt:statement-of-work}
 sources:
   - id: s1
     title: "Plan the Activities, Schedule, and Cost (Best Practices for Project Management)"
@@ -105,7 +103,7 @@ Match the method to what is known. Before detailed requirements exist, use analo
 
 ## Connections
 
-Project estimation is one part of the `kt:project-management-plan`. It **depends on** `kt:requirements-gathering` for scope and on the `kt:work-breakdown-structure` for the items to estimate.[^s1] It **enables** the `kt:statement-of-work`, which presents the timeline and fees.[^s2] Narrower practices include the `kt:rough-order-of-magnitude-estimate`, which GAO pairs with analogy,[^s3] `kt:story-point-estimation` for agile teams, and the `kt:life-cycle-cost-estimate` for public-sector budgets. Assumptions belong in `kt:risk-and-assumption-logs`, later scope additions go through the `kt:change-order-process`,[^s2] and the `kt:lessons-learned-retrospective` feeds the improvement stage.[^s4]
+Project estimation is one part of the project management plan. It **depends on** `kt:requirements-gathering` for scope and on the work breakdown structure for the items to estimate.[^s1] It **enables** the statement of work, which presents the timeline and fees.[^s2] Narrower practices include the rough order of magnitude estimate, which GAO pairs with analogy,[^s3] the story point estimation for agile teams, and the life-cycle cost estimate for public-sector budgets. Assumptions belong in `kt:risk-and-assumption-logs`, later scope additions go through the change order process,[^s2] and the lessons learned retrospective feeds the improvement stage.[^s4]
 
 ## Sources
 [^s1]: Salesforce Trailhead, "Plan the Activities, Schedule, and Cost", Best Practices for Project Management. https://trailhead.salesforce.com/content/learn/modules/best-practices-for-project-management/plan-the-activities-schedule-and-cost (accessed 2026-12-16)

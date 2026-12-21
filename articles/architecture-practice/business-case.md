@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:salesforce-governance, kt:requirements-gathering]
-related: [kt:total-cost-of-ownership, kt:build-vs-buy-decisions, kt:capability-maps, kt:architecture-roadmaps, kt:rough-order-of-magnitude-estimate, kt:stakeholder-mapping]
+related: [kt:total-cost-of-ownership, kt:build-vs-buy-decisions, kt:capability-maps, kt:architecture-roadmaps, kt:stakeholder-mapping]
 relations:
   - {predicate: usedBy, object: kt:business-analyst}
   - {predicate: dependsOn, object: kt:risk-and-assumption-logs}

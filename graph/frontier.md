@@ -5,14 +5,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
-| `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
+| `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
-| `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
+| `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
@@ -25,10 +25,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:service-territories` | `kt:operating-hours` |
@@ -39,21 +39,21 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
-| `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
-| `kt:content-deliveries` | `kt:salesforce-crm-content` |
-| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:content-deliveries` | `kt:salesforce-crm-content` |
+| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
+| `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
+| `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:open-cti` | `kt:canvas-apps` |

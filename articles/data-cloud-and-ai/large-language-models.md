@@ -10,7 +10,7 @@ summary: >-
   and the Models API call through the LLM gateway and the Einstein Trust Layer.
 release: "Winter '27"
 status: concept
-broader: [kt:generative-ai, kt:artificial-intelligence]
+broader: [kt:generative-ai]
 related: [kt:ai-models, kt:models-api, kt:retrieval-augmented-generation-in-salesforce, kt:prompt-engineering]
 relations:
   - {predicate: partOf, object: kt:generative-ai}
@@ -72,7 +72,7 @@ As of Winter '27, the Agentforce developer guide says Anthropic and Amazon model
 
 ## Connections
 
-LLMs are **part of** `kt:generative-ai` and sit under `kt:artificial-intelligence` more broadly.[^s1] On the platform they are **consumed by** `kt:agentforce`, its `kt:atlas-reasoning-engine` and `kt:prompt-builder`, and they are reached programmatically through `kt:models-api`.[^s2][^s3] Their safe use in Salesforce **depends on** `kt:einstein-trust-layer`, which grounds requests through `kt:retrieval-augmented-generation-in-salesforce`.[^s2] `kt:ai-models` is the Data 360 workspace where external LLMs are connected and managed, and `kt:prompt-engineering` covers the prompt design that few-shot learning made central.[^s2][^s4]
+LLMs are **part of** `kt:generative-ai` and sit under artificial intelligence more broadly.[^s1] On the platform they are **consumed by** `kt:agentforce`, its `kt:atlas-reasoning-engine` and `kt:prompt-builder`, and they are reached programmatically through `kt:models-api`.[^s2][^s3] Their safe use in Salesforce **depends on** `kt:einstein-trust-layer`, which grounds requests through `kt:retrieval-augmented-generation-in-salesforce`.[^s2] `kt:ai-models` is the Data 360 workspace where external LLMs are connected and managed, and `kt:prompt-engineering` covers the prompt design that few-shot learning made central.[^s2][^s4]
 
 ## Sources
 [^s1]: Salesforce Trailhead, "Learn the Basics of Large Language Models". https://trailhead.salesforce.com/content/learn/modules/large-language-models/learn-the-basics-of-large-language-models (accessed 2026-12-13)

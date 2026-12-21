@@ -12,7 +12,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:governance-risk-and-compliance, kt:security-compliance-frameworks]
-related: [kt:sarbanes-oxley-act, kt:soc-1, kt:corporate-governance, kt:organizational-governance]
+related: [kt:sarbanes-oxley-act, kt:soc-1]
 relations:
   - {predicate: consumedBy, object: kt:trust-services-criteria}
   - {predicate: contrastsWith, object: kt:cobit}
@@ -103,7 +103,7 @@ When Salesforce hosts financially significant processes (quoting, billing, reven
 
 ## Connections
 
-COSO sits under `kt:governance-risk-and-compliance`, the discipline that turns governing-body direction into risk and compliance controls, and under `kt:security-compliance-frameworks` as one of the reference frameworks auditors use.[^s3] It is `consumedBy` the `kt:trust-services-criteria`, the reverse of that node's `dependsOn` edge to COSO: SOC 2 and SOC 3 examinations judge controls against criteria that build on this framework. It underpins management's ICFR assessment under the `kt:sarbanes-oxley-act`, which is also why a service organization's `kt:soc-1` report matters to its customers' auditors.[^s5][^s6] It complements `kt:corporate-governance` and `kt:organizational-governance`, where the board's oversight role forms the control environment.[^s3] It `contrastsWith` `kt:cobit`, which addresses governance of information and technology specifically, and with `kt:nist-sp-800-53`, a catalog of specific security and privacy controls, whereas COSO is a principles-based model spanning operations, reporting and compliance.[^s3]
+COSO sits under `kt:governance-risk-and-compliance`, the discipline that turns governing-body direction into risk and compliance controls, and under `kt:security-compliance-frameworks` as one of the reference frameworks auditors use.[^s3] It is `consumedBy` the `kt:trust-services-criteria`, the reverse of that node's `dependsOn` edge to COSO: SOC 2 and SOC 3 examinations judge controls against criteria that build on this framework. It underpins management's ICFR assessment under the `kt:sarbanes-oxley-act`, which is also why a service organization's `kt:soc-1` report matters to its customers' auditors.[^s5][^s6] It complements corporate governance and organizational governance, where the board's oversight role forms the control environment.[^s3] It `contrastsWith` `kt:cobit`, which addresses governance of information and technology specifically, and with `kt:nist-sp-800-53`, a catalog of specific security and privacy controls, whereas COSO is a principles-based model spanning operations, reporting and compliance.[^s3]
 
 ## Sources
 [^s1]: COSO, "Internal Control | COSO (Guidance on Internal Control)". https://coso.org/guidance-on-ic (accessed 2026-11-20)

@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:release-management, kt:change-management-and-adoption]
-related: [kt:user-acceptance-testing, kt:salesforce-center-of-excellence, kt:statement-of-work, kt:salesforce-governance, kt:service-cloud]
+related: [kt:user-acceptance-testing, kt:salesforce-center-of-excellence, kt:salesforce-governance, kt:service-cloud]
 relations:
   - {predicate: partOf, object: kt:application-lifecycle-management}
   - {predicate: dependsOn, object: kt:rollback-plan}

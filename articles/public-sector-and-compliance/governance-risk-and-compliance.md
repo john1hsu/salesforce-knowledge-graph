@@ -11,7 +11,7 @@ summary: >-
   controls are evidenced.
 release: "Winter '27"
 status: concept
-broader: [kt:corporate-governance]
+broader: []
 related: [kt:salesforce-governance, kt:data-governance, kt:shared-responsibility-model, kt:nist-cybersecurity-framework]
 relations:
   - {predicate: hasPart, object: kt:security-compliance-frameworks}
@@ -84,7 +84,7 @@ Salesforce's Trailhead material on the compliance analyst role describes the day
 
 ## Connections
 
-GRC sits under corporate governance (`kt:corporate-governance`, broader), the board-level system it serves.[^s1] It `hasPart` security compliance frameworks (`kt:security-compliance-frameworks`), the standards and regulations its compliance arm maps controls to, and it relates to the NIST Cybersecurity Framework (`kt:nist-cybersecurity-framework`), whose Govern Function expresses GRC for cybersecurity.[^s2] Salesforce governance (`kt:salesforce-governance`) and data governance (`kt:data-governance`) are narrower, platform- and data-specific programs that a GRC function oversees and draws evidence from.[^s1][^s5] The shared responsibility model (`kt:shared-responsibility-model`) defines which controls a Salesforce customer inherits and which it must run and evidence itself.[^s6]
+GRC sits under corporate governance, the board-level system it serves.[^s1] It `hasPart` security compliance frameworks (`kt:security-compliance-frameworks`), the standards and regulations its compliance arm maps controls to, and it relates to the NIST Cybersecurity Framework (`kt:nist-cybersecurity-framework`), whose Govern Function expresses GRC for cybersecurity.[^s2] Salesforce governance (`kt:salesforce-governance`) and data governance (`kt:data-governance`) are narrower, platform- and data-specific programs that a GRC function oversees and draws evidence from.[^s1][^s5] The shared responsibility model (`kt:shared-responsibility-model`) defines which controls a Salesforce customer inherits and which it must run and evidence itself.[^s6]
 
 ## Sources
 

@@ -10,7 +10,7 @@ summary: >-
   and for steering traffic to a new instance after a site switch or org migration.
 release: "Winter '27"
 status: concept
-broader: [kt:distributed-computing]
+broader: []
 related: [kt:my-domain, kt:instance-refresh-and-org-migration, kt:disaster-recovery-and-site-switching, kt:hyperforce, kt:amazon-route-53, kt:sender-policy-framework]
 relations:
   - {predicate: consumedBy, object: kt:custom-domains}

@@ -11,7 +11,7 @@ summary: >-
   solutions.
 release: "Winter '27"
 status: concept
-broader: [kt:software-engineering]
+broader: []
 related: [kt:non-functional-requirements, kt:well-architected-framework, kt:testing-strategy, kt:code-analyzer, kt:section-508-accessibility, kt:iso-iec-25019]
 relations:
   - {predicate: usedBy, object: kt:salesforce-architect}
@@ -96,7 +96,7 @@ A practical pattern is to use the ISO list as a completeness check during requir
 
 ## Connections
 
-ISO/IEC 25010 is a narrower part of `kt:software-engineering`, the discipline whose quality knowledge area it formalizes. It gives a standard vocabulary for `kt:non-functional-requirements`, which **implement** it. It is related to `kt:well-architected-framework`, Salesforce's own pillar-based view of solution quality, and to `kt:testing-strategy` and `kt:code-analyzer`, which produce the evidence that quality targets are met. It is related to `kt:section-508-accessibility` because inclusivity and user assistance cover accessibility. It is **used by** `kt:salesforce-architect` when framing quality requirements. It is related to `kt:iso-iec-25019`, the companion quality-in-use model split out of it in 2023. It **contrasts with** `kt:iso-iec-27001`, which certifies an organization's security management system rather than describing a product's qualities.[^s1][^s3][^s4][^s5]
+ISO/IEC 25010 is a narrower part of software engineering, the discipline whose quality knowledge area it formalizes. It gives a standard vocabulary for `kt:non-functional-requirements`, which **implement** it. It is related to `kt:well-architected-framework`, Salesforce's own pillar-based view of solution quality, and to `kt:testing-strategy` and `kt:code-analyzer`, which produce the evidence that quality targets are met. It is related to `kt:section-508-accessibility` because inclusivity and user assistance cover accessibility. It is **used by** `kt:salesforce-architect` when framing quality requirements. It is related to `kt:iso-iec-25019`, the companion quality-in-use model split out of it in 2023. It **contrasts with** `kt:iso-iec-27001`, which certifies an organization's security management system rather than describing a product's qualities.[^s1][^s3][^s4][^s5]
 
 ## Sources
 [^s1]: International Organization for Standardization, "ISO/IEC 25010:2023 Systems and software engineering — SQuaRE — Product quality model". https://www.iso.org/standard/78176.html (accessed 2026-12-02)

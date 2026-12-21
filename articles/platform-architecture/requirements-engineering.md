@@ -11,10 +11,9 @@ summary: >-
   projects through elicitation, user stories, acceptance criteria and non-functional requirements.
 release: "Winter '27"
 status: concept
-broader: [kt:software-engineering]
+broader: []
 related: [kt:user-stories, kt:user-acceptance-testing, kt:product-backlog-management, kt:fit-gap-analysis, kt:iso-iec-25010]
 relations:
-  - {predicate: partOf, object: kt:software-engineering}
   - {predicate: hasPart, object: kt:requirements-gathering}
   - {predicate: hasPart, object: kt:non-functional-requirements}
   - {predicate: usedBy, object: kt:business-analyst}

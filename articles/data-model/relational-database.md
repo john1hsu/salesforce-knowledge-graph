@@ -10,7 +10,7 @@ summary: >-
   object model and the shared multitenant database beneath it.
 release: "Winter '27"
 status: concept
-broader: [kt:computer-science]
+broader: []
 related: [kt:object-relationships, kt:custom-objects, kt:multitenancy, kt:heroku-postgres, kt:skinny-tables]
 relations:
   - {predicate: queriedWith, object: kt:sql}
@@ -87,7 +87,7 @@ Traditional relational tuning skills only partly transfer. Because the platform 
 
 ## Connections
 
-The relational database is a core idea of **computer science** (`kt:computer-science`), its broader concept.[^s1] It is **queried with** `kt:sql`, the language System R produced, and it **contrasts with** `kt:soql`, which keeps relational SELECT syntax but traverses object relationships instead.[^s2][^s5] `kt:postgresql`, and therefore `kt:heroku-postgres`, is a relational database in the classic sense.[^s3] The Salesforce `kt:metadata-driven-architecture` and `kt:multitenancy` consume a relational database but layer virtual tables on top of it, so platform-specific performance features such as `kt:skinny-tables` stand in for classic schema tuning.[^s4][^s6] At the design level, `kt:custom-objects` and `kt:object-relationships` are where relational modeling ideas such as tables and foreign keys show up for admins.[^s5]
+The relational database is a core idea of **computer science**, its broader concept.[^s1] It is **queried with** `kt:sql`, the language System R produced, and it **contrasts with** `kt:soql`, which keeps relational SELECT syntax but traverses object relationships instead.[^s2][^s5] `kt:postgresql`, and therefore `kt:heroku-postgres`, is a relational database in the classic sense.[^s3] The Salesforce `kt:metadata-driven-architecture` and `kt:multitenancy` consume a relational database but layer virtual tables on top of it, so platform-specific performance features such as `kt:skinny-tables` stand in for classic schema tuning.[^s4][^s6] At the design level, `kt:custom-objects` and `kt:object-relationships` are where relational modeling ideas such as tables and foreign keys show up for admins.[^s5]
 
 ## Sources
 

@@ -10,7 +10,7 @@ summary: >-
   program it decides which risks to an org and its data are accepted, mitigated or escalated, and how that is evidenced.
 release: "Winter '27"
 status: concept
-broader: [kt:governance-risk-and-compliance, kt:management]
+broader: [kt:governance-risk-and-compliance]
 related: [kt:nist-risk-management-framework, kt:nist-cybersecurity-framework, kt:iso-iec-27001, kt:continuous-monitoring, kt:risk-and-assumption-logs]
 relations:
   - {predicate: hasPart, object: kt:information-security}
@@ -73,7 +73,7 @@ Risk management is a decision process, not a control set: frameworks such as NIS
 
 ## Connections
 
-`kt:governance-risk-and-compliance` is broader: risk management is the "R" in GRC, sitting between governance (direction) and compliance (obligations), consistent with ISO's emphasis on integrating risk into governance.[^s2] `kt:management` is the parent discipline. `kt:nist-risk-management-framework` is the NIST system-level process that operationalizes SP 800-39's tiered approach for federal systems, and `kt:nist-cybersecurity-framework` and `kt:iso-iec-27001` are related frameworks that build risk decisions into security programs.[^s3] `kt:continuous-monitoring` corresponds to the monitor step.[^s4] `kt:information-security` is treated as a part of risk management, as its own article states, and `kt:plan-of-action-and-milestones` is the record of how identified weaknesses are being treated. `kt:risk-and-assumption-logs` is the project-delivery counterpart, applying the same likelihood-and-impact thinking to implementation risks.[^s5]
+`kt:governance-risk-and-compliance` is broader: risk management is the "R" in GRC, sitting between governance (direction) and compliance (obligations), consistent with ISO's emphasis on integrating risk into governance.[^s2] management is the parent discipline. `kt:nist-risk-management-framework` is the NIST system-level process that operationalizes SP 800-39's tiered approach for federal systems, and `kt:nist-cybersecurity-framework` and `kt:iso-iec-27001` are related frameworks that build risk decisions into security programs.[^s3] `kt:continuous-monitoring` corresponds to the monitor step.[^s4] `kt:information-security` is treated as a part of risk management, as its own article states, and `kt:plan-of-action-and-milestones` is the record of how identified weaknesses are being treated. `kt:risk-and-assumption-logs` is the project-delivery counterpart, applying the same likelihood-and-impact thinking to implementation risks.[^s5]
 
 ## Sources
 

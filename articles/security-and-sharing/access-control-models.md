@@ -10,7 +10,7 @@ summary: >-
   vocabulary architects use to explain how Salesforce layers role-like permissions with owner-driven sharing.
 release: "Winter '27"
 status: concept
-broader: [kt:computer-science, kt:security-governance]
+broader: [kt:security-governance]
 related: [kt:attribute-based-access-control, kt:role-based-access-control, kt:salesforce-sharing-model, kt:principle-of-least-privilege, kt:permission-sets]
 relations:
   - {predicate: hasPart, object: kt:attribute-based-access-control}

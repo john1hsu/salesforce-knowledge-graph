@@ -10,10 +10,9 @@ summary: >-
   Einstein Discovery and the no-code predictive models built in Data 360 AI Models (formerly Einstein Studio).
 release: "Winter '27"
 status: concept
-broader: [kt:artificial-intelligence]
+broader: []
 related: [kt:einstein-prediction-builder, kt:generative-ai, kt:einstein-case-classification, kt:einstein-lead-scoring]
 relations:
-  - {predicate: partOf, object: kt:artificial-intelligence}
   - {predicate: consumedBy, object: kt:einstein-discovery}
   - {predicate: consumedBy, object: kt:ai-models}
   - {predicate: enables, object: kt:natural-language-processing}
@@ -98,7 +97,7 @@ Use ML when a decision depends on many factors, you have enough labeled history,
 
 ## Connections
 
-Machine learning is **part of** `kt:artificial-intelligence`.[^s3] It **enables** `kt:natural-language-processing`, whose modern methods are built on learned models. It is **consumed by** `kt:einstein-discovery` and `kt:ai-models`, Salesforce's main tools for building predictive models.[^s5][^s6] Related predictive features include `kt:einstein-prediction-builder`, `kt:einstein-lead-scoring` and `kt:einstein-case-classification`. `kt:generative-ai` is the sibling branch that creates content rather than predicting outcomes.[^s2]
+Machine learning is **part of** artificial intelligence.[^s3] It **enables** `kt:natural-language-processing`, whose modern methods are built on learned models. It is **consumed by** `kt:einstein-discovery` and `kt:ai-models`, Salesforce's main tools for building predictive models.[^s5][^s6] Related predictive features include `kt:einstein-prediction-builder`, `kt:einstein-lead-scoring` and `kt:einstein-case-classification`. `kt:generative-ai` is the sibling branch that creates content rather than predicting outcomes.[^s2]
 
 ## Sources
 

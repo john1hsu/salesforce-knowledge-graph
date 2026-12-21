@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:agile-delivery]
-related: [kt:product-backlog-management, kt:definition-of-done, kt:user-stories, kt:lessons-learned-retrospective, kt:scaled-agile-framework]
+related: [kt:product-backlog-management, kt:definition-of-done, kt:user-stories, kt:scaled-agile-framework]
 relations:
   - {predicate: alternativeTo, object: kt:kanban}
 sources:
@@ -86,7 +86,7 @@ Scrum suits planned work whose stakeholders can wait for a sprint to finish; Tra
 
 ## Connections
 
-Scrum is a framework within **agile delivery** (`kt:agile-delivery`) and the main alternative to **Kanban** (`kt:kanban`).[^s4] Its product backlog is the subject of **product backlog management** (`kt:product-backlog-management`), usually filled with **user stories** (`kt:user-stories`), and its increment commitment is the **definition of done** (`kt:definition-of-done`).[^s3][^s2] The sprint retrospective is the team-level form of a **lessons learned retrospective** (`kt:lessons-learned-retrospective`).[^s2] At enterprise scale, the **Scaled Agile Framework** (`kt:scaled-agile-framework`) coordinates many Scrum teams, much as Salesforce aligns its teams through release planning.[^s2]
+Scrum is a framework within **agile delivery** (`kt:agile-delivery`) and the main alternative to **Kanban** (`kt:kanban`).[^s4] Its product backlog is the subject of **product backlog management** (`kt:product-backlog-management`), usually filled with **user stories** (`kt:user-stories`), and its increment commitment is the **definition of done** (`kt:definition-of-done`).[^s3][^s2] The sprint retrospective is the team-level form of a **lessons learned retrospective**.[^s2] At enterprise scale, the **Scaled Agile Framework** (`kt:scaled-agile-framework`) coordinates many Scrum teams, much as Salesforce aligns its teams through release planning.[^s2]
 
 ## Sources
 

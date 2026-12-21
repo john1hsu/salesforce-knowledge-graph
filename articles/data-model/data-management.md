@@ -10,7 +10,7 @@ summary: >-
   quality, architecture, application development, integration, security and day-to-day data operations.
 release: "Winter '27"
 status: concept
-broader: [kt:information-management]
+broader: []
 related: [kt:identity-resolution, kt:archiving-strategy, kt:data-migration-strategy, kt:data-classification, kt:salesforce-center-of-excellence, kt:data-export-service]
 relations:
   - {predicate: hasPart, object: kt:data-governance}
@@ -72,7 +72,7 @@ Trailhead's scenario describes the familiar failure mode of a fast-growing org: 
 
 ## Connections
 
-Data management is the parent discipline of several written nodes. `kt:data-governance` is its policy and accountability function, `kt:data-quality` its quality function, `kt:data-architecture` its design function and `kt:data-integration` its interoperability function, all listed as components in the DAMA-based Trailhead breakdown; `kt:data-stewardship` is the hands-on role that carries out quality and governance work day to day.[^s1][^s2] It is related to `kt:identity-resolution`, which Trailhead places under data validation, and to `kt:archiving-strategy` and `kt:data-migration-strategy`, which implement retention and delivery decisions in a Salesforce program.[^s2] GSA ties access controls to the metadata recorded for each dataset, which is the role `kt:data-classification` plays in an org, and it describes tiered governance bodies of the kind a `kt:salesforce-center-of-excellence` hosts.[^s3] Its broader node, `kt:information-management`, is the wider practice of managing all information assets, of which data is one.
+Data management is the parent discipline of several written nodes. `kt:data-governance` is its policy and accountability function, `kt:data-quality` its quality function, `kt:data-architecture` its design function and `kt:data-integration` its interoperability function, all listed as components in the DAMA-based Trailhead breakdown; `kt:data-stewardship` is the hands-on role that carries out quality and governance work day to day.[^s1][^s2] It is related to `kt:identity-resolution`, which Trailhead places under data validation, and to `kt:archiving-strategy` and `kt:data-migration-strategy`, which implement retention and delivery decisions in a Salesforce program.[^s2] GSA ties access controls to the metadata recorded for each dataset, which is the role `kt:data-classification` plays in an org, and it describes tiered governance bodies of the kind a `kt:salesforce-center-of-excellence` hosts.[^s3] Its broader node, information management, is the wider practice of managing all information assets, of which data is one.
 
 ## Sources
 

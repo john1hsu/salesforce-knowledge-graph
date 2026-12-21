@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:cloud-computing]
-related: [kt:kubernetes, kt:platform-as-a-service, kt:infrastructure-as-a-service, kt:distributed-computing]
+related: [kt:kubernetes, kt:platform-as-a-service, kt:infrastructure-as-a-service]
 relations:
   - {predicate: consumedBy, object: kt:heroku}
   - {predicate: consumedBy, object: kt:kubernetes}

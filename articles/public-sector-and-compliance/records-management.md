@@ -10,7 +10,7 @@ summary: >-
   federal agencies it is a legal duty overseen by the National Archives (NARA).
 release: "Winter '27"
 status: concept
-broader: [kt:information-management]
+broader: []
 related: [kt:archiving-strategy, kt:salesforce-archive, kt:privacy-center, kt:government-cloud, kt:controlled-unclassified-information, kt:field-audit-trail]
 relations:
   - {predicate: contrastsWith, object: kt:backup-and-recover}
@@ -119,7 +119,7 @@ In an org, the required functions have to be mapped to platform features, proces
 
 ## Connections
 
-Records management sits under `kt:information-management`, as the part concerned with evidence of business activity.[^s1] It **contrasts with** `kt:backup-and-recover`, since a backup restores data but cannot schedule or dispose of it as a record.[^s4] It relates to `kt:privacy-center`, whose policies can carry out deletion and retention, and to `kt:salesforce-archive` and `kt:archiving-strategy`, which move inactive data out of production.[^s7][^s9] `kt:field-audit-trail` is relevant to the audit-trail and integrity controls.[^s4] Agencies running on `kt:government-cloud` keep their own records duties under federal law,[^s1] and records holding `kt:controlled-unclassified-information` need access limits alongside retention rules.[^s4]
+Records management sits under information management, as the part concerned with evidence of business activity.[^s1] It **contrasts with** `kt:backup-and-recover`, since a backup restores data but cannot schedule or dispose of it as a record.[^s4] It relates to `kt:privacy-center`, whose policies can carry out deletion and retention, and to `kt:salesforce-archive` and `kt:archiving-strategy`, which move inactive data out of production.[^s7][^s9] `kt:field-audit-trail` is relevant to the audit-trail and integrity controls.[^s4] Agencies running on `kt:government-cloud` keep their own records duties under federal law,[^s1] and records holding `kt:controlled-unclassified-information` need access limits alongside retention rules.[^s4]
 
 ## Sources
 [^s1]: U.S. National Archives and Records Administration, "Frequently Asked Questions about Records Management in General". https://www.archives.gov/records-mgmt/faqs/general.html (accessed 2026-12-16)

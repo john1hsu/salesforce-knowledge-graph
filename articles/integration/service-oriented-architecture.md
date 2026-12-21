@@ -10,7 +10,7 @@ summary: >-
   lineage behind the enterprise service bus and, in the Salesforce ecosystem, behind MuleSoft's API-led connectivity.
 release: "Winter '27"
 status: concept
-broader: [kt:enterprise-architecture, kt:distributed-computing]
+broader: [kt:enterprise-architecture]
 related: [kt:api-led-connectivity, kt:soap-api, kt:rest-api, kt:event-driven-architecture, kt:mulesoft-anypoint-platform]
 relations:
   - {predicate: hasPart, object: kt:enterprise-service-bus}

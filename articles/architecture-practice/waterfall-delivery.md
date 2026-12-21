@@ -13,7 +13,7 @@ created: 2026-12-12
 release: "Winter '27"
 status: concept
 broader: [kt:application-lifecycle-management]
-related: [kt:project-charter, kt:work-breakdown-structure, kt:change-control-board, kt:statement-of-work, kt:user-acceptance-testing, kt:cutover-plan, kt:hybrid-delivery]
+related: [kt:change-control-board, kt:user-acceptance-testing, kt:cutover-plan, kt:hybrid-delivery]
 relations:
   - {predicate: contrastsWith, object: kt:agile-delivery}
   - {predicate: alternativeTo, object: kt:scrum}
@@ -85,7 +85,7 @@ Many programs blend the two. California's playbook describes a modular approach 
 - **Broader:** `kt:application-lifecycle-management` — waterfall is one lifecycle model for planning, building, testing and releasing changes.[^s4]
 - **Contrasts with:** `kt:agile-delivery` — agile fixes time and resources and lets scope flex; waterfall fixes scope and estimates time and resources.[^s4]
 - **Alternative to:** `kt:scrum` — the agile framework Salesforce adopted in place of sequential delivery.[^s2]
-- **Related artifacts:** `kt:project-charter` opens the planning phase;[^s4] `kt:work-breakdown-structure` and `kt:statement-of-work` pin down the fixed scope; `kt:change-control-board` reviews the formal change requests the model relies on;[^s1] `kt:user-acceptance-testing` and `kt:cutover-plan` belong to the test and implement phases.
+- **Related artifacts:** The project charter opens the planning phase;[^s4] the work breakdown structure and the statement of work pin down the fixed scope; `kt:change-control-board` reviews the formal change requests the model relies on;[^s1] `kt:user-acceptance-testing` and `kt:cutover-plan` belong to the test and implement phases.
 
 ## Sources
 

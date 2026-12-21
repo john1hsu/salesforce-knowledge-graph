@@ -14,7 +14,6 @@ broader: [kt:salesforce-governance]
 related: [kt:v2mom, kt:minimum-viable-product, kt:change-management-and-adoption, kt:reports-and-dashboards]
 relations:
   - {predicate: enables, object: kt:benefits-realization}
-  - {predicate: contrastsWith, object: kt:objectives-and-key-results}
 sources:
   - id: s1
     title: "Effective Metrics for Measuring Salesforce Usage"
@@ -79,7 +78,7 @@ Trailhead recommends reviewing adoption metrics at least once a month and buildi
 
 ## Connections
 
-Success metrics sit under `kt:salesforce-governance` because agreeing what success means, and who reviews it, is a governance decision; FABRIC explicitly asks that performance information be integrated with business planning rather than bolted on.[^s4] They **enable** `kt:benefits-realization`, which baselines and tracks these same measures until the promised benefits are delivered.[^s5][^s2] They are the Measures of a `kt:v2mom` and the success criteria of a `kt:minimum-viable-product`, and adoption metrics are the evidence base for `kt:change-management-and-adoption`.[^s1] In the org they are delivered through `kt:reports-and-dashboards`.[^s2] They **contrast with** `kt:objectives-and-key-results`, a separate goal-setting framework: a KPI as described here is a standing measure tracked continuously against a baseline and a target.[^s5]
+Success metrics sit under `kt:salesforce-governance` because agreeing what success means, and who reviews it, is a governance decision; FABRIC explicitly asks that performance information be integrated with business planning rather than bolted on.[^s4] They **enable** `kt:benefits-realization`, which baselines and tracks these same measures until the promised benefits are delivered.[^s5][^s2] They are the Measures of a `kt:v2mom` and the success criteria of a `kt:minimum-viable-product`, and adoption metrics are the evidence base for `kt:change-management-and-adoption`.[^s1] In the org they are delivered through `kt:reports-and-dashboards`.[^s2] They **contrast with** The objectives and key results, a separate goal-setting framework: a KPI as described here is a standing measure tracked continuously against a baseline and a target.[^s5]
 
 ## Sources
 [^s1]: Trailhead, "Effective Metrics for Measuring Salesforce Usage". https://trailhead.salesforce.com/content/learn/modules/user-adoption-metrics/measure-salesforce-usage (accessed 2026-12-06)

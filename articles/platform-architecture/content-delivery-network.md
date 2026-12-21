@@ -10,7 +10,7 @@ summary: >-
   custom domain with a third-party CDN, and the Lightning CDN that serves framework JavaScript and CSS.
 release: "Winter '27"
 status: current
-broader: [kt:salesforce-platform, kt:distributed-computing]
+broader: [kt:salesforce-platform]
 related: [kt:salesforce-edge-network, kt:custom-domains, kt:experience-cloud, kt:platform-cache, kt:session-settings]
 relations:
   - {predicate: consumedBy, object: kt:experience-cloud}
@@ -91,7 +91,7 @@ Salesforce lists its CDN as a recommended tool for every high-traffic Experience
 
 ## Connections
 
-The CDN is part of the **Salesforce Platform** (`kt:salesforce-platform`) delivery layer and an applied case of **distributed computing** (`kt:distributed-computing`), pushing copies of content to the network edge.[^s1] Its main consumer is **Experience Cloud** (`kt:experience-cloud`), whose sites use it by default.[^s1] It **depends on custom domains** (`kt:custom-domains`) for branded hosting, since the serving option is chosen per domain.[^s3] It **contrasts with Salesforce Edge Network** (`kt:salesforce-edge-network`), which routes My Domain traffic rather than serving site domains.[^s3] The Lightning CDN is **configured via Session Settings** (`kt:session-settings`).[^s4] It complements **Platform Cache** (`kt:platform-cache`): the CDN caches public responses at the edge, while Platform Cache holds data inside the org.[^s2][^s6]
+The CDN is part of the **Salesforce Platform** (`kt:salesforce-platform`) delivery layer and an applied case of **distributed computing**, pushing copies of content to the network edge.[^s1] Its main consumer is **Experience Cloud** (`kt:experience-cloud`), whose sites use it by default.[^s1] It **depends on custom domains** (`kt:custom-domains`) for branded hosting, since the serving option is chosen per domain.[^s3] It **contrasts with Salesforce Edge Network** (`kt:salesforce-edge-network`), which routes My Domain traffic rather than serving site domains.[^s3] The Lightning CDN is **configured via Session Settings** (`kt:session-settings`).[^s4] It complements **Platform Cache** (`kt:platform-cache`): the CDN caches public responses at the edge, while Platform Cache holds data inside the org.[^s2][^s6]
 
 ## Sources
 [^s1]: Salesforce Help, "Content Delivery Networks (CDNs) and Salesforce". https://help.salesforce.com/s/articleView?id=platform.community_builder_cdn_overview.htm&language=en_US&type=5 (accessed 2026-11-16)

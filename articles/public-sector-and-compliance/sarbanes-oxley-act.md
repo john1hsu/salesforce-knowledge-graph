@@ -12,7 +12,7 @@ summary: >-
   into audit scope.
 release: "Winter '27"
 status: concept
-broader: [kt:governance-risk-and-compliance, kt:corporate-governance]
+broader: [kt:governance-risk-and-compliance]
 related: [kt:soc-1, kt:coso-internal-control-framework, kt:setup-audit-trail, kt:field-audit-trail, kt:login-history]
 relations:
   - {predicate: contrastsWith, object: kt:hipaa}
@@ -74,7 +74,7 @@ Auditors test ICFR controls that touch financial data, so a CRM that originates 
 
 ## Connections
 
-SOX sits under governance, risk and compliance (`kt:governance-risk-and-compliance`) and corporate governance (`kt:corporate-governance`) because it is a legal mandate on how public companies govern financial reporting.[^s1] It is related to the COSO internal control framework (`kt:coso-internal-control-framework`), described in its own node as a common basis for the Section 404 assessment, and to SOC 1 (`kt:soc-1`), the provider-side report written for customers' ICFR audits.[^s1][^s2] Inside the org, configuration evidence comes from Setup Audit Trail (`kt:setup-audit-trail`) and authentication evidence from Login History (`kt:login-history`), while Field Audit Trail (`kt:field-audit-trail`) addresses longer retention of data-change history.[^s4][^s5] It `contrastsWith` HIPAA (`kt:hipaa`): both are US federal statutes that drive Salesforce controls, but SOX targets the integrity of financial reporting rather than the privacy of health information.[^s1]
+SOX sits under governance, risk and compliance (`kt:governance-risk-and-compliance`) and corporate governance because it is a legal mandate on how public companies govern financial reporting.[^s1] It is related to the COSO internal control framework (`kt:coso-internal-control-framework`), described in its own node as a common basis for the Section 404 assessment, and to SOC 1 (`kt:soc-1`), the provider-side report written for customers' ICFR audits.[^s1][^s2] Inside the org, configuration evidence comes from Setup Audit Trail (`kt:setup-audit-trail`) and authentication evidence from Login History (`kt:login-history`), while Field Audit Trail (`kt:field-audit-trail`) addresses longer retention of data-change history.[^s4][^s5] It `contrastsWith` HIPAA (`kt:hipaa`): both are US federal statutes that drive Salesforce controls, but SOX targets the integrity of financial reporting rather than the privacy of health information.[^s1]
 
 ## Sources
 [^s1]: U.S. Government Publishing Office (govinfo), "Public Law 107-204 — Sarbanes-Oxley Act of 2002". https://www.govinfo.gov/content/pkg/PLAW-107publ204/html/PLAW-107publ204.htm (accessed 2026-11-21)

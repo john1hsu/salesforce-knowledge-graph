@@ -12,7 +12,7 @@ created: 2026-12-16
 release: "Winter '27"
 status: concept
 broader: [kt:application-lifecycle-management]
-related: [kt:project-management-plan, kt:solution-design-document, kt:statement-of-work, kt:user-acceptance-testing, kt:stage-gate-review]
+related: [kt:solution-design-document, kt:user-acceptance-testing]
 relations:
   - {predicate: dependsOn, object: kt:scrum}
   - {predicate: alternativeTo, object: kt:waterfall-delivery}
@@ -108,8 +108,8 @@ Choosing is an architect's job as well as a project manager's. The Platform Deve
 - **Alternative to:** `kt:waterfall-delivery` and `kt:agile-delivery`, the two approaches it draws on.[^s3]
 - **Depends on:** `kt:scrum`, which supplies the build phase in three of the four patterns above.[^s3]
 - **Covered by:** `kt:development-lifecycle-and-deployment-architect-certification`, through its methodology objective.[^s2]
-- **Related artifacts:** `kt:project-management-plan` holds the four stages, `kt:solution-design-document` can record the design the customer signs off, and `kt:user-acceptance-testing` appears in the construct stage.[^s1]
-- **Related controls:** `kt:statement-of-work` should set a delivery rhythm that fits the sprints,[^s6] and `kt:stage-gate-review` is the steering half of the Agile-Stage-Gate pattern.[^s3]
+- **Related artifacts:** The project management plan holds the four stages, `kt:solution-design-document` can record the design the customer signs off, and `kt:user-acceptance-testing` appears in the construct stage.[^s1]
+- **Related controls:** The statement of work should set a delivery rhythm that fits the sprints,[^s6] and the stage-gate review is the steering half of the Agile-Stage-Gate pattern.[^s3]
 
 ## Sources
 

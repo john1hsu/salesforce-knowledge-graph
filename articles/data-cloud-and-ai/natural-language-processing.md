@@ -10,10 +10,9 @@ summary: >-
   underlies Einstein Bots intents and the language models behind Agentforce.
 release: "Winter '27"
 status: concept
-broader: [kt:artificial-intelligence]
+broader: []
 related: [kt:generative-ai, kt:einstein-copy-insights, kt:retrieval-augmented-generation-in-salesforce, kt:unstructured-data-in-data-cloud]
 relations:
-  - {predicate: partOf, object: kt:artificial-intelligence}
   - {predicate: consumedBy, object: kt:einstein-bots}
   - {predicate: consumedBy, object: kt:agentforce}
   - {predicate: dependsOn, object: kt:machine-learning}
@@ -110,7 +109,7 @@ A fixed classification, such as tagging sentiment or routing a case by intent, h
 
 ## Connections
 
-NLP is **part of** `kt:artificial-intelligence` and today **depends on** `kt:machine-learning`, chiefly deep learning.[^s1][^s3] Its neural turn **enables** `kt:large-language-models`, which drive the text side of `kt:generative-ai`.[^s1][^s6] It is **consumed by** `kt:einstein-bots` for intent matching, and by `kt:agentforce`, since autonomous customer-service agents are among Trailhead's examples of NLP at work.[^s1][^s5] `kt:einstein-copy-insights` applies language analysis to marketing subject lines. `kt:retrieval-augmented-generation-in-salesforce` and `kt:unstructured-data-in-data-cloud` address the problem of making free text usable alongside structured records.[^s1]
+NLP is **part of** artificial intelligence and today **depends on** `kt:machine-learning`, chiefly deep learning.[^s1][^s3] Its neural turn **enables** `kt:large-language-models`, which drive the text side of `kt:generative-ai`.[^s1][^s6] It is **consumed by** `kt:einstein-bots` for intent matching, and by `kt:agentforce`, since autonomous customer-service agents are among Trailhead's examples of NLP at work.[^s1][^s5] `kt:einstein-copy-insights` applies language analysis to marketing subject lines. `kt:retrieval-augmented-generation-in-salesforce` and `kt:unstructured-data-in-data-cloud` address the problem of making free text usable alongside structured records.[^s1]
 
 ## Sources
 

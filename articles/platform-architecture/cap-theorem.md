@@ -10,7 +10,7 @@ summary: >-
   messages; later refinements such as PACELC add the consistency-versus-latency trade-off that applies even without partitions.
 release: "Winter '27"
 status: concept
-broader: [kt:distributed-computing]
+broader: []
 related: [kt:hyperforce, kt:platform-cache, kt:event-driven-architecture, kt:platform-events, kt:multitenancy]
 sources:
   - id: s1
