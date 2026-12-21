@@ -44784,6 +44784,102 @@
       ]
     },
     {
+      "@id": "kt:salesforce-crm-content",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Salesforce CRM Content",
+      "skos:definition": "The library-based content management feature of Salesforce Classic: files are published into shared libraries (ContentWorkspace) with role-like library permissions, tagging, custom content fields, subscriptions and content deliveries, and the same libraries surface in Salesforce Files in Lightning Experience.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce CRM Content Overview",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=content_about.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce CRM Content Implementation Guide",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://login.salesforce.com/help/pdfs/en/salesforce_content_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContentWorkspace (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contentworkspace.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContentWorkspacePermission (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contentworkspacepermission.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContentWorkspaceDoc (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_contentworkspacedoc.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Work with Notes and Files (Lightning Experience Productivity)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/modules/lightning-experience-productivity/units/work-with-notes-and-files",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/salesforce-crm-content.md",
+      "skos:altLabel": [
+        "CRM Content",
+        "Salesforce Content",
+        "content libraries",
+        "ContentWorkspace",
+        "Salesforce CRM Content User"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:content-document-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-files"
+        },
+        {
+          "@id": "kt:files-connect"
+        },
+        {
+          "@id": "kt:notes-and-attachments"
+        },
+        {
+          "@id": "kt:knowledge-base"
+        },
+        {
+          "@id": "kt:salesforce-classic"
+        },
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:content-document-model"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-files"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:content-deliveries"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-files",
       "@type": "kto:Feature",
       "skos:prefLabel": "Salesforce Files",
