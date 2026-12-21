@@ -24476,6 +24476,28 @@
     ]
   },
   {
+    "id": "kt:shared-integration-user",
+    "title": "Shared Integration User",
+    "aliases": [
+      "shared API user",
+      "one integration user for all integrations",
+      "shared service account anti-pattern",
+      "reusing an admin user for integrations"
+    ],
+    "type": "AntiPattern",
+    "domain": "integration",
+    "file": "articles/integration/shared-integration-user.md",
+    "created": "2026-12-21",
+    "release": "Winter '27",
+    "status": "current",
+    "source_urls": [
+      "https://admin.salesforce.com/blog/2023/best-practices-for-configuring-your-integration-user",
+      "https://developer.salesforce.com/blogs/2024/02/invoke-rest-apis-with-the-salesforce-integration-user-and-oauth-client-credentials",
+      "https://admin.salesforce.com/blog/2020/3-reasons-why-every-company-needs-a-dedicated-salesforce-integration-user",
+      "https://trailhead.salesforce.com/content/learn/modules/salesforce-well-architected/make-solutions-secure"
+    ]
+  },
+  {
     "id": "kt:shared-responsibility-model",
     "title": "Shared Responsibility Model",
     "aliases": [

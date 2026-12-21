@@ -27978,6 +27978,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://purl.org/dc/terms/created> "2026-12-21" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#AntiPattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2000/01/rdf-schema#label> "Shared Integration User" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#altLabel> "one integration user for all integrations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#altLabel> "reusing an admin user for integrations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#altLabel> "shared API user" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#altLabel> "shared service account anti-pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#definition> "The anti-pattern of letting several external systems, or a vendor tool and a human, sign in to Salesforce as the same user. It forces that user to hold the union of every integration's access, blurs the audit trail, and lets one password change or compromise break or expose every connected system; Salesforce recommends one dedicated, least-privilege integration user per integration." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#prefLabel> "Shared Integration User" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/client-credentials-flow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-ip-ranges-and-trusted-ip-ranges> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-set-groups> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/principle-of-least-privilege> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-integration-user-license> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/view-all-and-modify-all-permissions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-integration-user-license> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/connected-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-responsibility-model> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-responsibility-model> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-responsibility-model> <http://www.w3.org/2000/01/rdf-schema#label> "Shared Responsibility Model" .
@@ -56884,6 +56909,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-activities/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_task.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s1> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s1> <http://purl.org/dc/terms/title> "Best Practices for Configuring Your Integration User" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s1> <https://schema.org/url> "https://admin.salesforce.com/blog/2023/best-practices-for-configuring-your-integration-user" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s2> <http://purl.org/dc/terms/title> "Invoke REST APIs with the Salesforce Integration User and OAuth Client Credentials" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s2> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/02/invoke-rest-apis-with-the-salesforce-integration-user-and-oauth-client-credentials" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s3> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s3> <http://purl.org/dc/terms/title> "3 Reasons Why Every Company Needs a Dedicated Salesforce Integration User" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s3> <https://schema.org/url> "https://admin.salesforce.com/blog/2020/3-reasons-why-every-company-needs-a-dedicated-salesforce-integration-user" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s4> <http://purl.org/dc/terms/title> "Make Solutions Trusted (Salesforce Well-Architected Overview)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-integration-user/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/salesforce-well-architected/make-solutions-secure" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-responsibility-model/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-responsibility-model/s1> <http://purl.org/dc/terms/title> "Security as a Shared Responsibility Between Provider and Customer" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shared-responsibility-model/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
