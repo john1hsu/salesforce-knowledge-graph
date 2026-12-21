@@ -46,9 +46,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:tableau-prep` | `kt:tableau-agent` |
 | `kt:sales-programs` | `kt:sales-planning` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:content-deliveries` | `kt:salesforce-crm-content` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |

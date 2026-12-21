@@ -79863,6 +79863,99 @@
       ]
     },
     {
+      "@id": "kt:polling-for-data-changes",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Polling for Data Changes",
+      "skos:definition": "The anti-pattern of having an external system query Salesforce over and over, on a timer, to find records that changed. It spends the org's shared daily API allocation, leaves data only as fresh as the poll interval, and needs careful handling of deletes and time windows; Change Data Capture and other event-driven designs usually replace it.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Understand Change Data Capture (Change Data Capture Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/change-data-capture/understand-change-data-capture",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Change Data Capture Developer Guide: When Do You Use Change Data Capture?",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-when-to-use.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP API Developer Guide: Polling for Changes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/polling_for_changes.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP API Developer Guide: Data Replication Steps",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/object_ref/data_replication_steps.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "REST API Developer Guide: sObject Get Updated",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-getupdated.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Developer Limits and Allocations Quick Reference: API Request Limits and Allocations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/polling-for-data-changes.md",
+      "skos:altLabel": [
+        "API polling",
+        "polling Salesforce for changes",
+        "periodic polling integration",
+        "polling anti-pattern"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:batch-data-synchronization"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:pub-sub-api"
+        },
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:outbound-messaging"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ]
+    },
+    {
       "@id": "kt:postgresql",
       "@type": "kto:Product",
       "skos:prefLabel": "PostgreSQL",
