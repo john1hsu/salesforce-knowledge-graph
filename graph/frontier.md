@@ -32,12 +32,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:service-territories` | `kt:operating-hours` |
+| `kt:salesforce-crm-content` | `kt:salesforce-files` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:files-connect` | `kt:salesforce-files` |
-| `kt:salesforce-crm-content` | `kt:salesforce-files` |
 | `kt:cloud-native-buildpacks` | `kt:heroku-fir` |
 | `kt:opentelemetry` | `kt:heroku-fir` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
@@ -53,8 +52,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
-| `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
+| `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |

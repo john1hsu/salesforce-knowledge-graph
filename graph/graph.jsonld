@@ -76921,6 +76921,92 @@
       ]
     },
     {
+      "@id": "kt:files-connect",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Files Connect",
+      "skos:definition": "A Salesforce Files feature that connects an org to external content repositories (Box, Google Drive, SharePoint Online and OneDrive for Business) through OAuth-authenticated external data sources, so users can browse, search, share and attach those files from Salesforce without migrating them.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Files Connect Implementation Guide (Winter '27)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_files_connect_implementation.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Your Files Connect External Data Source Authentication Credentials",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.collab_files_connect_cred.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContentHub Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_ConnectAPI_ContentHub_static_methods.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Files Connect Repository Resources (Connect REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.chatterapi.meta/chatterapi/connect_resources_content-hub.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContentHubItem (Object Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_contenthubitem.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/files-connect.md",
+      "skos:altLabel": [
+        "Salesforce Files Connect",
+        "Files Connect Cloud",
+        "ContentHub",
+        "Files Connect repositories"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-files"
+        },
+        {
+          "@id": "kt:external-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-connect"
+        },
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:named-credentials"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:openid-connect-authentication-providers"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:sosl"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:connect-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:graphql-api",
       "@type": "kto:API",
       "skos:prefLabel": "GraphQL API",
