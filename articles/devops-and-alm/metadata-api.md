@@ -15,6 +15,7 @@ relations:
   - {predicate: queriedWith, object: kt:salesforce-cli}
   - {predicate: dependsOn, object: kt:apex-testing}
   - {predicate: hasPart, object: kt:package-xml-manifest}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Deploying and Retrieving Metadata (Metadata API Developer Guide)"
@@ -47,6 +48,7 @@ sources:
     type: official-learning
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-21
 ---
 
 # Metadata API

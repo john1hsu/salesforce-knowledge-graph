@@ -17,6 +17,8 @@ relations:
   - {predicate: configuredVia, object: kt:devops-center}
   - {predicate: enables, object: kt:salesforce-dx}
   - {predicate: contrastsWith, object: kt:agent-development-lifecycle}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
 sources:
   - id: s1
     title: "Learn About Salesforce Application Lifecycle Management"
@@ -55,6 +57,7 @@ sources:
     type: official-learning
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2026-12-21
 ---
 
 # Application Lifecycle Management

@@ -17,6 +17,7 @@ relations:
   - {predicate: alternativeTo, object: kt:sandbox-types}
   - {predicate: governedBy, object: kt:scratch-org-allocations}
   - {predicate: enables, object: kt:unlocked-packages}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Scratch Orgs (Salesforce DX Developer Guide)"
@@ -49,6 +50,7 @@ sources:
     type: official-learning
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-21
 ---
 
 # Scratch Orgs

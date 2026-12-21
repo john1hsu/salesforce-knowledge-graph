@@ -17,6 +17,7 @@ relations:
   - {predicate: alternativeTo, object: kt:salesforce-cli}
   - {predicate: dependsOn, object: kt:apex-testing}
   - {predicate: contrastsWith, object: kt:unlocked-packages}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
 sources:
   - id: s1
     title: "Change Sets"
@@ -49,6 +50,7 @@ sources:
     type: official-learning
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-21
 ---
 
 # Change Sets

@@ -17,6 +17,7 @@ relations:
   - {predicate: alternativeTo, object: kt:change-sets}
   - {predicate: dependsOn, object: kt:external-client-apps}
   - {predicate: hasPart, object: kt:code-analyzer}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
 sources:
   - id: s1
     title: "Salesforce CLI Configuration and Tips"
@@ -55,6 +56,7 @@ sources:
     type: official-learning
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-21
 ---
 
 # Salesforce CLI
