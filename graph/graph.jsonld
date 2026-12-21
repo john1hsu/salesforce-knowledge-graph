@@ -87071,6 +87071,87 @@
       ]
     },
     {
+      "@id": "kt:observability",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Observability",
+      "skos:definition": "The ability to understand what a running system is doing from the telemetry it emits (logs, metrics and traces); on Salesforce it is assembled from Event Monitoring, debug logs, Scale Center and, off-platform, OpenTelemetry-based tooling for MuleSoft and Heroku.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Observability primer",
+          "dcterms:publisher": "OpenTelemetry project",
+          "schema:url": "https://opentelemetry.io/docs/concepts/observability-primer/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "An Architect's Guide to Event Monitoring",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/architect-guide-event-monitoring/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "One Trillion Transactions Monthly: How Salesforce's Observability Platform Scales with Zero-Code Instrumentation and Open Standards",
+          "dcterms:publisher": "Salesforce Engineering",
+          "schema:url": "https://engineering.salesforce.com/one-trillion-transactions-monthly-how-salesforces-observability-platform-scales-with-zero-code-instrumentation-and-open-standards/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Improve Org Performance Metrics (Scale Center: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scale-center-quick-look/view-and-compare-org-performance-metrics-with-scale-center",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Winter '27 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/observability.md",
+      "skos:altLabel": [
+        "system observability",
+        "application observability",
+        "telemetry-based monitoring"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:non-functional-requirements"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:opentelemetry"
+        },
+        {
+          "@id": "kt:event-monitoring"
+        },
+        {
+          "@id": "kt:scale-center"
+        },
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        },
+        {
+          "@id": "kt:agentforce-observability"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:event-monitoring"
+        },
+        {
+          "@id": "kt:opentelemetry"
+        }
+      ]
+    },
+    {
       "@id": "kt:omni-channel-limits",
       "@type": "kto:Limit",
       "skos:prefLabel": "Omni-Channel Limits",
