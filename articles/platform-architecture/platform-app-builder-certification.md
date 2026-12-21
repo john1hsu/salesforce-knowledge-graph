@@ -19,7 +19,7 @@ sources:
     publisher: Trailhead
     url: https://trailhead.salesforce.com/credentials/platformappbuilder
     type: official-learning
-    accessed: 2026-11-07
+    accessed: 2026-12-21
   - id: s2
     title: "Get Started with Platform App Builder Certification Prep"
     publisher: Trailhead
@@ -50,6 +50,12 @@ sources:
     url: https://www.globalknowledge.com/en-ca/certifications/certification-training/salesforce/salesforce-certified-platform-app-builder
     type: partner
     accessed: 2026-11-07
+  - id: s7
+    title: "Certification - Salesforce Certified Application Architect"
+    publisher: Trailhead
+    url: https://trailhead.salesforce.com/credentials/applicationarchitect
+    type: official-learning
+    accessed: 2026-12-21
 created: 2026-11-07
 ---
 
@@ -94,7 +100,7 @@ Pursue App Builder when your work centres on designing custom objects, relations
 ## Connections
 
 - **broader → `kt:salesforce-certification-program`**: one credential in Salesforce's certification catalogue.[^s1]
-- **partOf → `kt:application-architect-certification`**: the graph models App Builder as one of the declarative prerequisites that roll up into Application Architect; that node carries the sources for the credential path.
+- **partOf → `kt:application-architect-certification`**: the graph models App Builder as one of the declarative prerequisites that roll up into Application Architect: Trailhead grants Application Architect automatically once App Builder, Platform Developer, Platform Data Architect and Platform Sharing and Visibility Architect are all passed.[^s7]
 - **related → `kt:platform-administrator-certification`**: the sibling administrator credential listed alongside it.[^s1]
 - **related → `kt:platform-developer-certification`**: the programmatic counterpart; the prep trail's LWC and Salesforce DX content marks where declarative building hands off to code.[^s4]
 - **related → `kt:flow-builder`, `kt:roll-up-summary-field`**: declarative automation, formulas and roll-up summaries make up the exam's largest section.[^s3]
@@ -102,9 +108,10 @@ Pursue App Builder when your work centres on designing custom objects, relations
 - **related → `kt:sandbox-types`**: the App Deployment section covers sandboxes and development models.[^s4]
 
 ## Sources
-[^s1]: Trailhead, "Certification - Salesforce Certified Platform App Builder". https://trailhead.salesforce.com/credentials/platformappbuilder (accessed 2026-11-07)
+[^s1]: Trailhead, "Certification - Salesforce Certified Platform App Builder". https://trailhead.salesforce.com/credentials/platformappbuilder (accessed 2026-12-21)
 [^s2]: Trailhead, "Get Started with Platform App Builder Certification Prep". https://trailhead.salesforce.com/content/learn/modules/platform-app-builder-pt1/platform-app-builder-getting-started (accessed 2026-11-07)
 [^s3]: Trailhead, "Refresh on Business Logic and Process Automation". https://trailhead.salesforce.com/es/content/learn/modules/platform-app-builder-pt2/platform-app-builder-automation (accessed 2026-11-07)
 [^s4]: Trailhead, "Prepare for Your Salesforce Platform App Builder Certification". https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-salesforce-platform-app-builder-certification (accessed 2026-11-07)
 [^s5]: Trailhead, "Platform App Builder Certification Maintenance (Winter '26)". https://trailhead.salesforce.com/content/learn/modules/platform-app-builder-certification-maintenance-winter-26 (accessed 2026-11-07)
 [^s6]: Global Knowledge, "Salesforce Certified Platform App Builder". https://www.globalknowledge.com/en-ca/certifications/certification-training/salesforce/salesforce-certified-platform-app-builder (accessed 2026-11-07)
+[^s7]: Trailhead, "Certification - Salesforce Certified Application Architect". https://trailhead.salesforce.com/credentials/applicationarchitect (accessed 2026-12-21)

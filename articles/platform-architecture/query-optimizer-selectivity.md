@@ -34,7 +34,7 @@ sources:
     publisher: Salesforce Developers
     url: https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-infrastructure-indexes.html
     type: official-docs
-    accessed: 2026-11-04
+    accessed: 2026-12-21
   - id: s4
     title: "REST API Developer Guide: Get Feedback on Query Performance"
     publisher: Salesforce Developers
@@ -77,8 +77,7 @@ it is not; hard deletes through Bulk API avoid that distortion.[^s6]
 
 The Large Data Volumes guide publishes the percentages the optimizer checks before using an index:[^s3]
 
-- **Standard indexes** qualify when the filter matches under 30% of the first million records and under 15% of
-  records beyond that.[^s3]
+- **Standard indexes** qualify when the filter matches under 30% of the first million records and under 15% of records beyond that.[^s3]
 - **Custom indexes** qualify when the filter matches under 10% of the first million records and under 5% beyond that.[^s3]
 
 Salesforce's engineering blog adds caps of one million targeted records for standard indexes and 333,333 for custom
@@ -126,7 +125,7 @@ that make filters fail their thresholds.[^s2][^s6] The **REST API** exposes the 
 
 [^s1]: Salesforce Developers, "Apex Developer Guide: Working with Very Large SOQL Queries". https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_SOQL_VLSQ.htm (accessed 2026-11-04)
 [^s2]: Salesforce Developers, "Best Practices for Deployments with Large Data Volumes: Lightning Platform Query Optimizer". https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-infrastructure-salesforce-query-optimizer.html (accessed 2026-11-04)
-[^s3]: Salesforce Developers, "Best Practices for Deployments with Large Data Volumes: Indexes". https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-infrastructure-indexes.html (accessed 2026-11-04)
+[^s3]: Salesforce Developers, "Best Practices for Deployments with Large Data Volumes: Indexes". https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-infrastructure-indexes.html (accessed 2026-12-21)
 [^s4]: Salesforce Developers, "REST API Developer Guide: Get Feedback on Query Performance". https://developer.salesforce.com/docs/platform/api-rest/guide/dome-query-explain.html (accessed 2026-11-04)
 [^s5]: Trailhead, "Database Basics for .NET Developers: Write Efficient Queries". https://trailhead.salesforce.com/en/modules/database_basics_dotnet/units/writing_efficient_queries (accessed 2026-11-04)
 [^s6]: Salesforce Developers Blog, "Maximizing the Performance of Force.com SOQL, Reports, and List Views" (2013). https://developer.salesforce.com/blogs/engineering/2013/07/maximizing-the-performance-of-force-com-soql-reports-and-list-views (accessed 2026-11-04)
