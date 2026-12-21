@@ -30,8 +30,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
-| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:service-territories` | `kt:operating-hours` |
+| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:salesforce-crm-content` | `kt:salesforce-files` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |

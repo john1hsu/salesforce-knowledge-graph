@@ -81649,6 +81649,104 @@
       ]
     },
     {
+      "@id": "kt:synchronous-callouts-from-triggers",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Synchronous Callouts from Triggers",
+      "skos:definition": "The anti-pattern of trying to call an external system directly and synchronously from an Apex trigger, which the platform does not allow; the callout must be moved to asynchronous Apex (Queueable or future) or replaced by an event-driven, fire-and-forget design.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Future Methods for Asynchronous Processing (Asynchronous Apex)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/asynchronous_apex/async_apex_future_methods",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Improve Apex REST Callouts Techniques (Apex Integration Services)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/apex_integration_services/apex_integration_rest_callouts",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Callout Limits and Limitations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_timeouts.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Developer Guide: Queueable Apex",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_queueing_jobs.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Reference: Future Annotation",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_annotation_future.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integration Patterns (Salesforce Architects Fundamentals)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/fundamentals/integration-patterns",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/synchronous-callouts-from-triggers.md",
+      "skos:altLabel": [
+        "callout from trigger",
+        "callouts from Apex triggers",
+        "trigger callout anti-pattern",
+        "Callout from triggers are currently not supported"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:future-methods"
+        },
+        {
+          "@id": "kt:queueable-apex"
+        },
+        {
+          "@id": "kt:integration-patterns-request-reply-fire-and-forget"
+        },
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:transaction-finalizers"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:order-of-execution"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:outbound-messaging"
+        }
+      ]
+    },
+    {
       "@id": "kt:telephony-integration-api",
       "@type": "kto:API",
       "skos:prefLabel": "Telephony Integration API",
