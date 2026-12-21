@@ -35471,6 +35471,106 @@
       ]
     },
     {
+      "@id": "kt:tableau-agent",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Tableau Agent",
+      "skos:definition": "Tableau's generative AI assistant (formerly Einstein Copilot for Tableau) that builds vizzes, writes and explains calculations, drafts Prep flow steps and answers Pulse questions in natural language; on Tableau Cloud it needs Tableau+ or Tableau Cloud+ and a connected Salesforce org, and its prompts run through the Einstein Trust Layer.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore Your Data with Tableau Agent",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/web_author_einstein.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tableau Agent FAQ",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-gb/web_author_einstein_faq.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Turn On AI in Your Tableau Cloud Site",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/setup_tabAI_site_setting.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AI in Tableau and Trust",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/tableau/en-us/tableau_gai_einstein_trust.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Build Tableau Prep flows with Tableau Agent",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/prep/en-us/prep_einstein.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Tableau Agent (Tableau Agent: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-copilot-for-tableau-quick-look/get-to-know-einstein-copilot-for-tableau",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-agent.md",
+      "skos:altLabel": [
+        "Einstein Copilot for Tableau",
+        "Tableau Agent in Pulse",
+        "Tableau Agent in Prep",
+        "Tableau AI assistant"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-pulse"
+        },
+        {
+          "@id": "kt:tableau-next"
+        },
+        {
+          "@id": "kt:tableau-semantics"
+        },
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-trust-layer"
+        },
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:tableau-prep"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:external-client-apps"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-pulse",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Pulse",

@@ -7,8 +7,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
-| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
+| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
@@ -28,7 +28,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
-| `kt:tableau-agent` | `kt:tableau-pulse` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -48,8 +47,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
-| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
+| `kt:tableau-prep` | `kt:tableau-agent` |
 | `kt:sales-programs` | `kt:sales-planning` |
+| `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
