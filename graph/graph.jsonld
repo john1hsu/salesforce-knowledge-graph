@@ -35597,6 +35597,98 @@
       ]
     },
     {
+      "@id": "kt:tableau-prep",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Tableau Prep",
+      "skos:definition": "Tableau's visual data-preparation tool: Prep Builder (desktop or browser) records cleaning, shaping and combining steps as a reusable flow, and Prep Conductor, part of the Data Management add-on, runs published flows on a schedule.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "About Tableau Prep",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/prep/en-us/prep_about.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Build and Organise your Flow",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/prep/en-gb/prep_build_flow.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Clean and Shape Data",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/prep/en-gb/prep_clean.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tableau Prep Conductor (Tableau Cloud)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/prep_conductor_online_intro.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Keep Flow Data Fresh",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/prep/en-us/prep_conductor_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Discover Tableau Prep (Tableau Prep: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/tableau-prep-quick-look/discover-tableau-prep",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-prep.md",
+      "skos:altLabel": [
+        "Tableau Prep Builder",
+        "Prep Builder",
+        "Tableau Prep web authoring",
+        "Prep flows"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-agent"
+        },
+        {
+          "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:tableau-pulse"
+        },
+        {
+          "@id": "kt:tableau-next"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:einstein-discovery"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:tableau-prep-conductor"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-pulse",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Pulse",

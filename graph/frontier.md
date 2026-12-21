@@ -44,14 +44,14 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
-| `kt:tableau-prep` | `kt:tableau-agent` |
-| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:content-deliveries` | `kt:salesforce-crm-content` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
+| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
+| `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
+| `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
