@@ -14,6 +14,7 @@ related: [kt:governor-limits, kt:hyperforce, kt:query-optimizer-selectivity]
 relations:
   - {predicate: dependsOn, object: kt:metadata-driven-architecture}
   - {predicate: enables, object: kt:governor-limits}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
 sources:
   - id: s1
     title: "Platform Multitenant Architecture | Get Started with Fundamentals"
@@ -40,6 +41,7 @@ sources:
     type: official-blog
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-21
 ---
 
 # Multitenancy

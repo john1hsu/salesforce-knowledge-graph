@@ -15,6 +15,7 @@ relations:
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: configuredVia, object: kt:flow-trigger-explorer}
   - {predicate: causes, object: kt:recursive-save}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide: Triggers and Order of Execution"
@@ -41,6 +42,7 @@ sources:
     type: official-learning
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-21
 ---
 
 # Order of Execution

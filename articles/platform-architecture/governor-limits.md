@@ -14,6 +14,7 @@ related: [kt:apex-triggers, kt:flow-builder, kt:asynchronous-apex, kt:order-of-e
 relations:
   - {predicate: queriedWith, object: kt:limits-class}
   - {predicate: causes, object: kt:limit-exception}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide: Execution Governors and Limits"
@@ -46,6 +47,7 @@ sources:
     type: official-learning
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2026-12-21
 ---
 
 # Governor Limits

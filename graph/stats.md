@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1203**
 - Frontier nodes (referenced, unwritten): **81**
-- Edges: **11328**
+- Edges: **11331**
 - Citations: **6524**
 
 - Weakly connected components: **1**
@@ -12,21 +12,21 @@
 
 | Node | PageRank | Written |
 |---|---|---|
-| `kt:governor-limits` | 0.0189 | yes |
-| `kt:salesforce-platform` | 0.0167 | yes |
-| `kt:flow-builder` | 0.0156 | yes |
-| `kt:apex` | 0.0147 | yes |
-| `kt:apex-triggers` | 0.0132 | yes |
+| `kt:governor-limits` | 0.0179 | yes |
+| `kt:salesforce-platform` | 0.0162 | yes |
+| `kt:flow-builder` | 0.0149 | yes |
+| `kt:apex` | 0.0149 | yes |
+| `kt:apex-triggers` | 0.0125 | yes |
 | `kt:metadata-api` | 0.0125 | yes |
-| `kt:apex-testing` | 0.0114 | yes |
+| `kt:apex-testing` | 0.0117 | yes |
 | `kt:application-lifecycle-management` | 0.0112 | yes |
-| `kt:multitenancy` | 0.0110 | yes |
+| `kt:multitenancy` | 0.0103 | yes |
 | `kt:sandbox-types` | 0.0103 | yes |
-| `kt:asynchronous-apex` | 0.0098 | yes |
 | `kt:salesforce-cli` | 0.0097 | yes |
-| `kt:salesforce-sharing-model` | 0.0089 | yes |
-| `kt:record-triggered-flow` | 0.0089 | yes |
-| `kt:soql` | 0.0087 | yes |
+| `kt:asynchronous-apex` | 0.0091 | yes |
+| `kt:salesforce-sharing-model` | 0.0090 | yes |
+| `kt:agentforce` | 0.0087 | yes |
+| `kt:soql` | 0.0086 | yes |
 
 ## Communities (Louvain): 12
 
