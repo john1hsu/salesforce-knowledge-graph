@@ -16,6 +16,7 @@ relations:
   - {predicate: integratesWith, object: kt:lightning-web-components}
   - {predicate: dependsOn, object: kt:salesforce-sharing-model}
   - {predicate: dependsOn, object: kt:autolaunched-flow}
+  - {predicate: coveredBy, object: kt:platform-administrator-certification}
 sources:
   - id: s1
     title: "Screen Flows: Build a Screen Flow"
@@ -48,6 +49,7 @@ sources:
     type: official-docs
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-21
 ---
 
 # Screen Flow

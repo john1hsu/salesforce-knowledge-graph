@@ -4,9 +4,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:invocable-methods` | `kt:apex-defined-types` |
-| `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
+| `kt:constraint-modeling-language` | `kt:product-configurator` |
+| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -18,8 +18,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
-| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
+| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
@@ -46,10 +46,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:tableau-prep` | `kt:tableau-agent` |
+| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:content-deliveries` | `kt:salesforce-crm-content` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
-| `kt:sales-programs` | `kt:sales-planning` |
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |

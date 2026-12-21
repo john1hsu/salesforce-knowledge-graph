@@ -17,6 +17,7 @@ relations:
   - {predicate: replaces, object: kt:workflow-rules}
   - {predicate: replaces, object: kt:process-builder}
   - {predicate: governedBy, object: kt:governor-limits}
+  - {predicate: coveredBy, object: kt:platform-administrator-certification}
 sources:
   - id: s1
     title: "Record-Triggered Flows: Get Started with Triggered Flows"
@@ -43,6 +44,7 @@ sources:
     type: official-blog
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-21
 ---
 
 # Record-Triggered Flow

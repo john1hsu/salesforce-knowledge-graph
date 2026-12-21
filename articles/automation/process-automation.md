@@ -15,6 +15,8 @@ related: [kt:flow-builder, kt:flow-orchestrator, kt:apex-triggers, kt:order-of-e
 relations:
   - {predicate: hasPart, object: kt:approval-processes}
   - {predicate: governedBy, object: kt:governor-limits}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
+  - {predicate: coveredBy, object: kt:platform-administrator-certification}
 sources:
   - id: s1
     title: "Record-Triggered Automation Decision Guide"
@@ -53,6 +55,7 @@ sources:
     type: official-blog
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-21
 ---
 
 # Process Automation

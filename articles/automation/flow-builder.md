@@ -16,6 +16,8 @@ relations:
   - {predicate: replaces, object: kt:workflow-rules}
   - {predicate: replaces, object: kt:process-builder}
   - {predicate: governedBy, object: kt:governor-limits}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
+  - {predicate: coveredBy, object: kt:platform-administrator-certification}
 sources:
   - id: s1
     title: "Flow Basics: Meet Flow Builder"
@@ -48,6 +50,7 @@ sources:
     type: official-docs
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2026-12-21
 ---
 
 # Flow Builder
