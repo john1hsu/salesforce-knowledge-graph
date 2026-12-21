@@ -87134,6 +87134,75 @@
       ]
     },
     {
+      "@id": "kt:opentelemetry",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "OpenTelemetry",
+      "skos:definition": "An open, vendor-neutral observability framework that defines APIs, SDKs, semantic conventions and a collector for traces, metrics and logs; on the Salesforce side it is the native telemetry format of Heroku Fir and a direct export option in Mule runtime 4.11 and later.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Overview (OpenTelemetry Specification)",
+          "dcterms:publisher": "OpenTelemetry project",
+          "schema:url": "https://opentelemetry.io/docs/specs/otel/overview/",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "OpenTelemetry Concepts and Heroku",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/opentelemetry-concepts-and-heroku",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Heroku Telemetry",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/heroku-telemetry",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OpenTelemetry Support in Mule Runtime",
+          "dcterms:publisher": "MuleSoft Documentation (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/mule-runtime/latest/otel-support",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/opentelemetry.md",
+      "skos:altLabel": [
+        "OTel",
+        "OTLP telemetry",
+        "OpenTelemetry Protocol signals"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:observability"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:heroku"
+        },
+        {
+          "@id": "kt:kubernetes"
+        },
+        {
+          "@id": "kt:anypoint-monitoring"
+        },
+        {
+          "@id": "kt:agentforce-observability"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:heroku-fir"
+        },
+        {
+          "@id": "kt:mule-runtime-engine"
+        }
+      ]
+    },
+    {
       "@id": "kt:order-of-execution",
       "@type": "kto:Concept",
       "skos:prefLabel": "Order of Execution",
