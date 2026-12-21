@@ -18,8 +18,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
-| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
+| `kt:appexchange` | `kt:link-cartridges` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
@@ -36,7 +36,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
-| `kt:salesforce-files` | `kt:data-export-service` |
+| `kt:files-connect` | `kt:salesforce-files` |
+| `kt:salesforce-crm-content` | `kt:salesforce-files` |
 | `kt:cloud-native-buildpacks` | `kt:heroku-fir` |
 | `kt:opentelemetry` | `kt:heroku-fir` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
@@ -50,9 +51,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:tableau-prep` | `kt:tableau-agent` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
+| `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
+| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
@@ -69,7 +71,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
-| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:cross-origin-resource-sharing` | `kt:embedded-login` |

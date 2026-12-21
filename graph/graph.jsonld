@@ -37903,6 +37903,9 @@
         },
         {
           "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:salesforce-files"
         }
       ],
       "kto:implements": [
@@ -44777,6 +44780,110 @@
       "kto:causes": [
         {
           "@id": "kt:record-locking"
+        }
+      ]
+    },
+    {
+      "@id": "kt:salesforce-files",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Salesforce Files",
+      "skos:definition": "Salesforce's unified file feature: users upload, version, share and preview files from Files home, record Files related lists and feeds, with libraries and external Box, Google Drive and Microsoft sources reachable through Files Connect; it replaces legacy attachments, Documents and Salesforce CRM Content as the place to keep files.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Lightning Experience Productivity: Work with Notes and Files",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/modules/lightning-experience-productivity/units/work-with-notes-and-files",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Files Storage Allocations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=files_storage.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce CRM Content Overview",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=content_about.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Pro Tip: Simplify File Management with Salesforce Files in Lightning Experience",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2017/pro-tip-simplify-file-management-salesforce-files-lightning-experience",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "5 Reasons You Should Use the Files Related List",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2017/5-reasons-use-files-related-list",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Files Connect Implementation Guide (Spring '23)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_files_connect_implementation.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/salesforce-files.md",
+      "skos:altLabel": [
+        "Files home",
+        "Files related list",
+        "Salesforce Files feature"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:content-document-model"
+        },
+        {
+          "@id": "kt:notes-and-attachments"
+        },
+        {
+          "@id": "kt:data-and-file-storage-allocations"
+        },
+        {
+          "@id": "kt:file-upload-and-download-security"
+        },
+        {
+          "@id": "kt:lightning-experience"
+        },
+        {
+          "@id": "kt:file-upload-screen-component"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:content-document-model"
+        }
+      ],
+      "kto:replaces": [
+        {
+          "@id": "kt:notes-and-attachments"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:files-connect"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-crm-content"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:data-and-file-storage-allocations"
         }
       ]
     },

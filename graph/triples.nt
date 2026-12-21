@@ -6242,6 +6242,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> <http://www.w3.org/2004/02/skos/core#prefLabel> "Content Document Model" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/polymorphic-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sharing-model> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/content-document-model/s1> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/content-document-model/s2> .
@@ -25869,6 +25870,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-extensions-for-vs-code> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-extensions-for-vs-code> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-extensions-for-vs-code> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://purl.org/dc/terms/created> "2026-12-21" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2000/01/rdf-schema#label> "Salesforce Files" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#altLabel> "Files home" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#altLabel> "Files related list" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Files feature" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-platform> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#definition> "Salesforce's unified file feature: users upload, version, share and preview files from Files home, record Files related lists and feeds, with libraries and external Box, Google Drive and Microsoft sources reachable through Files Connect; it replaces legacy attachments, Documents and Salesforce CRM Content as the place to keep files." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#prefLabel> "Salesforce Files" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-and-file-storage-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/file-upload-and-download-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/file-upload-screen-component> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-experience> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/notes-and-attachments> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-crm-content> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-and-file-storage-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/files-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#replaces> <https://github.com/john1hsu/salesforce-knowledge-graph/id/notes-and-attachments> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-files> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-for-outlook> <http://purl.org/dc/terms/created> "2026-12-18" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-for-outlook> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-for-outlook> <http://www.w3.org/2000/01/rdf-schema#label> "Salesforce for Outlook" .
@@ -55296,6 +55326,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-extensions-for-vs-code/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-extensions-for-vs-code/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-extensions-for-vs-code/s7> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/projects/find-and-fix-bugs-with-apex-replay-debugger/apex-replay-debugger-set-up-vscode" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s1> <http://purl.org/dc/terms/title> "Lightning Experience Productivity: Work with Notes and Files" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s1> <https://schema.org/url> "https://trailhead.salesforce.com/en/modules/lightning-experience-productivity/units/work-with-notes-and-files" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s2> <http://purl.org/dc/terms/title> "Salesforce Files Storage Allocations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s2> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=files_storage.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s3> <http://purl.org/dc/terms/title> "Salesforce CRM Content Overview" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s3> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=content_about.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s4> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s4> <http://purl.org/dc/terms/title> "Pro Tip: Simplify File Management with Salesforce Files in Lightning Experience" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s4> <https://schema.org/url> "https://admin.salesforce.com/blog/2017/pro-tip-simplify-file-management-salesforce-files-lightning-experience" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s5> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s5> <http://purl.org/dc/terms/title> "5 Reasons You Should Use the Files Related List" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s5> <https://schema.org/url> "https://admin.salesforce.com/blog/2017/5-reasons-use-files-related-list" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s6> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s6> <http://purl.org/dc/terms/title> "Salesforce Files Connect Implementation Guide (Spring '23)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-files/s6> <https://schema.org/url> "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_files_connect_implementation.pdf" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-for-outlook/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-for-outlook/s1> <http://purl.org/dc/terms/title> "Getting Microsoft Outlook and Salesforce in Sync (Winter '27)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-for-outlook/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

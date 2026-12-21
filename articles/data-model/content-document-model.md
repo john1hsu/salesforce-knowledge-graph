@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:standard-objects, kt:data-architecture]
-related: [kt:polymorphic-relationships, kt:salesforce-sharing-model, kt:apex-triggers]
+related: [kt:polymorphic-relationships, kt:salesforce-sharing-model, kt:apex-triggers, kt:salesforce-files]
 relations:
   - {predicate: implements, object: kt:junction-object}
   - {predicate: governedBy, object: kt:data-and-file-storage-allocations}
