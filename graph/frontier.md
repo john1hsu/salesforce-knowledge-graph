@@ -4,23 +4,22 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:tableau-pulse` | `kt:tableau` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
-| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
+| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:marketing-cloud-account-engagement-specialist-certification` | `kt:engagement-studio` |
-| `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:appexchange` | `kt:link-cartridges` |
+| `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses` |
@@ -29,6 +28,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:tableau-agent` | `kt:tableau-pulse` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |

@@ -35471,6 +35471,92 @@
       ]
     },
     {
+      "@id": "kt:tableau-pulse",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Tableau Pulse",
+      "skos:definition": "Tableau Cloud's metrics layer: Creators publish metric definitions on published data sources, users follow filtered metrics, and an insights engine sends personalised digests by email, Slack or Microsoft Teams, with optional AI summaries through the Einstein Trust Layer.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "About Tableau Pulse",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/pulse_about.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Metrics with Tableau Pulse",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/pulse_create_metrics.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Your Site for Tableau Pulse",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-gb/pulse_set_up.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Work with AI-Powered Insights (Business Metrics Insights with Tableau Pulse)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/business-metrics-insights-with-tableau-pulse/work-with-ai-powered-insights",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Learn How to Get Data Insights for Your Business (Business Metrics Insights with Tableau Pulse)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/business-metrics-insights-with-tableau-pulse/learn-how-to-get-data-insights-for-your-business",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-pulse.md",
+      "skos:altLabel": [
+        "Pulse metrics",
+        "Tableau Pulse metrics"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-semantics"
+        },
+        {
+          "@id": "kt:tableau-next"
+        },
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:salesforce-analytics"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:slack-platform"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:einstein-trust-layer"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:tableau-agent"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-semantics",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Semantics",
