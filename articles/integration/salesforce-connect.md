@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-integration]
-related: [kt:zero-copy-data-federation, kt:change-data-capture, kt:mulesoft-anypoint-platform]
+related: [kt:zero-copy-data-federation, kt:change-data-capture, kt:mulesoft-anypoint-platform, kt:salesforce-connect-limits]
 relations:
   - {predicate: hasPart, object: kt:external-objects}
   - {predicate: implements, object: kt:data-virtualization}

@@ -25144,6 +25144,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#replaces> <https://github.com/john1hsu/salesforce-knowledge-graph/id/open-commerce-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-commerce-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://purl.org/dc/terms/created> "2026-12-21" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2000/01/rdf-schema#label> "Salesforce Connect Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "OData adapter limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Connect general limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "external object limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#definition> "The platform limits that apply when Salesforce Connect surfaces outside data as external objects: the cap on external objects per org, the hourly cap on new rows retrieved, OData request, response and result-set sizes, external record ID mapping quotas, paging sizes and how each adapter's callouts are (or aren't) metered." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#prefLabel> "Salesforce Connect Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hyperforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-cross-org-adapter> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-odata-adapter> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-connector-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-limits-and-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://purl.org/dc/terms/created> "2026-11-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/2000/01/rdf-schema#label> "Salesforce Connect" .
@@ -25154,6 +25180,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/2004/02/skos/core#prefLabel> "Salesforce Connect" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mulesoft-anypoint-platform> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/zero-copy-data-federation> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect/s1> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect/s2> .
@@ -54164,6 +54191,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-commerce-api/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/timeouts-limits.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s1> <http://purl.org/dc/terms/title> "General Limits for Salesforce Connect" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=platform.platform_connect_general_limits.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s2> <http://purl.org/dc/terms/title> "General Limits for Salesforce Connect OData Adapters" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=platform.odata_general_limits.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s3> <http://purl.org/dc/terms/title> "Considerations for Salesforce Connect—Cross-Org Adapter" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=xorg_considerations.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s4> <http://purl.org/dc/terms/title> "Considerations for the Apex Connector Framework — Apex Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_connector_considerations.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s5> <http://purl.org/dc/terms/title> "External Objects — SOAP API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect-limits/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/object_ref/sforce_api_guidelines_platform_connect.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect/s1> <http://purl.org/dc/terms/title> "Salesforce Connect — Access External Data with the OData 2.0, 4.0, or 4.01 Adapter" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/salesforce-connect/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

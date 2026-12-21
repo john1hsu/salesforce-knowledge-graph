@@ -4,15 +4,18 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
+| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships`, `kt:salesforce-connect-limits` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
-| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
+| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
+| `kt:salesforce-connect-cross-org-adapter` | `kt:salesforce-connect-limits` |
+| `kt:salesforce-connect-odata-adapter` | `kt:salesforce-connect-limits` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
@@ -29,8 +32,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
-| `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
+| `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
@@ -60,7 +63,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
-| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships` |
 | `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |

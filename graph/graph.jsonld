@@ -79790,6 +79790,94 @@
       ]
     },
     {
+      "@id": "kt:salesforce-connect-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Salesforce Connect Limits",
+      "skos:definition": "The platform limits that apply when Salesforce Connect surfaces outside data as external objects: the cap on external objects per org, the hourly cap on new rows retrieved, OData request, response and result-set sizes, external record ID mapping quotas, paging sizes and how each adapter's callouts are (or aren't) metered.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "General Limits for Salesforce Connect",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=platform.platform_connect_general_limits.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "General Limits for Salesforce Connect OData Adapters",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.odata_general_limits.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Salesforce Connect—Cross-Org Adapter",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xorg_considerations.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for the Apex Connector Framework — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_connector_considerations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "External Objects — SOAP API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/object_ref/sforce_api_guidelines_platform_connect.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/salesforce-connect-limits.md",
+      "skos:altLabel": [
+        "Salesforce Connect general limits",
+        "external object limits",
+        "OData adapter limits"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-connect"
+        },
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:external-objects"
+        },
+        {
+          "@id": "kt:hyperforce"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:salesforce-connect-odata-adapter"
+        },
+        {
+          "@id": "kt:salesforce-connect-cross-org-adapter"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:object-limits-and-allocations"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-connector-framework"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-connect",
       "@type": "kto:Product",
       "skos:prefLabel": "Salesforce Connect",
@@ -79855,6 +79943,9 @@
         },
         {
           "@id": "kt:mulesoft-anypoint-platform"
+        },
+        {
+          "@id": "kt:salesforce-connect-limits"
         }
       ],
       "kto:hasPart": [
