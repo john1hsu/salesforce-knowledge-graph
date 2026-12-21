@@ -36448,6 +36448,100 @@
       ]
     },
     {
+      "@id": "kt:content-deliveries",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Content Deliveries",
+      "skos:definition": "Salesforce's mechanism for sharing a file with people outside the org through an encrypted, trackable URL, stored as a ContentDistribution record with optional password, expiry and download controls; Lightning public links use the same object.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Content Deliveries",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sf.content_delivery_about.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enable Content Deliveries and Public Links",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=admin_files_libraries_content_deliveries_public_links.htm&type=0",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Content Distribution: Share Files Externally Using a Public Link",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=005318930&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContentDistribution (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_contentdistribution.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContentDistributionView (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_contentdistributionview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Content Distribution Event Type",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_eventlogfile_contentdistribution.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/content-deliveries.md",
+      "skos:altLabel": [
+        "content delivery",
+        "ContentDistribution",
+        "ContentDistribution object",
+        "Content Distribution",
+        "ContentDistributionView",
+        "Content Deliveries and Public Links"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-crm-content"
+        },
+        {
+          "@id": "kt:content-document-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-files"
+        },
+        {
+          "@id": "kt:file-upload-and-download-security"
+        },
+        {
+          "@id": "kt:event-monitoring"
+        },
+        {
+          "@id": "kt:salesforce-classic"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:salesforce-crm-content"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        }
+      ]
+    },
+    {
       "@id": "kt:content-document-model",
       "@type": "kto:Concept",
       "skos:prefLabel": "Content Document Model",
