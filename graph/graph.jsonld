@@ -77872,6 +77872,96 @@
       ]
     },
     {
+      "@id": "kt:open-cti",
+      "@type": "kto:API",
+      "skos:prefLabel": "Open CTI",
+      "skos:definition": "Salesforce's browser-based JavaScript API that lets telephony providers embed a softphone in Salesforce Call Center without desktop CTI adapters; in maintenance mode, unavailable for new orgs and retiring in February 2028 in favour of Salesforce Voice with Partner Telephony.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-21",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with Open CTI",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Why Your UI Matters—Open CTI for Salesforce Classic vs. Lightning Experience",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_cti.meta/api_cti/sforce_api_cti_intro_lightning_vs_classic.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Required Call Center Elements and Attributes",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-required.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Methods for Lightning Experience",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-methods-intro-lightning.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Migrate Your Open CTI Integration to Salesforce Voice with Partner Telephony",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/migrate-cti.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Prepare for Open CTI Retirement (Open CTI to Voice Migration)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/open-cti-to-voice-migration/prepare-for-open-cti-retirement",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/open-cti.md",
+      "skos:altLabel": [
+        "Open Computer-Telephony Integration",
+        "Open CTI API",
+        "Lightning Open CTI",
+        "opencti_min.js",
+        "Salesforce Call Center softphone API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-service-console"
+        },
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:omni-channel"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:salesforce-voice"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:canvas-apps"
+        },
+        {
+          "@id": "kt:lightning-message-service"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:call-center-definition-file"
+        }
+      ]
+    },
+    {
       "@id": "kt:outbound-messaging",
       "@type": "kto:Feature",
       "skos:prefLabel": "Outbound Messaging",
