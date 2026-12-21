@@ -16,6 +16,8 @@ relations:
   - {predicate: consumedBy, object: kt:apex}
   - {predicate: consumedBy, object: kt:bulk-api-2}
   - {predicate: contrastsWith, object: kt:sosl}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Salesforce Developer Limits and Allocations Quick Reference: SOQL and SOSL Limits for Search Queries"
@@ -54,6 +56,7 @@ sources:
     type: official-learning
     accessed: 2026-11-02
 created: 2026-11-02
+exam_checked: 2026-12-21
 ---
 
 # SOQL

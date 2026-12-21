@@ -15,6 +15,8 @@ relations:
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: alternativeTo, object: kt:flow-builder}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide (Winter '27, API version 68.0)"
@@ -53,6 +55,7 @@ sources:
     type: official-learning
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-21
 ---
 
 # Apex

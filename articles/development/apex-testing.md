@@ -16,6 +16,8 @@ relations:
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: enables, object: kt:application-lifecycle-management}
   - {predicate: dependsOn, object: kt:test-data-factory}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide (Winter '27): Testing Apex"
@@ -54,6 +56,7 @@ sources:
     type: official-learning
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-21
 ---
 
 # Apex Testing

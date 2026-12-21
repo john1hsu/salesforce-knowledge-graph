@@ -15,6 +15,8 @@ relations:
   - {predicate: alternativeTo, object: kt:record-triggered-flow}
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: partOf, object: kt:order-of-execution}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide (Winter '27): Triggers"
@@ -47,6 +49,7 @@ sources:
     type: official-learning
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-21
 ---
 
 # Apex Triggers

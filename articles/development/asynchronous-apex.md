@@ -16,6 +16,7 @@ relations:
   - {predicate: hasPart, object: kt:queueable-apex}
   - {predicate: hasPart, object: kt:batch-apex}
   - {predicate: hasPart, object: kt:future-methods}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide: Asynchronous Apex"
@@ -48,6 +49,7 @@ sources:
     type: official-learning
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2026-12-21
 ---
 
 # Asynchronous Apex
