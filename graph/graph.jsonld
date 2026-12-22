@@ -77279,6 +77279,99 @@
       ]
     },
     {
+      "@id": "kt:integration-monitoring-and-alerting",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Integration Monitoring and Alerting",
+      "skos:definition": "The practice of measuring each Salesforce integration's API and event consumption, throughput and failures, and raising alerts before limits or errors affect the business, using the limits resource, API usage notifications, event usage metrics, Event Monitoring logs and middleware alerts.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "API Limits and Monitoring Your API Usage (Salesforce Developers Blog)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/11/api-limits-and-monitoring-your-api-usage",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Monitor Platform Event Publishing and Delivery Usage (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-monitor-usage.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Monitor Event Usage Against Your Allocations (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-limits-monitor.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configuring Alerts in Anypoint Monitoring (MuleSoft Documentation)",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/monitoring/basic-alerts",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/integration-monitoring-and-alerting.md",
+      "skos:altLabel": [
+        "integration monitoring",
+        "integration alerting",
+        "monitoring Salesforce integrations",
+        "integration health monitoring"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:observability"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:shared-integration-user"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:orglimits-class"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:platform-event-allocations"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:event-monitoring"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:rest-api-limits-resource"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-monitoring"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:limit-exception"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-patterns-request-reply-fire-and-forget",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Remote Process Invocation (Request and Reply, Fire and Forget)",
