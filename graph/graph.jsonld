@@ -34358,6 +34358,82 @@
       ]
     },
     {
+      "@id": "kt:tableau-prep-conductor",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Tableau Prep Conductor",
+      "skos:definition": "The scheduling and monitoring layer for published Tableau Prep flows on Tableau Cloud and Tableau Server, licensed through the Data Management add-on: it runs single or linked flow tasks on a schedule, records run history, alerts owners on failure and suspends tasks that keep failing.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Tableau Prep Conductor (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/prep_conductor_online_intro.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Schedule Flow Tasks (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/prep_conductor_schedule_flow_task.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "About the Flow Workspace (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/prep_conductor_workspace.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Step 3: Create Schedules for Flow Tasks (Tableau Server help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/prep_conductor_create_schedule_definitions.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-prep-conductor.md",
+      "skos:altLabel": [
+        "Prep Conductor",
+        "Tableau Prep flow scheduling",
+        "scheduled flow tasks"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau-prep"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau"
+        },
+        {
+          "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:tableau-pulse"
+        },
+        {
+          "@id": "kt:tableau-next"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau-prep"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:tableau-rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-prep",
       "@type": "kto:Tool",
       "skos:prefLabel": "Tableau Prep",
