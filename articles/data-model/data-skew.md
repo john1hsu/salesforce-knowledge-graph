@@ -15,6 +15,7 @@ relations:
   - {predicate: causes, object: kt:record-locking}
   - {predicate: causes, object: kt:sharing-recalculation}
   - {predicate: contrastsWith, object: kt:salesforce-sharing-model}
+  - {predicate: coveredBy, object: kt:platform-data-architect-certification}
 sources:
   - id: s1
     title: "Large Data Volumes: Design Your Data Model"
@@ -41,6 +42,7 @@ sources:
     type: official-blog
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-22
 ---
 
 # Data Skew

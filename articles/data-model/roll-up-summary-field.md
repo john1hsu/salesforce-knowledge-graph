@@ -17,6 +17,7 @@ relations:
   - {predicate: alternativeTo, object: kt:apex-triggers}
   - {predicate: configuredVia, object: kt:metadata-api}
   - {predicate: causes, object: kt:record-locking}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
 sources:
   - id: s1
     title: "Implement Roll-Up Summary Fields (Formulas and Validations module)"
@@ -55,6 +56,7 @@ sources:
     type: partner
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-22
 ---
 
 # Roll-Up Summary Field

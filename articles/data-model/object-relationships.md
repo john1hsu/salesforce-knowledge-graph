@@ -17,6 +17,7 @@ relations:
   - {predicate: hasPart, object: kt:junction-object}
   - {predicate: enables, object: kt:roll-up-summary-field}
   - {predicate: queriedWith, object: kt:soql}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
 sources:
   - id: s1
     title: "Object Reference: Relationships Among Standard Objects and Fields"
@@ -49,6 +50,7 @@ sources:
     type: textbook
     accessed: 2026-11-02
 created: 2026-11-02
+exam_checked: 2026-12-22
 ---
 
 # Object Relationships

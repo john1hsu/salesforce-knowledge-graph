@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1194**
 - Frontier nodes (referenced, unwritten): **74**
-- Edges: **11255**
+- Edges: **11259**
 - Citations: **6479**
 
 - Weakly connected components: **1**
@@ -12,19 +12,19 @@
 
 | Node | PageRank | Written |
 |---|---|---|
-| `kt:salesforce-platform` | 0.0152 | yes |
-| `kt:governor-limits` | 0.0149 | yes |
-| `kt:flow-builder` | 0.0141 | yes |
-| `kt:apex` | 0.0139 | yes |
-| `kt:platform-developer-certification` | 0.0123 | yes |
-| `kt:metadata-api` | 0.0118 | yes |
-| `kt:apex-triggers` | 0.0107 | yes |
-| `kt:apex-testing` | 0.0106 | yes |
+| `kt:salesforce-platform` | 0.0151 | yes |
+| `kt:governor-limits` | 0.0148 | yes |
+| `kt:flow-builder` | 0.0142 | yes |
+| `kt:apex` | 0.0138 | yes |
+| `kt:platform-developer-certification` | 0.0125 | yes |
+| `kt:metadata-api` | 0.0117 | yes |
+| `kt:apex-testing` | 0.0105 | yes |
+| `kt:apex-triggers` | 0.0105 | yes |
+| `kt:sandbox-types` | 0.0099 | yes |
 | `kt:application-lifecycle-management` | 0.0099 | yes |
-| `kt:sandbox-types` | 0.0097 | yes |
-| `kt:agentforce` | 0.0094 | yes |
+| `kt:agentforce` | 0.0095 | yes |
 | `kt:multitenancy` | 0.0093 | yes |
-| `kt:salesforce-sharing-model` | 0.0092 | yes |
+| `kt:salesforce-sharing-model` | 0.0088 | yes |
 | `kt:salesforce-cli` | 0.0085 | yes |
 | `kt:asynchronous-apex` | 0.0080 | yes |
 
@@ -36,8 +36,8 @@
 4. `kt:action-launcher`, `kt:action-plans`, `kt:actionable-relationship-center`, `kt:agentforce-financial-services-accredited-professional`, `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:apex-continuations`, `kt:aura-components`, `kt:auraenabled-annotation`, `kt:automotive-cloud`, `kt:batch-management`, `kt:business-rules-engine` …
 5. `kt:agentexchange`, `kt:agentexchange-app-analytics`, `kt:agentexchange-go-to-market-app`, `kt:agentforce-dx`, `kt:agentforce-vibes`, `kt:agentforce-vibes-ide`, `kt:ant-migration-tool`, `kt:apex-hammer-test`, `kt:apex-interactive-debugger`, `kt:apex-log-analyzer`, `kt:apex-logging-and-debug-logs`, `kt:apex-mockery` …
 6. `kt:authority-to-operate`, `kt:backup-and-recover`, `kt:backup-and-recover-next`, `kt:ccpa-and-cpra`, `kt:cjis-security-policy`, `kt:classic-encryption`, `kt:cmmc`, `kt:cobit`, `kt:consent-data-model`, `kt:continuous-monitoring`, `kt:controlled-unclassified-information`, `kt:coso-internal-control-framework` …
-7. `kt:agile-delivery`, `kt:application-architect-certification`, `kt:architect-decision-guides`, `kt:architectural-runway`, `kt:architecture-decision-records`, `kt:architecture-roadmaps`, `kt:b2c-solution-architect-certification`, `kt:benefits-realization`, `kt:build-vs-buy-decisions`, `kt:business-analyst`, `kt:business-analyst-certification`, `kt:business-architecture` …
-8. `kt:action-button-screen-component`, `kt:agentforce-for-flow`, `kt:apex-defined-types`, `kt:apex-static-and-instance-members`, `kt:apex-triggers`, `kt:approval-processes`, `kt:autolaunched-flow`, `kt:automation-lightning-app`, `kt:bulk-screen-flows-from-list-views`, `kt:chatter`, `kt:collection-filter-and-sort`, `kt:custom-flow-screen-components` …
+7. `kt:action-button-screen-component`, `kt:agentforce-for-flow`, `kt:apex-defined-types`, `kt:apex-static-and-instance-members`, `kt:apex-triggers`, `kt:approval-processes`, `kt:autolaunched-flow`, `kt:automation-lightning-app`, `kt:bulk-screen-flows-from-list-views`, `kt:chatter`, `kt:collection-filter-and-sort`, `kt:custom-flow-screen-components` …
+8. `kt:agile-delivery`, `kt:application-architect-certification`, `kt:architect-decision-guides`, `kt:architectural-runway`, `kt:architecture-decision-records`, `kt:architecture-roadmaps`, `kt:b2c-solution-architect-certification`, `kt:benefits-realization`, `kt:build-vs-buy-decisions`, `kt:business-analyst`, `kt:business-analyst-certification`, `kt:business-architecture` …
 9. `kt:amazon-appflow`, `kt:amazon-eventbridge`, `kt:amazon-route-53`, `kt:anypoint-api-manager`, `kt:anypoint-code-builder`, `kt:anypoint-exchange`, `kt:anypoint-monitoring`, `kt:anypoint-mq`, `kt:anypoint-mule-gateway`, `kt:anypoint-runtime-manager`, `kt:anypoint-studio`, `kt:apex-connector-framework` …
 10. `kt:apex`, `kt:apex-access-modifiers`, `kt:apex-callouts`, `kt:apex-collections`, `kt:apex-cpu-time-limit`, `kt:apex-cursors`, `kt:apex-custom-iterators`, `kt:apex-dml`, `kt:apex-email-services`, `kt:apex-enterprise-patterns`, `kt:apex-enums`, `kt:apex-flex-queue` …
 

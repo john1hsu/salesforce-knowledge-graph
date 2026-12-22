@@ -15,6 +15,7 @@ related: [kt:junction-object, kt:salesforce-sharing-model, kt:record-locking]
 relations:
   - {predicate: enables, object: kt:roll-up-summary-field}
   - {predicate: causes, object: kt:data-skew}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
 sources:
   - id: s1
     title: "Data Modeling: Create Object Relationships"
@@ -53,6 +54,7 @@ sources:
     type: official-blog
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2026-12-22
 ---
 
 # Lookup vs. Master-Detail Relationships
