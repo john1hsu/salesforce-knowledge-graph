@@ -31,7 +31,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:agentforce-financial-services-accredited-professional` | `kt:actionable-relationship-center` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
@@ -49,9 +48,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:tableau-prep-conductor` | `kt:tableau-prep` |
+| `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:opportunity-object` | `kt:partner-connect` |
+| `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
