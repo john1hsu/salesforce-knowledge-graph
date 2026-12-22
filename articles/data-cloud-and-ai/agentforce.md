@@ -17,6 +17,7 @@ relations:
   - {predicate: hasPart, object: kt:agent-script}
   - {predicate: dependsOn, object: kt:data-cloud}
   - {predicate: dependsOn, object: kt:einstein-trust-layer}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "Discover Agentforce Agents (Agentforce Agents: Quick Look)"
@@ -55,6 +56,7 @@ sources:
     type: official-blog
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-22
 ---
 
 # Agentforce

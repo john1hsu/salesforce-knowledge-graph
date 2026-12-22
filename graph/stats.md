@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1183**
 - Frontier nodes (referenced, unwritten): **75**
-- Edges: **11135**
+- Edges: **11141**
 - Citations: **6419**
 
 - Weakly connected components: **1**
@@ -12,25 +12,25 @@
 
 | Node | PageRank | Written |
 |---|---|---|
-| `kt:salesforce-platform` | 0.0159 | yes |
-| `kt:governor-limits` | 0.0151 | yes |
-| `kt:flow-builder` | 0.0143 | yes |
-| `kt:apex` | 0.0142 | yes |
+| `kt:salesforce-platform` | 0.0156 | yes |
+| `kt:governor-limits` | 0.0150 | yes |
+| `kt:flow-builder` | 0.0142 | yes |
+| `kt:apex` | 0.0141 | yes |
 | `kt:metadata-api` | 0.0121 | yes |
 | `kt:platform-developer-certification` | 0.0116 | yes |
-| `kt:apex-triggers` | 0.0108 | yes |
+| `kt:apex-triggers` | 0.0107 | yes |
 | `kt:apex-testing` | 0.0106 | yes |
 | `kt:application-lifecycle-management` | 0.0100 | yes |
-| `kt:sandbox-types` | 0.0099 | yes |
+| `kt:sandbox-types` | 0.0098 | yes |
 | `kt:multitenancy` | 0.0095 | yes |
-| `kt:salesforce-sharing-model` | 0.0094 | yes |
-| `kt:agentforce` | 0.0093 | yes |
-| `kt:salesforce-cli` | 0.0087 | yes |
+| `kt:agentforce` | 0.0094 | yes |
+| `kt:salesforce-sharing-model` | 0.0093 | yes |
+| `kt:salesforce-cli` | 0.0086 | yes |
 | `kt:soql` | 0.0082 | yes |
 
 ## Communities (Louvain): 13
 
-1. `kt:account-hierarchy`, `kt:activity-data-model`, `kt:apex-formula-evaluation`, `kt:archiving-strategy`, `kt:asset-hierarchy`, `kt:auto-number-fields`, `kt:big-objects`, `kt:bulk-api-1`, `kt:bulk-api-2`, `kt:bulk-api-allocations`, `kt:business-processes`, `kt:campaign-influence` …
+1. `kt:account-hierarchy`, `kt:activity-data-model`, `kt:apex-formula-evaluation`, `kt:archiving-strategy`, `kt:asset-hierarchy`, `kt:auto-number-fields`, `kt:b2b-marketing-analytics`, `kt:big-objects`, `kt:bulk-api-1`, `kt:bulk-api-2`, `kt:bulk-api-allocations`, `kt:business-processes` …
 2. `kt:agent-actions`, `kt:agent-api`, `kt:agent-development-lifecycle`, `kt:agent-script`, `kt:agent-to-agent-protocol`, `kt:agent-variables`, `kt:agentforce`, `kt:agentforce-architecture-patterns`, `kt:agentforce-custom-lightning-types`, `kt:agentforce-data-library`, `kt:agentforce-employee-agents`, `kt:agentforce-grid` …
 3. `kt:access-control-models`, `kt:account-takeover`, `kt:apex-crypto-class`, `kt:api-access-control`, `kt:api-enabled-permission`, `kt:api-only-user-permission`, `kt:app-launcher`, `kt:app-manager`, `kt:apple-authentication-provider`, `kt:asset-token-flow`, `kt:attribute-based-access-control`, `kt:auth-token-class` …
 4. `kt:account-teams`, `kt:action-launcher`, `kt:action-plans`, `kt:actionable-relationship-center`, `kt:agentforce-financial-services-accredited-professional`, `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:amazon-connect`, `kt:apex-managed-sharing`, `kt:assignment-rules`, `kt:auto-response-rules`, `kt:automotive-cloud` …

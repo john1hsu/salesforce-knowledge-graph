@@ -18,6 +18,8 @@ relations:
   - {predicate: hasPart, object: kt:calculated-insights}
   - {predicate: hasPart, object: kt:zero-copy-data-federation}
   - {predicate: enables, object: kt:agentforce}
+  - {predicate: coveredBy, object: kt:data-cloud-consultant-certification}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "Object Model in Data 360"
@@ -50,6 +52,7 @@ sources:
     type: official-docs
     accessed: 2026-12-19
 created: 2026-11-01
+exam_checked: 2026-12-22
 ---
 
 # Data 360

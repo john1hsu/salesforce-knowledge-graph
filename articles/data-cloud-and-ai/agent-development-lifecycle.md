@@ -16,6 +16,7 @@ relations:
   - {predicate: partOf, object: kt:well-architected-framework}
   - {predicate: contrastsWith, object: kt:application-lifecycle-management}
   - {predicate: usedBy, object: kt:salesforce-architect}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "The Agent Development Lifecycle"
@@ -48,6 +49,7 @@ sources:
     type: official-blog
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2026-12-22
 ---
 
 # Agent Development Lifecycle

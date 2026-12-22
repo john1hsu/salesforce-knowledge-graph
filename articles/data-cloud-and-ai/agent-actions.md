@@ -18,6 +18,7 @@ relations:
   - {predicate: dependsOn, object: kt:apex}
   - {predicate: dependsOn, object: kt:prompt-builder}
   - {predicate: governedBy, object: kt:governor-limits}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "Customize Your Agents (Agent Customization: Quick Look)"
@@ -56,6 +57,7 @@ sources:
     type: official-learning
     accessed: 2026-11-05
 created: 2026-11-05
+exam_checked: 2026-12-22
 ---
 
 # Agent Actions

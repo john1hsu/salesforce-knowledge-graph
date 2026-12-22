@@ -16,6 +16,7 @@ relations:
   - {predicate: dependsOn, object: kt:data-cloud}
   - {predicate: mitigates, object: kt:prompt-injection}
   - {predicate: integratesWith, object: kt:tableau}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "Trust Layer (Agentforce Developer Guide)"
@@ -48,6 +49,7 @@ sources:
     type: official-docs
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-22
 ---
 
 # Einstein Trust Layer
