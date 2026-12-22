@@ -4,7 +4,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:salesforce-connect-cross-org-adapter` | `kt:salesforce-connect-limits`, `kt:salesforce-connect-odata-adapter` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
@@ -51,13 +50,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
+| `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:call-center-definition-file` | `kt:open-cti` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

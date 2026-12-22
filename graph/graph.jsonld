@@ -80027,6 +80027,108 @@
       ]
     },
     {
+      "@id": "kt:salesforce-connect-cross-org-adapter",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Salesforce Connect Cross-Org Adapter",
+      "skos:definition": "The Salesforce Connect adapter that reaches records in another Salesforce org (the provider org) through its REST API and surfaces them as external objects in the subscriber org, read and optionally written in real time, with API calls counted against the provider org and sync, compatibility and writability rules of its own.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Cross-Org Adapter for Salesforce Connect",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.xorg_adapter_about.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Usage Considerations for Salesforce Connect—Cross-Org Adapter",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=xorg_considerations_api_usage.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Writable External Objects Considerations for Salesforce Connect—Cross-Org Adapter",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=xorg_considerations_writable_external_objects.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Compatibility Considerations for Salesforce Connect—Cross-Org Adapter",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=platform.xorg_considerations_compatibility.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sync Considerations for Salesforce Connect—Cross-Org Adapter",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=sf.xorg_considerations_sync.htm&language=en_US",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Why Cross-Org? — Salesforce Connect Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sf-connect-dev-guide/guide/sf-connect-xorg-why-xorg.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/salesforce-connect-cross-org-adapter.md",
+      "skos:altLabel": [
+        "Cross-Org adapter",
+        "Salesforce Connect Cross-Org",
+        "Salesforce Connect cross-org adapter"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-connect"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:external-objects"
+        },
+        {
+          "@id": "kt:data-virtualization"
+        },
+        {
+          "@id": "kt:external-lookup-and-indirect-lookup-relationships"
+        },
+        {
+          "@id": "kt:salesforce-connect-odata-adapter"
+        },
+        {
+          "@id": "kt:org-strategy"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:salesforce-connect"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:rest-api"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:salesforce-connect-limits"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:data-cloud-one"
+        },
+        {
+          "@id": "kt:salesforce-to-salesforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-connect-limits",
       "@type": "kto:Limit",
       "skos:prefLabel": "Salesforce Connect Limits",
