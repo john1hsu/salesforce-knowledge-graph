@@ -4,7 +4,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:salesforce-connect-odata-adapter` | `kt:apex-connector-framework`, `kt:salesforce-connect-limits` |
+| `kt:salesforce-connect-cross-org-adapter` | `kt:salesforce-connect-limits`, `kt:salesforce-connect-odata-adapter` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
@@ -13,7 +13,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
-| `kt:salesforce-connect-cross-org-adapter` | `kt:salesforce-connect-limits` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
