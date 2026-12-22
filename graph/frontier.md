@@ -26,8 +26,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
+| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -45,7 +45,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:tableau-prep-conductor` | `kt:tableau-prep` |
@@ -57,6 +56,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:call-center-definition-file` | `kt:open-cti` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:proactive-monitoring` | `kt:signature-success-plan` |
+| `kt:salesforce-success-plans` | `kt:signature-success-plan` |
 | `kt:event-retention-and-replay` | `kt:integration-error-handling-and-retry` |
 | `kt:idempotent-integration-design` | `kt:integration-error-handling-and-retry` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |

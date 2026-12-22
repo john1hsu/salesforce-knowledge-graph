@@ -61163,6 +61163,95 @@
       ]
     },
     {
+      "@id": "kt:signature-success-plan",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Signature Success Plan",
+      "skos:definition": "Salesforce's top-tier Success Plan, bought on top of Premier, that adds a designated Customer Success Manager, 24/7 Proactive Monitoring with Smart Alerts, Key Event Management, architect reviews and the fastest support response times for business-stopping issues.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore the Signature Success Plan (Proactive Expertise for Improved Success)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/premier-success-plans/learn-about-success-managers-accelerators-and-admin-assist",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Signature Success Plan",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/services/success-plans/overview/signature-success/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Success Plans (datasheet)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/pricing/datasheet-all-success-plans.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Success Plans: Support Levels & Options",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/ca/services/success-plans/compare-plans",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "See What's New with Customer Success (Winter '24 Release Highlights)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ko/content/learn/modules/winter-24-release-highlights/see-whats-new-with-customer-success-winter-24",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Introducing 24x7 Proactive Monitoring",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/introducing-proactive-monitoring-blog/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/signature-success-plan.md",
+      "skos:altLabel": [
+        "Signature Success",
+        "Salesforce Signature Success",
+        "Signature Support",
+        "Signature Success Plans"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-success-plans"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hypercare"
+        },
+        {
+          "@id": "kt:go-live-readiness-assessment"
+        },
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:dora"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:proactive-monitoring"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:salesforce-health-insights"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:trust-and-status-site"
+        }
+      ]
+    },
+    {
       "@id": "kt:signup-request-api",
       "@type": "kto:API",
       "skos:prefLabel": "SignupRequest API",
