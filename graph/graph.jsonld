@@ -34163,6 +34163,91 @@
       ]
     },
     {
+      "@id": "kt:semantic-layer",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Semantic Layer",
+      "skos:definition": "An architecture layer that defines business meaning (metrics, dimensions, relationships, calculations) once, above the physical data, so BI tools and AI agents compute the same numbers; Salesforce implements it as Tableau Semantics in Data 360 and co-founded the Open Semantic Interchange (now Apache Ossie) to exchange these definitions between vendors.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The Agentic Future Demands an Open Semantic Layer",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/agentic-future-demands-open-semantic-layer/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Ending Semantic Drift: The First Unified Business Logic Foundation for AI and BI",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/ending-semantic-drift-unified-business-logic-foundation/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Learn the Basics of Tableau Semantics",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/tableau-semantics/learn-the-basics-of-tableau-semantics",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "What is the Tableau Semantics?",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/semantic-layer/guide/tableau-semantics-concepts.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apache Ossie (Incubating): The New Name for Open Semantic Interchange",
+          "dcterms:publisher": "Apache Ossie project",
+          "schema:url": "https://ossie.apache.org/updates/ossie-enters-apache-incubator/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "About MetricFlow",
+          "dcterms:publisher": "dbt Labs",
+          "schema:url": "https://docs.getdbt.com/docs/build/about-metricflow.md",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/semantic-layer.md",
+      "skos:altLabel": [
+        "semantic model layer",
+        "metrics layer",
+        "universal semantic layer",
+        "headless BI layer"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-architecture"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-semantics"
+        },
+        {
+          "@id": "kt:salesforce-analytics"
+        },
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:sql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:tableau-next"
+        }
+      ]
+    },
+    {
       "@id": "kt:streaming-insights",
       "@type": "kto:Feature",
       "skos:prefLabel": "Streaming Insights",
