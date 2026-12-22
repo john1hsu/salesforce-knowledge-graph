@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1185**
 - Frontier nodes (referenced, unwritten): **74**
-- Edges: **11158**
+- Edges: **11162**
 - Citations: **6431**
 
 - Weakly connected components: **1**
@@ -16,7 +16,7 @@
 | `kt:governor-limits` | 0.0150 | yes |
 | `kt:flow-builder` | 0.0142 | yes |
 | `kt:apex` | 0.0141 | yes |
-| `kt:metadata-api` | 0.0120 | yes |
+| `kt:metadata-api` | 0.0119 | yes |
 | `kt:platform-developer-certification` | 0.0116 | yes |
 | `kt:apex-triggers` | 0.0107 | yes |
 | `kt:apex-testing` | 0.0106 | yes |

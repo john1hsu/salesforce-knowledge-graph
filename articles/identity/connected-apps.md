@@ -16,6 +16,7 @@ relations:
   - {predicate: replacedBy, object: kt:external-client-apps}
   - {predicate: implements, object: kt:oauth-2-0}
   - {predicate: configuredVia, object: kt:metadata-api}
+  - {predicate: coveredBy, object: kt:identity-and-access-management-architect-certification}
 sources:
   - id: s1
     title: "Create a Connected App"
@@ -48,6 +49,7 @@ sources:
     type: standards-body
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-22
 ---
 
 # Connected Apps

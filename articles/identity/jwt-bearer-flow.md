@@ -20,6 +20,7 @@ relations:
   - {predicate: alternativeTo, object: kt:client-credentials-flow}
   - {predicate: consumedBy, object: kt:salesforce-cli}
   - {predicate: consumedBy, object: kt:named-credentials}
+  - {predicate: coveredBy, object: kt:identity-and-access-management-architect-certification}
 sources:
   - id: s1
     title: "OAuth 2.0 JWT Bearer Flow for Server-to-Server Integration"
@@ -52,6 +53,7 @@ sources:
     type: official-docs
     accessed: 2026-11-14
 created: 2026-11-14
+exam_checked: 2026-12-22
 ---
 
 # OAuth 2.0 JWT Bearer Flow

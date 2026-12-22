@@ -15,6 +15,7 @@ related: [kt:single-sign-on-saml, kt:openid-connect-authentication-providers, kt
 relations:
   - {predicate: dependsOn, object: kt:single-sign-on-saml}
   - {predicate: integratesWith, object: kt:apex}
+  - {predicate: coveredBy, object: kt:identity-and-access-management-architect-certification}
 sources:
   - id: s1
     title: "Just-in-Time Provisioning Requirements"
@@ -53,6 +54,7 @@ sources:
     type: official-blog
     accessed: 2026-11-08
 created: 2026-11-08
+exam_checked: 2026-12-22
 ---
 
 # Just-in-Time User Provisioning

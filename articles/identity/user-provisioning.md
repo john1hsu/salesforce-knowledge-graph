@@ -20,6 +20,7 @@ relations:
   - {predicate: contrastsWith, object: kt:salesforce-scim}
   - {predicate: contrastsWith, object: kt:just-in-time-provisioning}
   - {predicate: integratesWith, object: kt:identity-connect}
+  - {predicate: coveredBy, object: kt:identity-and-access-management-architect-certification}
 sources:
   - id: s1
     title: "User Provisioning for Connected Apps (Salesforce Security Guide)"
@@ -58,6 +59,7 @@ sources:
     type: partner
     accessed: 2026-12-04
 created: 2026-12-04
+exam_checked: 2026-12-22
 ---
 
 # User Provisioning for Connected Apps
