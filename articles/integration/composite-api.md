@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:rest-api]
-related: [kt:bulk-api-2, kt:governor-limits, kt:external-id-fields]
+related: [kt:bulk-api-2, kt:governor-limits, kt:external-id-fields, kt:composite-api-limits]
 relations:
   - {predicate: partOf, object: kt:rest-api}
   - {predicate: alternativeTo, object: kt:bulk-api-2}

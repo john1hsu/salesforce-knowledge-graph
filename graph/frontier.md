@@ -50,8 +50,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
+| `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |

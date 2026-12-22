@@ -74699,6 +74699,93 @@
       ]
     },
     {
+      "@id": "kt:composite-api-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Composite API Limits",
+      "skos:definition": "The ceilings that apply to the Salesforce REST API composite resources: subrequest caps for Composite and Composite Batch, record, chunk and URL-length caps for sObject Collections, graph, node and failure caps for Composite Graph, and how each resource is metered against the org's 24-hour API allocation and its concurrent long-running request limit.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Send Multiple Requests Using Composite (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-composite-composite-post.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Composite Batch (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-composite-batch.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Composite Graph Limits (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-composite-graph-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Update Records Using sObject Collections (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-composite-sobjects-collections-update.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Records Using sObject Collections (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.api_rest.meta/api_rest/resources_composite_sobjects_collections_retrieve.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Request Limits and Allocations (Salesforce Developer Limits and Allocations Quick Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/composite-api-limits.md",
+      "skos:altLabel": [
+        "composite resource limits",
+        "Composite Graph limits",
+        "sObject Collections limits",
+        "Composite Batch limits"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:composite-api"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:bulk-api-2"
+        },
+        {
+          "@id": "kt:rest-api-limits-resource"
+        },
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:bulk-api-allocations"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:composite-api",
       "@type": "kto:API",
       "skos:prefLabel": "Composite API",
@@ -74768,6 +74855,9 @@
         },
         {
           "@id": "kt:external-id-fields"
+        },
+        {
+          "@id": "kt:composite-api-limits"
         }
       ],
       "kto:partOf": [

@@ -1,9 +1,9 @@
 # Graph statistics
 
-- Articles (nodes written): **1184**
+- Articles (nodes written): **1185**
 - Frontier nodes (referenced, unwritten): **74**
-- Edges: **11149**
-- Citations: **6425**
+- Edges: **11158**
+- Citations: **6431**
 
 - Weakly connected components: **1**
 - Isolated articles (no edges): **0**
@@ -20,7 +20,7 @@
 | `kt:platform-developer-certification` | 0.0116 | yes |
 | `kt:apex-triggers` | 0.0107 | yes |
 | `kt:apex-testing` | 0.0106 | yes |
-| `kt:application-lifecycle-management` | 0.0100 | yes |
+| `kt:application-lifecycle-management` | 0.0099 | yes |
 | `kt:sandbox-types` | 0.0098 | yes |
 | `kt:multitenancy` | 0.0095 | yes |
 | `kt:agentforce` | 0.0093 | yes |
@@ -28,18 +28,18 @@
 | `kt:salesforce-cli` | 0.0086 | yes |
 | `kt:soql` | 0.0082 | yes |
 
-## Communities (Louvain): 12
+## Communities (Louvain): 11
 
-1. `kt:access-control-models`, `kt:account-takeover`, `kt:amazon-route-53`, `kt:apex-crypto-class`, `kt:api-access-control`, `kt:api-enabled-permission`, `kt:api-only-user-permission`, `kt:app-launcher`, `kt:apple-authentication-provider`, `kt:asset-token-flow`, `kt:attribute-based-access-control`, `kt:auth-token-class` …
-2. `kt:agent-actions`, `kt:agent-api`, `kt:agent-development-lifecycle`, `kt:agent-script`, `kt:agent-to-agent-protocol`, `kt:agent-variables`, `kt:agentforce`, `kt:agentforce-architecture-patterns`, `kt:agentforce-custom-lightning-types`, `kt:agentforce-data-library`, `kt:agentforce-employee-agents`, `kt:agentforce-grid` …
-3. `kt:account-hierarchy`, `kt:activity-data-model`, `kt:app-manager`, `kt:asset-hierarchy`, `kt:auto-number-fields`, `kt:big-objects`, `kt:business-processes`, `kt:campaign-influence`, `kt:campaigns-and-campaign-members`, `kt:cascade-delete-behavior`, `kt:checkbox-fields`, `kt:collaborative-forecasts` …
-4. `kt:account-teams`, `kt:action-launcher`, `kt:action-plans`, `kt:actionable-relationship-center`, `kt:agentforce-financial-services-accredited-professional`, `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:amazon-connect`, `kt:apex-managed-sharing`, `kt:assignment-rules`, `kt:auto-response-rules`, `kt:automotive-cloud` …
-5. `kt:archiving-strategy`, `kt:authority-to-operate`, `kt:backup-and-recover`, `kt:backup-and-recover-next`, `kt:ccpa-and-cpra`, `kt:cjis-security-policy`, `kt:classic-encryption`, `kt:cmmc`, `kt:cobit`, `kt:continuous-monitoring`, `kt:controlled-unclassified-information`, `kt:coso-internal-control-framework` …
-6. `kt:amazon-appflow`, `kt:amazon-eventbridge`, `kt:anypoint-api-manager`, `kt:anypoint-code-builder`, `kt:anypoint-exchange`, `kt:anypoint-monitoring`, `kt:anypoint-mq`, `kt:anypoint-mule-gateway`, `kt:anypoint-runtime-manager`, `kt:anypoint-studio`, `kt:apex-connector-framework`, `kt:api-community-manager` …
-7. `kt:agentexchange`, `kt:agentexchange-app-analytics`, `kt:agentexchange-go-to-market-app`, `kt:agentforce-dx`, `kt:agentforce-vibes`, `kt:agentforce-vibes-ide`, `kt:ant-migration-tool`, `kt:apex-hammer-test`, `kt:apex-interactive-debugger`, `kt:apex-log-analyzer`, `kt:apex-logging-and-debug-logs`, `kt:apex-replay-debugger` …
-8. `kt:agile-delivery`, `kt:application-architect-certification`, `kt:architect-decision-guides`, `kt:architectural-runway`, `kt:architecture-decision-records`, `kt:architecture-roadmaps`, `kt:benefits-realization`, `kt:build-vs-buy-decisions`, `kt:business-analyst`, `kt:business-analyst-certification`, `kt:business-architecture`, `kt:business-case` …
-9. `kt:action-button-screen-component`, `kt:agentforce-for-flow`, `kt:apex-defined-types`, `kt:approval-processes`, `kt:autolaunched-flow`, `kt:automation-lightning-app`, `kt:batch-management`, `kt:bulk-screen-flows-from-list-views`, `kt:chatter`, `kt:collection-filter-and-sort`, `kt:custom-flow-screen-components`, `kt:custom-notifications` …
-10. `kt:apex`, `kt:apex-access-modifiers`, `kt:apex-callouts`, `kt:apex-collections`, `kt:apex-cpu-time-limit`, `kt:apex-cursors`, `kt:apex-custom-iterators`, `kt:apex-dml`, `kt:apex-email-services`, `kt:apex-enterprise-patterns`, `kt:apex-enums`, `kt:apex-flex-queue` …
+1. `kt:access-control-models`, `kt:account-hierarchy`, `kt:account-teams`, `kt:activity-data-model`, `kt:apex-formula-evaluation`, `kt:apex-managed-sharing`, `kt:app-manager`, `kt:attribute-based-access-control`, `kt:auto-number-fields`, `kt:big-objects`, `kt:business-processes`, `kt:campaign-influence` …
+2. `kt:action-button-screen-component`, `kt:agentforce-for-flow`, `kt:apex`, `kt:apex-access-modifiers`, `kt:apex-callouts`, `kt:apex-collections`, `kt:apex-cpu-time-limit`, `kt:apex-cursors`, `kt:apex-custom-iterators`, `kt:apex-defined-types`, `kt:apex-dml`, `kt:apex-email-services` …
+3. `kt:agent-actions`, `kt:agent-api`, `kt:agent-development-lifecycle`, `kt:agent-script`, `kt:agent-to-agent-protocol`, `kt:agent-variables`, `kt:agentforce`, `kt:agentforce-architecture-patterns`, `kt:agentforce-custom-lightning-types`, `kt:agentforce-data-library`, `kt:agentforce-employee-agents`, `kt:agentforce-grid` …
+4. `kt:account-takeover`, `kt:amazon-route-53`, `kt:apex-crypto-class`, `kt:api-access-control`, `kt:api-enabled-permission`, `kt:api-only-user-permission`, `kt:app-launcher`, `kt:apple-authentication-provider`, `kt:asset-token-flow`, `kt:auth-token-class`, `kt:authenticated-received-chain`, `kt:aws-direct-connect` …
+5. `kt:agentexchange`, `kt:agentexchange-app-analytics`, `kt:agentexchange-go-to-market-app`, `kt:agentforce-dx`, `kt:agentforce-vibes`, `kt:agentforce-vibes-ide`, `kt:ant-migration-tool`, `kt:apex-hammer-test`, `kt:apex-interactive-debugger`, `kt:apex-log-analyzer`, `kt:apex-logging-and-debug-logs`, `kt:apex-replay-debugger` …
+6. `kt:archiving-strategy`, `kt:authority-to-operate`, `kt:backup-and-recover`, `kt:backup-and-recover-next`, `kt:ccpa-and-cpra`, `kt:cjis-security-policy`, `kt:classic-encryption`, `kt:cmmc`, `kt:consent-data-model`, `kt:continuous-monitoring`, `kt:controlled-unclassified-information`, `kt:coso-internal-control-framework` …
+7. `kt:agile-delivery`, `kt:application-architect-certification`, `kt:architect-decision-guides`, `kt:architectural-runway`, `kt:architecture-decision-records`, `kt:architecture-roadmaps`, `kt:benefits-realization`, `kt:build-vs-buy-decisions`, `kt:business-analyst`, `kt:business-analyst-certification`, `kt:business-architecture`, `kt:business-case` …
+8. `kt:amazon-appflow`, `kt:amazon-eventbridge`, `kt:anypoint-mq`, `kt:apex-connector-framework`, `kt:api-experience-hub`, `kt:api-led-connectivity`, `kt:api-request-limits`, `kt:api-version-lifecycle`, `kt:application-containers`, `kt:application-network`, `kt:batch-data-synchronization`, `kt:bulk-api-1` …
+9. `kt:action-launcher`, `kt:action-plans`, `kt:actionable-relationship-center`, `kt:agentforce-financial-services-accredited-professional`, `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:amazon-connect`, `kt:asset-hierarchy`, `kt:assignment-rules`, `kt:auto-response-rules`, `kt:automotive-cloud`, `kt:aws-lambda` …
+10. `kt:apex-continuations`, `kt:aura-components`, `kt:auraenabled-annotation`, `kt:canvas-apps`, `kt:clickjack-protection`, `kt:clickjacking`, `kt:content-security-policy`, `kt:cross-site-scripting`, `kt:csrf-protection`, `kt:custom-buttons-and-links`, `kt:digital-accessibility`, `kt:en-301-549` …
 
 ## By type
 
@@ -50,7 +50,7 @@
 - ExternalConcept: 164
 - Feature: 447
 - Language: 10
-- Limit: 27
+- Limit: 28
 - MetadataType: 4
 - Organization: 1
 - Pattern: 21
@@ -64,7 +64,7 @@
 
 | Domain | Written | Target | Gap |
 |---|---|---|---|
-| integration | 107 | 182 | +75 |
+| integration | 108 | 182 | +74 |
 | devops-and-alm | 102 | 146 | +44 |
 | architecture-practice | 86 | 128 | +42 |
 | data-model | 104 | 128 | +24 |
@@ -87,19 +87,19 @@
 - development: 4
 - devops-and-alm: 8
 - identity: 3
-- integration: 3
+- integration: 2 (running low)
 - platform-architecture: 6
 - public-sector-and-compliance: 6
 - security-and-sharing: 3
 
 ## By verified release (oldest = most likely stale)
 
-- Winter '27: 1184
+- Winter '27: 1185
 
 ## By status
 
 - beta: 7
 - concept: 281
-- current: 877
+- current: 878
 - deprecated: 14
 - retired: 5
