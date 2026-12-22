@@ -16,6 +16,7 @@ relations:
   - {predicate: hasPart, object: kt:query-optimizer-selectivity}
   - {predicate: hasPart, object: kt:skinny-tables}
   - {predicate: queriedWith, object: kt:bulk-api-2}
+  - {predicate: coveredBy, object: kt:platform-data-architect-certification}
 sources:
   - id: s1
     title: "Best Practices for Deployments with Large Data Volumes: Introduction"
@@ -48,6 +49,7 @@ sources:
     type: official-learning
     accessed: 2026-11-02
 created: 2026-11-02
+exam_checked: 2026-12-22
 ---
 
 # Large Data Volumes

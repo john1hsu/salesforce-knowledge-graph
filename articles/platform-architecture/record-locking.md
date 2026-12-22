@@ -14,6 +14,7 @@ broader: [kt:transaction-control, kt:salesforce-platform]
 related: [kt:data-skew, kt:roll-up-summary-field, kt:lookup-vs-master-detail, kt:bulk-api-2, kt:group-membership-locking]
 relations:
   - {predicate: queriedWith, object: kt:soql}
+  - {predicate: coveredBy, object: kt:platform-data-architect-certification}
 sources:
   - id: s1
     title: "Locking Statements (Apex Developer Guide)"
@@ -40,6 +41,7 @@ sources:
     type: official-docs
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-22
 ---
 
 # Record Locking
