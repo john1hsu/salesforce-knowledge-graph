@@ -17,6 +17,8 @@ relations:
   - {predicate: dependsOn, object: kt:apex-flex-queue}
   - {predicate: integratesWith, object: kt:platform-events}
   - {predicate: queriedWith, object: kt:soql}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide: Use Batch Apex"
@@ -43,6 +45,7 @@ sources:
     type: official-learning
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-22
 ---
 
 # Batch Apex

@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1188**
 - Frontier nodes (referenced, unwritten): **73**
-- Edges: **11192**
+- Edges: **11198**
 - Citations: **6446**
 
 - Weakly connected components: **1**
@@ -12,21 +12,21 @@
 
 | Node | PageRank | Written |
 |---|---|---|
-| `kt:salesforce-platform` | 0.0156 | yes |
-| `kt:governor-limits` | 0.0150 | yes |
-| `kt:flow-builder` | 0.0142 | yes |
-| `kt:apex` | 0.0141 | yes |
+| `kt:salesforce-platform` | 0.0153 | yes |
+| `kt:governor-limits` | 0.0149 | yes |
+| `kt:flow-builder` | 0.0141 | yes |
+| `kt:apex` | 0.0139 | yes |
+| `kt:platform-developer-certification` | 0.0124 | yes |
 | `kt:metadata-api` | 0.0119 | yes |
-| `kt:platform-developer-certification` | 0.0116 | yes |
-| `kt:apex-triggers` | 0.0107 | yes |
+| `kt:apex-triggers` | 0.0106 | yes |
 | `kt:apex-testing` | 0.0106 | yes |
 | `kt:application-lifecycle-management` | 0.0099 | yes |
 | `kt:sandbox-types` | 0.0098 | yes |
+| `kt:agentforce` | 0.0094 | yes |
 | `kt:multitenancy` | 0.0094 | yes |
-| `kt:agentforce` | 0.0093 | yes |
 | `kt:salesforce-sharing-model` | 0.0093 | yes |
-| `kt:salesforce-cli` | 0.0086 | yes |
-| `kt:soql` | 0.0082 | yes |
+| `kt:salesforce-cli` | 0.0085 | yes |
+| `kt:soql` | 0.0081 | yes |
 
 ## Communities (Louvain): 13
 

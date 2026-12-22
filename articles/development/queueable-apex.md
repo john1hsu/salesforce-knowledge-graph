@@ -16,6 +16,7 @@ relations:
   - {predicate: alternativeTo, object: kt:batch-apex}
   - {predicate: alternativeTo, object: kt:future-methods}
   - {predicate: hasPart, object: kt:transaction-finalizers}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide: Queueable Apex"
@@ -42,6 +43,7 @@ sources:
     type: official-learning
     accessed: 2026-11-04
 created: 2026-11-04
+exam_checked: 2026-12-22
 ---
 
 # Queueable Apex

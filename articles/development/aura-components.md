@@ -14,6 +14,7 @@ related: [kt:lightning-web-components, kt:lightning-data-service, kt:lightning-m
 relations:
   - {predicate: alternativeTo, object: kt:lightning-web-components}
   - {predicate: integratesWith, object: kt:apex}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Lightning Aura Components Developer Guide: Components"
@@ -52,6 +53,7 @@ sources:
     type: official-learning
     accessed: 2026-11-06
 created: 2026-11-06
+exam_checked: 2026-12-22
 ---
 
 # Aura Components

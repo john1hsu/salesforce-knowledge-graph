@@ -16,6 +16,8 @@ relations:
   - {predicate: dependsOn, object: kt:lightning-web-security}
   - {predicate: integratesWith, object: kt:apex}
   - {predicate: dependsOn, object: kt:lightning-data-service}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Introducing Lightning Web Components"
@@ -54,6 +56,7 @@ sources:
     type: official-docs
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-22
 ---
 
 # Lightning Web Components
