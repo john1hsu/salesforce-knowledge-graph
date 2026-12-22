@@ -46,8 +46,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:tableau-prep-conductor` | `kt:tableau-prep` |
+| `kt:duplicate-records` | `kt:idempotent-integration-design` |
+| `kt:event-retention-and-replay` | `kt:integration-error-handling-and-retry` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
+| `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:opportunity-object` | `kt:partner-connect` |
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
@@ -57,8 +59,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:proactive-monitoring` | `kt:signature-success-plan` |
 | `kt:salesforce-success-plans` | `kt:signature-success-plan` |
-| `kt:event-retention-and-replay` | `kt:integration-error-handling-and-retry` |
-| `kt:idempotent-integration-design` | `kt:integration-error-handling-and-retry` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

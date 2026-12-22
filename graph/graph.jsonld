@@ -76820,6 +76820,105 @@
       ]
     },
     {
+      "@id": "kt:idempotent-integration-design",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Idempotent Integration Design",
+      "skos:definition": "The practice of designing every Salesforce integration so that a repeated message, retry or replay produces the same result as a single delivery, using unique message identifiers, external ID upserts and event-level deduplication.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Integration Patterns (Salesforce Architects)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/fundamentals/integration-patterns",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Implementing Idempotent Operations with Salesforce",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2013/01/implementing-idempotent-operations-with-salesforce",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "upsert() (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_upsert.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Defining and Publishing Platform Events (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_considerations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Identify and Match Event Messages with the EventUuid Field (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_event_uuid.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Optimize Salesforce Integration Patterns (Trailhead, App Integration Patterns)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-integration-patterns/app-integration-patterns-3",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/idempotent-integration-design.md",
+      "skos:altLabel": [
+        "idempotency in Salesforce integrations",
+        "idempotent receiver",
+        "duplicate-safe integration design"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:external-id-fields"
+        },
+        {
+          "@id": "kt:upsert"
+        },
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:apex-rest-services"
+        },
+        {
+          "@id": "kt:remote-call-in"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:external-id-fields"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:duplicate-records"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:platform-events"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Integration Architect Certification",
