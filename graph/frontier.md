@@ -37,6 +37,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:marketing-cloud-account-engagement-consultant-certification` | `kt:marketing-cloud-account-engagement-specialist-certification` |
+| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
@@ -46,8 +47,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:duplicate-records` | `kt:idempotent-integration-design` |
-| `kt:event-retention-and-replay` | `kt:integration-error-handling-and-retry` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:opportunity-object` | `kt:partner-connect` |

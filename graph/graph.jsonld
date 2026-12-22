@@ -76108,6 +76108,104 @@
       ]
     },
     {
+      "@id": "kt:event-retention-and-replay",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Event Retention and Replay",
+      "skos:definition": "The Salesforce event bus keeps platform events and change events for a fixed retention window and stamps each with an opaque replay ID, so subscribers can reconnect and resume from a stored position instead of losing events.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Event Message Durability (Pub/Sub API)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pub-sub-api/guide/event-message-durability.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Message Durability (Streaming API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_streaming.meta/api_streaming/using_streaming_api_durability.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Subscribe RPC Method (Pub/Sub API Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pub-sub-api/references/methods/subscribe-rpc.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Retry Long-Lived RPC Calls After an Error Occurs (Pub/Sub API)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pub-sub-api/guide/retry-rpc-calls.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Comparing setResumeCheckpoint() and EventBus.RetryableException (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_compare_checkpoint_retryable.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Best Practices for Writing Platform Event Triggers",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/platform-events-debugging/apply-best-practices-writing-platform-triggers",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/event-retention-and-replay.md",
+      "skos:altLabel": [
+        "event bus retention",
+        "event replay",
+        "replay ID",
+        "ReplayId",
+        "message durability",
+        "durable streaming",
+        "replay preset"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:streaming-api"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:apex-triggers"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:pub-sub-api"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:managed-event-subscriptions"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ]
+    },
+    {
       "@id": "kt:external-services",
       "@type": "kto:Feature",
       "skos:prefLabel": "External Services",
