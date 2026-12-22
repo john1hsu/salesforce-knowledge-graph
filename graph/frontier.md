@@ -57,6 +57,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:call-center-definition-file` | `kt:open-cti` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:event-retention-and-replay` | `kt:integration-error-handling-and-retry` |
+| `kt:idempotent-integration-design` | `kt:integration-error-handling-and-retry` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

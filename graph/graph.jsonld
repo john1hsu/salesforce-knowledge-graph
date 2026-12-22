@@ -76709,6 +76709,96 @@
       ]
     },
     {
+      "@id": "kt:integration-error-handling-and-retry",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Integration Error Handling and Retry",
+      "skos:definition": "The design practice of deciding, for each Salesforce integration, which side detects a failure, whether and how often the operation is retried, and how retries are made safe, using caller-managed retries, idempotent upserts, platform event trigger retries and middleware recovery.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Retry Event Triggers with EventBus.RetryableException (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_refire.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Comparing setResumeCheckpoint() and EventBus.RetryableException (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_compare_checkpoint_retryable.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integration Patterns (Salesforce Architects)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/fundamentals/integration-patterns",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Implementing Idempotent Operations with Salesforce",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2013/01/implementing-idempotent-operations-with-salesforce",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Best Practices for Writing Platform Event Triggers (Trailhead)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/platform-events-debugging/apply-best-practices-writing-platform-triggers",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/integration-error-handling-and-retry.md",
+      "skos:altLabel": [
+        "integration retry pattern",
+        "integration error recovery",
+        "retry and recovery for Salesforce integrations"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:event-retention-and-replay"
+        },
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        },
+        {
+          "@id": "kt:flow-fault-handling"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:idempotent-integration-design"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:limit-exception"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-patterns-request-reply-fire-and-forget",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Remote Process Invocation (Request and Reply, Fire and Forget)",
