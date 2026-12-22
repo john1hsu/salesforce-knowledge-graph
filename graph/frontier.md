@@ -4,6 +4,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
+| `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
@@ -22,7 +23,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
-| `kt:partner-relationship-management` | `kt:partner-community-licenses` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
@@ -46,12 +46,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:signature-success-plan` | `kt:salesforce-health-insights` |
+| `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
-| `kt:partner-connect` | `kt:salesforce-to-salesforce` |
 | `kt:tableau-prep-conductor` | `kt:tableau-prep` |
+| `kt:opportunity-object` | `kt:partner-connect` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |

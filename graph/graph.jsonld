@@ -78485,6 +78485,98 @@
       ]
     },
     {
+      "@id": "kt:partner-connect",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Partner Connect",
+      "skos:definition": "A Partner Relationship Management add-on that lets trusted partner users export records they can see on a vendor's partner site into their own Salesforce org, keeps mapped fields in sync between the two copies over an OAuth client-credentials connection, and gives each side a read-only view of the other's progress; labeled beta in Salesforce's Winter '27 guidance and named as a successor to Salesforce to Salesforce.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "beta",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Streamline Collaboration with Partner Connect (Collaborative Selling with Partner Connect)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/collaborative-selling-with-partner-connect/streamline-collaboration-with-partner-connect",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Replace Salesforce to Salesforce Before Its Spring '27 Retirement",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/blog/salesforce-to-salesforce-replacement-architecture",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Collaborative Selling with Partner Connect (module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/collaborative-selling-with-partner-connect",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Partner Relationship Management announces Partner Connect",
+          "dcterms:publisher": "Salesforce News",
+          "schema:url": "https://www.salesforce.com/news/stories/prm-partner-connect-announcement/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Winter '27 Release: Architect Highlights",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/winter-27-release-architect-highlights/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/partner-connect.md",
+      "skos:altLabel": [
+        "Salesforce Partner Connect",
+        "PRM Partner Connect",
+        "Partner Connect (Beta)"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:partner-relationship-management"
+        },
+        {
+          "@id": "kt:data-integration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-to-salesforce"
+        },
+        {
+          "@id": "kt:lead-object"
+        },
+        {
+          "@id": "kt:opportunity-object"
+        },
+        {
+          "@id": "kt:batch-data-synchronization"
+        },
+        {
+          "@id": "kt:data-cloud-one"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:client-credentials-flow"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:salesforce-connect-cross-org-adapter"
+        },
+        {
+          "@id": "kt:mulesoft-for-flow-integration"
+        }
+      ]
+    },
+    {
       "@id": "kt:platform-event-allocations",
       "@type": "kto:Limit",
       "skos:prefLabel": "Platform Event Allocations",
