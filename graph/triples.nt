@@ -5271,6 +5271,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/checkbox-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/checkbox-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/checkbox-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://purl.org/dc/terms/created> "2026-12-22" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2000/01/rdf-schema#label> "Circuit Breaker Pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex circuit breaker" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "circuit breaker" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "integration circuit breaker" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/well-architected-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#definition> "A resilience pattern that stops Salesforce from calling an external system after repeated failures, fails fast while the \"circuit\" is open, and lets a few test calls through later to detect recovery; on the platform its state is usually kept in Platform Cache." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#prefLabel> "Circuit Breaker Pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-monitoring-and-alerting> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-cache> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-cache> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cjis-security-policy> <http://purl.org/dc/terms/created> "2026-11-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cjis-security-policy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cjis-security-policy> <http://www.w3.org/2000/01/rdf-schema#label> "CJIS Security Policy" .
@@ -34671,6 +34700,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/checkbox-fields/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/checkbox-fields/s8> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/checkbox-fields/s8> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/customfield.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s1> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s1> <http://purl.org/dc/terms/title> "Reliability (Salesforce Well-Architected)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s1> <https://schema.org/url> "https://architect.salesforce.com/docs/architect/well-architected/guide/reliability.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s2> <http://purl.org/dc/terms/title> "Callout Limits and Limitations (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_timeouts.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s3> <http://purl.org/dc/terms/title> "Platform Cache Considerations (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_platform_cache_limitations.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s4> <http://purl.org/dc/terms/publisher> "Microsoft Learn" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s4> <http://purl.org/dc/terms/title> "Circuit Breaker pattern (Azure Architecture Center)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s4> <https://schema.org/url> "https://learn.microsoft.com/azure/architecture/patterns/circuit-breaker" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s5> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s5> <http://purl.org/dc/terms/title> "Circuit breaker pattern (AWS Prescriptive Guidance, Cloud design patterns)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/circuit-breaker-pattern/s5> <https://schema.org/url> "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/circuit-breaker.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cjis-security-policy/s1> <http://purl.org/dc/terms/publisher> "Florida Department of Law Enforcement" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cjis-security-policy/s1> <http://purl.org/dc/terms/title> "CJIS Security Policy v6.0 (CJISSECPOL), 2024-12-27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cjis-security-policy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

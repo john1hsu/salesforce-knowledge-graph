@@ -75059,6 +75059,105 @@
       ]
     },
     {
+      "@id": "kt:circuit-breaker-pattern",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Circuit Breaker Pattern",
+      "skos:definition": "A resilience pattern that stops Salesforce from calling an external system after repeated failures, fails fast while the \"circuit\" is open, and lets a few test calls through later to detect recovery; on the platform its state is usually kept in Platform Cache.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Reliability (Salesforce Well-Architected)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/well-architected/guide/reliability.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Callout Limits and Limitations (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_timeouts.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Platform Cache Considerations (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_platform_cache_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Circuit Breaker pattern (Azure Architecture Center)",
+          "dcterms:publisher": "Microsoft Learn",
+          "schema:url": "https://learn.microsoft.com/azure/architecture/patterns/circuit-breaker",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Circuit breaker pattern (AWS Prescriptive Guidance, Cloud design patterns)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/circuit-breaker.html",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/integration/circuit-breaker-pattern.md",
+      "skos:altLabel": [
+        "circuit breaker",
+        "integration circuit breaker",
+        "Apex circuit breaker"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:well-architected-framework"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:platform-cache"
+        },
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:platform-cache"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:cascading-integration-failure"
+        }
+      ]
+    },
+    {
       "@id": "kt:cloudhub-2",
       "@type": "kto:Product",
       "skos:prefLabel": "CloudHub 2.0",
