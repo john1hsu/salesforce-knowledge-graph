@@ -72787,6 +72787,105 @@
       ]
     },
     {
+      "@id": "kt:apex-connector-framework",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Connector Framework",
+      "skos:definition": "The set of Apex classes in the DataSource namespace used to build a custom Salesforce Connect adapter: a DataSource.Provider declares capabilities and a DataSource.Connection syncs schema and answers queries, searches and writes, so any external system reachable from Apex can appear in the org as external objects.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with the Apex Connector Framework — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_connector_start.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Key Concepts About the Apex Connector Framework — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_connector_concepts.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for the Apex Connector Framework — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_connector_considerations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Paging with the Apex Connector Framework — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-connector-paging.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Authentication for Salesforce Connect Custom Adapters — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-connector-authentication.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Writable External Objects — Apex Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_connector_external_objects_writeable.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/apex-connector-framework.md",
+      "skos:altLabel": [
+        "Salesforce Connect custom adapter",
+        "custom Apex adapter for Salesforce Connect",
+        "DataSource namespace"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-connect"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:external-objects"
+        },
+        {
+          "@id": "kt:external-lookup-and-indirect-lookup-relationships"
+        },
+        {
+          "@id": "kt:data-virtualization"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:salesforce-connect"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:salesforce-connect-limits"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:salesforce-connect-odata-adapter"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:dynamic-soql"
+        },
+        {
+          "@id": "kt:apex-testing"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-rest-services",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex REST Services",

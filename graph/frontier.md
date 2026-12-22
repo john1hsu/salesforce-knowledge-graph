@@ -4,7 +4,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:apex-connector-framework` | `kt:external-lookup-and-indirect-lookup-relationships`, `kt:salesforce-connect-limits` |
+| `kt:salesforce-connect-odata-adapter` | `kt:apex-connector-framework`, `kt:salesforce-connect-limits` |
 | `kt:salesforce-mvp-program` | `kt:trailblazer-community` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
@@ -13,9 +13,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:semantic-layer` | `kt:tableau-semantics` |
-| `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:salesforce-connect-cross-org-adapter` | `kt:salesforce-connect-limits` |
-| `kt:salesforce-connect-odata-adapter` | `kt:salesforce-connect-limits` |
+| `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:decision-matrices` | `kt:decision-tables` |
@@ -49,8 +48,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
+| `kt:signature-success-plan` | `kt:salesforce-health-insights` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:tableau-prep-conductor` | `kt:tableau-prep` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
