@@ -5330,6 +5330,84 @@
       ]
     },
     {
+      "@id": "kt:salesforce-mvp-program",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Salesforce MVP Program",
+      "skos:definition": "Salesforce's annual recognition program for community members who show expertise, leadership and generosity in the Trailblazer Community; MVPs are nominated by the community, re-evaluated every year, and inducted into a lifetime Hall of Fame after five years of renewals.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-22",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore the Trailblazer Community (Trailblazer Community: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/trailblazer-community-quick-look/explore-the-trailblazer-community",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Meet the Salesforce MVP Class of 2026 and our newest Hall of Fame inductees!",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-mvps-class-of-2026/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce MVP Class of 2026 Nominations Are Open",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/mvp-nominations/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Celebrating 15 Years of Impact: Meet the 2025 Salesforce MVPs",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/welcome-mvps/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Meet the 2023 Salesforce MVP Hall of Fame Members",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/welcome-hall-of-fame-mvps/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/salesforce-mvp-program.md",
+      "skos:altLabel": [
+        "Salesforce MVP",
+        "Salesforce MVPs",
+        "MVP Hall of Fame",
+        "Salesforce MVP Hall of Fame"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:trailblazer-community"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-ecosystem"
+        },
+        {
+          "@id": "kt:salesforce-certification-program"
+        },
+        {
+          "@id": "kt:salesforce-ecosystem-roles"
+        },
+        {
+          "@id": "kt:trailhead"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:trailblazer-community"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:slack-platform"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-solution-kits",
       "@type": "kto:Tool",
       "skos:prefLabel": "Salesforce Solution Kits",
