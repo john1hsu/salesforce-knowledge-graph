@@ -17,6 +17,7 @@ relations:
   - {predicate: dependsOn, object: kt:organization-wide-defaults}
   - {predicate: integratesWith, object: kt:service-cloud}
   - {predicate: dependsOn, object: kt:lightning-web-components}
+  - {predicate: coveredBy, object: kt:experience-cloud-consultant-certification}
 sources:
   - id: s1
     title: "Experience Cloud Basics: Unlock the Potential of Experience Cloud for Engagement (Trailhead unit)"
@@ -55,6 +56,7 @@ sources:
     type: official-blog
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-22
 ---
 
 # Experience Cloud

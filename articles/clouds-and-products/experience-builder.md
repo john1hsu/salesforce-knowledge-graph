@@ -17,6 +17,7 @@ relations:
   - {predicate: dependsOn, object: kt:lightning-web-components}
   - {predicate: contrastsWith, object: kt:lightning-app-builder}
   - {predicate: integratesWith, object: kt:screen-flow}
+  - {predicate: coveredBy, object: kt:experience-cloud-consultant-certification}
 sources:
   - id: s1
     title: "Set Up a Community: Brand the Community (Trailhead project step)"
@@ -55,6 +56,7 @@ sources:
     type: official-docs
     accessed: 2026-11-08
 created: 2026-11-08
+exam_checked: 2026-12-22
 ---
 
 # Experience Builder

@@ -17,6 +17,7 @@ relations:
   - {predicate: hasPart, object: kt:lightning-service-console}
   - {predicate: integratesWith, object: kt:agentforce}
   - {predicate: configuredVia, object: kt:service-setup-assistant}
+  - {predicate: coveredBy, object: kt:service-cloud-consultant-certification}
 sources:
   - id: s1
     title: "Agentforce Service Basics: the Service Console (Trailhead unit)"
@@ -55,6 +56,7 @@ sources:
     type: news
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-22
 ---
 
 # Service Cloud

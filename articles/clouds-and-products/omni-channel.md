@@ -55,6 +55,7 @@ sources:
     type: official-docs
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2026-12-22
 ---
 
 # Omni-Channel

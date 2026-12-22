@@ -17,6 +17,7 @@ relations:
   - {predicate: integratesWith, object: kt:agentforce}
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: configuredVia, object: kt:salesforce-go}
+  - {predicate: coveredBy, object: kt:service-cloud-consultant-certification}
 sources:
   - id: s1
     title: "Get Started with Knowledge (Knowledge Basics, Trailhead unit)"
@@ -49,6 +50,7 @@ sources:
     type: official-docs
     accessed: 2026-11-02
 created: 2026-11-02
+exam_checked: 2026-12-22
 ---
 
 # Salesforce Knowledge
