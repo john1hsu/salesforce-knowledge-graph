@@ -79228,6 +79228,103 @@
       ]
     },
     {
+      "@id": "kt:middleware-selection",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Integration Middleware Selection",
+      "skos:definition": "The architect's decision of whether a Salesforce integration needs an external middleware layer (an ESB, ETL tool or integration platform such as MuleSoft) or can run on native platform tools, and which kind fits, judged on the existing landscape, data flow, volume, platform limits, maintainability and total cost of ownership.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Middleware Terms and Definitions (Integration Patterns and Practices)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integ/integ_pat_middleware_definitions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Integration Decision Guides",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/decision-guides/guide/get-started-integration-decision-guides.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Integration with Salesforce (Decision Guide)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/decision-guides/data-integration",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Pattern Selection Guide (Integration Patterns and Practices)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integ/integ_pat_selection_guide.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integration Architecture for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers Blog (Greg Cook, 2014)",
+          "schema:url": "https://developer.salesforce.com/blogs/developer-relations/2014/11/salesforce-integration-architecture",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/middleware-selection.md",
+      "skos:altLabel": [
+        "middleware selection",
+        "choosing integration middleware",
+        "integration tool selection",
+        "middleware vs point-to-point decision"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:enterprise-service-bus"
+        },
+        {
+          "@id": "kt:data-integration"
+        },
+        {
+          "@id": "kt:batch-data-synchronization"
+        },
+        {
+          "@id": "kt:data-virtualization"
+        },
+        {
+          "@id": "kt:salesforce-connect"
+        },
+        {
+          "@id": "kt:heroku-connect"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:point-to-point-integration"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:total-cost-of-ownership"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ]
+    },
+    {
       "@id": "kt:model-context-protocol",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Model Context Protocol (MCP)",

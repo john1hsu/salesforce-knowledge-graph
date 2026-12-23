@@ -27,10 +27,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
-| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
