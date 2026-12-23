@@ -34605,6 +34605,103 @@
       ]
     },
     {
+      "@id": "kt:tableau-connected-apps",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Tableau Connected Apps",
+      "skos:definition": "A Tableau Cloud and Tableau Server feature that sets up an explicit trust relationship between a Tableau site and an external application, which then signs short-lived JWTs (direct trust or OAuth 2.0 trust) to embed Tableau content with single sign-on and to authorize REST API, Metadata API and VizQL Data Service calls.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Use Tableau Connected Apps for Application Integration (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/connected_apps.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Connected Apps with Direct Trust (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/connected_apps_direct.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Connected Apps with OAuth 2.0 Trust (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/connected_apps_eas.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Authentication and Embedding (Tableau Embedding API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/embedding_api/en-us/docs/embedding_api_auth.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Connected App Methods (Tableau REST API reference)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/rest_api/en-gb/REST/rest_api_ref_connected_app.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-connected-apps.md",
+      "skos:altLabel": [
+        "Tableau connected app",
+        "connected apps for Tableau",
+        "Tableau direct trust",
+        "Tableau OAuth 2.0 trust",
+        "Tableau EAS connected app"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:connected-apps"
+        },
+        {
+          "@id": "kt:jwt-bearer-flow"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:tableau-rest-api"
+        },
+        {
+          "@id": "kt:tableau-metadata-api"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:row-level-security"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:tableau-unified-access-tokens"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:tableau-embedding-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-data-management",
       "@type": "kto:Product",
       "skos:prefLabel": "Tableau Data Management",

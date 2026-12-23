@@ -5,10 +5,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
-| `kt:tableau-connected-apps` | `kt:row-level-security`, `kt:tableau-rest-api` |
+| `kt:tableau-bridge` | `kt:row-level-security`, `kt:tableau-virtual-connections` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
-| `kt:tableau-bridge` | `kt:row-level-security`, `kt:tableau-virtual-connections` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
@@ -35,6 +34,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
+| `kt:tableau-embedding-api` | `kt:tableau-connected-apps` |
+| `kt:tableau-unified-access-tokens` | `kt:tableau-connected-apps` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
