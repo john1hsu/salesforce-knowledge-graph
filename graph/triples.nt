@@ -4769,6 +4769,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/streaming-insights> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://purl.org/dc/terms/created> "2026-12-23" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2000/01/rdf-schema#label> "Callout Timeout Handling" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex callout timeout handling" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#altLabel> "callout timeouts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#altLabel> "fail-fast callouts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#altLabel> "handling slow external services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#definition> "The design practice of choosing an explicit timeout for every outbound Salesforce callout, staying inside the per-transaction timeout budget, and deciding what happens when a remote system is slow or silent: fail fast, move the call off the user's thread, or retry safely." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#prefLabel> "Callout Timeout Handling" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-continuations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-http-callout> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/queueable-apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-continuations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/campaign-influence> <http://purl.org/dc/terms/created> "2026-12-18" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/campaign-influence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/campaign-influence> <http://www.w3.org/2000/01/rdf-schema#label> "Customizable Campaign Influence" .
@@ -34363,6 +34391,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> <http://purl.org/dc/terms/title> "Callout Limits and Limitations (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_timeouts.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s2> <http://purl.org/dc/terms/title> "Asynchronous Callout Limits (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_continuation_limits.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s3> <http://purl.org/dc/terms/title> "Avoiding Apex Speeding Tickets (Concurrent Request Limits via Synchronous Callouts)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/engineering/2015/11/avoiding-the-concurrent-request-limit-via-synchronous-callout-optimization" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s4> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s4> <http://purl.org/dc/terms/title> "Integration Patterns Overview (Salesforce Architects)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s4> <https://schema.org/url> "https://architect.salesforce.com/fundamentals/integration-patterns" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s5> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s5> <http://purl.org/dc/terms/title> "Integrations Are Easier Than Ever with Flow HTTP Callouts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s5> <https://schema.org/url> "https://admin.salesforce.com/blog/2023/integrations-are-easier-than-ever-with-flow-http-callouts" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaign-influence/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaign-influence/s1> <http://purl.org/dc/terms/title> "Campaign Influence (implementation guide, Winter '27)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaign-influence/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

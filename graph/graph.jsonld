@@ -75669,6 +75669,100 @@
       ]
     },
     {
+      "@id": "kt:callout-timeout-handling",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Callout Timeout Handling",
+      "skos:definition": "The design practice of choosing an explicit timeout for every outbound Salesforce callout, staying inside the per-transaction timeout budget, and deciding what happens when a remote system is slow or silent: fail fast, move the call off the user's thread, or retry safely.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Callout Limits and Limitations (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_timeouts.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Asynchronous Callout Limits (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_continuation_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Avoiding Apex Speeding Tickets (Concurrent Request Limits via Synchronous Callouts)",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2015/11/avoiding-the-concurrent-request-limit-via-synchronous-callout-optimization",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Integration Patterns Overview (Salesforce Architects)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/fundamentals/integration-patterns",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integrations Are Easier Than Ever with Flow HTTP Callouts",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2023/integrations-are-easier-than-ever-with-flow-http-callouts",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/callout-timeout-handling.md",
+      "skos:altLabel": [
+        "callout timeouts",
+        "Apex callout timeout handling",
+        "handling slow external services",
+        "fail-fast callouts"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:apex-continuations"
+        },
+        {
+          "@id": "kt:flow-http-callout"
+        },
+        {
+          "@id": "kt:circuit-breaker-pattern"
+        },
+        {
+          "@id": "kt:queueable-apex"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:cascading-integration-failure"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:idempotent-integration-design"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:apex-continuations"
+        }
+      ]
+    },
+    {
       "@id": "kt:canvas-apps",
       "@type": "kto:Feature",
       "skos:prefLabel": "Canvas Framework",
