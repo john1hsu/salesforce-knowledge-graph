@@ -14,6 +14,7 @@ related: [kt:organization-wide-defaults, kt:sharing-rules, kt:implicit-sharing, 
 relations:
   - {predicate: alternativeTo, object: kt:enterprise-territory-management}
   - {predicate: causes, object: kt:sharing-recalculation}
+  - {predicate: coveredBy, object: kt:sharing-and-visibility-architect-certification}
 sources:
   - id: s1
     title: "Create a Role Hierarchy (Data Security module)"
@@ -34,6 +35,7 @@ sources:
     type: official-blog
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-23
 ---
 
 # Role Hierarchy

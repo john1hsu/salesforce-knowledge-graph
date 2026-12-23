@@ -15,6 +15,7 @@ relations:
   - {predicate: partOf, object: kt:permission-sets}
   - {predicate: contrastsWith, object: kt:page-layouts}
   - {predicate: queriedWith, object: kt:apex}
+  - {predicate: coveredBy, object: kt:sharing-and-visibility-architect-certification}
 sources:
   - id: s1
     title: "Control Access to Fields (Trailhead: Data Security)"
@@ -53,6 +54,7 @@ sources:
     type: official-docs
     accessed: 2026-11-07
 created: 2026-11-07
+exam_checked: 2026-12-23
 ---
 
 # Field-Level Security

@@ -19,6 +19,7 @@ relations:
   - {predicate: hasPart, object: kt:field-level-security}
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: configuredVia, object: kt:metadata-api}
+  - {predicate: coveredBy, object: kt:sharing-and-visibility-architect-certification}
 sources:
   - id: s1
     title: "PermissionSet (Object Reference for the Salesforce Platform)"
@@ -57,6 +58,7 @@ sources:
     type: official-learning
     accessed: 2026-11-07
 created: 2026-11-07
+exam_checked: 2026-12-23
 ---
 
 # Permission Sets

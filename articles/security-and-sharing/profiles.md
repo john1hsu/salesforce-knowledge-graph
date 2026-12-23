@@ -17,6 +17,7 @@ relations:
   - {predicate: configuredVia, object: kt:page-layouts}
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: configuredVia, object: kt:metadata-api}
+  - {predicate: coveredBy, object: kt:sharing-and-visibility-architect-certification}
 sources:
   - id: s1
     title: "Manage Salesforce Object Access (Trailhead, Data Security module)"
@@ -49,6 +50,7 @@ sources:
     type: official-blog
     accessed: 2026-11-07
 created: 2026-11-07
+exam_checked: 2026-12-23
 ---
 
 # Profiles
