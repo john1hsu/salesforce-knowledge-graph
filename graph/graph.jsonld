@@ -34530,6 +34530,100 @@
       ]
     },
     {
+      "@id": "kt:tableau-bridge",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Tableau Bridge",
+      "skos:definition": "A free client that runs inside a customer's private network (on-premises or a virtual private cloud) and opens an outbound, encrypted WebSocket to Tableau Cloud, so Tableau Cloud can run live queries and extract refreshes against data it cannot reach directly; clients are grouped into load-balanced pools mapped to private domains by routing rules.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Connectivity with Bridge (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/to_sync_local_data.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "About the Bridge Client (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/to_bridge_client.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Pools (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/to_enable_bridge_live_connections.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Plan Your Bridge Deployment (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/to_bridge_scale.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Bridge Security (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/to_bridge_security.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tableau Bridge Deployment (Tableau Blueprint)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/blueprint/en-us/bp_tableau_bridge.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-bridge.md",
+      "skos:altLabel": [
+        "Bridge client",
+        "Tableau Bridge client",
+        "Bridge for Linux for Containers"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-virtual-connections"
+        },
+        {
+          "@id": "kt:row-level-security"
+        },
+        {
+          "@id": "kt:tableau-prep-conductor"
+        },
+        {
+          "@id": "kt:tableau-prep"
+        },
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:tableau-virtual-connections"
+        },
+        {
+          "@id": "kt:tableau-prep-conductor"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:transport-layer-security"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-catalog",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Catalog",
