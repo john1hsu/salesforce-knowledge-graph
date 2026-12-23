@@ -5,9 +5,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
+| `kt:tableau-rest-api` | `kt:tableau-metadata-api`, `kt:tableau-prep-conductor` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
-| `kt:tableau-metadata-api` | `kt:tableau-catalog`, `kt:tableau-data-management` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
@@ -28,6 +28,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:tableau-virtual-connections` | `kt:tableau-data-management` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:service-territories` | `kt:operating-hours` |
@@ -37,8 +38,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
-| `kt:tableau-virtual-connections` | `kt:tableau-data-management` |
-| `kt:tableau-rest-api` | `kt:tableau-prep-conductor` |
 | `kt:marketing-cloud-account-engagement-consultant-certification` | `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
@@ -50,10 +49,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
-| `kt:maintenance-plans` | `kt:asset-hierarchy` |
-| `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:opportunity-object` | `kt:partner-connect` |
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
+| `kt:maintenance-plans` | `kt:asset-hierarchy` |
+| `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:call-center-definition-file` | `kt:open-cti` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |

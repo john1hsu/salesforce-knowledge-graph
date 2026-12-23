@@ -34619,6 +34619,90 @@
       ]
     },
     {
+      "@id": "kt:tableau-metadata-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Tableau Metadata API",
+      "skos:definition": "The read-only GraphQL API at /api/metadata/graphql that exposes the schema and lineage index of a Tableau Cloud or Tableau Server site (content plus the databases, tables and columns it uses), shares REST API authentication, is disabled by default on Server and needs Data Management on Tableau Cloud.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Introduction to Tableau Metadata API",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/metadata_api/en-us/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started (Tableau Metadata API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/metadata_api/en-gb/docs/meta_api_start.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understand the Metadata Model (Tableau Metadata API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/metadata_api/fr-ca/docs/meta_api_model.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Common Errors (Tableau Metadata API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/metadata_api/en-us/docs/meta_api_errors.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Release Notes (Tableau Metadata API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/metadata_api/en-us/docs/meta_api_release_notes.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-metadata-api.md",
+      "skos:altLabel": [
+        "Tableau GraphQL Metadata API",
+        "Tableau Catalog API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        },
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-catalog"
+        },
+        {
+          "@id": "kt:graphql-api"
+        },
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:crm-analytics-rest-api"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:tableau-catalog"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:tableau-rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-prep-conductor",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Prep Conductor",
