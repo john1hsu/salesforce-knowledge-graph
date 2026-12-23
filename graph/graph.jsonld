@@ -76524,6 +76524,105 @@
       ]
     },
     {
+      "@id": "kt:dead-letter-queue-pattern",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Dead Letter Queue Pattern",
+      "skos:definition": "A messaging pattern that moves a message to a separate holding queue after it has failed a set number of processing attempts, so one bad message cannot block or silently vanish from an asynchronous integration; in Salesforce designs it usually lives in middleware such as Anypoint MQ, because platform event triggers stop rather than park failed events.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Retry Event Triggers with EventBus.RetryableException (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_refire.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Email Notifications for Triggers in Error State (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_email_notifications.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Event-Driven Architecture (Salesforce Architects Decision Guides)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/decision-guides/event-driven",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configuring and Using Queues (Anypoint MQ)",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/mq/mq-queues",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Using dead-letter queues in Amazon SQS",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Maximize the Scalability and Performance of Salesforce Pub/Sub API",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/11/maximize-the-scalability-and-performance-of-salesforce-pub-sub-api",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/dead-letter-queue-pattern.md",
+      "skos:altLabel": [
+        "dead-letter queue",
+        "DLQ",
+        "dead letter channel",
+        "poison message handling"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:anypoint-mq"
+        },
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:circuit-breaker-pattern"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:event-retention-and-replay"
+        },
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:idempotent-integration-design"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:anypoint-mq"
+        },
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:amazon-eventbridge"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-discovery-rest-api",
       "@type": "kto:API",
       "skos:prefLabel": "Einstein Discovery REST API",

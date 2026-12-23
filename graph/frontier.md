@@ -28,12 +28,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:tableau-connected-apps` | `kt:tableau-rest-api` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
@@ -53,12 +53,12 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:cascading-integration-failure` | `kt:circuit-breaker-pattern` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:call-center-definition-file` | `kt:open-cti` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:proactive-monitoring` | `kt:signature-success-plan` |
 | `kt:salesforce-success-plans` | `kt:signature-success-plan` |
-| `kt:cascading-integration-failure` | `kt:circuit-breaker-pattern` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

@@ -7876,6 +7876,30 @@
     ]
   },
   {
+    "id": "kt:dead-letter-queue-pattern",
+    "title": "Dead Letter Queue Pattern",
+    "aliases": [
+      "dead-letter queue",
+      "DLQ",
+      "dead letter channel",
+      "poison message handling"
+    ],
+    "type": "Pattern",
+    "domain": "integration",
+    "file": "articles/integration/dead-letter-queue-pattern.md",
+    "created": "2026-12-23",
+    "release": "Winter '27",
+    "status": "concept",
+    "source_urls": [
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_refire.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_email_notifications.htm",
+      "https://architect.salesforce.com/decision-guides/event-driven",
+      "https://docs.mulesoft.com/mq/mq-queues",
+      "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+      "https://developer.salesforce.com/blogs/2024/11/maximize-the-scalability-and-performance-of-salesforce-pub-sub-api"
+    ]
+  },
+  {
     "id": "kt:decision-tables",
     "title": "Decision Tables",
     "aliases": [

@@ -9068,6 +9068,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/date-and-date-time-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/date-and-date-time-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/date-and-date-time-fields> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://purl.org/dc/terms/created> "2026-12-23" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2000/01/rdf-schema#label> "Dead Letter Queue Pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "DLQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "dead letter channel" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "dead-letter queue" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "poison message handling" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-driven-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#definition> "A messaging pattern that moves a message to a separate holding queue after it has failed a set number of processing attempts, so one bad message cannot block or silently vanish from an asynchronous integration; in Salesforce designs it usually lives in middleware such as Anypoint MQ, because platform event triggers stop rather than park failed events." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#prefLabel> "Dead Letter Queue Pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/anypoint-mq> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-retention-and-replay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-monitoring-and-alerting> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-eventbridge> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/anypoint-mq> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <http://purl.org/dc/terms/created> "2026-11-21" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <http://www.w3.org/2000/01/rdf-schema#label> "Decision Tables" .
@@ -38417,6 +38447,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/date-and-date-time-fields/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/date-and-date-time-fields/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/date-and-date-time-fields/s4> <https://schema.org/url> "https://admin.salesforce.com/blog/2018/take-advantage-new-custom-time-field-spring-18" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s1> <http://purl.org/dc/terms/title> "Retry Event Triggers with EventBus.RetryableException (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_refire.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s2> <http://purl.org/dc/terms/title> "Email Notifications for Triggers in Error State (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_email_notifications.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s3> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s3> <http://purl.org/dc/terms/title> "Event-Driven Architecture (Salesforce Architects Decision Guides)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s3> <https://schema.org/url> "https://architect.salesforce.com/decision-guides/event-driven" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s4> <http://purl.org/dc/terms/publisher> "MuleSoft Documentation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s4> <http://purl.org/dc/terms/title> "Configuring and Using Queues (Anypoint MQ)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s4> <https://schema.org/url> "https://docs.mulesoft.com/mq/mq-queues" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s5> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s5> <http://purl.org/dc/terms/title> "Using dead-letter queues in Amazon SQS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s5> <https://schema.org/url> "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> <http://purl.org/dc/terms/title> "Maximize the Scalability and Performance of Salesforce Pub/Sub API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/11/maximize-the-scalability-and-performance-of-salesforce-pub-sub-api" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s1> <http://purl.org/dc/terms/title> "Get Started with Decision Tables (Explore Lookup Tables in Business Rules Engine)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
