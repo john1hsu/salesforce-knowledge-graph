@@ -24885,6 +24885,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/rollback-plan> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/rollback-plan> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/rollback-plan> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://purl.org/dc/terms/created> "2026-12-23" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2000/01/rdf-schema#label> "Row-Level Security in Tableau" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#altLabel> "RLS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#altLabel> "Tableau RLS" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#altLabel> "Tableau entitlement tables" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#altLabel> "Tableau row-level security" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#altLabel> "dynamic user filter" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#altLabel> "user filters" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tableau> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#definition> "The set of Tableau techniques that limit which rows of a data source each signed-in user can see: manual and dynamic user filters, entitlement tables, data policies on virtual connections, user attributes passed in a connected-app JWT, and security enforced by the database itself through impersonation, Kerberos or initial SQL." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#prefLabel> "Row-Level Security in Tableau" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-governance> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/principle-of-least-privilege> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tableau-bridge> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tableau-data-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tableau-virtual-connections> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sharing-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tableau-connected-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/row-level-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://purl.org/dc/terms/created> "2026-12-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runrelevanttests-test-level> <http://www.w3.org/2000/01/rdf-schema#label> "RunRelevantTests Test Level" .
@@ -54397,6 +54423,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/rollback-plan/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/rollback-plan/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/rollback-plan/s5> <https://schema.org/url> "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_mit_deploy_risks_plan_for_unsucessful_changes.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s1> <http://purl.org/dc/terms/publisher> "Tableau (Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s1> <http://purl.org/dc/terms/title> "Overview of Row-Level Security Options in Tableau (Tableau Cloud help)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s1> <https://schema.org/url> "https://help.tableau.com/current/online/en-us/rls_options_overview.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s2> <http://purl.org/dc/terms/publisher> "Tableau (Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s2> <http://purl.org/dc/terms/title> "Restrict Access at the Data Row Level (Tableau Desktop help)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s2> <https://schema.org/url> "https://help.tableau.com/current/pro/desktop/en-us/publish_userfilters.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s3> <http://purl.org/dc/terms/publisher> "Tableau (Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s3> <http://purl.org/dc/terms/title> "RLS Best Practices for Data Sources and Workbooks (Tableau Server help)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s3> <https://schema.org/url> "https://help.tableau.com/current/server/en-us/rls_bestpractices.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s4> <http://purl.org/dc/terms/publisher> "Tableau (Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s4> <http://purl.org/dc/terms/title> "Row-Level Security in the Database (Tableau Server help)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/row-level-security/s4> <https://schema.org/url> "https://help.tableau.com/current/server/en-us/rls_datasource.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Metadata API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> <http://purl.org/dc/terms/title> "Run Relevant Apex Tests in a Deployment (Beta)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runrelevanttests-test-level/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

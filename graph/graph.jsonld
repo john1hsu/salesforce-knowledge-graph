@@ -33879,6 +33879,83 @@
       ]
     },
     {
+      "@id": "kt:row-level-security",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Row-Level Security in Tableau",
+      "skos:definition": "The set of Tableau techniques that limit which rows of a data source each signed-in user can see: manual and dynamic user filters, entitlement tables, data policies on virtual connections, user attributes passed in a connected-app JWT, and security enforced by the database itself through impersonation, Kerberos or initial SQL.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Overview of Row-Level Security Options in Tableau (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/rls_options_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Restrict Access at the Data Row Level (Tableau Desktop help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/pro/desktop/en-us/publish_userfilters.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RLS Best Practices for Data Sources and Workbooks (Tableau Server help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/rls_bestpractices.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Row-Level Security in the Database (Tableau Server help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/rls_datasource.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/row-level-security.md",
+      "skos:altLabel": [
+        "Tableau row-level security",
+        "Tableau RLS",
+        "RLS",
+        "user filters",
+        "Tableau entitlement tables",
+        "dynamic user filter"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-virtual-connections"
+        },
+        {
+          "@id": "kt:tableau-data-management"
+        },
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        },
+        {
+          "@id": "kt:tableau-bridge"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:tableau-connected-apps"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-interactions-sdk",
       "@type": "kto:Tool",
       "skos:prefLabel": "Salesforce Interactions SDK",
