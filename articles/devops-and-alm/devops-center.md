@@ -48,6 +48,7 @@ sources:
     type: official-docs
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-23
 ---
 
 # DevOps Center

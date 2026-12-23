@@ -18,6 +18,7 @@ relations:
   - {predicate: hasPart, object: kt:dev-hub}
   - {predicate: enables, object: kt:unlocked-packages}
   - {predicate: dependsOn, object: kt:metadata-api}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
 sources:
   - id: s1
     title: "How Salesforce Developer Experience (DX) Tooling Changes the Way You Work"
@@ -56,6 +57,7 @@ sources:
     type: official-blog
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-23
 ---
 
 # Salesforce DX

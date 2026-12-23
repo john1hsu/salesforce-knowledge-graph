@@ -16,6 +16,7 @@ relations:
   - {predicate: configuredVia, object: kt:salesforce-cli}
   - {predicate: alternativeTo, object: kt:second-generation-managed-packages}
   - {predicate: contrastsWith, object: kt:change-sets}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Unlocked Packages (Salesforce DX Developer Guide)"
@@ -54,6 +55,7 @@ sources:
     type: official-learning
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-23
 ---
 
 # Unlocked Packages

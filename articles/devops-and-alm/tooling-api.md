@@ -16,6 +16,7 @@ relations:
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: queriedWith, object: kt:salesforce-cli}
   - {predicate: governedBy, object: kt:api-request-limits}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Introducing Tooling API (Tooling API Developer Guide)"
@@ -60,6 +61,7 @@ sources:
     type: official-docs
     accessed: 2026-11-06
 created: 2026-11-06
+exam_checked: 2026-12-23
 ---
 
 # Tooling API
