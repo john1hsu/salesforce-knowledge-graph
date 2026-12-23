@@ -7,6 +7,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
+| `kt:tableau-metadata-api` | `kt:tableau-catalog`, `kt:tableau-data-management` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
@@ -36,25 +37,23 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
-| `kt:marketing-cloud-account-engagement-consultant-certification` | `kt:marketing-cloud-account-engagement-specialist-certification` |
+| `kt:tableau-virtual-connections` | `kt:tableau-data-management` |
 | `kt:tableau-rest-api` | `kt:tableau-prep-conductor` |
+| `kt:marketing-cloud-account-engagement-consultant-certification` | `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
-| `kt:tableau-catalog` | `kt:tableau-data-management` |
-| `kt:tableau-metadata-api` | `kt:tableau-data-management` |
-| `kt:tableau-virtual-connections` | `kt:tableau-data-management` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
-| `kt:opportunity-object` | `kt:partner-connect` |
-| `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:opportunity-object` | `kt:partner-connect` |
+| `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:call-center-definition-file` | `kt:open-cti` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |

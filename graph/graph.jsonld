@@ -34453,6 +34453,81 @@
       ]
     },
     {
+      "@id": "kt:tableau-catalog",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Tableau Catalog",
+      "skos:definition": "The Tableau Data Management feature that indexes a Tableau Server or Tableau Cloud site's content and the databases, tables and columns it connects to, giving lineage and impact analysis, a data dictionary, data labels and search, with metadata access controlled by derived or explicit permissions on external assets.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "About Tableau Catalog (Tableau Server Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/dm_catalog_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use Lineage for Impact Analysis (Tableau Cloud Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_lineage.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Permissions for External Assets (Tableau Cloud Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_perms_assets.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-catalog.md",
+      "skos:altLabel": [
+        "Catalog for Tableau",
+        "Tableau data catalog"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:data-classification"
+        },
+        {
+          "@id": "kt:tableau-pulse"
+        },
+        {
+          "@id": "kt:tableau-prep"
+        },
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:tableau-metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-data-management",
       "@type": "kto:Product",
       "skos:prefLabel": "Tableau Data Management",
