@@ -48,6 +48,7 @@ sources:
     type: news
     accessed: 2026-11-02
 created: 2026-11-02
+exam_checked: 2026-12-23
 ---
 
 # Data Residency

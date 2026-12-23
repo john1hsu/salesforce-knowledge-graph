@@ -16,6 +16,7 @@ relations:
   - {predicate: hasPart, object: kt:nist-cybersecurity-framework}
   - {predicate: hasPart, object: kt:iso-iec-27001}
   - {predicate: consumedBy, object: kt:well-architected-framework}
+  - {predicate: coveredBy, object: kt:public-sector-solutions-consultant-certification}
 sources:
   - id: s1
     title: "Trust (Salesforce Well-Architected guide)"
@@ -54,6 +55,7 @@ sources:
     type: standards-body
     accessed: 2026-11-05
 created: 2026-11-05
+exam_checked: 2026-12-23
 ---
 
 # Security Compliance Frameworks

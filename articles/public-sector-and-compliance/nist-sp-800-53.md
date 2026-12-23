@@ -54,6 +54,7 @@ sources:
     type: official-docs
     accessed: 2026-11-04
 created: 2026-11-04
+exam_checked: 2026-12-23
 ---
 
 # NIST SP 800-53
