@@ -26,8 +26,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
-| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:tableau-unified-access-tokens` | `kt:tableau-connected-apps` |
+| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
@@ -47,7 +47,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:tableau-javascript-api` | `kt:tableau-embedding-api` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |

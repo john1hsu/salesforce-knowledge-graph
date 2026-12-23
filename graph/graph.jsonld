@@ -83669,6 +83669,86 @@
       ]
     },
     {
+      "@id": "kt:tableau-javascript-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Tableau JavaScript API",
+      "skos:definition": "Tableau's original JavaScript library (v1/v2) for embedding interactive Tableau views in web pages through a tableau.Viz object in a placeholder div, with promise-based methods for filters, marks, parameters and exports; deprecated since February 2024 (Tableau 2024.1) in favor of the Tableau Embedding API v3.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Tableau JavaScript API",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/js_api/en-us/JavaScriptAPI/js_api.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Initialize the API (Tableau JavaScript API Concepts)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/js_api/en-us/JavaScriptAPI/js_api_concepts_initializing.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Access the API (Tableau JavaScript API Concepts)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/js_api/en-us/JavaScriptAPI/js_api_concepts_get_API.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What's New in the JavaScript API",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/js_api/en-us/JavaScriptAPI/js_api_whats_new.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Upgrade from Tableau JavaScript API v1 and v2",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/embedding_api/en-us/docs/embedding_api_migration_guide.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Reference (Tableau JavaScript API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/js_api/en-us/JavaScriptAPI/js_api_ref.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/tableau-javascript-api.md",
+      "skos:altLabel": [
+        "Tableau JavaScript API v2",
+        "Tableau JS API",
+        "JavaScript API v1 and v2",
+        "tableau-2.min.js",
+        "tableau.Viz"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-embedding-api"
+        },
+        {
+          "@id": "kt:tableau-rest-api"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:content-security-policy"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:tableau-embedding-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-rest-api",
       "@type": "kto:API",
       "skos:prefLabel": "Tableau REST API",
