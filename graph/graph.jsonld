@@ -34443,6 +34443,97 @@
       ]
     },
     {
+      "@id": "kt:tableau-data-management",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Tableau Data Management",
+      "skos:definition": "The bundle of premium Tableau data capabilities (Tableau Prep Conductor, Tableau Catalog, and virtual connections with data policies) that adds scheduled data prep, lineage and data labels, and connection-level row-level security to Tableau Server and Tableau Cloud; since September 2024 it comes only with certain editions, not as a separate add-on.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "About Data Management (Tableau Server help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/dm_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "License Data Management (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_license.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "About Tableau Catalog (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_catalog_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "About Virtual Connections and Data Policies (Tableau Server help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/dm_vconn_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Data Labels (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_labels.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-data-management.md",
+      "skos:altLabel": [
+        "Data Management add-on",
+        "Tableau Data Management add-on",
+        "Data Management for Tableau"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:data-classification"
+        },
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:tableau-prep"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:tableau-prep-conductor"
+        },
+        {
+          "@id": "kt:tableau-catalog"
+        },
+        {
+          "@id": "kt:tableau-virtual-connections"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:tableau-metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-prep-conductor",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Prep Conductor",
