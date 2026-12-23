@@ -83574,6 +83574,101 @@
       ]
     },
     {
+      "@id": "kt:tableau-embedding-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Tableau Embedding API",
+      "skos:definition": "Tableau's JavaScript ES6 library (v3, successor to the JavaScript API v1/v2) that embeds Tableau views, authoring and Pulse metrics in web pages through web components such as <tableau-viz>, with promise-based methods for filters, parameters, marks and data, and token sign-in through Tableau connected apps.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Tableau Embedding API v3",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/embedding_api/en-us/index.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Upgrade from Tableau JavaScript API v1 and v2",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/embedding_api/en-us/docs/embedding_api_migration_guide.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Release Notes for the Tableau Embedding API",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/embedding_api/en-us/docs/embedding_api_release_notes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Embed Tableau Views into Salesforce",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/pro/desktop/en-us/embed_ex_lwc.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Tableau Lightning Web Components and Single Sign-On (SSO) with Token Authentication",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/lwc_seamless_auth.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tableau Insights Delivered Directly to Salesforce with Dynamic Data Security",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/07/tableau-insights-delivered-directly-to-salesforce-with-dynamic-data-security",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/tableau-embedding-api.md",
+      "skos:altLabel": [
+        "Tableau Embedding API v3",
+        "Embedding API v3",
+        "tableau-viz web component",
+        "TableauViz"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-rest-api"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:content-security-policy"
+        },
+        {
+          "@id": "kt:tableau-pulse"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:tableau-connected-apps"
+        },
+        {
+          "@id": "kt:json-web-token"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "kto:replaces": [
+        {
+          "@id": "kt:tableau-javascript-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-rest-api",
       "@type": "kto:API",
       "skos:prefLabel": "Tableau REST API",

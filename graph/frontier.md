@@ -27,14 +27,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
+| `kt:tableau-unified-access-tokens` | `kt:tableau-connected-apps` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:tableau-embedding-api` | `kt:tableau-connected-apps` |
-| `kt:tableau-unified-access-tokens` | `kt:tableau-connected-apps` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
@@ -48,6 +47,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
+| `kt:tableau-javascript-api` | `kt:tableau-embedding-api` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
