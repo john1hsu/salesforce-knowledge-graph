@@ -14637,6 +14637,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/guest-user-record-access> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-breach-risk> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/guest-user-record-access> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/guest-user-record-access> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://purl.org/dc/terms/created> "2026-12-23" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#AntiPattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2000/01/rdf-schema#label> "Hardcoded Record IDs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#altLabel> "AvoidHardcodingId" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#altLabel> "hard coded record Ids" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#altLabel> "hard-coded IDs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#altLabel> "hardcoded Salesforce IDs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#altLabel> "hardcoding IDs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#definition> "The anti-pattern of writing a specific Salesforce record ID (a record type, queue, user, profile or other record) as a literal in Apex, flows, formulas or validation rules. IDs differ between sandboxes and production, so the logic breaks or misbehaves after deployment; reference records by developer name or store the value in custom metadata, custom labels or custom settings instead." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hardcoded Record IDs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/code-analyzer> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-labels> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-metadata-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-settings> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-id-formats> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#causes> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-failures> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-schema-describe-methods> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hardcoded-record-ids> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/harvest-now-decrypt-later> <http://purl.org/dc/terms/created> "2026-12-19" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/harvest-now-decrypt-later> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/harvest-now-decrypt-later> <http://www.w3.org/2000/01/rdf-schema#label> "Harvest Now, Decrypt Later" .
@@ -44123,6 +44152,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/guest-user-record-access/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/guest-user-record-access/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/guest-user-record-access/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/communities-dev/guide/communities-dev-security-guest-user-guidelines.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s1> <http://purl.org/dc/terms/publisher> "Salesforce Admins Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s1> <http://purl.org/dc/terms/title> "Why You Should Avoid Hard Coding and Three Alternative Solutions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s1> <https://schema.org/url> "https://admin.salesforce.com/blog/2021/why-you-should-avoid-hard-coding-and-three-alternative-solutions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s2> <http://purl.org/dc/terms/title> "DescribeSObjectResult Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_sobject_describe.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s3> <http://purl.org/dc/terms/title> "Improve Your Apex Code (Coding Conventions)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/success-cloud-coding-conventions/improve-your-apex-code-sc" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s4> <http://purl.org/dc/terms/title> "PMD | Engines | Salesforce Code Analyzer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engine-pmd.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s5> <http://purl.org/dc/terms/publisher> "PMD" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s5> <http://purl.org/dc/terms/title> "Apex rules (PMD 7.25.0 documentation)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s5> <https://schema.org/url> "https://docs.pmd-code.org/pmd-doc-7.25.0/pmd_rules_apex.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s6> <http://purl.org/dc/terms/publisher> "SonarSource" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s6> <http://purl.org/dc/terms/title> "Apex rule RSPEC-5379 (hard-coded record Ids)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hardcoded-record-ids/s6> <https://schema.org/url> "https://rules.sonarsource.com/apex/rspec-5379" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/harvest-now-decrypt-later/s1> <http://purl.org/dc/terms/publisher> "NIST" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/harvest-now-decrypt-later/s1> <http://purl.org/dc/terms/title> "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/harvest-now-decrypt-later/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

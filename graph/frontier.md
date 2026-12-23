@@ -57,6 +57,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:proactive-monitoring` | `kt:signature-success-plan` |
 | `kt:salesforce-success-plans` | `kt:signature-success-plan` |
+| `kt:deployment-failures` | `kt:hardcoded-record-ids` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

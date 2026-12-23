@@ -12735,6 +12735,31 @@
     ]
   },
   {
+    "id": "kt:hardcoded-record-ids",
+    "title": "Hardcoded Record IDs",
+    "aliases": [
+      "hard-coded IDs",
+      "hardcoding IDs",
+      "hard coded record Ids",
+      "AvoidHardcodingId",
+      "hardcoded Salesforce IDs"
+    ],
+    "type": "AntiPattern",
+    "domain": "devops-and-alm",
+    "file": "articles/devops-and-alm/hardcoded-record-ids.md",
+    "created": "2026-12-23",
+    "release": "Winter '27",
+    "status": "current",
+    "source_urls": [
+      "https://admin.salesforce.com/blog/2021/why-you-should-avoid-hard-coding-and-three-alternative-solutions",
+      "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_sobject_describe.htm",
+      "https://trailhead.salesforce.com/content/learn/modules/success-cloud-coding-conventions/improve-your-apex-code-sc",
+      "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engine-pmd.html",
+      "https://docs.pmd-code.org/pmd-doc-7.25.0/pmd_rules_apex.html",
+      "https://rules.sonarsource.com/apex/rspec-5379"
+    ]
+  },
+  {
     "id": "kt:harvest-now-decrypt-later",
     "title": "Harvest Now, Decrypt Later",
     "aliases": [

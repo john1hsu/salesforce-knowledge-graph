@@ -57857,6 +57857,100 @@
       ]
     },
     {
+      "@id": "kt:hardcoded-record-ids",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Hardcoded Record IDs",
+      "skos:definition": "The anti-pattern of writing a specific Salesforce record ID (a record type, queue, user, profile or other record) as a literal in Apex, flows, formulas or validation rules. IDs differ between sandboxes and production, so the logic breaks or misbehaves after deployment; reference records by developer name or store the value in custom metadata, custom labels or custom settings instead.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Why You Should Avoid Hard Coding and Three Alternative Solutions",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2021/why-you-should-avoid-hard-coding-and-three-alternative-solutions",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "DescribeSObjectResult Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_sobject_describe.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Improve Your Apex Code (Coding Conventions)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/success-cloud-coding-conventions/improve-your-apex-code-sc",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "PMD | Engines | Salesforce Code Analyzer",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engine-pmd.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex rules (PMD 7.25.0 documentation)",
+          "dcterms:publisher": "PMD",
+          "schema:url": "https://docs.pmd-code.org/pmd-doc-7.25.0/pmd_rules_apex.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Apex rule RSPEC-5379 (hard-coded record Ids)",
+          "dcterms:publisher": "SonarSource",
+          "schema:url": "https://rules.sonarsource.com/apex/rspec-5379",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/hardcoded-record-ids.md",
+      "skos:altLabel": [
+        "hard-coded IDs",
+        "hardcoding IDs",
+        "hard coded record Ids",
+        "AvoidHardcodingId",
+        "hardcoded Salesforce IDs"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:record-id-formats"
+        },
+        {
+          "@id": "kt:custom-metadata-types"
+        },
+        {
+          "@id": "kt:custom-labels"
+        },
+        {
+          "@id": "kt:custom-settings"
+        },
+        {
+          "@id": "kt:record-types"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:code-analyzer"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:apex-schema-describe-methods"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:deployment-failures"
+        }
+      ]
+    },
+    {
       "@id": "kt:install-request-approvals",
       "@type": "kto:Feature",
       "skos:prefLabel": "Install Request Approvals",
