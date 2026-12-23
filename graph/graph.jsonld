@@ -82665,6 +82665,94 @@
       ]
     },
     {
+      "@id": "kt:tableau-rest-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Tableau REST API",
+      "skos:definition": "The HTTP API for managing Tableau Cloud and Tableau Server resources (sites, users, projects, workbooks, data sources, permissions and tasks) under /api/<version>/, with XML or JSON payloads, a credentials token sent in the X-Tableau-Auth header, and sign-in by personal access token, connected app JWT or unified access token.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Fundamentals of the Tableau Server REST API",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/rest_api/de-de/REST/rest_api_concepts_fundamentals.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Signing In and Signing Out (Authentication)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/rest_api/en-us/REST/rest_api_concepts_auth.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "REST API and Resource Versions",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/rest_api/en-us/REST/rest_api_concepts_versions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What's New in the REST API",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/rest_api/en-us/REST/rest_api_whats_new.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Access Scopes for Connected Apps",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server-linux/en-us/connected_apps_scopes.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Automate and Integrate with Tableau (Tableau Developer Platform)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/tableau-developer-platform/automate-and-integrate-with-tableau",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/tableau-rest-api.md",
+      "skos:altLabel": [
+        "Tableau Server REST API",
+        "Tableau Cloud REST API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-metadata-api"
+        },
+        {
+          "@id": "kt:tableau-prep-conductor"
+        },
+        {
+          "@id": "kt:json-web-token"
+        },
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:crm-analytics-rest-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:tableau-metadata-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:tableau-connected-apps"
+        },
+        {
+          "@id": "kt:json-web-token"
+        }
+      ]
+    },
+    {
       "@id": "kt:telephony-integration-api",
       "@type": "kto:API",
       "skos:prefLabel": "Telephony Integration API",
