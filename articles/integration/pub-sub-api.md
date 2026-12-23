@@ -56,6 +56,7 @@ sources:
     type: official-blog
     accessed: 2026-11-02
 created: 2026-11-02
+exam_checked: 2026-12-23
 ---
 
 # Pub/Sub API

@@ -16,6 +16,7 @@ relations:
   - {predicate: queriedWith, object: kt:pub-sub-api}
   - {predicate: governedBy, object: kt:platform-event-allocations}
   - {predicate: alternativeTo, object: kt:outbound-messaging}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Platform Events Developer Guide"
@@ -54,6 +55,7 @@ sources:
     type: official-blog
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-23
 ---
 
 # Platform Events
