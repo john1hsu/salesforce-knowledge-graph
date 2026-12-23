@@ -75675,6 +75675,93 @@
       ]
     },
     {
+      "@id": "kt:cascading-integration-failure",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Cascading Integration Failure",
+      "skos:definition": "A failure mode in which a slow or failing external system drags down the Salesforce org and the other systems that call it, because waiting callouts, blocked requests and repeated retries feed back into more load; it is contained with tight timeouts, fail-fast circuit breakers, bounded retries and asynchronous queuing.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Reliability (Salesforce Well-Architected)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/well-architected/guide/reliability.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Callout Limits and Limitations (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_timeouts.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "App Development Without Limits: Concurrency",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-concurrency",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Avoiding the Concurrent Request Limit via Synchronous Callout Optimization",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2015/11/avoiding-the-concurrent-request-limit-via-synchronous-callout-optimization",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Site Reliability Engineering, Chapter 22: Addressing Cascading Failures",
+          "dcterms:publisher": "Google / O'Reilly Media",
+          "schema:url": "https://sre.google/sre-book/addressing-cascading-failures/",
+          "kto:sourceType": "textbook"
+        }
+      ],
+      "kto:file": "articles/integration/cascading-integration-failure.md",
+      "skos:altLabel": [
+        "cascading failure",
+        "integration cascading failure",
+        "retry storm",
+        "domino failure in integrations"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:well-architected-framework"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:circuit-breaker-pattern"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:apex-continuations"
+        },
+        {
+          "@id": "kt:synchronous-callouts-from-triggers"
+        },
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:concurrent-long-running-apex-limit"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ]
+    },
+    {
       "@id": "kt:change-data-capture-allocations",
       "@type": "kto:Limit",
       "skos:prefLabel": "Change Data Capture Allocations",

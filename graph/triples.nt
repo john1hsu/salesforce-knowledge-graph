@@ -4929,6 +4929,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cascade-delete-behavior> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://purl.org/dc/terms/created> "2026-12-23" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2000/01/rdf-schema#label> "Cascading Integration Failure" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#altLabel> "cascading failure" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#altLabel> "domino failure in integrations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#altLabel> "integration cascading failure" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#altLabel> "retry storm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/well-architected-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#definition> "A failure mode in which a slow or failing external system drags down the Salesforce org and the other systems that call it, because waiting callouts, blocked requests and repeated retries feed back into more load; it is contained with tight timeouts, fail-fast circuit breakers, bounded retries and asynchronous queuing." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#prefLabel> "Cascading Integration Failure" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-continuations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/circuit-breaker-pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-monitoring-and-alerting> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/synchronous-callouts-from-triggers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/concurrent-long-running-apex-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cascading-integration-failure> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://purl.org/dc/terms/created> "2026-12-15" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <http://www.w3.org/2000/01/rdf-schema#label> "Case Object" .
@@ -34456,6 +34483,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascade-delete-behavior/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_triggers_recovered_records.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s1> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s1> <http://purl.org/dc/terms/title> "Reliability (Salesforce Well-Architected)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s1> <https://schema.org/url> "https://architect.salesforce.com/docs/architect/well-architected/guide/reliability.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s2> <http://purl.org/dc/terms/title> "Callout Limits and Limitations (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_timeouts.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s3> <http://purl.org/dc/terms/title> "App Development Without Limits: Concurrency" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-concurrency" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s4> <http://purl.org/dc/terms/title> "Avoiding the Concurrent Request Limit via Synchronous Callout Optimization" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/engineering/2015/11/avoiding-the-concurrent-request-limit-via-synchronous-callout-optimization" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s5> <http://purl.org/dc/terms/publisher> "Google / O'Reilly Media" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s5> <http://purl.org/dc/terms/title> "Site Reliability Engineering, Chapter 22: Addressing Cascading Failures" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cascading-integration-failure/s5> <https://schema.org/url> "https://sre.google/sre-book/addressing-cascading-failures/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: Case" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
