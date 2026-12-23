@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1199**
 - Frontier nodes (referenced, unwritten): **77**
-- Edges: **11313**
+- Edges: **11315**
 - Citations: **6503**
 
 - Weakly connected components: **1**
@@ -12,16 +12,16 @@
 
 | Node | PageRank | Written |
 |---|---|---|
-| `kt:salesforce-platform` | 0.0151 | yes |
+| `kt:salesforce-platform` | 0.0150 | yes |
 | `kt:governor-limits` | 0.0148 | yes |
 | `kt:flow-builder` | 0.0142 | yes |
 | `kt:apex` | 0.0138 | yes |
-| `kt:platform-developer-certification` | 0.0125 | yes |
+| `kt:platform-developer-certification` | 0.0124 | yes |
 | `kt:metadata-api` | 0.0117 | yes |
-| `kt:apex-testing` | 0.0105 | yes |
 | `kt:apex-triggers` | 0.0105 | yes |
-| `kt:sandbox-types` | 0.0099 | yes |
-| `kt:application-lifecycle-management` | 0.0099 | yes |
+| `kt:apex-testing` | 0.0105 | yes |
+| `kt:application-lifecycle-management` | 0.0098 | yes |
+| `kt:sandbox-types` | 0.0098 | yes |
 | `kt:agentforce` | 0.0095 | yes |
 | `kt:multitenancy` | 0.0092 | yes |
 | `kt:salesforce-sharing-model` | 0.0087 | yes |

@@ -50,6 +50,7 @@ sources:
     type: official-blog
     accessed: 2026-11-06
 created: 2026-11-06
+exam_checked: 2026-12-23
 ---
 
 # Salesforce Certification Program

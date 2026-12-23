@@ -15,6 +15,7 @@ relations:
   - {predicate: hasPart, object: kt:sandbox-types}
   - {predicate: configuredVia, object: kt:devops-center}
   - {predicate: dependsOn, object: kt:sandbox-templates}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Deploy Your Changes and Sandboxes (Salesforce Help PDF)"
@@ -47,6 +48,7 @@ sources:
     type: official-blog
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-23
 ---
 
 # Environment Strategy

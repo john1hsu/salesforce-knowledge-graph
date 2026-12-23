@@ -17,6 +17,7 @@ relations:
   - {predicate: dependsOn, object: kt:code-analyzer}
   - {predicate: mitigates, object: kt:governor-limits}
   - {predicate: configuredVia, object: kt:devops-center}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Operational Excellence - DevOps Patterns (Salesforce Well-Architected)"
@@ -43,6 +44,7 @@ sources:
     type: official-blog
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-23
 ---
 
 # Testing Strategy
