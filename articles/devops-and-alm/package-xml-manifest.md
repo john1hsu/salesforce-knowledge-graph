@@ -15,6 +15,7 @@ relations:
   - {predicate: partOf, object: kt:metadata-api}
   - {predicate: configuredVia, object: kt:salesforce-cli}
   - {predicate: alternativeTo, object: kt:source-tracking}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Constructing a Project Manifest (Ant Migration Tool Guide)"
@@ -53,6 +54,7 @@ sources:
     type: official-docs
     accessed: 2026-11-09
 created: 2026-11-09
+exam_checked: 2026-12-23
 ---
 
 # package.xml Manifest

@@ -16,6 +16,7 @@ relations:
   - {predicate: partOf, object: kt:salesforce-cli}
   - {predicate: enables, object: kt:appexchange-security-review}
   - {predicate: mitigates, object: kt:soql-injection}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Salesforce Code Analyzer"
@@ -48,6 +49,7 @@ sources:
     type: official-docs
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-23
 ---
 
 # Salesforce Code Analyzer

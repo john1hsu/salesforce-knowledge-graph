@@ -17,6 +17,7 @@ relations:
   - {predicate: alternativeTo, object: kt:unlocked-packages}
   - {predicate: replaces, object: kt:first-generation-managed-packages}
   - {predicate: dependsOn, object: kt:namespace-registry}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Second-Generation Managed Packaging Developer Guide"
@@ -55,6 +56,7 @@ sources:
     type: official-blog
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-23
 ---
 
 # Second-Generation Managed Packages
