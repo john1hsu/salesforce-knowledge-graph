@@ -35045,6 +35045,109 @@
       ]
     },
     {
+      "@id": "kt:tableau-virtual-connections",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Tableau Virtual Connections",
+      "skos:definition": "A Tableau Data Management content type on Tableau Server and Tableau Cloud that publishes one shared, centrally managed access point to database tables, with embedded service-account credentials, per-table live or extract mode, one extract refresh schedule, and data policies that enforce row-level security for every workbook, data source and flow that uses it.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-23",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "About Virtual Connections and Data Policies (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_vconn_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Virtual Connection (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_vconn_create_conn.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Schedule Extract Refreshes for a Virtual Connection (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_vconn_extract.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Data Policy for Row-Level Security (Tableau Cloud help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/dm_vconn_create_rlspolicy.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How to secure your data across Tableau with data policies for row-level security",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://tableau.com/blog/how-secure-your-data-across-tableau-data-policies-row-level-security",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Virtual Connections Methods (Tableau REST API reference)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/rest_api/en-us/REST/rest_api_ref_virtual_connections.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-virtual-connections.md",
+      "skos:altLabel": [
+        "virtual connection",
+        "Tableau virtual connection",
+        "VConn",
+        "virtual connections and data policies",
+        "Tableau data policies"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau"
+        },
+        {
+          "@id": "kt:tableau-catalog"
+        },
+        {
+          "@id": "kt:tableau-metadata-api"
+        },
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:tableau-data-management"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:tableau-rest-api"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:row-level-security"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:tableau-bridge"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-visual-segment-creation",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Visual Segment Creation",
