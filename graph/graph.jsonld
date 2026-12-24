@@ -35344,6 +35344,96 @@
       ]
     },
     {
+      "@id": "kt:tableau-unified-access-tokens",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Tableau Unified Access Tokens",
+      "skos:definition": "A Tableau Cloud authentication option in which a cloud administrator registers a UAT configuration (issuer, public key or JWKS URI, target tenant or sites, allowed scopes) through the Tableau Cloud Manager REST API, so that externally signed JWTs can sign in to the Tableau Cloud Manager API, the Tableau REST API and embedded content.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Unified Access Tokens (Tableau Cloud Manager REST API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/cloud-manager/en-us/docs/unified_access_tokens.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Authentication and Embedding (Tableau Embedding API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/embedding_api/en-gb/docs/embedding_api_auth.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Signing In and Signing Out (Authentication) (Tableau REST API)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/rest_api/en-gb/REST/rest_api_concepts_auth.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tableau Unified Access Token Playground",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/tools/tableau/unified-access-token-playground",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-unified-access-tokens.md",
+      "skos:altLabel": [
+        "unified access tokens",
+        "Tableau UAT",
+        "UAT configuration",
+        "Tableau Cloud Manager JWT authentication"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-bridge"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        },
+        {
+          "@id": "kt:principle-of-least-privilege"
+        },
+        {
+          "@id": "kt:oauth-token-revocation-and-introspection"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:tableau-connected-apps"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:tableau-rest-api"
+        },
+        {
+          "@id": "kt:tableau-embedding-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:json-web-token"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:tableau-cloud-manager"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-virtual-connections",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Virtual Connections",
