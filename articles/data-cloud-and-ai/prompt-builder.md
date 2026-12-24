@@ -17,6 +17,7 @@ relations:
   - {predicate: integratesWith, object: kt:apex}
   - {predicate: integratesWith, object: kt:data-cloud}
   - {predicate: configuredVia, object: kt:metadata-api}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "Prompt Template Types"
@@ -61,6 +62,7 @@ sources:
     type: official-blog
     accessed: 2026-11-02
 created: 2026-11-02
+exam_checked: 2026-12-24
 ---
 
 # Prompt Builder

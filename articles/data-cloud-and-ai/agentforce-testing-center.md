@@ -17,6 +17,7 @@ relations:
   - {predicate: configuredVia, object: kt:metadata-api}
   - {predicate: dependsOn, object: kt:data-cloud}
   - {predicate: integratesWith, object: kt:agentforce-dx}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "Trust Your Agents (Agentforce Agent Testing)"
@@ -55,6 +56,7 @@ sources:
     type: official-docs
     accessed: 2026-11-06
 created: 2026-11-06
+exam_checked: 2026-12-24
 ---
 
 # Agentforce Testing Center

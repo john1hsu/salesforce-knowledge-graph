@@ -56,6 +56,7 @@ sources:
     type: official-docs
     accessed: 2026-11-06
 created: 2026-11-06
+exam_checked: 2026-12-24
 ---
 
 # Agentforce Studio
