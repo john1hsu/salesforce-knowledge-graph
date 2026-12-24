@@ -56498,6 +56498,93 @@
       ]
     },
     {
+      "@id": "kt:deployment-failures",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Deployment Failures",
+      "skos:definition": "The ways a Metadata API deployment (CLI, change set, DevOps Center or a release tool) can fail, such as missing dependencies, failing Apex tests, coverage below 75%, size limits or a service upgrade, and how the deploy result and rollback setting tell an architect what happened and what landed in the target org.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "deploy() (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/file-based-calls/meta-deploy.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Slow Deployments (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-deployment-service-upgrade.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Master Metadata API Deployments with Best Practices",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/10/master-metadata-api-deployments-with-best-practices",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Let's Talk Deployment (And Reasons Why They Succeed or Fail)",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2018/06/lets-talk-deployment-and-reasons-why-they-succeed-or-fail",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Error Handling (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-error-handling.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/deployment-failures.md",
+      "skos:altLabel": [
+        "failed deployment",
+        "Metadata API deployment errors",
+        "deploy errors",
+        "componentFailures"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:deployment-validation-and-quick-deploy"
+        },
+        {
+          "@id": "kt:deployment-status-monitoring"
+        },
+        {
+          "@id": "kt:package-xml-manifest"
+        },
+        {
+          "@id": "kt:rollback-plan"
+        },
+        {
+          "@id": "kt:change-sets"
+        },
+        {
+          "@id": "kt:runrelevanttests-test-level"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ]
+    },
+    {
       "@id": "kt:deployment-status-monitoring",
       "@type": "kto:Feature",
       "skos:prefLabel": "Deployment Status Monitoring",

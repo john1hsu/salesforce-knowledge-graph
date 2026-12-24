@@ -24,8 +24,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
+| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:tableau-unified-access-tokens` | `kt:tableau-connected-apps` |
 | `kt:document-checklist-items` | `kt:action-plans` |
@@ -56,7 +56,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:proactive-monitoring` | `kt:signature-success-plan` |
 | `kt:salesforce-success-plans` | `kt:signature-success-plan` |
-| `kt:deployment-failures` | `kt:hardcoded-record-ids` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
