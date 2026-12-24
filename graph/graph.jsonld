@@ -75600,6 +75600,82 @@
       ]
     },
     {
+      "@id": "kt:api-total-usage-event-type",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "API Total Usage Event Type",
+      "skos:definition": "The Event Monitoring event type (ApiTotalUsage) that logs each SOAP, REST and Bulk API request to an org with its API family, resource, client, connected app, user, status code and whether it counted against the API limit; its daily log file for the previous 24 hours is free in every org, and an ApiTotalUsageEventLog object exposes the same data to SOQL from API version 61.0.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "API Total Usage (EventLogFile Supported Event Types, Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/eventlogfile-supported-event-types/object-eventlogfile-apitotalusage.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ApiTotalUsageEventLog (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_apitotalusageeventlog.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Access and Use Your Event Log Files (Event Log Files: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/event-log-files-quick-look/access-and-use-your-event-log-files",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "API Limits and Monitoring Your API Usage",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/11/api-limits-and-monitoring-your-api-usage",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/api-total-usage-event-type.md",
+      "skos:altLabel": [
+        "ApiTotalUsage",
+        "API Total Usage",
+        "API Total Usage event log file",
+        "ApiTotalUsageEventLog",
+        "API Total Usage Event Log"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        },
+        {
+          "@id": "kt:event-monitoring"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:connected-apps"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:event-monitoring"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:api-usage-notifications"
+        },
+        {
+          "@id": "kt:rest-api-limits-resource"
+        }
+      ]
+    },
+    {
       "@id": "kt:api-usage-notifications",
       "@type": "kto:Feature",
       "skos:prefLabel": "API Usage Notifications",
