@@ -47,10 +47,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:tableau-cloud-manager` | `kt:tableau-unified-access-tokens` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
-| `kt:reporting-and-analytics-strategy` | `kt:tableau-blueprint` |
+| `kt:reports-and-dashboards-rest-api-limits` | `kt:reporting-and-analytics-strategy` |
+| `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
-| `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |

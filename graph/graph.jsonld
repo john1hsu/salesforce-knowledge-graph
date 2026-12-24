@@ -4383,6 +4383,106 @@
       ]
     },
     {
+      "@id": "kt:reporting-and-analytics-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Reporting and Analytics Strategy",
+      "skos:definition": "The architect's plan for how an organization will get reports, dashboards and insights from its Salesforce data: which questions must be answered, which tool layer answers each one (built-in Reports and Dashboards, CRM Analytics, Tableau), what data, granularity and history they need, and how the platform's reporting limits, security and governance shape the design from discovery onward.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Architecting for Analytics",
+          "dcterms:publisher": "Salesforce Architects (Medium)",
+          "schema:url": "https://medium.com/salesforce-architects/architecting-for-analytics-dc0df1405143",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Analytics Strategy (Tableau Blueprint)",
+          "dcterms:publisher": "Tableau Help",
+          "schema:url": "https://help.tableau.com/current/blueprint/en-us/bp_discovery_process.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "All Analytics Products",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/analytics/all-products",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Explore CRM Analytics Benefits & Features",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/einstein-analytics-quick-look/meet-einstein-analytics",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Requirements and Limitations (Apex Developer Guide, Reports and Dashboards API)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_analytics_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CRM Analytics Limits",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewHelpDoc?id=bi_limits.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/reporting-and-analytics-strategy.md",
+      "skos:altLabel": [
+        "analytics strategy",
+        "reporting strategy",
+        "Salesforce reporting strategy",
+        "architecting for analytics"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:reports-and-dashboards"
+        },
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:tableau"
+        },
+        {
+          "@id": "kt:salesforce-analytics"
+        },
+        {
+          "@id": "kt:data-governance"
+        },
+        {
+          "@id": "kt:reporting-snapshots"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:tableau-blueprint"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:large-data-volumes"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:reports-and-dashboards-rest-api-limits"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:reports-and-dashboards-rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:requirements-gathering",
       "@type": "kto:Concept",
       "skos:prefLabel": "Requirements Gathering",
