@@ -41,6 +41,7 @@ sources:
     type: official-blog
     accessed: 2026-11-09
 created: 2026-11-09
+exam_checked: 2026-12-24
 ---
 
 # Salesforce Center of Excellence

@@ -16,6 +16,8 @@ relations:
   - {predicate: dependsOn, object: kt:external-id-fields}
   - {predicate: mitigates, object: kt:record-locking}
   - {predicate: dependsOn, object: kt:sandbox-types}
+  - {predicate: coveredBy, object: kt:platform-data-architect-certification}
+  - {predicate: coveredBy, object: kt:certified-technical-architect}
 sources:
   - id: s1
     title: "Loading Data from the API (Best Practices for Deployments with Large Data Volumes)"
@@ -42,6 +44,7 @@ sources:
     type: official-docs
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-24
 ---
 
 # Data Migration Strategy

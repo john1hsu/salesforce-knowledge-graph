@@ -17,6 +17,7 @@ relations:
   - {predicate: hasPart, object: kt:data-governance}
   - {predicate: mitigates, object: kt:technical-debt-in-salesforce}
   - {predicate: dependsOn, object: kt:salesforce-architect}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Learn About Salesforce Governance and Why It Matters (Salesforce Governance with a Center of Excellence)"
@@ -49,6 +50,7 @@ sources:
     type: official-blog
     accessed: 2026-11-11
 created: 2026-11-11
+exam_checked: 2026-12-24
 ---
 
 # Salesforce Governance

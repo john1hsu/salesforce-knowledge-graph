@@ -16,6 +16,7 @@ relations:
   - {predicate: dependsOn, object: kt:big-objects}
   - {predicate: dependsOn, object: kt:salesforce-archive}
   - {predicate: contrastsWith, object: kt:backup-and-recover}
+  - {predicate: coveredBy, object: kt:platform-data-architect-certification}
 sources:
   - id: s1
     title: "What Is Data Archiving? (Guide to Data Archiving)"
@@ -48,6 +49,7 @@ sources:
     type: official-docs
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-24
 ---
 
 # Archiving Strategy
