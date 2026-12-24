@@ -15,6 +15,8 @@ related: [kt:mulesoft-anypoint-platform, kt:salesforce-apis, kt:event-driven-arc
 relations:
   - {predicate: contrastsWith, object: kt:point-to-point-integration}
   - {predicate: enables, object: kt:application-network}
+  - {predicate: coveredBy, object: kt:mulesoft-platform-architect-certification}
+  - {predicate: coveredBy, object: kt:mulesoft-platform-integration-architect-certification}
 sources:
   - id: s1
     title: "Explore API-Led Connectivity (Application Networks and API-Led Connectivity in MuleSoft)"
@@ -59,6 +61,7 @@ sources:
     type: official-learning
     accessed: 2026-11-13
 created: 2026-11-13
+exam_checked: 2026-12-24
 ---
 
 # API-led Connectivity

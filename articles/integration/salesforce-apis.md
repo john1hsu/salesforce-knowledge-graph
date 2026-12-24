@@ -20,6 +20,7 @@ relations:
   - {predicate: hasPart, object: kt:user-interface-api}
   - {predicate: governedBy, object: kt:api-request-limits}
   - {predicate: dependsOn, object: kt:oauth-2-0}
+  - {predicate: coveredBy, object: kt:integration-architect-certification}
 sources:
   - id: s1
     title: "Get to Know the Salesforce Platform APIs (API Basics)"
@@ -52,6 +53,7 @@ sources:
     type: official-blog
     accessed: 2026-11-11
 created: 2026-11-11
+exam_checked: 2026-12-24
 ---
 
 # Salesforce APIs

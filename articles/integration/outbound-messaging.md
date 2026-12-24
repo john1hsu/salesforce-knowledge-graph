@@ -48,6 +48,7 @@ sources:
     type: official-learning
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-24
 ---
 
 # Outbound Messaging
