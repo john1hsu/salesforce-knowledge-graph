@@ -6448,6 +6448,98 @@
       ]
     },
     {
+      "@id": "kt:tableau-blueprint",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Tableau Blueprint",
+      "skos:definition": "Tableau's free maturity framework and methodology for building a data-driven organization around Tableau Server or Tableau Cloud: three pillars (agility, proficiency, community), a repeatable Discover, Govern, Deploy, Evolve process, and a governance model for data and content.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Tableau Blueprint Overview",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/blueprint/en-us/bp_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "A Repeatable Process for Tableau Blueprint",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/blueprint/en-us/bp_stages.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Using Tableau Blueprint",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/blueprint/en-us/bp_using_tableau_blueprint.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get to Know Tableau Blueprint (Tableau Blueprint Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/tableau-blueprint-basics/get-to-know-tableau-blueprint",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore the Core Pillars (Tableau Blueprint Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/tableau-blueprint-basics/explore-core-pillars",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Governance in Tableau (Tableau Blueprint)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/blueprint/en-us/bp_governance_in_tableau.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/tableau-blueprint.md",
+      "skos:altLabel": [
+        "Tableau Blueprint methodology",
+        "Tableau Blueprint Assessment",
+        "Tableau Blueprint Planner"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:reporting-and-analytics-strategy"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-architect-certification"
+        },
+        {
+          "@id": "kt:tableau"
+        },
+        {
+          "@id": "kt:tableau-catalog"
+        },
+        {
+          "@id": "kt:salesforce-center-of-excellence"
+        },
+        {
+          "@id": "kt:steering-committee"
+        },
+        {
+          "@id": "kt:change-management-and-adoption"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:well-architected-framework"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:tableau"
+        }
+      ]
+    },
+    {
       "@id": "kt:technical-debt-in-salesforce",
       "@type": "kto:Concept",
       "skos:prefLabel": "Technical Debt in Salesforce",
