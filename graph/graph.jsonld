@@ -60523,6 +60523,97 @@
       ]
     },
     {
+      "@id": "kt:proactive-monitoring",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Proactive Monitoring",
+      "skos:definition": "The Signature Success service in which Salesforce engineers watch a customer's implementation around the clock against a published catalog of Smart Alerts (limit consumption, error spikes and performance degradation) and send diagnostics, root-cause analysis and remediation guidance before users feel the impact.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Smart Alert Catalog: Proactive Services for Sales, Service, Agentforce, Data 360, Experience Cloud and Platform",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000382058&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Proactive Alert Monitoring: Concurrent API Errors",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000389067&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Proactive Alert Monitoring: Apex CPU Timeout Exceptions",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000389177&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Proactive Alert Monitoring: Async Apex Execution Limit Exceeded",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000382490&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Engagement - Smart Alert Catalog: Proactive Services for Marketing Cloud Engagement",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000382045&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Signature Success Plan",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/services/success-plans/overview/signature-success-plans",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/proactive-monitoring.md",
+      "skos:altLabel": [
+        "Salesforce Proactive Monitoring",
+        "24x7 Proactive Monitoring",
+        "Proactive Alert Monitoring",
+        "Smart Alerts",
+        "Smart Alert Catalog",
+        "ProM"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:observability"
+        },
+        {
+          "@id": "kt:signature-success-plan"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:event-monitoring"
+        },
+        {
+          "@id": "kt:scale-center"
+        },
+        {
+          "@id": "kt:daily-asynchronous-apex-execution-limit"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:signature-success-plan"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:trust-and-status-site"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:concurrent-long-running-apex-limit"
+        }
+      ]
+    },
+    {
       "@id": "kt:push-upgrades",
       "@type": "kto:Feature",
       "skos:prefLabel": "Push Upgrades",
