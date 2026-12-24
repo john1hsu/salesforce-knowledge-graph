@@ -75490,6 +75490,80 @@
       ]
     },
     {
+      "@id": "kt:api-usage-notifications",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "API Usage Notifications",
+      "skos:definition": "A Setup feature that emails a chosen Salesforce user when the org's API requests exceed a set percentage of the daily API request allocation within a chosen interval of hours, giving admins early warning before integrations hit the limit.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create an API Usage Notification",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.monitor_rate_limit_edit.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Request Limits and Allocations (Salesforce Developer Limits and Allocations Quick Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Limits and Monitoring Your API Usage",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/11/api-limits-and-monitoring-your-api-usage",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Learn About Daily Rate Limits (App Development Without Limits)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-rate",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/api-usage-notifications.md",
+      "skos:altLabel": [
+        "API usage notification",
+        "API usage alert",
+        "API rate limit notification"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:api-throttling-and-rate-limiting"
+        },
+        {
+          "@id": "kt:system-overview-page"
+        },
+        {
+          "@id": "kt:orglimits-class"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:rest-api-limits-resource"
+        },
+        {
+          "@id": "kt:api-total-usage-event-type"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ]
+    },
+    {
       "@id": "kt:api-visualizer",
       "@type": "kto:Tool",
       "skos:prefLabel": "API Visualizer",
