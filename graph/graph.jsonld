@@ -84658,6 +84658,81 @@
       ]
     },
     {
+      "@id": "kt:sforce-call-options-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sforce-Call-Options Header",
+      "skos:definition": "The request header (Sforce-Call-Options in REST and Bulk API 2.0, CallOptions in the Partner WSDL of SOAP API) that lets an integration name itself with a client string, which then shows up in log files such as API Total Usage, and set a defaultNamespace so unqualified managed-package field names resolve to that namespace.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Call Options Header (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-calloptions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CallOptions (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_calloptions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sforce Call Options Header (Bulk API 2.0 and Bulk API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/bulk-api-2-0-headers-sforce-call-options.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Total Usage (EventLogFile Supported Event Types, Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/eventlogfile-supported-event-types/object-eventlogfile-apitotalusage.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/sforce-call-options-header.md",
+      "skos:altLabel": [
+        "Call Options Header",
+        "CallOptions header",
+        "CallOptions SOAP header",
+        "Sforce-Call-Options",
+        "client ID header",
+        "defaultNamespace header"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-total-usage-event-type"
+        },
+        {
+          "@id": "kt:namespace-registry"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:bulk-api-2"
+        }
+      ]
+    },
+    {
       "@id": "kt:shared-integration-user",
       "@type": "kto:AntiPattern",
       "skos:prefLabel": "Shared Integration User",

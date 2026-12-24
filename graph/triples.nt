@@ -28959,6 +28959,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sfcc-ci> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#replacedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-cli> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sfcc-ci> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "deprecated" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sfcc-ci> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://purl.org/dc/terms/created> "2026-12-24" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2000/01/rdf-schema#label> "Sforce-Call-Options Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Call Options Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "CallOptions SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "CallOptions header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Sforce-Call-Options" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "client ID header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "defaultNamespace header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-monitoring-and-alerting> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#definition> "The request header (Sforce-Call-Options in REST and Bulk API 2.0, CallOptions in the Partner WSDL of SOAP API) that lets an integration name itself with a client string, which then shows up in log files such as API Total Usage, and set a defaultNamespace so unqualified managed-package field names resolve to that namespace." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sforce-Call-Options Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-total-usage-event-type> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/namespace-registry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/second-generation-managed-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shadow-dom> <http://purl.org/dc/terms/created> "2026-12-14" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shadow-dom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shadow-dom> <http://www.w3.org/2000/01/rdf-schema#label> "Shadow DOM" .
@@ -58917,6 +58943,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sfcc-ci/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sfcc-ci/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sfcc-ci/s6> <https://schema.org/url> "https://www.npmjs.com/package/sfcc-ci" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> <http://purl.org/dc/terms/title> "Call Options Header (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-calloptions.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s2> <http://purl.org/dc/terms/title> "CallOptions (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_calloptions.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s3> <http://purl.org/dc/terms/title> "Sforce Call Options Header (Bulk API 2.0 and Bulk API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-asynch/guide/bulk-api-2-0-headers-sforce-call-options.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <http://purl.org/dc/terms/title> "API Total Usage (EventLogFile Supported Event Types, Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/eventlogfile-supported-event-types/object-eventlogfile-apitotalusage.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shadow-dom/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shadow-dom/s1> <http://purl.org/dc/terms/title> "Lightning Web Components Developer Guide: Shadow DOM" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shadow-dom/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
