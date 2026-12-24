@@ -22,10 +22,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
+| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:tableau-unified-access-tokens` | `kt:tableau-connected-apps` |
 | `kt:document-checklist-items` | `kt:action-plans` |
@@ -55,6 +55,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:proactive-monitoring` | `kt:signature-success-plan` |
 | `kt:salesforce-success-plans` | `kt:signature-success-plan` |
+| `kt:parallel-subscriptions` | `kt:event-ordering-and-duplicate-delivery` |
 | `kt:cross-cloud-integration` | `kt:salesforce-solution-kits` |
 | `kt:tableau-blueprint` | `kt:tableau-architect-certification` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |

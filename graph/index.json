@@ -10348,6 +10348,31 @@
     ]
   },
   {
+    "id": "kt:event-ordering-and-duplicate-delivery",
+    "title": "Event Ordering and Duplicate Delivery",
+    "aliases": [
+      "event delivery order",
+      "event ordering guarantees",
+      "at-least-once event delivery",
+      "duplicate platform events",
+      "event bus delivery semantics"
+    ],
+    "type": "Concept",
+    "domain": "integration",
+    "file": "articles/integration/event-ordering-and-duplicate-delivery.md",
+    "created": "2026-12-24",
+    "release": "Winter '27",
+    "status": "concept",
+    "source_urls": [
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_considerations.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_order_events.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_subscribe_delivery.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_event_fields_header.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_refire.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_compare_checkpoint_retryable.htm"
+    ]
+  },
+  {
     "id": "kt:event-relay",
     "title": "Event Relay",
     "aliases": [

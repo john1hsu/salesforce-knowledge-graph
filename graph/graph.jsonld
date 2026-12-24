@@ -77742,6 +77742,105 @@
       ]
     },
     {
+      "@id": "kt:event-ordering-and-duplicate-delivery",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Event Ordering and Duplicate Delivery",
+      "skos:definition": "The delivery guarantees of the Salesforce event bus: events reach a subscriber in replay ID order, change events follow commit order, but delivery is at-least-once, so duplicates can occur, and parallel subscriptions or trigger retries change what order and how many times a subscriber sees each event.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Considerations for Defining and Publishing Platform Events (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_considerations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Order of Events in Parallel Subscriptions (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_order_events.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Change Event Storage and Delivery (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_subscribe_delivery.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ChangeEventHeader Fields (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_event_fields_header.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Retry Event Triggers with EventBus.RetryableException (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_apex_refire.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Comparing setResumeCheckpoint() and EventBus.RetryableException (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_compare_checkpoint_retryable.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/event-ordering-and-duplicate-delivery.md",
+      "skos:altLabel": [
+        "event delivery order",
+        "event ordering guarantees",
+        "at-least-once event delivery",
+        "duplicate platform events",
+        "event bus delivery semantics"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:event-retention-and-replay"
+        },
+        {
+          "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:pub-sub-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:event-retention-and-replay"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:parallel-subscriptions"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:idempotent-integration-design"
+        }
+      ]
+    },
+    {
       "@id": "kt:event-relay",
       "@type": "kto:Feature",
       "skos:prefLabel": "Event Relay",
