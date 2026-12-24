@@ -77402,6 +77402,104 @@
       ]
     },
     {
+      "@id": "kt:cross-cloud-integration",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Cross-Cloud Integration",
+      "skos:definition": "The architecture work of connecting Salesforce's own clouds that run on separate stacks, such as the core platform (Sales and Service Cloud, Experience Cloud), B2C Commerce, Marketing Cloud Engagement and Data 360, so they share customers, orders and engagement data through connectors and APIs, with a clear system of record for each kind of data.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Deliver Connected Customer Experiences with Solution Kits (Salesforce Solution Kits: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-solution-kits-quick-look/c360-sk1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Customer 360 Marketing System Landscape (Reference Diagrams)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/reference-diagrams/guide/data-360-marketing.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Keep Shoppers Informed and Engaged with Transactional Emails",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/customer-engagement-solutions-for-b2c-commerce/keep-shoppers-informed-and-engaged-with-transactional-emails",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enable Unified Customer Identity (Cross-Cloud Customer Identity and Data Management for Salesforce B2C Commerce)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/customer-identity-and-data-management-for-b2c-commerce/enable-unified-customer-identity",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Stand-Up an Order Cancellation Capability With Commerce and Service Clouds",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/commerce-and-service-clouds-order-cancel-solution-kit/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Connect B2C Commerce, Commerce Cloud, and Service Cloud (Salesforce Order Management)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/om-salesforce-order-management/om-connect-b2c-commerce-service-cloud",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/cross-cloud-integration.md",
+      "skos:altLabel": [
+        "multi-cloud integration",
+        "multicloud Salesforce implementation",
+        "cross-cloud solution",
+        "connecting Salesforce clouds"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:customer-360"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-solution-kits"
+        },
+        {
+          "@id": "kt:marketing-cloud-connect"
+        },
+        {
+          "@id": "kt:salesforce-order-management"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:b2c-commerce"
+        },
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:experience-cloud-identity"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:open-commerce-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-integration",
       "@type": "kto:Concept",
       "skos:prefLabel": "Data Integration",
