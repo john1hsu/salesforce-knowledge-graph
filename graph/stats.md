@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1225**
 - Frontier nodes (referenced, unwritten): **68**
-- Edges: **11601**
+- Edges: **11602**
 - Citations: **6649**
 
 - Weakly connected components: **1**

@@ -54,6 +54,7 @@ sources:
     type: official-docs
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-24
 ---
 
 # DoD Cloud Computing Security Requirements Guide

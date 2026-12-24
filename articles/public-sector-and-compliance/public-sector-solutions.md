@@ -16,6 +16,7 @@ relations:
   - {predicate: dependsOn, object: kt:omnistudio}
   - {predicate: integratesWith, object: kt:agentforce}
   - {predicate: configuredVia, object: kt:business-rules-engine}
+  - {predicate: coveredBy, object: kt:public-sector-solutions-consultant-certification}
 sources:
   - id: s1
     title: "Explore the Components of Public Sector Solutions"
@@ -54,6 +55,7 @@ sources:
     type: official-docs
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2026-12-24
 ---
 
 # Public Sector Solutions
