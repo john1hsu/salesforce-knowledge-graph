@@ -75777,6 +75777,95 @@
       ]
     },
     {
+      "@id": "kt:call-center-definition-file",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Call Center Definition File",
+      "skos:definition": "The XML file that defines a Salesforce Call Center for a particular CTI softphone: its callCenter, section and item elements carry required settings such as the internal name, adapter URL and softphone size. It is imported in Setup and, like Open CTI itself, is deprecated and retires in February 2028 in favour of Salesforce Voice.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Call Center Definition Files (Open CTI Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Call Center Definition File Format (Open CTI Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-xml.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Required Call Center Elements and Attributes (Open CTI Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-required.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Specify Values for item Elements (Open CTI Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-item.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sample Call Center Definition File (Open CTI Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-sample.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Open CTI for Crisis Support Center Management (Health Cloud Administration)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.health_cloud.meta/null/admin_crisis_center_configure_open_cti.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/call-center-definition-file.md",
+      "skos:altLabel": [
+        "call center definition",
+        "CTI call center definition file",
+        "call center XML file",
+        "Salesforce call center import file"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:open-cti"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:canvas-apps"
+        },
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:lightning-service-console"
+        },
+        {
+          "@id": "kt:health-cloud"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:open-cti"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:salesforce-voice"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:canvas-apps"
+        }
+      ]
+    },
+    {
       "@id": "kt:callout-timeout-handling",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Callout Timeout Handling",

@@ -4774,6 +4774,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/streaming-insights> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/calculated-insights> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://purl.org/dc/terms/created> "2026-12-24" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2000/01/rdf-schema#label> "Call Center Definition File" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#altLabel> "CTI call center definition file" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce call center import file" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#altLabel> "call center XML file" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#altLabel> "call center definition" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/open-cti> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#definition> "The XML file that defines a Salesforce Call Center for a particular CTI softphone: its callCenter, section and item elements carry required settings such as the internal name, adapter URL and softphone size. It is imported in Setup and, like Open CTI itself, is deprecated and retires in February 2028 in favour of Salesforce Voice." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#prefLabel> "Call Center Definition File" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/canvas-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/health-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-service-console> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/visualforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/canvas-apps> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/open-cti> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#replacedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-voice> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "deprecated" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/call-center-definition-file> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://purl.org/dc/terms/created> "2026-12-23" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> <http://www.w3.org/2000/01/rdf-schema#label> "Callout Timeout Handling" .
@@ -34454,6 +34480,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/calculated-insights/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sf.c360_a_limits_and_guidelines_cdp.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s1> <http://purl.org/dc/terms/title> "Call Center Definition Files (Open CTI Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s2> <http://purl.org/dc/terms/title> "Call Center Definition File Format (Open CTI Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-xml.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s3> <http://purl.org/dc/terms/title> "Required Call Center Elements and Attributes (Open CTI Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-required.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s4> <http://purl.org/dc/terms/title> "Specify Values for item Elements (Open CTI Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-item.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s5> <http://purl.org/dc/terms/title> "Sample Call Center Definition File (Open CTI Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/service/api-cti/guide/sforce-api-cti-call-def-file-sample.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s6> <http://purl.org/dc/terms/title> "Configure Open CTI for Crisis Support Center Management (Health Cloud Administration)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/call-center-definition-file/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.health_cloud.meta/null/admin_crisis_center_configure_open_cti.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> <http://purl.org/dc/terms/title> "Callout Limits and Limitations (Apex Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/callout-timeout-handling/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
