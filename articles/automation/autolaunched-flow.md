@@ -17,6 +17,7 @@ relations:
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: consumedBy, object: kt:agentforce}
   - {predicate: queriedWith, object: kt:invocable-actions-api}
+  - {predicate: coveredBy, object: kt:platform-administrator-certification}
 sources:
   - id: s1
     title: "Autolaunched and Scheduled Flows: Get Started with Autolaunched Flows"
@@ -49,6 +50,7 @@ sources:
     type: official-blog
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2026-12-24
 ---
 
 # Autolaunched Flow

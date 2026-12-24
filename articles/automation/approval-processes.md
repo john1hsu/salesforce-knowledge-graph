@@ -17,6 +17,8 @@ relations:
   - {predicate: alternativeTo, object: kt:flow-orchestrator}
   - {predicate: hasPart, object: kt:orchestration-work-guide}
   - {predicate: governedBy, object: kt:governor-limits}
+  - {predicate: coveredBy, object: kt:platform-administrator-certification}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
 sources:
   - id: s1
     title: "Guide to Salesforce Record Approval Processes"
@@ -55,6 +57,7 @@ sources:
     type: official-docs
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-24
 ---
 
 # Approval Processes
