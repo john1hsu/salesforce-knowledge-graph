@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:governor-limits]
-related: [kt:rest-api, kt:bulk-api-2, kt:composite-api, kt:connected-apps, kt:multitenancy]
+related: [kt:rest-api, kt:bulk-api-2, kt:composite-api, kt:connected-apps, kt:multitenancy, kt:api-throttling-and-rate-limiting]
 relations:
   - {predicate: contrastsWith, object: kt:platform-event-allocations}
   - {predicate: queriedWith, object: kt:rest-api}

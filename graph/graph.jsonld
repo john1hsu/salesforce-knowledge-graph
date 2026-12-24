@@ -75090,6 +75090,9 @@
         },
         {
           "@id": "kt:multitenancy"
+        },
+        {
+          "@id": "kt:api-throttling-and-rate-limiting"
         }
       ],
       "kto:contrastsWith": [
@@ -75105,6 +75108,110 @@
       "kto:coveredBy": [
         {
           "@id": "kt:integration-architect-certification"
+        }
+      ]
+    },
+    {
+      "@id": "kt:api-throttling-and-rate-limiting",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "API Throttling and Rate Limiting",
+      "skos:definition": "The design practice of controlling how fast integrations call into and out of Salesforce, by pacing and batching clients, reading usage headers, backing off on rejections and enforcing quotas or spike control at a gateway, so that traffic stays inside the org's API allocations and the capacity of the systems on either side.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "API Request Limits and Allocations (Salesforce Developer Limits and Allocations Quick Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Limits and Monitoring Your API Usage",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/11/api-limits-and-monitoring-your-api-usage",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Learn About Daily Rate Limits (App Development Without Limits)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-development-without-limits/app-development-without-limits-rate",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Rate Limiting Policy",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/mule-gateway/policies-included-rate-limiting",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Spike Control Policy",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/gateway/latest/policies-included-spike-control",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 6585: Additional HTTP Status Codes",
+          "dcterms:publisher": "IETF",
+          "schema:url": "https://datatracker.ietf.org/doc/html/rfc6585",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/integration/api-throttling-and-rate-limiting.md",
+      "skos:altLabel": [
+        "API throttling",
+        "integration throttling",
+        "client-side throttling",
+        "rate limiting for integrations",
+        "request throttling"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        },
+        {
+          "@id": "kt:composite-api"
+        },
+        {
+          "@id": "kt:bulk-api-2"
+        },
+        {
+          "@id": "kt:circuit-breaker-pattern"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:rest-api-limits-resource"
+        },
+        {
+          "@id": "kt:connected-apps"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:anypoint-api-manager"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
         }
       ]
     },
