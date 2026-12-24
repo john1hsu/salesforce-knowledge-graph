@@ -81154,6 +81154,101 @@
       ]
     },
     {
+      "@id": "kt:parallel-subscriptions",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Parallel Subscriptions for Platform Event Triggers",
+      "skos:definition": "A Platform Events feature that splits one Apex trigger's subscription to a custom high-volume platform event into up to 10 partitions that run at the same time, with events assigned to partitions by hashing a partition key; it is set up with PlatformEventSubscriberConfig in Tooling or Metadata API.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Platform Event Processing at Scale with Parallel Subscriptions for Apex Triggers (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Parallel Subscriptions for an Apex Trigger (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_task.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Parallel Subscriptions Considerations (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_considerations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Parallel Subscription Limits (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Trigger Repartitioning (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_repartition.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Parallel Subscription Configuration Examples in Tooling API and Metadata API (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_config.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/parallel-subscriptions.md",
+      "skos:altLabel": [
+        "parallel subscriptions",
+        "Apex trigger parallel subscriptions",
+        "platform event trigger partitions",
+        "Apex trigger repartitioning"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:event-ordering-and-duplicate-delivery"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:tooling-api"
+        },
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-triggers"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:rest-api-limits-resource"
+        }
+      ]
+    },
+    {
       "@id": "kt:partner-connect",
       "@type": "kto:Feature",
       "skos:prefLabel": "Partner Connect",
@@ -81491,6 +81586,9 @@
         },
         {
           "@id": "kt:platform-event-triggered-flow"
+        },
+        {
+          "@id": "kt:parallel-subscriptions"
         }
       ],
       "kto:queriedWith": [

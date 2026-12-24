@@ -21732,6 +21732,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/page-object-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/page-object-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/page-object-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://purl.org/dc/terms/created> "2026-12-24" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2000/01/rdf-schema#label> "Parallel Subscriptions for Platform Event Triggers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex trigger parallel subscriptions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex trigger repartitioning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#altLabel> "parallel subscriptions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#altLabel> "platform event trigger partitions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#definition> "A Platform Events feature that splits one Apex trigger's subscription to a custom high-volume platform event into up to 10 partitions that run at the same time, with events assigned to partitions by hashing a partition key; it is set up with PlatformEventSubscriberConfig in Tooling or Metadata API." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#prefLabel> "Parallel Subscriptions for Platform Event Triggers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-driven-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-ordering-and-duplicate-delivery> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api-limits-resource> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/partner-business-org> <http://purl.org/dc/terms/created> "2026-11-21" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/partner-business-org> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/partner-business-org> <http://www.w3.org/2000/01/rdf-schema#label> "Partner Business Org" .
@@ -22673,6 +22701,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-event-triggered-flow> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/platform-events/s1> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/platform-events/s2> .
@@ -51470,6 +51499,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/page-object-pattern/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/page-object-pattern/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/page-object-pattern/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/utam/guide/page-objects.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s1> <http://purl.org/dc/terms/title> "Platform Event Processing at Scale with Parallel Subscriptions for Apex Triggers (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s2> <http://purl.org/dc/terms/title> "Configure Parallel Subscriptions for an Apex Trigger (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_task.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s3> <http://purl.org/dc/terms/title> "Parallel Subscriptions Considerations (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_considerations.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s4> <http://purl.org/dc/terms/title> "Parallel Subscription Limits (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_limits.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s5> <http://purl.org/dc/terms/title> "Apex Trigger Repartitioning (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_repartition.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s6> <http://purl.org/dc/terms/title> "Parallel Subscription Configuration Examples in Tooling API and Metadata API (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/parallel-subscriptions/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_ps_config.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/partner-business-org/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/partner-business-org/s1> <http://purl.org/dc/terms/title> "Salesforce Partner Business Org (ISVforce Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/partner-business-org/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
