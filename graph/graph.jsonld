@@ -76228,6 +76228,105 @@
       ]
     },
     {
+      "@id": "kt:cloud-to-ground-integration",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Cloud-to-Ground Integration",
+      "skos:definition": "The set of network and middleware patterns for connecting Salesforce, a public multitenant cloud, with systems that run on premises behind a corporate firewall, covering both Salesforce-originated (cloud-to-ground) and on-premises-originated (ground-to-cloud) traffic.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-24",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Integration Architecture for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/developer-relations/2014/11/salesforce-integration-architecture",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Core Services - IP Addresses and Domains to Allow",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000003652",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Discover Private Connect with AWS (Private Connect with AWS Integration)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/private-connect-for-aws/discover-private-connect-with-aws",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Establish private connectivity between Salesforce and your on-premises network using AWS Direct Connect",
+          "dcterms:publisher": "Amazon Web Services (Networking & Content Delivery Blog)",
+          "schema:url": "https://aws.amazon.com/blogs/networking-and-content-delivery/establish-private-connectivity-between-salesforce-and-your-on-premises-network-using-aws-direct-connect",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Deployment Options",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/runtime-manager/deployment-strategies",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Runtime Manager Agent",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/runtime-manager/runtime-manager-agent",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/cloud-to-ground-integration.md",
+      "skos:altLabel": [
+        "cloud to ground",
+        "ground-to-cloud integration",
+        "on-premises integration with Salesforce",
+        "hybrid cloud integration",
+        "integrating Salesforce with systems behind a firewall"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:middleware-selection"
+        },
+        {
+          "@id": "kt:remote-call-in"
+        },
+        {
+          "@id": "kt:named-credentials"
+        },
+        {
+          "@id": "kt:salesforce-connect"
+        },
+        {
+          "@id": "kt:hyperforce"
+        },
+        {
+          "@id": "kt:runtime-fabric"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:mutual-tls-authentication"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:salesforce-private-connect"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:aws-direct-connect"
+        },
+        {
+          "@id": "kt:runtime-manager-agent"
+        }
+      ]
+    },
+    {
       "@id": "kt:cloudhub-2",
       "@type": "kto:Product",
       "skos:prefLabel": "CloudHub 2.0",
