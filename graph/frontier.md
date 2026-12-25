@@ -66,6 +66,5 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:configurable-self-registration` | `kt:contactless-users` |
 | `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:action-launcher` | `kt:service-process-studio` |
-| `kt:chatter` | `kt:post-to-chatter-action` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:radio-buttons-screen-component` | `kt:visual-picker-screen-component` |

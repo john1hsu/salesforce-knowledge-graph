@@ -87209,6 +87209,97 @@
       ]
     },
     {
+      "@id": "kt:chatter",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Chatter",
+      "skos:definition": "Salesforce's built-in enterprise collaboration layer: user profiles, record and group feeds, posts, comments, mentions, topics and feed tracking of field changes, all filtered by the org's record access; turned off by default in orgs created from Summer '26 onward.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Chatter",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=experience.collab_setting_up.htm&amp=&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "General Chatter Allocations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.collab_chatter_allocations.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Chatter Groups",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=experience.collab_group_about.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Chatter Post Visibility",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=collab_post_visibility.htm&type=0",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Customize Chatter Feed Tracking",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=experience.collab_feed_tracking.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Connect REST API Developer Guide: What Is Connect REST API?",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/connect-rest-api/guide/intro_what_is_chatter_connect.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/chatter.md",
+      "skos:altLabel": [
+        "Salesforce Chatter",
+        "Chatter feeds",
+        "Chatter groups",
+        "Chatter feed tracking",
+        "Chatter REST API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-platform"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-files"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:field-history-tracking"
+        },
+        {
+          "@id": "kt:slack-platform"
+        },
+        {
+          "@id": "kt:post-to-chatter-action"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:connect-api"
+        },
+        {
+          "@id": "kt:post-to-chatter-action"
+        }
+      ]
+    },
+    {
       "@id": "kt:cloud-computing",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Cloud Computing",
