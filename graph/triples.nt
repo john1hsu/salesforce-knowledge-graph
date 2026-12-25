@@ -29213,6 +29213,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sfcc-ci> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#replacedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-cli> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sfcc-ci> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "deprecated" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sfcc-ci> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://purl.org/dc/terms/created> "2026-12-25" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2000/01/rdf-schema#label> "Sforce-Auto-Assign Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Assignment Rule Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#altLabel> "AssignmentRuleHeader SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#altLabel> "AssignmentRuleHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Sforce-Auto-Assign" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#altLabel> "auto-assign header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/assignment-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#definition> "The request header (Sforce-Auto-Assign in REST API, AssignmentRuleHeader in SOAP API) that controls whether assignment rules run when an API call creates or updates Cases, Leads or Accounts. In REST it defaults to TRUE when omitted, so integrations that should not reassign owners must send Sforce-Auto-Assign: FALSE." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sforce-Auto-Assign Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-territory-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://purl.org/dc/terms/created> "2026-12-24" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <http://www.w3.org/2000/01/rdf-schema#label> "Sforce-Call-Options Header" .
@@ -59493,6 +59520,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sfcc-ci/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sfcc-ci/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sfcc-ci/s6> <https://schema.org/url> "https://www.npmjs.com/package/sfcc-ci" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s1> <http://purl.org/dc/terms/title> "Assignment Rule Header (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-autoassign.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s2> <http://purl.org/dc/terms/title> "AssignmentRuleHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_assignmentruleheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s3> <http://purl.org/dc/terms/title> "Assignment rules are firing unexpectedly (Salesforce Help knowledge article)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s3> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000390059&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s4> <http://purl.org/dc/terms/title> "Salesforce Case Assignment Rule Triggers Unexpectedly via REST API Even When Deactivated or Deleted (Salesforce Help knowledge article)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s4> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000395506&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s5> <http://purl.org/dc/terms/title> "DMLOptions Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-auto-assign-header/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-database-dmloptions.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> <http://purl.org/dc/terms/title> "Call Options Header (REST API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

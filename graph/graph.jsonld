@@ -85465,6 +85465,89 @@
       ]
     },
     {
+      "@id": "kt:sforce-auto-assign-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sforce-Auto-Assign Header",
+      "skos:definition": "The request header (Sforce-Auto-Assign in REST API, AssignmentRuleHeader in SOAP API) that controls whether assignment rules run when an API call creates or updates Cases, Leads or Accounts. In REST it defaults to TRUE when omitted, so integrations that should not reassign owners must send Sforce-Auto-Assign: FALSE.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Assignment Rule Header (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-autoassign.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AssignmentRuleHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_assignmentruleheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Assignment rules are firing unexpectedly (Salesforce Help knowledge article)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000390059&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Case Assignment Rule Triggers Unexpectedly via REST API Even When Deactivated or Deleted (Salesforce Help knowledge article)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000395506&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DMLOptions Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/apex-ref/references/apex-ref/apex-methods-system-database-dmloptions.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/sforce-auto-assign-header.md",
+      "skos:altLabel": [
+        "Assignment Rule Header",
+        "AssignmentRuleHeader",
+        "AssignmentRuleHeader SOAP header",
+        "Sforce-Auto-Assign",
+        "auto-assign header"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:assignment-rules"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sforce-call-options-header"
+        },
+        {
+          "@id": "kt:allornone-header"
+        },
+        {
+          "@id": "kt:case-object"
+        },
+        {
+          "@id": "kt:lead-object"
+        },
+        {
+          "@id": "kt:enterprise-territory-management"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:sforce-call-options-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sforce-Call-Options Header",
