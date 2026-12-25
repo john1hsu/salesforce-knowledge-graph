@@ -35376,6 +35376,94 @@
       ]
     },
     {
+      "@id": "kt:tableau-cloud-manager",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Tableau Cloud Manager",
+      "skos:definition": "The tenant-level administration console and REST API for Tableau Cloud, where cloud administrators create and delete sites, manage users and site roles across sites, cap license use per site and configure tenant-wide authentication such as unified access tokens, above the per-site settings that site administrators own.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Use Tableau Cloud Manager",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/cloud_manager_intro.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Cloud Administrator Role and Tasks",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-gb/cloud_manager_admin.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Users With Tableau Cloud Manager",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/cloud_manager_users.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Site Role Limits",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-us/cloud_manager_site_role_limit.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Add, Rename, Delete or Activate Sites",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/online/en-gb/cloud_manager_sites.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tableau Cloud Manager REST API: Authentication",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/api/cloud-manager/en-us/docs/authentication.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-cloud-manager.md",
+      "skos:altLabel": [
+        "TCM",
+        "Tableau Cloud Manager REST API",
+        "Tableau Cloud tenant administration",
+        "cloud administrator console"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-connected-apps"
+        },
+        {
+          "@id": "kt:tableau-blueprint"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:tableau-unified-access-tokens"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:tableau-rest-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-connected-apps",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Connected Apps",
