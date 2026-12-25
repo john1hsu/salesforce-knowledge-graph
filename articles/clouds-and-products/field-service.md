@@ -12,6 +12,7 @@ status: current
 broader: [kt:salesforce-platform]
 related: [kt:service-cloud, kt:entitlement-management, kt:omni-channel, kt:my-domain]
 relations:
+  - {predicate: coveredBy, object: kt:field-service-consultant-certification}
   - {predicate: hasPart, object: kt:work-orders}
   - {predicate: hasPart, object: kt:service-appointments}
   - {predicate: hasPart, object: kt:field-service-scheduling-policies}
@@ -56,6 +57,7 @@ sources:
     type: official-learning
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-25
 ---
 
 # Field Service

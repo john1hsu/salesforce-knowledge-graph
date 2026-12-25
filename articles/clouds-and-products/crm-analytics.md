@@ -13,6 +13,7 @@ status: current
 broader: [kt:salesforce-analytics]
 related: [kt:event-monitoring, kt:sales-cloud, kt:service-cloud, kt:salesforce-sharing-model, kt:experience-cloud]
 relations:
+  - {predicate: coveredBy, object: kt:crm-analytics-and-einstein-discovery-consultant-certification}
   - {predicate: hasPart, object: kt:einstein-discovery}
   - {predicate: queriedWith, object: kt:saql}
   - {predicate: alternativeTo, object: kt:tableau}
@@ -56,6 +57,7 @@ sources:
     type: community
     accessed: 2026-11-07
 created: 2026-11-07
+exam_checked: 2026-12-25
 ---
 
 # CRM Analytics

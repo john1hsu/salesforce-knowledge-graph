@@ -13,6 +13,7 @@ status: current
 broader: [kt:salesforce-marketing-solutions]
 related: [kt:sales-cloud, kt:service-cloud, kt:data-cloud, kt:marketing-cloud-account-engagement]
 relations:
+  - {predicate: coveredBy, object: kt:marketing-cloud-engagement-consultant-certification}
   - {predicate: hasPart, object: kt:journey-builder}
   - {predicate: hasPart, object: kt:automation-studio}
   - {predicate: hasPart, object: kt:contact-builder}
@@ -62,6 +63,7 @@ sources:
     type: official-learning
     accessed: 2026-11-03
 created: 2026-11-03
+exam_checked: 2026-12-25
 ---
 
 # Marketing Cloud Engagement

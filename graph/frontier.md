@@ -7,6 +7,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
+| `kt:field-service-consultant-certification` | `kt:field-service` |
+| `kt:crm-analytics-and-einstein-discovery-consultant-certification` | `kt:crm-analytics` |
+| `kt:marketing-cloud-engagement-consultant-certification` | `kt:marketing-cloud-engagement` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |

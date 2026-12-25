@@ -51,6 +51,7 @@ sources:
     type: news
     accessed: 2026-11-04
 created: 2026-11-04
+exam_checked: 2026-12-25
 ---
 
 # Tableau
