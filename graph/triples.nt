@@ -29134,6 +29134,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://purl.org/dc/terms/created> "2026-12-25" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2000/01/rdf-schema#label> "Sforce-Limit-Info Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Limit Info Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#altLabel> "LimitInfo SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#altLabel> "LimitInfoHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Sforce-Limit-Info" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#altLabel> "api-usage response header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-monitoring-and-alerting> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#definition> "The response header (Sforce-Limit-Info in REST API, LimitInfoHeader in SOAP API) that Salesforce returns with API calls to report how many API requests the org has used against its daily API request limit, letting an integration watch its consumption on every call without spending an extra request." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sforce-Limit-Info Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-throttling-and-rate-limiting> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-usage-notifications> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api-limits-resource> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/system-overview-page> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://purl.org/dc/terms/created> "2026-12-25" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2000/01/rdf-schema#label> "Sforce-Query-Options Header" .
@@ -59287,6 +59313,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/eventlogfile-supported-event-types/object-eventlogfile-apitotalusage.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s1> <http://purl.org/dc/terms/title> "Limit Info Header (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-api-usage.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s2> <http://purl.org/dc/terms/title> "LimitInfoHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_limitinfo.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog (Jeremy Westerman)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> <http://purl.org/dc/terms/title> "API Limits and Monitoring Your API Usage" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/11/api-limits-and-monitoring-your-api-usage" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://purl.org/dc/terms/title> "Query Options Header (REST API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

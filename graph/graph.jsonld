@@ -85208,6 +85208,82 @@
       ]
     },
     {
+      "@id": "kt:sforce-limit-info-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sforce-Limit-Info Header",
+      "skos:definition": "The response header (Sforce-Limit-Info in REST API, LimitInfoHeader in SOAP API) that Salesforce returns with API calls to report how many API requests the org has used against its daily API request limit, letting an integration watch its consumption on every call without spending an extra request.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Limit Info Header (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-api-usage.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "LimitInfoHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_limitinfo.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Limits and Monitoring Your API Usage",
+          "dcterms:publisher": "Salesforce Developers Blog (Jeremy Westerman)",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/11/api-limits-and-monitoring-your-api-usage",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/sforce-limit-info-header.md",
+      "skos:altLabel": [
+        "Limit Info Header",
+        "LimitInfoHeader",
+        "Sforce-Limit-Info",
+        "LimitInfo SOAP header",
+        "api-usage response header"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:rest-api-limits-resource"
+        },
+        {
+          "@id": "kt:api-usage-notifications"
+        },
+        {
+          "@id": "kt:system-overview-page"
+        },
+        {
+          "@id": "kt:api-throttling-and-rate-limiting"
+        },
+        {
+          "@id": "kt:sforce-call-options-header"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:sforce-query-options-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sforce-Query-Options Header",
