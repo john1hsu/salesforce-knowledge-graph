@@ -7,7 +7,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
-| `kt:field-service-consultant-certification` | `kt:field-service` |
 | `kt:crm-analytics-and-einstein-discovery-consultant-certification` | `kt:crm-analytics` |
 | `kt:marketing-cloud-engagement-consultant-certification` | `kt:marketing-cloud-engagement` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
@@ -31,11 +30,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:service-territories` | `kt:operating-hours` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
-| `kt:service-territories` | `kt:operating-hours` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |

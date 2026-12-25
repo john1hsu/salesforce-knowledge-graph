@@ -2825,6 +2825,103 @@
       ]
     },
     {
+      "@id": "kt:field-service-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Agentforce Field Service and Operations Consultant Certification",
+      "skos:definition": "Salesforce's consultant-level credential for designing and configuring Field Service (now marketed as Field Service and Operations), published on Trailhead as the Salesforce Certified Agentforce Field Service and Operations Consultant; Trailhead lists the Agentforce Service Consultant and Platform Administrator credentials as its prerequisites.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Agentforce Field Service and Operations Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/agffieldserviceandoperationsconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Certification - Field Service Consultant (legacy fieldserviceconsultant URL)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/fieldserviceconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Consultant Certifications (overview)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/credentials/consultantoverview/",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Field Service and Operations: Overview and Key Roles (Field Service Basics module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/content/learn/modules/field_service_basics/field_service_basics_intro",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Field Service Core Data Model (Field Service Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/field-service-dev/guide/fsl-dev-soap-core.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Field Service and Operations (product page)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/ap/products/service-cloud/field-service-lightning/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/field-service-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Agentforce Field Service and Operations Consultant",
+        "Field Service Consultant Certification",
+        "Salesforce Certified Field Service Consultant",
+        "Field Service Lightning Consultant certification",
+        "FS-Con-101"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        },
+        {
+          "@id": "kt:field-service"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:service-cloud-consultant-certification"
+        },
+        {
+          "@id": "kt:work-orders"
+        },
+        {
+          "@id": "kt:service-appointments"
+        },
+        {
+          "@id": "kt:dispatcher-console"
+        },
+        {
+          "@id": "kt:field-service-mobile-app"
+        },
+        {
+          "@id": "kt:field-service-scheduling-policies"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:service-cloud-consultant-certification"
+        },
+        {
+          "@id": "kt:platform-administrator-certification"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:service-cloud-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:fit-gap-analysis",
       "@type": "kto:Concept",
       "skos:prefLabel": "Fit-Gap Analysis",
