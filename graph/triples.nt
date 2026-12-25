@@ -11483,6 +11483,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-spoofing> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-domain-verification> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://purl.org/dc/terms/created> "2026-12-25" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2000/01/rdf-schema#label> "EmailHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Database.DmlOptions.EmailHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#altLabel> "DmlOptions.EmailHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#altLabel> "EmailHeader SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#altLabel> "SOAP API EmailHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#altLabel> "emailHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#definition> "The SOAP API header (mirrored in Apex as DmlOptions.EmailHeader and in the AJAX Toolkit as emailHeader) that decides whether a create, update, upsert, delete or resetPassword call fires the automatic emails the UI would send: auto-response emails for leads and cases, emails to people outside the org, and emails to internal users." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "EmailHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/ajax-toolkit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/auto-response-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://purl.org/dc/terms/created> "2026-12-14" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-limits> <http://www.w3.org/2000/01/rdf-schema#label> "Email Limits" .
@@ -41692,6 +41718,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-domain-verification/s4> <https://schema.org/url> "https://www.salesforceben.com/salesforces-new-email-domain-verification-explained/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s1> <http://purl.org/dc/terms/title> "EmailHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_emailheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s2> <http://purl.org/dc/terms/title> "DmlOptions.EmailHeader Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_Database_EmailHeader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s3> <http://purl.org/dc/terms/title> "SOAP Header Options with the AJAX Toolkit (AJAX Toolkit Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.ajax.meta/ajax/sforce_api_ajax_headers.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> <http://purl.org/dc/terms/title> "Overview of Salesforce Email Limit Types" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-limits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

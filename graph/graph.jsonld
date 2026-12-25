@@ -79221,6 +79221,82 @@
       ]
     },
     {
+      "@id": "kt:email-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "EmailHeader",
+      "skos:definition": "The SOAP API header (mirrored in Apex as DmlOptions.EmailHeader and in the AJAX Toolkit as emailHeader) that decides whether a create, update, upsert, delete or resetPassword call fires the automatic emails the UI would send: auto-response emails for leads and cases, emails to people outside the org, and emails to internal users.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "EmailHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_emailheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DmlOptions.EmailHeader Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_Database_EmailHeader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP Header Options with the AJAX Toolkit (AJAX Toolkit Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.ajax.meta/ajax/sforce_api_ajax_headers.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/email-header.md",
+      "skos:altLabel": [
+        "EmailHeader SOAP header",
+        "SOAP API EmailHeader",
+        "DmlOptions.EmailHeader",
+        "Database.DmlOptions.EmailHeader",
+        "emailHeader"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sforce-auto-assign-header"
+        },
+        {
+          "@id": "kt:allornone-header"
+        },
+        {
+          "@id": "kt:sforce-call-options-header"
+        },
+        {
+          "@id": "kt:case-object"
+        },
+        {
+          "@id": "kt:lead-object"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:auto-response-rules"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex-dml"
+        },
+        {
+          "@id": "kt:ajax-toolkit"
+        }
+      ]
+    },
+    {
       "@id": "kt:enterprise-service-bus",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Enterprise Service Bus",
