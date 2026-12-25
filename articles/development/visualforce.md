@@ -18,6 +18,8 @@ relations:
   - {predicate: dependsOn, object: kt:salesforce-sharing-model}
   - {predicate: integratesWith, object: kt:lightning-message-service}
   - {predicate: integratesWith, object: kt:salesforce-lightning-design-system}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Visualforce Developer Guide: What is Visualforce?"
@@ -56,6 +58,7 @@ sources:
     type: official-learning
     accessed: 2026-11-12
 created: 2026-11-12
+exam_checked: 2026-12-25
 ---
 
 # Visualforce

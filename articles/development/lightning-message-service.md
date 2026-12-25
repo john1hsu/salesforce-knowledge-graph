@@ -66,6 +66,7 @@ sources:
     type: official-blog
     accessed: 2026-11-11
 created: 2026-11-11
+exam_checked: 2026-12-25
 ---
 
 # Lightning Message Service

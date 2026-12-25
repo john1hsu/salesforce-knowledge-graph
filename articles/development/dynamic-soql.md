@@ -14,6 +14,7 @@ related: [kt:soql-injection, kt:batch-apex, kt:apex-security-with-sharing, kt:ap
 relations:
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: alternativeTo, object: kt:static-soql}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Apex Developer Guide: Dynamic SOQL"
@@ -46,6 +47,7 @@ sources:
     type: official-docs
     accessed: 2026-11-15
 created: 2026-11-15
+exam_checked: 2026-12-25
 ---
 
 # Dynamic SOQL

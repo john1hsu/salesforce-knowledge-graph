@@ -17,6 +17,7 @@ relations:
   - {predicate: queriedWith, object: kt:soql}
   - {predicate: configuredVia, object: kt:metadata-api}
   - {predicate: governedBy, object: kt:governor-limits}
+  - {predicate: coveredBy, object: kt:platform-developer-ii-certification}
 sources:
   - id: s1
     title: "Custom Metadata Types: Get Started with Custom Metadata Types"
@@ -55,6 +56,7 @@ sources:
     type: official-learning
     accessed: 2026-11-04
 created: 2026-11-04
+exam_checked: 2026-12-25
 ---
 
 # Custom Metadata Types
