@@ -1783,6 +1783,72 @@
       ]
     },
     {
+      "@id": "kt:crm-analytics-and-einstein-discovery-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "CRM Analytics and Einstein Discovery Consultant Certification",
+      "skos:definition": "Salesforce's consultant credential for designing and implementing CRM Analytics (formerly Einstein Analytics and Tableau CRM) and Einstein Discovery: data layer, security, administration, dashboard design and implementation, and Discovery stories, kept current through Trailhead release maintenance modules.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified CRM Analytics and Einstein Discovery Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/crmanalyticsandeinsteindiscoveryconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Started with Salesforce CRM Analytics & Einstein Discovery Cons. Cert Prep",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/ead-pt1/ead-p1-getting-started",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certified Einstein Analytics and Discovery Consultant Exam Guide (Winter '19)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/resources2/certification-site/files/SGCertifiedEinsteinAnalyticsandDiscoveryConsultant.pdf",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Maintain Your CRM Analytics & Einstein Disc. Cons. Certification for Spring '26",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/crm-analytics-and-einstein-disc-cons-certification-maintenance-spring-26/maintain-your-crm-analytics-einstein-disc-cons-certification-for-spring-26",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/crm-analytics-and-einstein-discovery-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified CRM Analytics and Einstein Discovery Consultant",
+        "Einstein Analytics and Discovery Consultant certification",
+        "Salesforce Certified Einstein Analytics and Discovery Consultant",
+        "Tableau CRM and Einstein Discovery Consultant certification",
+        "Analytics-Con-201"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:einstein-discovery"
+        },
+        {
+          "@id": "kt:saql"
+        },
+        {
+          "@id": "kt:service-cloud-consultant-certification"
+        },
+        {
+          "@id": "kt:marketing-cloud-engagement-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:cta-review-board",
       "@type": "kto:Certification",
       "skos:prefLabel": "CTA Review Board",

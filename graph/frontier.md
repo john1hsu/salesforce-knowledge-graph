@@ -4,11 +4,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
+| `kt:marketing-cloud-engagement-consultant-certification` | `kt:crm-analytics-and-einstein-discovery-consultant-certification`, `kt:marketing-cloud-engagement` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
-| `kt:crm-analytics-and-einstein-discovery-consultant-certification` | `kt:crm-analytics` |
-| `kt:marketing-cloud-engagement-consultant-certification` | `kt:marketing-cloud-engagement` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
@@ -46,8 +45,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:tableau-services-manager` | `kt:tableau-server-administrator-certification` |
 | `kt:tableau-cloud-manager` | `kt:tableau-unified-access-tokens` |
+| `kt:tableau-services-manager` | `kt:tableau-server-administrator-certification` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:education-data-architecture` | `kt:education-cloud` |
