@@ -17,6 +17,7 @@ relations:
   - {predicate: contrastsWith, object: kt:package-dependencies}
   - {predicate: alternativeTo, object: kt:unlocked-packages}
   - {predicate: dependsOn, object: kt:namespace-registry}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "First-Generation Managed Packaging Developer Guide (PDF)"
@@ -55,6 +56,7 @@ sources:
     type: official-learning
     accessed: 2026-11-07
 created: 2026-11-07
+exam_checked: 2026-12-25
 ---
 
 # First-Generation Managed Packages

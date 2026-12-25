@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1241**
 - Frontier nodes (referenced, unwritten): **65**
-- Edges: **11756**
+- Edges: **11758**
 - Citations: **6728**
 
 - Weakly connected components: **1**
@@ -19,14 +19,14 @@
 | `kt:platform-developer-certification` | 0.0129 | yes |
 | `kt:metadata-api` | 0.0116 | yes |
 | `kt:apex-triggers` | 0.0103 | yes |
-| `kt:apex-testing` | 0.0103 | yes |
+| `kt:apex-testing` | 0.0102 | yes |
 | `kt:sandbox-types` | 0.0097 | yes |
 | `kt:application-lifecycle-management` | 0.0096 | yes |
 | `kt:agentforce` | 0.0095 | yes |
 | `kt:multitenancy` | 0.0091 | yes |
 | `kt:salesforce-sharing-model` | 0.0087 | yes |
-| `kt:salesforce-cli` | 0.0081 | yes |
 | `kt:salesforce-architect` | 0.0081 | yes |
+| `kt:salesforce-cli` | 0.0081 | yes |
 
 ## Communities (Louvain): 12
 

@@ -16,6 +16,7 @@ relations:
   - {predicate: configuredVia, object: kt:salesforce-cli}
   - {predicate: consumedBy, object: kt:continuous-integration-for-salesforce}
   - {predicate: dependsOn, object: kt:apex-stub-api}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Run Relevant Apex Tests in a Deployment (Beta)"
@@ -48,6 +49,7 @@ sources:
     type: official-docs
     accessed: 2026-12-04
 created: 2026-12-04
+exam_checked: 2026-12-25
 ---
 
 # RunRelevantTests Test Level
