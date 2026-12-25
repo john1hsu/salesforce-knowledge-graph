@@ -61,6 +61,7 @@ sources:
     type: official-blog
     accessed: 2026-11-24
 created: 2026-11-24
+exam_checked: 2026-12-25
 ---
 
 # Agentforce for Flow

@@ -17,6 +17,7 @@ relations:
   - {predicate: alternativeTo, object: kt:scheduled-apex}
   - {predicate: governedBy, object: kt:governor-limits}
   - {predicate: configuredVia, object: kt:process-automation-settings}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
 sources:
   - id: s1
     title: "Autolaunched and Scheduled Flows: Schedule a Flow"
@@ -37,6 +38,7 @@ sources:
     type: official-blog
     accessed: 2026-11-05
 created: 2026-11-05
+exam_checked: 2026-12-25
 ---
 
 # Schedule-Triggered Flow

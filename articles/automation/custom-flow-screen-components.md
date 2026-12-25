@@ -17,6 +17,7 @@ relations:
   - {predicate: integratesWith, object: kt:flow-builder}
   - {predicate: configuredVia, object: kt:custom-property-editors}
   - {predicate: dependsOn, object: kt:apex-defined-types}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
 sources:
   - id: s1
     title: "Flow Support (lightning/flowSupport)"
@@ -55,6 +56,7 @@ sources:
     type: official-docs
     accessed: 2026-11-19
 created: 2026-11-19
+exam_checked: 2026-12-25
 ---
 
 # Custom Flow Screen Components
