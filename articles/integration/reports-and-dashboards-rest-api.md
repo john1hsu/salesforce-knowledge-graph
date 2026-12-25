@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:salesforce-apis, kt:rest-api]
-related: [kt:reports-and-dashboards, kt:salesforce-analytics, kt:report-types, kt:connect-api, kt:crm-analytics, kt:asynchronous-apex]
+related: [kt:reports-and-dashboards, kt:salesforce-analytics, kt:report-types, kt:connect-api, kt:crm-analytics, kt:asynchronous-apex, kt:reports-and-dashboards-rest-api-limits]
 relations:
   - {predicate: dependsOn, object: kt:oauth-2-0}
   - {predicate: governedBy, object: kt:api-request-limits}

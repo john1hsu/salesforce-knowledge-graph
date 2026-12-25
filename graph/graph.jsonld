@@ -83613,6 +83613,105 @@
       ]
     },
     {
+      "@id": "kt:reports-and-dashboards-rest-api-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Reports and Dashboards REST API Limits",
+      "skos:definition": "The ceilings on running Salesforce reports and dashboards through the Reports and Dashboards REST API and its Apex Reports namespace: hourly and concurrent caps on synchronous and asynchronous report runs, row, column and filter caps per run, dashboard refresh quotas, a 24-hour window for async results, and Apex-only rules on triggers, batch jobs, SOQL rows and tests.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Requirements and Limitations (Salesforce Reports and Dashboards REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_analytics.meta/api_analytics/sforce_analytics_rest_api_limits_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Requirements and Limitations (Apex Developer Guide, Reports and Dashboards API via Apex)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_analytics_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Reports and Dashboards API via Apex (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_analytics_intro.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run Reports Synchronously or Asynchronously (Salesforce Reports and Dashboards REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/salesforce-analytics-rest-api/guide/sforce-analytics-rest-api-get-reportdata.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run Reports (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_analytics_run_reports.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Instances List (Salesforce Reports and Dashboards REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/analytics/salesforce-analytics-rest-api/guide/sforce-analytics-rest-api-instances-resource.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/reports-and-dashboards-rest-api-limits.md",
+      "skos:altLabel": [
+        "Reports API limits",
+        "Analytics REST API limits",
+        "report run limits",
+        "Reports and Dashboards API via Apex limits",
+        "Reports namespace limits"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:reports-and-dashboards-rest-api"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:reports-and-dashboards"
+        },
+        {
+          "@id": "kt:reporting-and-analytics-strategy"
+        },
+        {
+          "@id": "kt:soql-query-limits"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:crm-analytics-rest-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:bulk-api-allocations"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:batch-apex"
+        },
+        {
+          "@id": "kt:apex-triggers"
+        }
+      ]
+    },
+    {
       "@id": "kt:reports-and-dashboards-rest-api",
       "@type": "kto:API",
       "skos:prefLabel": "Reports and Dashboards REST API",
@@ -83693,6 +83792,9 @@
         },
         {
           "@id": "kt:asynchronous-apex"
+        },
+        {
+          "@id": "kt:reports-and-dashboards-rest-api-limits"
         }
       ],
       "kto:dependsOn": [
