@@ -56263,6 +56263,85 @@
       ]
     },
     {
+      "@id": "kt:changes-made-directly-in-production",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Changes Made Directly in Production",
+      "skos:definition": "The anti-pattern of building or editing code and metadata (fields, apps, automation, Apex) straight in the production org through Setup instead of developing in a sandbox or scratch org and deploying a tested change. It bypasses testing, lets environments drift from production and from source control, and leaves no reviewable history beyond the Setup Audit Trail. Routine administrative tasks such as managing users are the accepted exception.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Choose the Right Salesforce Org for the Right Job",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/05/choose-the-right-salesforce-org-for-the-right-job",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Keep Your Org in Tip-Top Shape with Deployment Best Practices",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2018/09/keep-your-org-in-tip-top-shape-with-deployment-best-practices",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Plan for Changes to Your Org (Org Development Model)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/org-development-model/plan-for-changes-to-your-org2",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "SetupAuditTrail (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_setupaudittrail.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/changes-made-directly-in-production.md",
+      "skos:altLabel": [
+        "developing in production",
+        "direct production changes",
+        "building in production",
+        "production hotfixes in Setup",
+        "cowboy changes in production"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:scratch-orgs"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:setup-audit-trail"
+        },
+        {
+          "@id": "kt:change-sets"
+        },
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:deployment-failures"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ]
+    },
+    {
       "@id": "kt:channel-order-app",
       "@type": "kto:Tool",
       "skos:prefLabel": "Channel Order App",
