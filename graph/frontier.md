@@ -4,36 +4,36 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:marketing-cloud-engagement-consultant-certification` | `kt:crm-analytics-and-einstein-discovery-consultant-certification`, `kt:marketing-cloud-engagement` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
+| `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
+| `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
+| `kt:marketing-cloud-next-consultant-certification` | `kt:marketing-cloud-engagement-consultant-certification` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:appexchange` | `kt:link-cartridges` |
-| `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
-| `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:document-checklist-items` | `kt:action-plans` |
-| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
-| `kt:service-territories` | `kt:operating-hours` |
+| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
+| `kt:service-territories` | `kt:operating-hours` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |

@@ -3783,6 +3783,79 @@
       ]
     },
     {
+      "@id": "kt:marketing-cloud-engagement-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Marketing Cloud Engagement Consultant Certification",
+      "skos:definition": "Salesforce's consultant credential for implementing Marketing Cloud Engagement: discovery and solution architecture, data strategy and governance, extensions and integrations, campaign and journey design, and analytics. Formerly the Marketing Cloud Consultant certification; distinct from the newer Marketing Cloud Next Consultant credential.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Marketing Cloud Engagement Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/marketingcloudengagementconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare for your Salesforce Marketing Cloud Engagement Consultant Certification",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-salesforce-marketing-cloud-engagement-consultant-certification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certified Marketing Cloud Consultant Exam Guide (Winter '19)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://developer.salesforce.com/resources2/certification-site/files/SGCertifiedMarketingCloudConsultant.pdf",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare for Your Marketing Cloud Next Consultant Certification",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/content/learn/trails/prepare-for-your-marketing-cloud-next-consultant-certification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Marketing Cloud Engagement Data Management",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/it/content/learn/modules/marketing-cloud-data-management",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/marketing-cloud-engagement-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Marketing Cloud Engagement Consultant",
+        "Salesforce Certified Marketing Cloud Consultant",
+        "Marketing Cloud Consultant certification"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        },
+        {
+          "@id": "kt:journey-builder"
+        },
+        {
+          "@id": "kt:contact-builder"
+        },
+        {
+          "@id": "kt:automation-studio"
+        },
+        {
+          "@id": "kt:marketing-cloud-sql"
+        },
+        {
+          "@id": "kt:marketing-cloud-next-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:minimum-viable-product",
       "@type": "kto:Concept",
       "skos:prefLabel": "Minimum Viable Product",
