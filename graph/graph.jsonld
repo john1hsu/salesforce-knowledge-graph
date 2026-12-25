@@ -6640,6 +6640,78 @@
       ]
     },
     {
+      "@id": "kt:tableau-server-administrator-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Tableau Server Administrator Certification",
+      "skos:definition": "The Salesforce credential for administrators who install, configure and maintain Tableau Server in a single-machine environment, aimed at people with about six months of experience; it is the administration-level counterpart to the Tableau Architect credential and is kept current through release maintenance modules on Trailhead.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Tableau Server Administrator",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/tableauserveradministrator",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Tableau Server Administrator for Winter '26 (Tableau Certification Maintenance module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/tableau-certification-maintenance-winter-26/tableau-server-administrator-for-winter-26",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Certification (Get Tableau Certified)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://www.tableau.com/certification",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tableau Services Manager Overview (Tableau Server Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/tsm_overview.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/tableau-server-administrator-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Tableau Server Administrator",
+        "Tableau Server Admin certification",
+        "Analytics-Admn-201"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        },
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-architect-certification"
+        },
+        {
+          "@id": "kt:platform-administrator-certification"
+        },
+        {
+          "@id": "kt:tableau-services-manager"
+        },
+        {
+          "@id": "kt:tableau-blueprint"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:tableau-architect-certification"
+        },
+        {
+          "@id": "kt:platform-administrator-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:technical-debt-in-salesforce",
       "@type": "kto:Concept",
       "skos:prefLabel": "Technical Debt in Salesforce",
