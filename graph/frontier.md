@@ -24,8 +24,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
-| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
+| `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
@@ -47,9 +47,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:tableau-cloud-manager` | `kt:tableau-unified-access-tokens` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
+| `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:reports-and-dashboards-rest-api-limits` | `kt:reporting-and-analytics-strategy` |
 | `kt:tableau-server-administrator-certification` | `kt:tableau-architect-certification` |
-| `kt:education-data-architecture` | `kt:education-cloud` |
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
@@ -59,7 +59,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
-| `kt:salesforce-crm-connector` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
