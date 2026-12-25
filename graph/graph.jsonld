@@ -74177,6 +74177,82 @@
       ]
     },
     {
+      "@id": "kt:allornone-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "AllOrNoneHeader",
+      "skos:definition": "The SOAP header (in SOAP API and Metadata API) that makes a multi-record call roll back every change if any record fails, instead of the default partial save; REST API offers the same behavior through the allOrNone parameter on sObject Collections and Composite requests.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "AllOrNoneHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_allornoneheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AllOrNoneHeader (SOAP Headers, Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_allornoneheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "allOrNone Parameters in Composite and Collections Requests (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_composite_allornone.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Records Using sObject Collections (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-composite-sobjects-collections-create.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/allornone-header.md",
+      "skos:altLabel": [
+        "AllOrNone Header",
+        "allOrNone header",
+        "allOrNone parameter",
+        "all-or-none API behavior"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:composite-api"
+        },
+        {
+          "@id": "kt:transaction-control"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:sforce-call-options-header"
+        },
+        {
+          "@id": "kt:apex-dml"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:amazon-appflow",
       "@type": "kto:Product",
       "skos:prefLabel": "Amazon AppFlow",

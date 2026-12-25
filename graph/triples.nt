@@ -1216,6 +1216,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ai-models> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/models-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ai-models> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ai-models> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://purl.org/dc/terms/created> "2026-12-25" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2000/01/rdf-schema#label> "AllOrNoneHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#altLabel> "AllOrNone Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#altLabel> "all-or-none API behavior" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#altLabel> "allOrNone header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#altLabel> "allOrNone parameter" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#definition> "The SOAP header (in SOAP API and Metadata API) that makes a multi-record call roll back every change if any record fails, instead of the default partial save; REST API offers the same behavior through the allOrNone parameter on sObject Collections and Composite requests." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "AllOrNoneHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/composite-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transaction-control> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-appflow> <http://purl.org/dc/terms/created> "2026-12-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-appflow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-appflow> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon AppFlow" .
@@ -31505,6 +31530,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ai-models/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ai-models/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ai-models/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/03/use-model-builder-to-integrate-databricks-models-with-salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s1> <http://purl.org/dc/terms/title> "AllOrNoneHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_allornoneheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s2> <http://purl.org/dc/terms/title> "AllOrNoneHeader (SOAP Headers, Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_allornoneheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s3> <http://purl.org/dc/terms/title> "allOrNone Parameters in Composite and Collections Requests (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_composite_allornone.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s4> <http://purl.org/dc/terms/title> "Create Records Using sObject Collections (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/allornone-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-composite-sobjects-collections-create.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-appflow/s1> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-appflow/s1> <http://purl.org/dc/terms/title> "Get Started with Amazon AppFlow (Trailhead module: Amazon AppFlow)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-appflow/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
