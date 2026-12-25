@@ -85091,6 +85091,80 @@
       ]
     },
     {
+      "@id": "kt:sforce-query-options-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sforce-Query-Options Header",
+      "skos:definition": "The request header (Sforce-Query-Options in REST API, QueryOptions in SOAP API) that sets the preferred number of records returned per batch of a SOQL query result, from a minimum of 200 to a default and maximum of 2,000, with later batches fetched through a query locator.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Query Options Header (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-queryoptions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "QueryOptions (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_queryoptions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Change the Batch Size in Queries (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/api/sforce_api_calls_soql_changing_batch_size.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Query (REST API Developer Guide reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-query.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/sforce-query-options-header.md",
+      "skos:altLabel": [
+        "Query Options Header",
+        "QueryOptions header",
+        "QueryOptions SOAP header",
+        "Sforce-Query-Options",
+        "query batch size header"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sforce-call-options-header"
+        },
+        {
+          "@id": "kt:text-and-long-text-area-fields"
+        },
+        {
+          "@id": "kt:integration-payload-size-limits"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:shared-integration-user",
       "@type": "kto:AntiPattern",
       "skos:prefLabel": "Shared Integration User",

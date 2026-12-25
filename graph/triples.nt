@@ -29072,6 +29072,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://purl.org/dc/terms/created> "2026-12-25" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2000/01/rdf-schema#label> "Sforce-Query-Options Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Query Options Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "QueryOptions SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "QueryOptions header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Sforce-Query-Options" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "query batch size header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#definition> "The request header (Sforce-Query-Options in REST API, QueryOptions in SOAP API) that sets the preferred number of records returned per batch of a SOQL query result, from a minimum of 200 to a default and maximum of 2,000, with later batches fetched through a query locator." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sforce-Query-Options Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-payload-size-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/text-and-long-text-area-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shadow-dom> <http://purl.org/dc/terms/created> "2026-12-14" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shadow-dom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/shadow-dom> <http://www.w3.org/2000/01/rdf-schema#label> "Shadow DOM" .
@@ -59140,6 +59165,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-call-options-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/eventlogfile-supported-event-types/object-eventlogfile-apitotalusage.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://purl.org/dc/terms/title> "Query Options Header (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-queryoptions.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s2> <http://purl.org/dc/terms/title> "QueryOptions (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_queryoptions.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s3> <http://purl.org/dc/terms/title> "Change the Batch Size in Queries (SOQL and SOSL Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/api/sforce_api_calls_soql_changing_batch_size.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s4> <http://purl.org/dc/terms/title> "Query (REST API Developer Guide reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-query.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shadow-dom/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shadow-dom/s1> <http://purl.org/dc/terms/title> "Lightning Web Components Developer Guide: Shadow DOM" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/shadow-dom/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
