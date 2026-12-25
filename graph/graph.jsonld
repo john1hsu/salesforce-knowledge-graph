@@ -83974,6 +83974,100 @@
       ]
     },
     {
+      "@id": "kt:query-more-results",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Query More Results",
+      "skos:definition": "The paging mechanism of Salesforce's synchronous query APIs: when a SOQL result holds more records than one batch, the response carries a query locator (nextRecordsUrl in REST API, QueryLocator in SOAP API) that the client passes to the Query More Results resource or the queryMore() call to fetch the next batch until done is true.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-25",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Query More Results (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-query-more-results.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "queryMore() (Core Calls, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-querymore.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "QueryAll More Results (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-queryall-more-results.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Execute a SOQL Query (REST API Developer Guide examples)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/dome-query.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "QueryLocator (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/object_ref/sforce_api_calls_query_querylocator.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Developer Limits and Allocations Quick Reference (PDF)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/264/latest/en-us/sfdc/pdf/salesforce_app_limits_cheatsheet.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/query-more-results.md",
+      "skos:altLabel": [
+        "queryMore()",
+        "queryMore",
+        "nextRecordsUrl",
+        "Query More Results resource",
+        "QueryAll More Results",
+        "query locator paging",
+        "QueryLocator"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:external-objects"
+        },
+        {
+          "@id": "kt:sforce-query-options-header"
+        },
+        {
+          "@id": "kt:apex-cursors"
+        },
+        {
+          "@id": "kt:soql-query-limits"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:bulk-api-2"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:remote-call-in",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Remote Call-In",

@@ -24198,6 +24198,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pwa-kit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/composable-storefront> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pwa-kit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pwa-kit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://purl.org/dc/terms/created> "2026-12-25" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2000/01/rdf-schema#label> "Query More Results" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#altLabel> "Query More Results resource" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#altLabel> "QueryAll More Results" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#altLabel> "QueryLocator" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#altLabel> "nextRecordsUrl" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#altLabel> "query locator paging" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#altLabel> "queryMore" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#altLabel> "queryMore()" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#definition> "The paging mechanism of Salesforce's synchronous query APIs: when a SOQL result holds more records than one batch, the response carries a query locator (nextRecordsUrl in REST API, QueryLocator in SOAP API) that the client passes to the Query More Results resource or the queryMore() call to fetch the next batch until done is true." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#prefLabel> "Query More Results" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-cursors> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-query-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/query-more-results> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/query-optimizer-selectivity> <http://purl.org/dc/terms/created> "2026-11-04" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/query-optimizer-selectivity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/query-optimizer-selectivity> <http://www.w3.org/2000/01/rdf-schema#label> "Query Optimizer Selectivity" .
@@ -54578,6 +54609,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pwa-kit/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pwa-kit/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pwa-kit/s5> <https://schema.org/url> "https://www.npmjs.com/package/pwa-kit-create-app" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s1> <http://purl.org/dc/terms/title> "Query More Results (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-query-more-results.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s2> <http://purl.org/dc/terms/title> "queryMore() (Core Calls, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-querymore.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s3> <http://purl.org/dc/terms/title> "QueryAll More Results (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-queryall-more-results.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s4> <http://purl.org/dc/terms/title> "Execute a SOQL Query (REST API Developer Guide examples)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/dome-query.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s5> <http://purl.org/dc/terms/title> "QueryLocator (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/object_ref/sforce_api_calls_query_querylocator.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s6> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s6> <http://purl.org/dc/terms/title> "Salesforce Developer Limits and Allocations Quick Reference (PDF)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-more-results/s6> <https://schema.org/url> "https://resources.docs.salesforce.com/264/latest/en-us/sfdc/pdf/salesforce_app_limits_cheatsheet.pdf" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-optimizer-selectivity/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-optimizer-selectivity/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Working with Very Large SOQL Queries" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/query-optimizer-selectivity/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
