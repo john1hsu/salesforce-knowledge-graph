@@ -49,6 +49,7 @@ sources:
     type: official-learning
     accessed: 2026-11-15
 created: 2026-11-15
+exam_checked: 2026-12-25
 ---
 
 # Data Loader
