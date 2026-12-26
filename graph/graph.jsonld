@@ -174,6 +174,93 @@
       ]
     },
     {
+      "@id": "kt:agentforce-nonprofit-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Agentforce Nonprofit Consultant Certification",
+      "skos:definition": "Salesforce's consultant-level credential for designing and implementing Nonprofit Cloud (marketed as Agentforce Nonprofit), published on Trailhead as the Salesforce Certified Agentforce Nonprofit Consultant, with the Platform Administrator credential as its prerequisite; distinct from the Nonprofit Success Pack Consultant credential.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Agentforce Nonprofit Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/credentials/agfnonprofitconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Certification - Nonprofit Cloud Consultant (legacy nonprofitcloudconsultantnpc URL)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/credentials/nonprofitcloudconsultantnpc",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare for Your Agentforce Nonprofit Consultant Certification (trailmix)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-nonprofit-cloud-consultant-npc-cred",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Introduction to Salesforce for Nonprofits and CRM Benefits (Nonprofit Cloud Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/nonprofit-cloud-basics/learn-about-salesforceorg-nonprofit-cloud",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Nonprofit Cloud for Programs: Plan, Track, Deliver",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/nonprofit-cloud-for-programs-quick-look/meet-nonprofit-cloud-for-programs",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Nonprofit Cloud (product page)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/nonprofit/cloud/",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/agentforce-nonprofit-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Agentforce Nonprofit Consultant",
+        "Nonprofit Cloud Consultant certification",
+        "Salesforce Certified Nonprofit Cloud Consultant (NPC)",
+        "NP-Con-102"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        },
+        {
+          "@id": "kt:agentforce-nonprofit"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:nonprofit-success-pack-consultant-certification"
+        },
+        {
+          "@id": "kt:nonprofit-success-pack"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:platform-administrator-certification"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:nonprofit-success-pack-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:agile-delivery",
       "@type": "kto:Concept",
       "skos:prefLabel": "Agile Delivery",
