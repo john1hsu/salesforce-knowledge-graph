@@ -44615,6 +44615,100 @@
       ]
     },
     {
+      "@id": "kt:recently-viewed-records",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Recently Viewed Records",
+      "skos:definition": "The per-user record of what each person has recently opened or touched: the RecentlyViewed object, the LastViewedDate and LastReferencedDate system fields, the Recently Viewed landing summary and list view, and the REST resources that read it. Data is capped at about 200 records and 200 list views and kept for 90 days.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RecentlyViewed (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_recentlyviewed.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "System Fields (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/guide/system-fields.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FOR VIEW and FOR REFERENCE (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-select-for-view-for-reference.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Recently Viewed Items (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-recent-items.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "sObject Relevant Items (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_relevant_items.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Work with List Views (Lightning Experience for Salesforce Classic Users)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lightning-experience-for-salesforce-classic-users/work-with-list-views",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "RecentlyViewed (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-recentlyviewed.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/recently-viewed-records.md",
+      "skos:altLabel": [
+        "RecentlyViewed object",
+        "RecentlyViewed",
+        "Recent Items",
+        "LastViewedDate",
+        "LastReferencedDate"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mru-header"
+        },
+        {
+          "@id": "kt:list-views"
+        },
+        {
+          "@id": "kt:standard-fields"
+        },
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ]
+    },
+    {
       "@id": "kt:record-id-formats",
       "@type": "kto:Concept",
       "skos:prefLabel": "Record ID Formats",
