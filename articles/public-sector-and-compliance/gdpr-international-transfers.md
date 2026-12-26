@@ -9,6 +9,7 @@ summary: >-
   to a third country or international organisation, which is lawful only under an adequacy decision, an appropriate
   safeguard such as standard contractual clauses or binding corporate rules, or a narrow derogation.
 release: "Winter '27"
+exam_checked: 2026-12-26
 status: concept
 broader: [kt:security-compliance-frameworks, kt:data-governance]
 related: [kt:general-data-protection-regulation, kt:data-sovereignty, kt:hyperforce, kt:hyperforce-operating-zones, kt:shield-platform-encryption, kt:shared-responsibility-model]

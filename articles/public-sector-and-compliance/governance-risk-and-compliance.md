@@ -10,6 +10,7 @@ summary: >-
   for a Salesforce org it is the program that decides which frameworks apply, which risks are accepted, and which
   controls are evidenced.
 release: "Winter '27"
+exam_checked: 2026-12-26
 status: concept
 broader: []
 related: [kt:salesforce-governance, kt:data-governance, kt:shared-responsibility-model, kt:nist-cybersecurity-framework]

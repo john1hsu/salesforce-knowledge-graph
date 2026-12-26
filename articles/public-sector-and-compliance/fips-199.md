@@ -9,6 +9,7 @@ summary: >-
   Moderate or High for each of confidentiality, integrity and availability; the resulting impact level picks the
   NIST SP 800-53 baseline and the FedRAMP baseline a cloud service such as Salesforce Government Cloud Plus must meet.
 release: "Winter '27"
+exam_checked: 2026-12-26
 status: concept
 broader: [kt:security-compliance-frameworks]
 related: [kt:fedramp, kt:nist-sp-800-53, kt:government-cloud-plus, kt:nist-sp-800-60]

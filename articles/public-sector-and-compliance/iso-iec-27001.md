@@ -9,6 +9,7 @@ summary: >-
   by accredited third-party audits; Salesforce lists ISO/IEC 27001:2022 certificates for its services and infrastructure (first party, AWS and
   Hyperforce) on its compliance site.
 release: "Winter '27"
+exam_checked: 2026-12-26
 status: concept
 broader: [kt:security-compliance-frameworks]
 related: [kt:nist-sp-800-53, kt:nist-cybersecurity-framework, kt:hyperforce, kt:data-residency, kt:fedramp]

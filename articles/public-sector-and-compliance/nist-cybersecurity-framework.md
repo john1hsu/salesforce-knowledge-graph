@@ -9,6 +9,7 @@ summary: >-
   February 2024) into six Functions (Govern, Identify, Protect, Detect, Respond, Recover) plus Profiles and Tiers;
   it says what to achieve and points to control catalogs such as SP 800-53 for how.
 release: "Winter '27"
+exam_checked: 2026-12-26
 status: concept
 broader: [kt:security-compliance-frameworks]
 related: [kt:iso-iec-27001, kt:fedramp, kt:hitrust-csf]
