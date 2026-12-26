@@ -40479,6 +40479,94 @@
       ]
     },
     {
+      "@id": "kt:education-data-architecture",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Education Data Architecture",
+      "skos:definition": "Salesforce's managed-package data model for schools and universities, built on accounts and contacts plus custom objects such as affiliations, program enrollments and course connections, with its own settings and Table-Driven Trigger Management; new customers use Education Cloud instead.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Kickstart Your Journey with Education Data Architecture (Education Data Architecture Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/highered_heda_basics/highered_heda_basics_intro",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore EDA Settings and Understand Entity Relationship Diagrams",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/highered_heda_basics/get-comfortable-with-eda-settings-and-erd",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Streamline Automation with Table-Driven Trigger Management",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/eda-configuration-and-data-import/automate-tasks-with-table-driven-trigger-management-tdtm",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Connect Students to Program Enrollments and Course Connections",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/constituent-management-in-eda/connect-students-to-program-enrollments-and-course-connections",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Education Data Architecture (Managed Package) Data Model",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/data-models/guide/education-data-architecture-managed-package.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce for Higher Ed",
+          "dcterms:publisher": "University of Michigan Information and Technology Services",
+          "schema:url": "https://www.its.umich.edu/node/436255",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/data-model/education-data-architecture.md",
+      "skos:altLabel": [
+        "HEDA",
+        "EDA managed package",
+        "Educational Data Architecture"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:junction-object"
+        },
+        {
+          "@id": "kt:lookup-vs-master-detail"
+        },
+        {
+          "@id": "kt:ferpa"
+        },
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:education-cloud"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:trigger-framework-pattern"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:junction-object"
+        }
+      ]
+    },
+    {
       "@id": "kt:email-phone-and-url-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Email, Phone, and URL Fields",
