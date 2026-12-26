@@ -61276,6 +61276,103 @@
       ]
     },
     {
+      "@id": "kt:package-version-creation-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Package Version Creation Limits",
+      "skos:definition": "The per-Dev Hub daily caps on how many unlocked and second-generation managed package versions can be created, with a separate counter for versions built with skip validation; the cap tracks the Dev Hub's daily scratch org allocation and is checked through the Package2VersionCreates limits.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create New Versions of an Unlocked Package",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-create-pkg-ver.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Versions of a Second-Generation Managed Package",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/sfdx-dev-dev2gp-create-pkg-ver.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Scratch Org Allocations for Salesforce Partners",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/isv-partner-scratch-org-allocations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Select and Enable a Dev Hub Org",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-setup-enable-devhub.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limits (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "package version create (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_package_version_create.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Accelerate Your Package Builds by Leveraging Different Build Types",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/08/accelerate-your-package-builds-by-leveraging-different-build-types",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/package-version-creation-limits.md",
+      "skos:altLabel": [
+        "Package2VersionCreates",
+        "Package2VersionCreatesWithoutValidation",
+        "daily package version limit",
+        "package version creation allocation",
+        "skip validation limit"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-dx"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:dev-hub"
+        },
+        {
+          "@id": "kt:unlocked-packages"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        },
+        {
+          "@id": "kt:package-versioning-and-ancestry"
+        },
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:scratch-org-allocations"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:partner-business-org"
+        }
+      ]
+    },
+    {
       "@id": "kt:package-versioning-and-ancestry",
       "@type": "kto:Concept",
       "skos:prefLabel": "Package Versioning and Ancestry",
