@@ -82211,6 +82211,87 @@
       ]
     },
     {
+      "@id": "kt:mru-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "MRU Header",
+      "skos:definition": "The request option (Sforce-Mru in REST API, MruHeader in SOAP API) whose single updateMru flag decides whether an API call adds the touched record to the user's Recent Items (most recently used) list. SOAP calls skip the update unless the header asks for it; REST record calls default to updating it, and Salesforce advises turning it off for integration users.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "MRU Header (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-mru.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MruHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_mruheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FOR VIEW and FOR REFERENCE (SOQL and SOSL Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-select-for-view-for-reference.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RecentlyViewed (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_recentlyviewed.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Working with Recently Viewed Information (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/using-resources-working-with-recently-viewed.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/mru-header.md",
+      "skos:altLabel": [
+        "Sforce-Mru",
+        "Sforce-Mru header",
+        "MruHeader",
+        "MruHeader SOAP header",
+        "updateMru",
+        "Most Recently Used header"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:duplicate-rule-header"
+        },
+        {
+          "@id": "kt:sforce-auto-assign-header"
+        },
+        {
+          "@id": "kt:shared-integration-user"
+        },
+        {
+          "@id": "kt:soql"
+        },
+        {
+          "@id": "kt:recently-viewed-records"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:mule-runtime-engine",
       "@type": "kto:Product",
       "skos:prefLabel": "Mule Runtime Engine",

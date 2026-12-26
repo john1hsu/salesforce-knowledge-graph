@@ -19678,6 +19678,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/monitor-workflow-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-processing-engine> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/monitor-workflow-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/monitor-workflow-services> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://purl.org/dc/terms/created> "2026-12-26" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2000/01/rdf-schema#label> "MRU Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Most Recently Used header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#altLabel> "MruHeader SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#altLabel> "MruHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Sforce-Mru header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Sforce-Mru" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#altLabel> "updateMru" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#definition> "The request option (Sforce-Mru in REST API, MruHeader in SOAP API) whose single updateMru flag decides whether an API call adds the touched record to the user's Recent Items (most recently used) list. SOAP calls skip the update unless the header asks for it; REST record calls default to updating it, and Salesforce advises turning it off for integration users." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "MRU Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/recently-viewed-records> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-integration-user> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://purl.org/dc/terms/created> "2026-12-12" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/mta-sts> <http://www.w3.org/2000/01/rdf-schema#label> "MTA-STS" .
@@ -50115,6 +50142,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/monitor-workflow-services/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/monitor-workflow-services/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/monitor-workflow-services/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=ind.concept_batch_management_limits.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s1> <http://purl.org/dc/terms/title> "MRU Header (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-mru.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s2> <http://purl.org/dc/terms/title> "MruHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_mruheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s3> <http://purl.org/dc/terms/title> "FOR VIEW and FOR REFERENCE (SOQL and SOSL Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-soql-sosl/guide/sforce-api-calls-soql-select-for-view-for-reference.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s4> <http://purl.org/dc/terms/title> "RecentlyViewed (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_recentlyviewed.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s5> <http://purl.org/dc/terms/title> "Working with Recently Viewed Information (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mru-header/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/using-resources-working-with-recently-viewed.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> <http://purl.org/dc/terms/title> "RFC 8461: SMTP MTA Strict Transport Security (MTA-STS)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/mta-sts/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
