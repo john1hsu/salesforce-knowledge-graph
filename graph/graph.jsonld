@@ -78555,6 +78555,89 @@
       ]
     },
     {
+      "@id": "kt:conditional-request-headers",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Conditional Request Headers",
+      "skos:definition": "The four HTTP precondition headers (If-Match, If-None-Match, If-Modified-Since, If-Unmodified-Since) that the Salesforce REST API honors so a client can skip unchanged data or refuse to overwrite a record that changed. ETag-based checks work only on Account records through sObject Rows; date-based checks also cover sObject Describe, Describe Global and Invocable Actions. If-Range and DELETE are not supported.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Conditional Request Headers (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-conditional-requests.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Headers (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/headers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Update Records Using sObject Rows (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/resources-sobject-retrieve-patch.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Records Using sObject Rows (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_sobject_retrieve_get.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "RFC 9110: HTTP Semantics",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+          "kto:sourceType": "standards-body"
+        }
+      ],
+      "kto:file": "articles/integration/conditional-request-headers.md",
+      "skos:altLabel": [
+        "REST API conditional requests",
+        "If-Match header",
+        "If-None-Match header",
+        "If-Modified-Since header",
+        "If-Unmodified-Since header",
+        "ETag conditional requests"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:record-locking"
+        },
+        {
+          "@id": "kt:polling-for-data-changes"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:mru-header"
+        },
+        {
+          "@id": "kt:invocable-actions-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:http-semantics-rfc-9110"
+        }
+      ]
+    },
+    {
       "@id": "kt:connect-api",
       "@type": "kto:API",
       "skos:prefLabel": "Connect REST API",
