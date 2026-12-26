@@ -30,9 +30,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
-| `kt:service-territories` | `kt:operating-hours` |
 | `kt:life-sciences-cloud-consultant-certification` | `kt:life-sciences-cloud` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
+| `kt:service-territories` | `kt:operating-hours` |
 | `kt:agentforce-nonprofit-consultant-certification` | `kt:agentforce-nonprofit` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
@@ -44,7 +44,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
-| `kt:tableau-services-manager` | `kt:tableau-server-administrator-certification` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |

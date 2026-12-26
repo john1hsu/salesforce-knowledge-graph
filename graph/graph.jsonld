@@ -36172,6 +36172,94 @@
       ]
     },
     {
+      "@id": "kt:tableau-services-manager",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Tableau Services Manager",
+      "skos:definition": "The server-management layer of self-hosted Tableau Server, offered as a web UI, a command line (tsm) and a REST API, that administrators use to install, configure, scale, back up, restore, license and monitor the server's processes; it replaced the older Configuration utility, tabadmin and Server Monitor.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Tableau Services Manager Overview (Tableau Server on Windows Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/tsm_overview.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "tsm pending-changes (Tableau Server on Windows Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server/en-us/cli_pending-changes.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "tsm Command Line Reference (Tableau Server on Linux Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server-linux/en-us/tsm.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sign in to Tableau Services Manager Web UI (Tableau Server on Linux Help)",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/current/server-linux/en-us/sign_in_tsm.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "TSM API reference",
+          "dcterms:publisher": "Tableau (Salesforce)",
+          "schema:url": "https://help.tableau.com/v0.0/api/tsm_api/en-us/docs/tsm-reference.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Discover Server Admin Responsibilities (Tableau Server for Admins and End Users)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/tableau-server-for-admins-and-end-users/discover-server-admin-responsibilities",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/tableau-services-manager.md",
+      "skos:altLabel": [
+        "TSM",
+        "Tableau TSM",
+        "TSM web UI",
+        "tsm CLI",
+        "TSM API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tableau-server-administrator-certification"
+        },
+        {
+          "@id": "kt:tableau-cloud-manager"
+        },
+        {
+          "@id": "kt:tableau-rest-api"
+        },
+        {
+          "@id": "kt:tableau-blueprint"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:tableau"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:tableau-cloud-manager"
+        },
+        {
+          "@id": "kt:tableau-rest-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:tableau-unified-access-tokens",
       "@type": "kto:Feature",
       "skos:prefLabel": "Tableau Unified Access Tokens",
