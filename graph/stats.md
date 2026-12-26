@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1261**
 - Frontier nodes (referenced, unwritten): **60**
-- Edges: **11944**
+- Edges: **11945**
 - Citations: **6831**
 
 - Weakly connected components: **1**
@@ -13,7 +13,7 @@
 | Node | PageRank | Written |
 |---|---|---|
 | `kt:salesforce-platform` | 0.0148 | yes |
-| `kt:governor-limits` | 0.0145 | yes |
+| `kt:governor-limits` | 0.0144 | yes |
 | `kt:flow-builder` | 0.0138 | yes |
 | `kt:apex` | 0.0135 | yes |
 | `kt:platform-developer-certification` | 0.0129 | yes |

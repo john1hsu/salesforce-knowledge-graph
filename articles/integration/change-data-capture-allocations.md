@@ -47,6 +47,7 @@ sources:
     type: official-learning
     accessed: 2026-11-17
 created: 2026-11-17
+exam_checked: 2026-12-26
 ---
 
 # Change Data Capture Allocations

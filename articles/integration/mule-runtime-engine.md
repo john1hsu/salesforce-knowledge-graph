@@ -16,6 +16,7 @@ relations:
   - {predicate: partOf, object: kt:mulesoft-anypoint-platform}
   - {predicate: integratesWith, object: kt:salesforce-platform}
   - {predicate: configuredVia, object: kt:anypoint-runtime-manager}
+  - {predicate: coveredBy, object: kt:mulesoft-platform-integration-architect-certification}
 sources:
   - id: s1
     title: "Mule Runtime Engine Overview"
@@ -42,6 +43,7 @@ sources:
     type: official-learning
     accessed: 2026-11-18
 created: 2026-11-18
+exam_checked: 2026-12-26
 ---
 
 # Mule Runtime Engine
