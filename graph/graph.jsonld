@@ -83596,6 +83596,81 @@
       ]
     },
     {
+      "@id": "kt:package-version-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "PackageVersionHeader",
+      "skos:definition": "The SOAP header (and matching x-sfdc-packageversion-[namespace] REST header) that tells Salesforce which version of each installed managed package an API client was built against, so the package's versioned Apex and schema behavior stays stable after the package is upgraded.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "PackageVersionHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_packageversionheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Package Version Header (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-packageversion.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Package Version Settings (API Call Basics, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/calls_package_versions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Version Apex Code Behavior (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_manpkgs_behavior.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/package-version-header.md",
+      "skos:altLabel": [
+        "Package Version Header",
+        "x-sfdc-packageversion header",
+        "package version settings for API calls"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:first-generation-managed-packages"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        },
+        {
+          "@id": "kt:package-versioning-and-ancestry"
+        },
+        {
+          "@id": "kt:api-version-lifecycle"
+        },
+        {
+          "@id": "kt:allornone-header"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:apex-rest-services"
+        }
+      ]
+    },
+    {
       "@id": "kt:parallel-subscriptions",
       "@type": "kto:Feature",
       "skos:prefLabel": "Parallel Subscriptions for Platform Event Triggers",

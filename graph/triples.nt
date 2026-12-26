@@ -22122,6 +22122,30 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-uninstall> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://purl.org/dc/terms/created> "2026-12-26" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2000/01/rdf-schema#label> "PackageVersionHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Package Version Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#altLabel> "package version settings for API calls" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#altLabel> "x-sfdc-packageversion header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#definition> "The SOAP header (and matching x-sfdc-packageversion-[namespace] REST header) that tells Salesforce which version of each installed managed package an API client was built against, so the package's versioned Apex and schema behavior stays stable after the package is upgraded." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "PackageVersionHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-version-lifecycle> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/first-generation-managed-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-versioning-and-ancestry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/second-generation-managed-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/package-version-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-versioning-and-ancestry> <http://purl.org/dc/terms/created> "2026-11-12" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-versioning-and-ancestry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-versioning-and-ancestry> <http://www.w3.org/2000/01/rdf-schema#label> "Package Versioning and Ancestry" .
@@ -52695,6 +52719,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-uninstall/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-uninstall/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-uninstall/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/appexchange-install-guide/guide/appexchange-install-postinstall.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s1> <http://purl.org/dc/terms/title> "PackageVersionHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_packageversionheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s2> <http://purl.org/dc/terms/title> "Package Version Header (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-packageversion.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s3> <http://purl.org/dc/terms/title> "Package Version Settings (API Call Basics, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/calls_package_versions.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s4> <http://purl.org/dc/terms/title> "Version Apex Code Behavior (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-version-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_manpkgs_behavior.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-versioning-and-ancestry/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-versioning-and-ancestry/s1> <http://purl.org/dc/terms/title> "Guidance for Package Version Numbering (Second-Generation Managed Packaging Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-versioning-and-ancestry/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
