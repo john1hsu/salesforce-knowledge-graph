@@ -10,6 +10,7 @@ summary: >-
   testing and Apex debuggers on top of Salesforce CLI.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-26
 broader: [kt:salesforce-dx]
 related: [kt:apex, kt:lightning-web-components, kt:source-tracking, kt:scratch-orgs]
 relations:

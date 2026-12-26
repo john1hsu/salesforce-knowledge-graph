@@ -9,6 +9,7 @@ summary: >-
   stored as the ApexTestSuite metadata type and Tooling API object with class links in TestSuiteMembership.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-26
 broader: [kt:apex-testing]
 related: [kt:runrelevanttests-test-level, kt:continuous-integration-for-salesforce, kt:package-xml-manifest, kt:flow-tests, kt:testing-strategy]
 relations:
@@ -18,6 +19,7 @@ relations:
   - {predicate: consumedBy, object: kt:salesforce-cli}
   - {predicate: dependsOn, object: kt:metadata-api}
   - {predicate: dependsOn, object: kt:tooling-api}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "ApexTestSuite (Metadata API Developer Guide)"

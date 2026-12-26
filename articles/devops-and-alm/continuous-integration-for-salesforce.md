@@ -10,6 +10,7 @@ summary: >-
   tests and static analysis before the change can merge.
 release: "Winter '27"
 status: concept
+exam_checked: 2026-12-26
 broader: [kt:application-lifecycle-management, kt:salesforce-dx]
 related: [kt:branching-strategy, kt:scratch-orgs, kt:deployment-validation-and-quick-deploy, kt:unlocked-packages, kt:testing-strategy]
 relations:
@@ -18,6 +19,7 @@ relations:
   - {predicate: dependsOn, object: kt:apex-testing}
   - {predicate: integratesWith, object: kt:code-analyzer}
   - {predicate: integratesWith, object: kt:devops-center}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Learn How to Test, Build, and Release (Package Development Model)"

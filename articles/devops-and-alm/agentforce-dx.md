@@ -10,6 +10,7 @@ summary: >-
   source-controlled metadata.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-26
 broader: [kt:salesforce-dx, kt:agentforce]
 related: [kt:agent-development-lifecycle, kt:agentforce-testing-center, kt:scratch-orgs, kt:source-tracking]
 relations:

@@ -10,11 +10,13 @@ summary: >-
   file cap, and the queue-depth limit on deployments enqueued from Apex.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-26
 broader: [kt:metadata-api]
 related: [kt:change-sets, kt:package-xml-manifest, kt:deployment-failures, kt:deployment-validation-and-quick-deploy, kt:apex-metadata-api]
 relations:
   - {predicate: contrastsWith, object: kt:api-request-limits}
   - {predicate: dependsOn, object: kt:soap-api}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Deploying and Retrieving Metadata with the Zip File (Metadata API Developer Guide)"
