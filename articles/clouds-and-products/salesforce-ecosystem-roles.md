@@ -54,6 +54,7 @@ sources:
     type: official-blog
     accessed: 2026-12-10
 created: 2026-12-10
+exam_checked: 2026-12-26
 ---
 
 # Salesforce Ecosystem Roles

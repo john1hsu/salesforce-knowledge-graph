@@ -56,6 +56,7 @@ sources:
     type: official-blog
     accessed: 2026-11-13
 created: 2026-11-13
+exam_checked: 2026-12-26
 ---
 
 # Heroku

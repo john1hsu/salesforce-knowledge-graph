@@ -16,6 +16,7 @@ relations:
   - {predicate: integratesWith, object: kt:omni-channel}
   - {predicate: integratesWith, object: kt:knowledge-base}
   - {predicate: configuredVia, object: kt:lightning-app-builder}
+  - {predicate: coveredBy, object: kt:service-cloud-consultant-certification}
 sources:
   - id: s1
     title: "Explore the Service Console (Trailhead unit)"
@@ -54,6 +55,7 @@ sources:
     type: official-learning
     accessed: 2026-11-24
 created: 2026-11-24
+exam_checked: 2026-12-26
 ---
 
 # Lightning Service Console
