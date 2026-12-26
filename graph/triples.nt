@@ -15686,6 +15686,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/business-hours> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://purl.org/dc/terms/created> "2026-12-26" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2000/01/rdf-schema#label> "HTTP Semantics (RFC 9110)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#altLabel> "HTTP Semantics" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#altLabel> "HTTP method idempotency" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#altLabel> "HTTP methods and status codes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#altLabel> "RFC 9110" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#altLabel> "STD 97" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-integration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#definition> "The IETF standard (RFC 9110, June 2022, STD 97) that defines what HTTP methods, status codes and header fields mean, independent of HTTP version. Salesforce's REST API, Apex REST services and Apex callouts follow its method and status-code semantics, with a few platform-specific codes such as 300 for ambiguous external IDs and 420 for Salesforce Edge routing failures." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#prefLabel> "HTTP Semantics (RFC 9110)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/conditional-request-headers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hybrid-delivery> <http://purl.org/dc/terms/created> "2026-12-16" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hybrid-delivery> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/hybrid-delivery> <http://www.w3.org/2000/01/rdf-schema#label> "Hybrid Delivery" .
@@ -46229,6 +46255,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=platform.ls_set_up_holiday.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> <http://purl.org/dc/terms/title> "RFC 9110: HTTP Semantics" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> <https://schema.org/url> "https://www.rfc-editor.org/rfc/rfc9110.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s2> <http://purl.org/dc/terms/title> "Status Codes and Error Responses (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/errorcodes.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s3> <http://purl.org/dc/terms/title> "Apex REST Methods (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_rest_methods.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s4> <http://purl.org/dc/terms/title> "HttpRequest Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_http_httprequest.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hybrid-delivery/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hybrid-delivery/s1> <http://purl.org/dc/terms/title> "Get to Know the Template (Project Management Plan Lite)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hybrid-delivery/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

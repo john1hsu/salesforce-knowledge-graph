@@ -81025,6 +81025,83 @@
       ]
     },
     {
+      "@id": "kt:http-semantics-rfc-9110",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "HTTP Semantics (RFC 9110)",
+      "skos:definition": "The IETF standard (RFC 9110, June 2022, STD 97) that defines what HTTP methods, status codes and header fields mean, independent of HTTP version. Salesforce's REST API, Apex REST services and Apex callouts follow its method and status-code semantics, with a few platform-specific codes such as 300 for ambiguous external IDs and 420 for Salesforce Edge routing failures.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "RFC 9110: HTTP Semantics",
+          "dcterms:publisher": "IETF / RFC Editor",
+          "schema:url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Status Codes and Error Responses (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/errorcodes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex REST Methods (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_rest_methods.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "HttpRequest Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_http_httprequest.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/http-semantics-rfc-9110.md",
+      "skos:altLabel": [
+        "RFC 9110",
+        "HTTP Semantics",
+        "STD 97",
+        "HTTP methods and status codes",
+        "HTTP method idempotency"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-integration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:conditional-request-headers"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:json"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:apex-rest-services"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ]
+    },
+    {
       "@id": "kt:idempotent-integration-design",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Idempotent Integration Design",
