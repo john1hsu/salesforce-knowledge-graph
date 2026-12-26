@@ -79934,6 +79934,93 @@
       ]
     },
     {
+      "@id": "kt:disable-feed-tracking-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "DisableFeedTrackingHeader",
+      "skos:definition": "The SOAP API (and Tooling API) header whose single disableFeedTracking flag stops the changes made in one call from being recorded as feed-tracked updates in Chatter feeds. It defaults to false and is meant for bulk processing where hundreds of tracked-change feed items would be noise.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "DisableFeedTrackingHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_disablefeedtracking.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP Headers (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/soap-headers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Enable Feed Tracking (Chatter Administration for Lightning Experience)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_chatter/lex_implementation_chatter_feed_tracking",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "SOAP Headers for Tooling API (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/soap-headers",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FeedTrackedChange (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object%5Freference.meta/object%5Freference/sforce_api_objects_feedtrackedchange.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/disable-feed-tracking-header.md",
+      "skos:altLabel": [
+        "DisableFeedTrackingHeader SOAP header",
+        "Disable Feed Tracking header",
+        "disableFeedTracking",
+        "setDisableFeedTrackingHeader"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:mru-header"
+        },
+        {
+          "@id": "kt:allornone-header"
+        },
+        {
+          "@id": "kt:chatter"
+        },
+        {
+          "@id": "kt:field-history-tracking"
+        },
+        {
+          "@id": "kt:shared-integration-user"
+        },
+        {
+          "@id": "kt:large-data-volumes"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:chatter"
+        }
+      ]
+    },
+    {
       "@id": "kt:duplicate-rule-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "Duplicate Rule Header",
