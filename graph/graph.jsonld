@@ -74432,6 +74432,102 @@
       ]
     },
     {
+      "@id": "kt:ajax-toolkit",
+      "@type": "kto:API",
+      "skos:prefLabel": "AJAX Toolkit",
+      "skos:definition": "A JavaScript wrapper around the SOAP API (connection.js, plus apex.js for Apex) that lets Visualforce pages and Classic onclick JavaScript buttons and links call the API and Apex web service methods from the browser using the current user's session; a legacy client-side option best kept to small amounts of data.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "AJAX Toolkit Developer Guide (introduction)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/ajax/guide/sforce-api-ajax-introducing.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Connecting to the API (AJAX Toolkit Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/ajax/guide/sforce-api-ajax-connecting.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Embedding API Calls in JavaScript (AJAX Toolkit Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/ajax/guide/sforce-api-ajax-embedding.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Processing Results (AJAX Toolkit Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/ajax/guide/sforce-api-ajax-results.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex in AJAX (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_and_ajax.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Embrace Lightning and Leave JavaScript Buttons Behind: Use Quick Actions, Custom Buttons, or Apex",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/lex_javascript_button_migration/javascript_button_alternatives",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/integration/ajax-toolkit.md",
+      "skos:altLabel": [
+        "Salesforce AJAX Toolkit",
+        "sforce.connection",
+        "connection.js",
+        "apex.js",
+        "sforce.apex.execute"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:visualforce"
+        },
+        {
+          "@id": "kt:query-more-results"
+        },
+        {
+          "@id": "kt:email-header"
+        },
+        {
+          "@id": "kt:salesforce-classic"
+        },
+        {
+          "@id": "kt:quick-actions"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:custom-buttons-and-links"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-soap-web-services"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ]
+    },
+    {
       "@id": "kt:allornone-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "AllOrNoneHeader",
