@@ -56421,6 +56421,92 @@
       ]
     },
     {
+      "@id": "kt:apex-metadata-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "Apex Metadata API",
+      "skos:definition": "The Apex-native interface to org metadata, in the Metadata namespace: Metadata.Operations.retrieve() reads components synchronously and enqueueDeployment() deploys them asynchronously with a callback. It covers only custom metadata type records and page layouts, can create and update but not delete, and is aimed at managed packages that configure subscriber orgs.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Retrieving and Deploying Metadata (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_metadata_retrieve_deploy.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Supported Metadata Types in Apex (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_metadata_supported_types.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Metadata Access Considerations / Security (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_metadata_security.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Testing Metadata Access (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_metadata_testing.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Operations Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_Metadata_Operations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limit on Enqueued Deployments from Apex (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/enqueued-apex-deployments.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/apex-metadata-api.md",
+      "skos:altLabel": [
+        "Metadata namespace",
+        "Metadata.Operations",
+        "Metadata API in Apex",
+        "Apex metadata deployment",
+        "enqueueDeployment"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:custom-metadata-types"
+        },
+        {
+          "@id": "kt:page-layouts"
+        },
+        {
+          "@id": "kt:post-install-scripts"
+        },
+        {
+          "@id": "kt:appexchange-security-review"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:metadata-api-deployment-limits"
+        },
+        {
+          "@id": "kt:governor-limits"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-replay-debugger",
       "@type": "kto:Tool",
       "skos:prefLabel": "Apex Replay Debugger",

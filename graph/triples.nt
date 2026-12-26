@@ -2258,6 +2258,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-managed-sharing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "security-and-sharing" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-managed-sharing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-managed-sharing> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://purl.org/dc/terms/created> "2026-12-26" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#API> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Metadata API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex metadata deployment" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#altLabel> "Metadata API in Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#altLabel> "Metadata namespace" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#altLabel> "Metadata.Operations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#altLabel> "enqueueDeployment" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#definition> "The Apex-native interface to org metadata, in the Metadata namespace: Metadata.Operations.retrieve() reads components synchronously and enqueueDeployment() deploys them asynchronously with a callback. It covers only custom metadata type records and page layouts, can create and update but not delete, and is aimed at managed packages that configure subscriber orgs." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex Metadata API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/appexchange-security-review> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-metadata-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/page-layouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-install-scripts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api-deployment-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-metadata-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-mockery> <http://purl.org/dc/terms/created> "2026-12-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-mockery> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-mockery> <http://www.w3.org/2000/01/rdf-schema#label> "apex-mockery" .
@@ -32947,6 +32974,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-managed-sharing/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-managed-sharing/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-managed-sharing/s4> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=platform.security_apex_sharing_reasons.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s1> <http://purl.org/dc/terms/title> "Retrieving and Deploying Metadata (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_metadata_retrieve_deploy.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s2> <http://purl.org/dc/terms/title> "Supported Metadata Types in Apex (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_metadata_supported_types.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s3> <http://purl.org/dc/terms/title> "Metadata Access Considerations / Security (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_metadata_security.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s4> <http://purl.org/dc/terms/title> "Testing Metadata Access (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_metadata_testing.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s5> <http://purl.org/dc/terms/title> "Operations Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_Metadata_Operations.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s6> <http://purl.org/dc/terms/title> "Limit on Enqueued Deployments from Apex (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-metadata-api/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/enqueued-apex-deployments.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-mockery/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-mockery/s1> <http://purl.org/dc/terms/title> "Apex Developer Guide: Build a Mocking Framework with the Stub API (Winter '27, API version 68.0)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-mockery/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
