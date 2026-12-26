@@ -14,6 +14,7 @@ related: [kt:environment-strategy, kt:data-residency, kt:data-cloud, kt:single-s
 relations:
   - {predicate: dependsOn, object: kt:integration-patterns}
   - {predicate: mitigates, object: kt:data-skew}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Data Cloud Provisioning (Salesforce Architects decision guide)"
@@ -46,6 +47,7 @@ sources:
     type: official-blog
     accessed: 2026-11-06
 created: 2026-11-06
+exam_checked: 2026-12-26
 ---
 
 # Org Strategy

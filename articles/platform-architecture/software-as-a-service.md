@@ -47,6 +47,7 @@ sources:
     type: official-docs
     accessed: 2026-11-12
 created: 2026-11-12
+exam_checked: 2026-12-26
 ---
 
 # Software as a Service
