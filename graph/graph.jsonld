@@ -3717,6 +3717,81 @@
       ]
     },
     {
+      "@id": "kt:life-sciences-cloud-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Agentforce Life Sciences Consultant Certification",
+      "skos:definition": "Salesforce's consultant-level credential for designing and implementing Life Sciences Cloud for Customer Engagement (marketed as Agentforce Life Sciences), announced in April 2026 as the Life Sciences Cloud Consultant exam; it requires the Platform Administrator credential and tests foundations, engagement planning, engagement execution and sample inventory management.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Agentforce Life Sciences Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/agentforcelifesciences",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Life Sciences Cloud Consultant Certification",
+          "dcterms:publisher": "Salesforce Blog",
+          "schema:url": "https://www.salesforce.com/blog/agentforce-life-sciences-consultant-certification/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Prepare for Your Agentforce Life Sciences Consultant Certification (trail)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-salesforce-agentforce-life-sciences-consultant-exam",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/life-sciences-cloud-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Agentforce Life Sciences Consultant",
+        "Life Sciences Cloud Consultant Certification",
+        "Salesforce Certified Life Sciences Cloud Consultant",
+        "Agentforce Life Sciences Consultant exam"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        },
+        {
+          "@id": "kt:life-sciences-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentforce-specialist-certification"
+        },
+        {
+          "@id": "kt:data-cloud-consultant-certification"
+        },
+        {
+          "@id": "kt:platform-administrator-ii-certification"
+        },
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:einstein-next-best-action"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:platform-administrator-certification"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:field-service-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:marketing-cloud-account-engagement-specialist-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Marketing Cloud Account Engagement Specialist Certification",
