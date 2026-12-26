@@ -3856,6 +3856,95 @@
       ]
     },
     {
+      "@id": "kt:marketing-cloud-next-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Marketing Cloud Next Consultant Certification",
+      "skos:definition": "Salesforce's consultant credential for Marketing Cloud Next: designing data-first marketing solutions on Data 360, orchestrating AI-driven campaigns with Agentforce and Flow, and advising on architecture and implementation. Separate from the older Marketing Cloud Engagement Consultant exam.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Certification - Salesforce Certified Marketing Cloud Next Consultant",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/marketingcloudnextconsultant",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare for Your Marketing Cloud Next Consultant Certification",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-marketing-cloud-next-consultant-certification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Marketing Cloud Next for Marketing Cloud Engagement Foundations: Get to Know Marketing Cloud Next with Marketing Cloud Engagement",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-next-for-marketing-cloud-engagement-foundations/get-to-know-marketing-cloud-next-with-marketing-cloud-engagement",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Marketing Cloud Next Basics",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-next-basics",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Marketing Cloud Next Consultant Exam",
+          "dcterms:publisher": "Vantage Point",
+          "schema:url": "https://vantagepoint.io/blog/sf/marketing-cloud-next-consultant-exam",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/marketing-cloud-next-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Marketing Cloud Next Consultant",
+        "Marketing Cloud Next Consultant",
+        "MC Next Consultant exam"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:marketing-cloud-next"
+        },
+        {
+          "@id": "kt:marketing-cloud-engagement"
+        },
+        {
+          "@id": "kt:identity-resolution"
+        },
+        {
+          "@id": "kt:data-cloud-segmentation"
+        },
+        {
+          "@id": "kt:consent-management-in-data-cloud"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:marketing-cloud-engagement-consultant-certification"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:marketing-cloud-next"
+        },
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:agentforce"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:minimum-viable-product",
       "@type": "kto:Concept",
       "skos:prefLabel": "Minimum Viable Product",

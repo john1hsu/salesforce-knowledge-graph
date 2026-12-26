@@ -20,7 +20,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
-| `kt:marketing-cloud-next-consultant-certification` | `kt:marketing-cloud-engagement-consultant-certification` |
 | `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:appexchange` | `kt:link-cartridges` |
