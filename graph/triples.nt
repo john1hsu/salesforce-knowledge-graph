@@ -10557,6 +10557,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://purl.org/dc/terms/created> "2026-12-26" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2000/01/rdf-schema#label> "Duplicate Rule Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#altLabel> "DMLOptions.DuplicateRuleHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#altLabel> "DuplicateRuleHeader SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#altLabel> "DuplicateRuleHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Sforce-Duplicate-Rule-Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#definition> "The request option (Sforce-Duplicate-Rule-Header in REST API, DuplicateRuleHeader in SOAP API, Database.DMLOptions.DuplicateRuleHeader in Apex) that decides how active duplicate rules treat an API or Apex write: whether an alert-level duplicate may still be saved, whether full duplicate record details come back, and whose sharing rules the duplicate check uses." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "Duplicate Rule Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-dml> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lead-conversion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rest-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/duplicate-rule-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-actions> <http://purl.org/dc/terms/created> "2026-11-24" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-actions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dynamic-actions> <http://www.w3.org/2000/01/rdf-schema#label> "Dynamic Actions" .
@@ -40859,6 +40885,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-management/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-management/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-management/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_duplicaterecordset.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s1> <http://purl.org/dc/terms/title> "Duplicate Rule Header (REST API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-duplicaterules.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s2> <http://purl.org/dc/terms/title> "DuplicateRuleHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_duplicateruleheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s3> <http://purl.org/dc/terms/title> "DMLOptions.DuplicateRuleHeader Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_Database_DMLOptions_DuplicateRuleHeader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s4> <http://purl.org/dc/terms/title> "DuplicateResult (Core Data Types, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_duplicateresult.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s5> <http://purl.org/dc/terms/title> "findDuplicates() (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/duplicate-rule-header/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/workdotcom_dev/sforce_api_calls_findduplicates.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-actions/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-actions/s1> <http://purl.org/dc/terms/title> "Create Dynamic Actions in Lightning App Builder" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dynamic-actions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

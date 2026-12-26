@@ -79236,6 +79236,88 @@
       ]
     },
     {
+      "@id": "kt:duplicate-rule-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Duplicate Rule Header",
+      "skos:definition": "The request option (Sforce-Duplicate-Rule-Header in REST API, DuplicateRuleHeader in SOAP API, Database.DMLOptions.DuplicateRuleHeader in Apex) that decides how active duplicate rules treat an API or Apex write: whether an alert-level duplicate may still be saved, whether full duplicate record details come back, and whose sharing rules the duplicate check uses.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Duplicate Rule Header (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/headers-duplicaterules.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DuplicateRuleHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_duplicateruleheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DMLOptions.DuplicateRuleHeader Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_Database_DMLOptions_DuplicateRuleHeader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DuplicateResult (Core Data Types, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_duplicateresult.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "findDuplicates() (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/workdotcom_dev/sforce_api_calls_findduplicates.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/duplicate-rule-header.md",
+      "skos:altLabel": [
+        "Sforce-Duplicate-Rule-Header",
+        "DuplicateRuleHeader",
+        "DuplicateRuleHeader SOAP header",
+        "DMLOptions.DuplicateRuleHeader"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        },
+        {
+          "@id": "kt:duplicate-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sforce-auto-assign-header"
+        },
+        {
+          "@id": "kt:allornone-header"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:lead-conversion"
+        },
+        {
+          "@id": "kt:apex-dml"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:einstein-discovery-rest-api",
       "@type": "kto:API",
       "skos:prefLabel": "Einstein Discovery REST API",
