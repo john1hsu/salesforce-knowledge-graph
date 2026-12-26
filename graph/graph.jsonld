@@ -59907,6 +59907,83 @@
       ]
     },
     {
+      "@id": "kt:metadata-api-deployment-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Metadata API Deployment Limits",
+      "skos:definition": "The caps on a single Metadata API deploy or retrieve (10,000 files, a 39 MB compressed and 600 MB uncompressed .zip, bounded by the 50 MB SOAP message size), the daily cap on dependency-aware retrieves, the matching change set file cap, and the queue-depth limit on deployments enqueued from Apex.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Deploying and Retrieving Metadata with the Zip File (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/file_based_zip_file.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Developer Limits and Allocations Quick Reference (PDF), Metadata Limits",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/264/latest/en-us/sfdc/pdf/salesforce_app_limits_cheatsheet.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limit on Enqueued Deployments from Apex (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/enqueued-apex-deployments.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Master Metadata API Deployments with Best Practices",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/10/master-metadata-api-deployments-with-best-practices",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/metadata-api-deployment-limits.md",
+      "skos:altLabel": [
+        "Metadata API limits",
+        "deploy and retrieve limits",
+        "10,000-file deployment limit",
+        "39 MB deployment zip limit",
+        "rootTypesWithDependencies limit",
+        "enqueued Apex deployment limit"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-sets"
+        },
+        {
+          "@id": "kt:package-xml-manifest"
+        },
+        {
+          "@id": "kt:deployment-failures"
+        },
+        {
+          "@id": "kt:deployment-validation-and-quick-deploy"
+        },
+        {
+          "@id": "kt:apex-metadata-api"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:metadata-api",
       "@type": "kto:API",
       "skos:prefLabel": "Metadata API",
@@ -59970,6 +60047,9 @@
         },
         {
           "@id": "kt:tooling-api"
+        },
+        {
+          "@id": "kt:metadata-api-deployment-limits"
         }
       ],
       "kto:queriedWith": [
