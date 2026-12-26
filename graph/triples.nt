@@ -22131,6 +22131,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/outlook-integration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#replaces> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-for-outlook> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/outlook-integration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/outlook-integration> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://purl.org/dc/terms/created> "2026-12-26" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2000/01/rdf-schema#label> "OwnerChangeOptions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "OwnerChangeOption" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "OwnerChangeOptionType" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "OwnerChangeOptions SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "OwnerChangeOptions header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#altLabel> "setOwnerChangeOptions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#definition> "The SOAP API header for update() and upsert() that says what happens to related records, teams and access when an API call changes a record's owner: transfer open activities, notes and attachments, opportunities, cases, contracts, orders or Knowledge article versions, keep or drop account and opportunity teams, and email the new owner. The Tooling API object OwnerChangeOptionInfo lists the options each object supports." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "OwnerChangeOptions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mass-transfer-records> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/record-ownership> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-auto-assign-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/owner-change-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-dependencies> <http://purl.org/dc/terms/created> "2026-11-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-dependencies> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-dependencies> <http://www.w3.org/2000/01/rdf-schema#label> "Package Dependencies" .
@@ -52890,6 +52916,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/outlook-integration/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/outlook-integration/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/outlook-integration/s6> <https://schema.org/url> "https://devblogs.microsoft.com/microsoft365dev/new-nested-app-authentication-for-office-add-ins-legacy-exchange-tokens-off-by-default-in-october-2024/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s1> <http://purl.org/dc/terms/title> "OwnerChangeOptions (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_ownerchangeoptions.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s2> <http://purl.org/dc/terms/title> "OwnerChangeOptionInfo (Tooling API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_api_objects_ownerchangeoptioninfo.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s3> <http://purl.org/dc/terms/title> "The Development Benefits of Classic Features Coming to Lightning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/owner-change-options-header/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2019/03/the-development-benefits-of-classic-features-coming-to-lightning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-dependencies/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-dependencies/s1> <http://purl.org/dc/terms/title> "Project Configuration File for Unlocked Packages (Salesforce DX Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/package-dependencies/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

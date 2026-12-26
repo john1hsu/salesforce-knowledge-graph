@@ -84293,6 +84293,82 @@
       ]
     },
     {
+      "@id": "kt:owner-change-options-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "OwnerChangeOptions",
+      "skos:definition": "The SOAP API header for update() and upsert() that says what happens to related records, teams and access when an API call changes a record's owner: transfer open activities, notes and attachments, opportunities, cases, contracts, orders or Knowledge article versions, keep or drop account and opportunity teams, and email the new owner. The Tooling API object OwnerChangeOptionInfo lists the options each object supports.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-26",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "OwnerChangeOptions (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_ownerchangeoptions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OwnerChangeOptionInfo (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_api_objects_ownerchangeoptioninfo.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "The Development Benefits of Classic Features Coming to Lightning",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2019/03/the-development-benefits-of-classic-features-coming-to-lightning",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/owner-change-options-header.md",
+      "skos:altLabel": [
+        "OwnerChangeOptions header",
+        "OwnerChangeOptions SOAP header",
+        "OwnerChangeOption",
+        "OwnerChangeOptionType",
+        "setOwnerChangeOptions"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:record-ownership"
+        },
+        {
+          "@id": "kt:mass-transfer-records"
+        },
+        {
+          "@id": "kt:email-header"
+        },
+        {
+          "@id": "kt:allornone-header"
+        },
+        {
+          "@id": "kt:sforce-auto-assign-header"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:account-teams"
+        },
+        {
+          "@id": "kt:opportunity-teams"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:tooling-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:package-version-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "PackageVersionHeader",
