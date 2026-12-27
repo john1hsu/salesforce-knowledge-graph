@@ -88582,6 +88582,93 @@
       ]
     },
     {
+      "@id": "kt:user-territory-delete-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "UserTerritoryDeleteHeader",
+      "skos:definition": "The SOAP API header that names the user who receives a removed user's open opportunities when a UserTerritory record is deleted. Its one field, transferToUserId, applies only to delete(); without it, the opportunities go to the forecast manager of the parent territory, or stay with the removed user if there is none. It belongs to original Territory Management, not to Enterprise Territory Management (Sales Territories).",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "UserTerritoryDeleteHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_userterritorydeleteheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP Headers (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/soap_headers.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "UserTerritory (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_userterritory.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Tips & Hints for Working with Territories (cheat sheet)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/214/latest/en-us/sfdc/pdf/salesforce_territories_cheatsheet.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Territory2 (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_territory2.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "UserTerritory2AssocLog (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_userterritory2assoclog.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Will Retire the Original Territory Management Module",
+          "dcterms:publisher": "Sikich",
+          "schema:url": "https://www.sikich.com/insight/salesforce-will-retire-the-original-territory-management-module/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/integration/user-territory-delete-header.md",
+      "skos:altLabel": [
+        "User Territory Delete Header",
+        "UserTerritoryDeleteHeader SOAP header",
+        "transferToUserId"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:enterprise-territory-management"
+        },
+        {
+          "@id": "kt:owner-change-options-header"
+        },
+        {
+          "@id": "kt:sforce-auto-assign-header"
+        },
+        {
+          "@id": "kt:opportunity-object"
+        },
+        {
+          "@id": "kt:collaborative-forecasts"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-cpu-time-limit",
       "@type": "kto:Limit",
       "skos:prefLabel": "Apex CPU Time Limit",
