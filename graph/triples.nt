@@ -18678,6 +18678,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-page-branding> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-page-branding> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-page-branding> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://purl.org/dc/terms/created> "2026-12-27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2000/01/rdf-schema#label> "LoginScopeHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Login Scope Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#altLabel> "LoginScopeHeader SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#altLabel> "LoginScopeHeaderValue" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#altLabel> "loginScopeHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#definition> "The SOAP header, used only with the login() call, that names the organization ID (and, for Customer Portal users, the portal ID) so that Self-Service, portal and Experience Cloud site users can authenticate through SOAP API. It shares login()'s fate: login() retires in Summer '27 and is already gated and off by default in new orgs." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "LoginScopeHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-enabled-permission> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/customer-portal> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/ajax-toolkit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/login-scope-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/loginevent> <http://purl.org/dc/terms/created> "2026-12-13" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/loginevent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/loginevent> <http://www.w3.org/2000/01/rdf-schema#label> "LoginEvent" .
@@ -49885,6 +49911,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-page-branding/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-page-branding/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-page-branding/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.external_identity_login_pages_configure.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s1> <http://purl.org/dc/terms/title> "LoginScopeHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_loginscopeheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s2> <http://purl.org/dc/terms/title> "login() (Core Calls, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-login.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s3> <http://purl.org/dc/terms/title> "LoginResult (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-login-loginresult.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s4> <http://purl.org/dc/terms/title> "SOAP Header Options with the AJAX Toolkit (AJAX Toolkit Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/ajax/guide/sforce-api-ajax-headers.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s5> <http://purl.org/dc/terms/title> "SOAP Headers (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-scope-header/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/soap-headers.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/loginevent/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/loginevent/s1> <http://purl.org/dc/terms/title> "LoginEvent | Platform Events Developer Guide" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/loginevent/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
