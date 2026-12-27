@@ -15,8 +15,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
-| `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
+| `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
@@ -39,6 +39,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
+| `kt:differential-privacy` | `kt:aws-clean-rooms` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:sales-programs` | `kt:sales-planning` |
@@ -47,8 +48,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
-| `kt:amazon-s3` | `kt:aws-clean-rooms` |
-| `kt:differential-privacy` | `kt:aws-clean-rooms` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |

@@ -1428,6 +1428,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-route-53> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-privatelink> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-route-53> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-route-53> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://purl.org/dc/terms/created> "2026-12-27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2000/01/rdf-schema#label> "Amazon S3" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#altLabel> "AWS S3" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#altLabel> "Amazon S3 Storage Connector" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#altLabel> "Amazon Simple Storage Service" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#altLabel> "S3 bucket" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/cloud-computing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#definition> "Amazon Web Services' object storage service, which keeps data as objects in buckets; in the Salesforce ecosystem it is a common landing zone for file-based integration, read by the Data 360 (Data Cloud) Amazon S3 connector for structured and unstructured data and written to by activations, AppFlow and AWS Clean Rooms." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#prefLabel> "Amazon S3" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud-activation> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-lake-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-streams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/unstructured-data-in-data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-appflow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-clean-rooms> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/openid-connect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/aws-lambda> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ant-migration-tool> <http://purl.org/dc/terms/created> "2026-11-19" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ant-migration-tool> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ant-migration-tool> <http://www.w3.org/2000/01/rdf-schema#label> "Ant Migration Tool" .
@@ -32683,6 +32712,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-route-53/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-route-53/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-route-53/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/private-connect-inbound-connections/provision-and-use-inbound-connections" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s1> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s1> <http://purl.org/dc/terms/title> "What is Amazon S3? (Amazon S3 User Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s1> <https://schema.org/url> "https://docs.aws.amazon.com/AmazonS3/latest/dev/Introduction.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s2> <http://purl.org/dc/terms/title> "Amazon S3 Storage Connector (Data 360 Integration Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-cloud-storage-connector.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s3> <http://purl.org/dc/terms/title> "Configure Amazon S3 Bucket Policies and Permissions (Data 360 Integration Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-awss3-bucket-policies.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s4> <http://purl.org/dc/terms/title> "Create an Unstructured Data Connection from Amazon S3 (Data 360 Integration Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-awss3-udlo.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s5> <http://purl.org/dc/terms/title> "Use Identity Provider–Based Authentication for S3 Connectors (Data 360 Integration Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-awss3-connector-idp-settings.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s6> <http://purl.org/dc/terms/title> "How to Use the Amazon S3 Storage Connector in Data Cloud" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/amazon-s3/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2023/10/how-to-use-the-amazon-s3-storage-connector-in-data-cloud" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ant-migration-tool/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ant-migration-tool/s1> <http://purl.org/dc/terms/title> "Ant Migration Tool (Salesforce Migration Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ant-migration-tool/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

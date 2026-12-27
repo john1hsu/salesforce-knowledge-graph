@@ -76762,6 +76762,104 @@
       ]
     },
     {
+      "@id": "kt:amazon-s3",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Amazon S3",
+      "skos:definition": "Amazon Web Services' object storage service, which keeps data as objects in buckets; in the Salesforce ecosystem it is a common landing zone for file-based integration, read by the Data 360 (Data Cloud) Amazon S3 connector for structured and unstructured data and written to by activations, AppFlow and AWS Clean Rooms.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "What is Amazon S3? (Amazon S3 User Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/AmazonS3/latest/dev/Introduction.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Amazon S3 Storage Connector (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-cloud-storage-connector.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Amazon S3 Bucket Policies and Permissions (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-awss3-bucket-policies.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create an Unstructured Data Connection from Amazon S3 (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-awss3-udlo.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use Identity Provider–Based Authentication for S3 Connectors (Data 360 Integration Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-awss3-connector-idp-settings.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How to Use the Amazon S3 Storage Connector in Data Cloud",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/10/how-to-use-the-amazon-s3-storage-connector-in-data-cloud",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/amazon-s3.md",
+      "skos:altLabel": [
+        "Amazon Simple Storage Service",
+        "AWS S3",
+        "S3 bucket",
+        "Amazon S3 Storage Connector"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:cloud-computing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-streams"
+        },
+        {
+          "@id": "kt:data-lake-objects"
+        },
+        {
+          "@id": "kt:unstructured-data-in-data-cloud"
+        },
+        {
+          "@id": "kt:batch-data-synchronization"
+        },
+        {
+          "@id": "kt:data-cloud-activation"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:amazon-appflow"
+        },
+        {
+          "@id": "kt:aws-clean-rooms"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:aws-lambda"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:openid-connect"
+        }
+      ]
+    },
+    {
       "@id": "kt:anypoint-api-manager",
       "@type": "kto:Tool",
       "skos:prefLabel": "Anypoint API Manager",
