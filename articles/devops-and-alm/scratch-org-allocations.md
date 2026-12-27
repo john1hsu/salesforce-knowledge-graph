@@ -9,6 +9,7 @@ summary: >-
   rolling 24-hour window (daily allocation), set by the Dev Hub's edition, with separate figures for partner business
   orgs and a matching cap on scratch org snapshots.
 release: "Winter '27"
+exam_checked: 2026-12-27
 status: current
 broader: [kt:salesforce-dx]
 related: [kt:scratch-orgs, kt:dev-hub, kt:second-generation-managed-packages, kt:salesforce-cli]

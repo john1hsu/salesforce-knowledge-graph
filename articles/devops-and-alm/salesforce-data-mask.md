@@ -9,6 +9,7 @@ summary: >-
   Partial Copy sandboxes; it is configured from production, runs only in sandboxes, and reaches end of service on
   December 31, 2026, with Data Mask & Seed as its successor.
 release: "Winter '27"
+exam_checked: 2026-12-27
 status: deprecated
 broader: [kt:environment-strategy, kt:data-governance]
 related: [kt:sandbox-types, kt:sandbox-templates, kt:field-history-tracking, kt:order-of-execution]

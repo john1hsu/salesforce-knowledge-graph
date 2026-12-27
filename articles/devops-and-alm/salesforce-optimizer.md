@@ -9,6 +9,7 @@ summary: >-
   limits, admins) and listed findings with recommended actions; Salesforce retired it starting in Winter '26, and
   the Admins blog points teams to the Salesforce Labs tool Org Check instead.
 release: "Winter '27"
+exam_checked: 2026-12-27
 status: retired
 broader: [kt:application-lifecycle-management]
 related: [kt:technical-debt-in-salesforce, kt:custom-fields, kt:apex-triggers, kt:hyperforce]

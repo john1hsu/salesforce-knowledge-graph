@@ -8,6 +8,7 @@ summary: >-
   The discipline of planning, building, testing, deploying and communicating a coordinated set of approved changes to
   a Salesforce org, including scheduling those releases around Salesforce's own three seasonal platform upgrades.
 release: "Winter '27"
+exam_checked: 2026-12-27
 status: concept
 broader: [kt:application-lifecycle-management]
 related: [kt:environment-strategy, kt:branching-strategy, kt:change-management-and-adoption]
@@ -15,6 +16,7 @@ relations:
   - {predicate: hasPart, object: kt:deployment-validation-and-quick-deploy}
   - {predicate: hasPart, object: kt:package-xml-manifest}
   - {predicate: dependsOn, object: kt:sandbox-types}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Org Development Model: Plan for Changes to Your Org"

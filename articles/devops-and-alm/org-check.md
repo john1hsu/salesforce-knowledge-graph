@@ -9,6 +9,7 @@ summary: >-
   standard APIs and scores each component for anti-patterns, helping admins, developers and architects find and
   prioritize technical debt.
 release: "Winter '27"
+exam_checked: 2026-12-27
 status: current
 broader: [kt:application-lifecycle-management]
 related: [kt:technical-debt-in-salesforce, kt:code-analyzer, kt:salesforce-optimizer, kt:appexchange-security-review]
