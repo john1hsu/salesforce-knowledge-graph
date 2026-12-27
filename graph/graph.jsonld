@@ -75739,6 +75739,88 @@
       ]
     },
     {
+      "@id": "kt:allow-field-truncation-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "AllowFieldTruncationHeader",
+      "skos:definition": "The SOAP API header that switches too-long string values back to silent truncation instead of failing with STRING_TOO_LONG. Its one boolean field, allowFieldTruncation, defaults to false and affects string-like field types (string, textarea, email, phone, picklist, multipicklist, encryptedstring) on create, update, upsert, merge, convertLead, process, undelete and executeanonymous. It has no effect in API 14.0 and earlier, where truncation was the default. Apex offers the same switch through Database.DMLOptions.allowFieldTruncation.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "AllowFieldTruncationHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_allowfieldtruncation.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP Headers (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/soap_headers.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DMLOptions Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_database_dmloptions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Setting DML Options (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/langCon_apex_dml_database_dmloptions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP Header Options with the AJAX Toolkit (AJAX Toolkit Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.ajax.meta/ajax/sforce_api_ajax_headers.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/allow-field-truncation-header.md",
+      "skos:altLabel": [
+        "Allow Field Truncation Header",
+        "AllowFieldTruncationHeader SOAP header",
+        "allowFieldTruncation",
+        "STRING_TOO_LONG truncation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:allornone-header"
+        },
+        {
+          "@id": "kt:duplicate-rule-header"
+        },
+        {
+          "@id": "kt:email-header"
+        },
+        {
+          "@id": "kt:ajax-toolkit"
+        },
+        {
+          "@id": "kt:text-and-long-text-area-fields"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:apex-dml"
+        }
+      ]
+    },
+    {
       "@id": "kt:amazon-appflow",
       "@type": "kto:Product",
       "skos:prefLabel": "Amazon AppFlow",
