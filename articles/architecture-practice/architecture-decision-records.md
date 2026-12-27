@@ -47,6 +47,7 @@ sources:
     type: partner
     accessed: 2026-11-08
 created: 2026-11-08
+exam_checked: 2026-12-27
 ---
 
 # Architecture Decision Records

@@ -17,6 +17,7 @@ relations:
   - {predicate: usedBy, object: kt:business-analyst}
   - {predicate: hasPart, object: kt:user-stories}
   - {predicate: hasPart, object: kt:business-process-mapping}
+  - {predicate: coveredBy, object: kt:business-analyst-certification}
 sources:
   - id: s1
     title: "Explore Techniques for Information Discovery"
@@ -55,6 +56,7 @@ sources:
     type: peer-reviewed
     accessed: 2026-11-14
 created: 2026-11-14
+exam_checked: 2026-12-27
 ---
 
 # Requirements Gathering

@@ -17,6 +17,7 @@ relations:
   - {predicate: usedBy, object: kt:salesforce-architect}
   - {predicate: enables, object: kt:user-acceptance-testing}
   - {predicate: consumedBy, object: kt:devops-center}
+  - {predicate: coveredBy, object: kt:business-analyst-certification}
 sources:
   - id: s1
     title: "Learn About User Stories (Effective User Story Writing for Analysts)"
@@ -55,6 +56,7 @@ sources:
     type: official-learning
     accessed: 2026-12-01
 created: 2026-12-01
+exam_checked: 2026-12-27
 ---
 
 # User Stories
