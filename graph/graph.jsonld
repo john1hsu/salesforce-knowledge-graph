@@ -3879,6 +3879,82 @@
       ]
     },
     {
+      "@id": "kt:marketing-cloud-account-engagement-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Marketing Cloud Account Engagement Consultant Certification",
+      "skos:definition": "Salesforce's consultant credential for designing and implementing Marketing Cloud Account Engagement (formerly Pardot) solutions; it requires the Account Engagement Specialist certification, its exam closed on August 31, 2026, and the credential retires on February 1, 2027, with its skills slated for an Agentforce Marketing certification.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Certified Marketing Cloud Account Engagement Consultant Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298951&type=1&language=en_US",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "2027 Certification Retirements FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005360289&type=1&language=en_US",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Certification - Salesforce Certified Marketing Cloud Account Engagement Specialist",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/pardotspecialist",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Market to Your Customers with Account Engagement",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=mktg.bundle_pardot_parent.htm&type=5&language=en_US",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/marketing-cloud-account-engagement-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Marketing Cloud Account Engagement Consultant",
+        "Account Engagement Consultant",
+        "MCAE Consultant",
+        "Pardot Consultant certification",
+        "Salesforce Certified Pardot Consultant"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        },
+        {
+          "@id": "kt:engagement-studio"
+        },
+        {
+          "@id": "kt:prospect-scoring-and-grading"
+        },
+        {
+          "@id": "kt:b2b-marketing-analytics"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:marketing-cloud-account-engagement-specialist-certification"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:marketing-cloud-engagement-consultant-certification"
+        },
+        {
+          "@id": "kt:marketing-cloud-next-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:marketing-cloud-account-engagement-specialist-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Marketing Cloud Account Engagement Specialist Certification",
