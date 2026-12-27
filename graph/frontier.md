@@ -5,14 +5,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:nonprofit-success-pack-consultant-certification` |
-| `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:data-clean-room` | `kt:aws-clean-rooms`, `kt:data-360-clean-rooms` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -31,6 +30,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:document-checklist-items` | `kt:action-plans` |
+| `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
+| `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:service-territories` | `kt:operating-hours` |

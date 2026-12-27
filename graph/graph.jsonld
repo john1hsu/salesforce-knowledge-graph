@@ -29314,6 +29314,97 @@
       ]
     },
     {
+      "@id": "kt:b2b-marketing-analytics",
+      "@type": "kto:Product",
+      "skos:prefLabel": "B2B Marketing Analytics",
+      "skos:definition": "A CRM Analytics app for Marketing Cloud Account Engagement (formerly Pardot) customers that syncs Account Engagement and Salesforce data into datasets and ships prebuilt engagement, pipeline, attribution and ABM dashboards.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with B2B Marketing Analytics for Lightning App",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2b-marketing-analytics-for-lightning-app/get-started-with-b2b-marketing-analytics-for-lightning-app",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "B2B Marketing Analytics Implementation Guide",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/244/latest/en-us/sfdc/pdf/pardot_b2bma_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learn About Datasets",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/datasets-and-dashboards-in-b2b-marketing-analytics/learn-about-datasets",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore the Standard Dashboards",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/content/learn/modules/datasets-and-dashboards-in-b2b-marketing-analytics/explore-the-standard-dashboards",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Started with B2B Marketing Analytics Plus",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2b-marketing-analytics-plus-quick-look/get-started-with-b2b-marketing-analytics-plus",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/b2b-marketing-analytics.md",
+      "skos:altLabel": [
+        "B2BMA",
+        "Pardot B2B Marketing Analytics",
+        "B2B Marketing Analytics Plus",
+        "B2BMA Plus"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:crm-analytics"
+        },
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:einstein-behavior-scoring"
+        },
+        {
+          "@id": "kt:campaigns-and-campaign-members"
+        },
+        {
+          "@id": "kt:reporting-and-analytics-strategy"
+        }
+      ],
+      "kto:requiresLicense": [
+        {
+          "@id": "kt:marketing-cloud-account-engagement"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:connected-campaigns"
+        },
+        {
+          "@id": "kt:campaign-influence"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:einstein-discovery"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:account-based-marketing"
+        }
+      ]
+    },
+    {
       "@id": "kt:calculated-insights",
       "@type": "kto:Feature",
       "skos:prefLabel": "Calculated Insights",
