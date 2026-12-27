@@ -4598,6 +4598,102 @@
       ]
     },
     {
+      "@id": "kt:partner-learning-camp",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Partner Learning Camp",
+      "skos:definition": "Salesforce's private, partner-only learning platform, reached from the Learn tab of the Salesforce Partner Community, that hosts on-demand courses, sales and technical enablement and event registration for consulting and ISV partner staff, and long served as the home of Accredited Professional exam preparation.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Guide to Navigating Salesforce Partner Community (Salesforce Partner Community module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sf_partner_community/sf_partner_community_tour",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Level up as a Salesforce Partner",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/level-up-salesforce-partner/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Accredited Professional Certifications",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/accreditedprofessionaloverview",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Trailhead for Partners: Walking Deck (April 2020)",
+          "dcterms:publisher": "Salesforce Partner Community",
+          "schema:url": "https://partners.salesforce.com/s/TrailheadforPartnersPCWalkingDeck.pdf",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Accredited Professionals Credentials Move to WebAssessor Platform",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforce-accredited-professionals-credentials-move-to-webassessor-platform/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Join & Enhance Your Salesforce Partner Experience (Salesforce Partner Community module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sf_partner_community/sf_partner_community_connect",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/partner-learning-camp.md",
+      "skos:altLabel": [
+        "PLC",
+        "Salesforce Partner Learning Camp",
+        "Trailhead for Partners"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-ecosystem"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:trailhead"
+        },
+        {
+          "@id": "kt:salesforce-certification-program"
+        },
+        {
+          "@id": "kt:agentforce-financial-services-accredited-professional"
+        },
+        {
+          "@id": "kt:public-sector-solutions-consultant-certification"
+        },
+        {
+          "@id": "kt:trailblazer-community"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-partner-community"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:salesforce-partner-program"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:trailhead"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ]
+    },
+    {
       "@id": "kt:product-backlog-management",
       "@type": "kto:Concept",
       "skos:prefLabel": "Product Backlog Management",
