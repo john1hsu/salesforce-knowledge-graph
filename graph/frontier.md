@@ -10,8 +10,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-clean-room` | `kt:aws-clean-rooms`, `kt:data-360-clean-rooms` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
-| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
+| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |

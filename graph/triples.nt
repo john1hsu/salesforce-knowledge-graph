@@ -9871,6 +9871,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deleted-fields-and-field-undelete> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-field-allocations> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deleted-fields-and-field-undelete> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deleted-fields-and-field-undelete> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://purl.org/dc/terms/created> "2026-12-27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2000/01/rdf-schema#label> "Delta Deployments" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#altLabel> "SGD" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#altLabel> "delta deployment" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#altLabel> "git delta deployment" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#altLabel> "incremental deployments" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#altLabel> "sf sgd source delta" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#altLabel> "sfdx-git-delta" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-integration-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#definition> "A CI/CD pattern for unpackaged Salesforce metadata that deploys only what changed between two Git commits, using a generated package.xml for additions and changes and a destructiveChanges manifest for deletions." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#prefLabel> "Delta Deployments" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-validation-and-quick-deploy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/version-control-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source-tracking> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/unlocked-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-test-levels> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-xml-manifest> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/delta-deployments> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/demonstrating-proof-of-possession> <http://purl.org/dc/terms/created> "2026-12-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/demonstrating-proof-of-possession> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/demonstrating-proof-of-possession> <http://www.w3.org/2000/01/rdf-schema#label> "Demonstrating Proof of Possession (DPoP)" .
@@ -40924,6 +40953,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deleted-fields-and-field-undelete/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deleted-fields-and-field-undelete/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deleted-fields-and-field-undelete/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2017/01/time-clean-unneeded-salesforce-customizations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s1> <http://purl.org/dc/terms/title> "Optimizing Unpackaged Deployments Using a Delta Generation Tool" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s1> <https://schema.org/url> "https://developer.salesforce.com/blogs/2021/01/optimizing-unpackaged-deployments-using-a-delta-generation-tool" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s2> <http://purl.org/dc/terms/title> "project deploy start" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_deploy_start.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s3> <http://purl.org/dc/terms/title> "Track Changes Between Your Project and Org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-tracking.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s4> <http://purl.org/dc/terms/publisher> "Sébastien Colladon (GitHub)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s4> <http://purl.org/dc/terms/title> "sfdx-git-delta (SGD) README" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/delta-deployments/s4> <https://schema.org/url> "https://github.com/scolladon/sfdx-git-delta?ref=pkgstats.com" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/demonstrating-proof-of-possession/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/demonstrating-proof-of-possession/s1> <http://purl.org/dc/terms/title> "RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/demonstrating-proof-of-possession/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
