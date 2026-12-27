@@ -16,6 +16,7 @@ relations:
   - {predicate: dependsOn, object: kt:omni-channel}
   - {predicate: integratesWith, object: kt:amazon-connect}
   - {predicate: configuredVia, object: kt:telephony-integration-api}
+  - {predicate: coveredBy, object: kt:service-cloud-consultant-certification}
 sources:
   - id: s1
     title: "Salesforce Voice with Telephony Providers Implementation Guide"
@@ -54,6 +55,7 @@ sources:
     type: partner
     accessed: 2026-11-23
 created: 2026-11-23
+exam_checked: 2026-12-27
 ---
 
 # Salesforce Voice

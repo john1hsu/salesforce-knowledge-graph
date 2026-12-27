@@ -16,6 +16,7 @@ relations:
   - {predicate: dependsOn, object: kt:business-hours}
   - {predicate: integratesWith, object: kt:field-service}
   - {predicate: configuredVia, object: kt:entitlement-process-metadata}
+  - {predicate: coveredBy, object: kt:service-cloud-consultant-certification}
 sources:
   - id: s1
     title: "Get Started with Entitlements (Entitlement Management for Lightning Experience)"
@@ -54,6 +55,7 @@ sources:
     type: official-learning
     accessed: 2026-11-05
 created: 2026-11-05
+exam_checked: 2026-12-27
 ---
 
 # Entitlement Management

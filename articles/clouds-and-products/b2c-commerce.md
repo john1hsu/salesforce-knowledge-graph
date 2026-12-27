@@ -19,6 +19,8 @@ relations:
   - {predicate: configuredVia, object: kt:business-manager}
   - {predicate: queriedWith, object: kt:salesforce-commerce-api}
   - {predicate: contrastsWith, object: kt:b2b-commerce}
+  - {predicate: coveredBy, object: kt:b2c-commerce-developer-certification}
+  - {predicate: coveredBy, object: kt:b2c-commerce-architect-certification}
 sources:
   - id: s1
     title: "B2C Commerce Architecture"
@@ -57,6 +59,7 @@ sources:
     type: official-docs
     accessed: 2026-11-28
 created: 2026-11-28
+exam_checked: 2026-12-27
 ---
 
 # B2C Commerce

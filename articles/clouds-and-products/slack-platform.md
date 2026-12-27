@@ -18,6 +18,7 @@ relations:
   - {predicate: hasPart, object: kt:slack-workflow-builder}
   - {predicate: integratesWith, object: kt:mulesoft-composer}
   - {predicate: governedBy, object: kt:slack-api-rate-limits}
+  - {predicate: coveredBy, object: kt:slack-developer-certification}
 sources:
   - id: s1
     title: "Slack platform overview"
@@ -56,6 +57,7 @@ sources:
     type: news
     accessed: 2026-11-04
 created: 2026-11-04
+exam_checked: 2026-12-27
 ---
 
 # Slack Platform
