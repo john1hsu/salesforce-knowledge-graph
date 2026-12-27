@@ -8,6 +8,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification` |
 | `kt:b2b-marketing-analytics` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-specialist-certification` |
+| `kt:data-clean-room` | `kt:aws-clean-rooms`, `kt:data-360-clean-rooms` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
@@ -48,10 +49,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-learning-camp` | `kt:agentforce-financial-services-accredited-professional` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:amazon-s3` | `kt:aws-clean-rooms` |
+| `kt:differential-privacy` | `kt:aws-clean-rooms` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:aws-clean-rooms` | `kt:data-360-clean-rooms` |
-| `kt:data-clean-room` | `kt:data-360-clean-rooms` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
