@@ -62983,6 +62983,89 @@
       ]
     },
     {
+      "@id": "kt:pre-and-post-deployment-steps",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Pre- and Post-Deployment Steps",
+      "skos:definition": "The manual tasks a Salesforce release needs before and after the metadata deployment itself, such as pausing automation, configuring settings the Metadata API can't deploy and granting access, recorded in a run list and rehearsed in sandboxes so production go-live is repeatable.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Test and Deploy Changes (Org Development Model)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/org-development-model/test-and-deploy-changes",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Master Metadata API Deployments with Best Practices",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/10/master-metadata-api-deployments-with-best-practices",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce1 Enterprise Deployment Strategy",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/developer-relations/2014/12/salesforce1-enterprise-deployment-strategy",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Unsupported Metadata Types (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-unsupported-types.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/pre-and-post-deployment-steps.md",
+      "skos:altLabel": [
+        "pre-deployment steps",
+        "post-deployment steps",
+        "manual deployment steps",
+        "deployment run list",
+        "pre-migration tasks",
+        "post-migration tasks"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:cutover-plan"
+        },
+        {
+          "@id": "kt:rollback-plan"
+        },
+        {
+          "@id": "kt:deployment-validation-and-quick-deploy"
+        },
+        {
+          "@id": "kt:setup-audit-trail"
+        },
+        {
+          "@id": "kt:changes-made-directly-in-production"
+        },
+        {
+          "@id": "kt:metadata-coverage-report"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:metadata-api"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ]
+    },
+    {
       "@id": "kt:pre-release-orgs",
       "@type": "kto:Concept",
       "skos:prefLabel": "Pre-Release Orgs",
