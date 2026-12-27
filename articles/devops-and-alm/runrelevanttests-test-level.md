@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: beta
 broader: [kt:apex-testing, kt:metadata-api]
-related: [kt:deployment-validation-and-quick-deploy, kt:continuous-integration-for-salesforce, kt:testing-strategy]
+related: [kt:deployment-validation-and-quick-deploy, kt:continuous-integration-for-salesforce, kt:testing-strategy, kt:deployment-test-levels]
 relations:
   - {predicate: alternativeTo, object: kt:deployment-validation-and-quick-deploy}
   - {predicate: configuredVia, object: kt:salesforce-cli}
