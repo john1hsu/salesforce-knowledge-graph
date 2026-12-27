@@ -6477,6 +6477,78 @@
       ]
     },
     {
+      "@id": "kt:slack-developer-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Slack Developer Certification",
+      "skos:definition": "Salesforce's credential for developers who plan, design and build custom apps on the Slack platform; the exam (aligned to Winter '27) weights app lifecycle, workflows on Slack APIs and security at 20% each, has no prerequisite, needs 72% to pass, and is kept current with a yearly Trailhead maintenance module.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Certified Slack Developer Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298987&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Certification - Salesforce Certified Slack Developer",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/slackdeveloper",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare for Your Salesforce Slack Developer Certification",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-salesforce-slack-developer-certification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Maintain Your Slack Developer Certification (Winter '27)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ja/content/learn/modules/slack-developer-certification-maintenance-winter-27/maintain-your-slack-developer-certification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certification Lifecycle",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-certification-lifecycle/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/slack-developer-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Slack Developer",
+        "Slack Certified Developer",
+        "Slack Developer credential"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:slack-platform"
+        },
+        {
+          "@id": "kt:slack-workflow-builder"
+        },
+        {
+          "@id": "kt:slack-api-rate-limits"
+        },
+        {
+          "@id": "kt:model-context-protocol"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:platform-developer-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:solution-design-document",
       "@type": "kto:Concept",
       "skos:prefLabel": "Solution Design Document",
