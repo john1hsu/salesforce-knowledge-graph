@@ -32,8 +32,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
-| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
@@ -51,7 +51,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:differential-privacy` | `kt:aws-clean-rooms` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:session-header` | `kt:debugging-header` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |

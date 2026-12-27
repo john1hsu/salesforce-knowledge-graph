@@ -29846,6 +29846,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-setup-assistant> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-setup-assistant> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-setup-assistant> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://purl.org/dc/terms/created> "2026-12-27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2000/01/rdf-schema#label> "SessionHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Session Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#altLabel> "SessionHeader SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#altLabel> "X-SFDC-Session" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#altLabel> "sessionId header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#altLabel> "setSessionHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#definition> "The SOAP header that carries the session ID (or an OAuth access token) authenticating every SOAP API and Metadata API call after login, and whose value Bulk API 1.0 sends as the X-SFDC-Session HTTP header. Its usual source, SOAP API login(), retires for API versions 31.0–64.0 in Summer '27, so integrations are moving to OAuth." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "SessionHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-history> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mru-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-token> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-settings> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/demonstrating-proof-of-possession> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/oauth-2-0> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://purl.org/dc/terms/created> "2026-12-08" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-management> <http://www.w3.org/2000/01/rdf-schema#label> "Session Management" .
@@ -60898,6 +60929,41 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/service-setup-assistant/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/service-setup-assistant/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/service-setup-assistant/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/sales-cloud-go-quick-look/discover-set-up-and-configure-a-feature" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s1> <http://purl.org/dc/terms/title> "SessionHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_sessionheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s2> <http://purl.org/dc/terms/title> "SessionHeader (SOAP Headers, Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_sessionheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s3> <http://purl.org/dc/terms/title> "login() (Core Calls, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-login.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s4> <http://purl.org/dc/terms/title> "Set a Session Header (Bulk API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-asynch/guide/asynch-api-basics-session-header.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s5> <http://purl.org/dc/terms/title> "DpopProofHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-header-dpopproofheader.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s6> <http://purl.org/dc/terms/title> "SOAP API login() retirement in versions 31.0–64.0 (Summer '27) — how to inventory and migrate integrations to OAuth" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=005387171&amp=&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s7> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s7> <http://purl.org/dc/terms/title> "The Salesforce Developer's Guide to the Winter '27 Release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-header/s7> <https://schema.org/url> "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> <http://purl.org/dc/terms/title> "View User Session Information on the Session Management Page" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/session-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
