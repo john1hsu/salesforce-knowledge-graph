@@ -48,6 +48,7 @@ sources:
     type: standards-body
     accessed: 2026-11-14
 created: 2026-11-14
+exam_checked: 2026-12-27
 ---
 
 # Content Security Policy

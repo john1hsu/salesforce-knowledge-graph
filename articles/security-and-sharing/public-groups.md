@@ -17,6 +17,8 @@ relations:
   - {predicate: dependsOn, object: kt:role-hierarchy}
   - {predicate: configuredVia, object: kt:metadata-api}
   - {predicate: integratesWith, object: kt:sharing-recalculation}
+  - {predicate: coveredBy, object: kt:platform-administrator-certification}
+  - {predicate: coveredBy, object: kt:sharing-and-visibility-architect-certification}
 sources:
   - id: s1
     title: "Group (Object Reference for the Salesforce Platform)"
@@ -43,6 +45,7 @@ sources:
     type: official-learning
     accessed: 2026-11-11
 created: 2026-11-11
+exam_checked: 2026-12-27
 ---
 
 # Public Groups

@@ -17,6 +17,7 @@ relations:
   - {predicate: implements, object: kt:principle-of-least-privilege}
   - {predicate: queriedWith, object: kt:tooling-api}
   - {predicate: queriedWith, object: kt:soql}
+  - {predicate: coveredBy, object: kt:platform-administrator-certification}
 sources:
   - id: s1
     title: "Get Started with Permission Set Groups (Trailhead, Permission Set Groups module)"
@@ -55,6 +56,7 @@ sources:
     type: official-docs
     accessed: 2026-11-05
 created: 2026-11-05
+exam_checked: 2026-12-27
 ---
 
 # Permission Set Groups
