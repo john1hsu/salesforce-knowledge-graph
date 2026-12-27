@@ -18,6 +18,7 @@ relations:
   - {predicate: configuredVia, object: kt:agent-script}
   - {predicate: configuredVia, object: kt:agentforce-studio}
   - {predicate: consumedBy, object: kt:atlas-reasoning-engine}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "Legacy Guide: Agentforce Reasoning, Subagents, Instructions, and Actions"
@@ -49,6 +50,7 @@ sources:
     url: https://trailhead.salesforce.com/content/learn/modules/quick-start-assemble-a-service-agent-with-agentforce-builder/build-with-agentforce-builder
     type: official-learning
     accessed: 2026-11-11
+exam_checked: 2026-12-27
 created: 2026-11-11
 ---
 

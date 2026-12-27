@@ -42,6 +42,7 @@ sources:
     url: https://www.salesforce.com/blog/best-practices-for-secure-agentforce-implementation/
     type: official-blog
     accessed: 2026-11-29
+exam_checked: 2026-12-27
 created: 2026-11-29
 ---
 

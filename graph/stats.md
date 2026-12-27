@@ -2,7 +2,7 @@
 
 - Articles (nodes written): **1270**
 - Frontier nodes (referenced, unwritten): **60**
-- Edges: **12024**
+- Edges: **12027**
 - Citations: **6878**
 
 - Weakly connected components: **1**
@@ -19,7 +19,7 @@
 | `kt:platform-developer-certification` | 0.0129 | yes |
 | `kt:metadata-api` | 0.0116 | yes |
 | `kt:apex-triggers` | 0.0102 | yes |
-| `kt:apex-testing` | 0.0101 | yes |
+| `kt:apex-testing` | 0.0100 | yes |
 | `kt:sandbox-types` | 0.0096 | yes |
 | `kt:agentforce` | 0.0096 | yes |
 | `kt:application-lifecycle-management` | 0.0094 | yes |

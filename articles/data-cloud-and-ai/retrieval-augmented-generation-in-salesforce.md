@@ -17,6 +17,7 @@ relations:
   - {predicate: configuredVia, object: kt:prompt-builder}
   - {predicate: consumedBy, object: kt:atlas-reasoning-engine}
   - {predicate: hasPart, object: kt:agentforce-data-library}
+  - {predicate: coveredBy, object: kt:agentforce-specialist-certification}
 sources:
   - id: s1
     title: "Augment Prompts with Relevant Knowledge (Retrieval Augmented Generation: Quick Look)"
@@ -48,6 +49,7 @@ sources:
     url: https://papers.nips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html
     type: peer-reviewed
     accessed: 2026-11-07
+exam_checked: 2026-12-27
 created: 2026-11-07
 ---
 

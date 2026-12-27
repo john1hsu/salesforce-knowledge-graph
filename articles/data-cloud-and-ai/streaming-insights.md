@@ -19,6 +19,7 @@ relations:
   - {predicate: enables, object: kt:data-actions}
   - {predicate: integratesWith, object: kt:marketing-cloud-engagement}
   - {predicate: governedBy, object: kt:data-cloud-limits}
+  - {predicate: coveredBy, object: kt:data-cloud-consultant-certification}
 sources:
   - id: s1
     title: "Learn About Data 360 Insights"
@@ -56,6 +57,7 @@ sources:
     url: https://developer.salesforce.com/blogs/2024/01/unleashing-the-power-of-data-actions-using-a-webhook-as-a-target
     type: official-blog
     accessed: 2026-11-11
+exam_checked: 2026-12-27
 created: 2026-11-11
 ---
 
