@@ -4436,6 +4436,82 @@
       ]
     },
     {
+      "@id": "kt:nonprofit-success-pack-consultant-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Nonprofit Success Pack Consultant Certification",
+      "skos:definition": "Salesforce's consultant credential (exam NP-Con-101) for implementing nonprofit managed-package solutions such as the Nonprofit Success Pack; it requires the Administrator certification, its exam closed on August 31, 2026, and it retires on February 1, 2027, with the newer Nonprofit Cloud consultant credential named as the path forward.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Certified Nonprofit Success Pack Consultant Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298973&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "2027 Certification Retirements FAQ",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005360289&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Meet Nonprofit Success Pack (Nonprofit Success Pack Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/nonprofit-success-pack-basics/meet-nonprofit-success-pack",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "NPSP Data Model: Accounts, Contacts, Opportunities",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/content/learn/modules/nonprofit-success-pack-administration-basics/understand-the-npsp-data-model",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certification Lifecycle",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-certification-lifecycle/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/nonprofit-success-pack-consultant-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Nonprofit Success Pack Consultant",
+        "NPSP Consultant",
+        "NPSP Consultant certification",
+        "NP-Con-101",
+        "Nonprofit Cloud Consultant (NPSP)"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:nonprofit-success-pack"
+        },
+        {
+          "@id": "kt:agentforce-nonprofit"
+        },
+        {
+          "@id": "kt:duplicate-management"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:platform-administrator-certification"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:agentforce-nonprofit-consultant-certification"
+        }
+      ]
+    },
+    {
       "@id": "kt:org-health-assessment",
       "@type": "kto:Concept",
       "skos:prefLabel": "Org Health Assessment",
