@@ -9627,6 +9627,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/dead-letter-queue-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://purl.org/dc/terms/created> "2026-12-27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2000/01/rdf-schema#label> "DebuggingHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#altLabel> "API debug log header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Debugging Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#altLabel> "DebuggingHeader SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#altLabel> "DebuggingInfo output header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#altLabel> "setDebuggingHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#definition> "The SOAP header that asks Salesforce to return an Apex debug log in the DebuggingInfo response header for API calls that run Apex (compileAndTest, executeAnonymous, runTests) and for Metadata API deploy(). Log detail is set per category with LogInfo entries; the older debugLevel field is deprecated." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "DebuggingHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-logging-and-debug-logs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-replay-debugger> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <http://purl.org/dc/terms/created> "2026-11-21" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/decision-tables> <http://www.w3.org/2000/01/rdf-schema#label> "Decision Tables" .
@@ -40531,6 +40559,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/dead-letter-queue-pattern/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/11/maximize-the-scalability-and-performance-of-salesforce-pub-sub-api" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s1> <http://purl.org/dc/terms/title> "DebuggingHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_debuggingheader.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s2> <http://purl.org/dc/terms/title> "DebuggingHeader (SOAP Headers, Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-headers/meta-debuggingheader.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s3> <http://purl.org/dc/terms/title> "Debugging Apex API Calls (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_debugging_API_calls.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s4> <http://purl.org/dc/terms/title> "executeanonymous() (Apex-Related Calls, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_executeanonymous.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s5> <http://purl.org/dc/terms/title> "Debug Log (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/debugging-header/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_debugging_debug_log.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s1> <http://purl.org/dc/terms/title> "Get Started with Decision Tables (Explore Lookup Tables in Business Rules Engine)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/decision-tables/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

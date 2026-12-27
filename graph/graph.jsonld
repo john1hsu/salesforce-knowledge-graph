@@ -80730,6 +80730,96 @@
       ]
     },
     {
+      "@id": "kt:debugging-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "DebuggingHeader",
+      "skos:definition": "The SOAP header that asks Salesforce to return an Apex debug log in the DebuggingInfo response header for API calls that run Apex (compileAndTest, executeAnonymous, runTests) and for Metadata API deploy(). Log detail is set per category with LogInfo entries; the older debugLevel field is deprecated.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-27",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "DebuggingHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_debuggingheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DebuggingHeader (SOAP Headers, Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-headers/meta-debuggingheader.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Debugging Apex API Calls (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_debugging_API_calls.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "executeanonymous() (Apex-Related Calls, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_executeanonymous.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Debug Log (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_debugging_debug_log.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/debugging-header.md",
+      "skos:altLabel": [
+        "DebuggingHeader SOAP header",
+        "Debugging Header",
+        "DebuggingInfo output header",
+        "setDebuggingHeader",
+        "API debug log header"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        },
+        {
+          "@id": "kt:sforce-limit-info-header"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:apex-replay-debugger"
+        },
+        {
+          "@id": "kt:session-header"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ]
+    },
+    {
       "@id": "kt:disable-feed-tracking-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "DisableFeedTrackingHeader",

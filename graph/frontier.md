@@ -51,6 +51,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:differential-privacy` | `kt:aws-clean-rooms` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:session-header` | `kt:debugging-header` |
 | `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
