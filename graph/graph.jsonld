@@ -89768,6 +89768,90 @@
       ]
     },
     {
+      "@id": "kt:sforce-enable-pkchunking-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sforce-Enable-PKChunking Header",
+      "skos:definition": "The Bulk API request header that tells Salesforce to split a bulk query into record-ID ranges, each run as its own batch (default 100,000 and maximum 250,000 records per chunk), so very large extracts avoid full scans and timeouts.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "PK Chunking (Bulk API 2.0 and Bulk API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/async-api-headers-enable-pk-chunking.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Walk Through a Bulk Query Sample Using PK Chunking (Bulk API 2.0 and Bulk API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api/asynch_api_code_curl_walkthrough_pk_chunking.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Perform Data Deletes and Extracts (Large Data Volumes module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/large-data-volumes/perform-data-deletes-and-extracts",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use PK Chunking to Extract Large Data Sets from Salesforce",
+          "dcterms:publisher": "Salesforce Developers Blog (Bud Vieira)",
+          "schema:url": "https://developer.salesforce.com/blogs/engineering/2015/03/use-pk-chunking-extract-large-data-sets-salesforce",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Data Chunking Techniques for Massive Orgs",
+          "dcterms:publisher": "Salesforce Developers Blog (Daniel Peter, guest post)",
+          "schema:url": "https://developer.salesforce.com/blogs/2015/11/pk-chunking-techniques-massive-orgs",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/sforce-enable-pkchunking-header.md",
+      "skos:altLabel": [
+        "PK Chunking",
+        "PK chunking header",
+        "primary key chunking",
+        "Sforce-Enable-PKChunking"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:bulk-api-1"
+        },
+        {
+          "@id": "kt:large-data-volumes"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sforce-query-options-header"
+        },
+        {
+          "@id": "kt:query-optimizer-selectivity"
+        },
+        {
+          "@id": "kt:record-id-formats"
+        },
+        {
+          "@id": "kt:field-history-tracking"
+        },
+        {
+          "@id": "kt:custom-indexes"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:bulk-api-allocations"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:bulk-api-1"
+        }
+      ]
+    },
+    {
       "@id": "kt:sforce-limit-info-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sforce-Limit-Info Header",
