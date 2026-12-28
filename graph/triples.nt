@@ -12379,6 +12379,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-architecture> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-architecture> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#usedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-architect> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-architecture> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://purl.org/dc/terms/created> "2026-12-28" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2000/01/rdf-schema#label> "Enterprise Knowledge" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#altLabel> "Enterprise Knowledge Articles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#altLabel> "Enterprise Knowledge component" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce Enterprise Knowledge" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/knowledge-base> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/unstructured-data-in-data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#definition> "A Service Cloud feature that extends Lightning Knowledge with external content ingested, harmonized and vector-indexed in Data 360, so reps get one search across Salesforce and third-party sources and Agentforce can generate grounded answers from both." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#prefLabel> "Enterprise Knowledge" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-streams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/retrieval-augmented-generation-in-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/vector-search-in-data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/unified-knowledge> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-app-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-data-library> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-coworker> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-knowledge> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-service-bus> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-service-bus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-service-bus> <http://www.w3.org/2000/01/rdf-schema#label> "Enterprise Service Bus" .
@@ -43840,6 +43869,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-architecture/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-architecture/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-architecture/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/salesforce-architects/get-support-from-salesforce-architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s1> <http://purl.org/dc/terms/title> "Enterprise Knowledge: Centralize Search and AI Answers (Get to Know Enterprise Knowledge)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-quick-look/get-to-know-enterprise-knowledge" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s2> <http://purl.org/dc/terms/title> "Enable Enterprise Knowledge for Unified Support Search (Get Started with Enterprise Knowledge)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-setup/get-started-with-enterprise-knowledge" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s3> <http://purl.org/dc/terms/title> "Harmonize External Content into One Unified Schema (Harmonize Content with Data 360)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-setup/harmonize-content-with-data-360" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s4> <http://purl.org/dc/terms/title> "Configure Search Index and Custom Query for Knowledge" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-setup/set-up-search-index-and-query-configuration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s5> <http://purl.org/dc/terms/title> "Add Enterprise Knowledge to the Case Lightning Page" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-setup/add-enterprise-knowledge-to-the-case-page" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s6> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s6> <http://purl.org/dc/terms/title> "Introducing Enterprise Knowledge powered by Data Cloud" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-knowledge/s6> <https://schema.org/url> "https://www.salesforce.com/blog/salesforce-enterprise-knowledge-data-cloud-unstructured-data/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-service-bus/s1> <http://purl.org/dc/terms/publisher> "MuleSoft (Salesforce)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-service-bus/s1> <http://purl.org/dc/terms/title> "What is an ESB?" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/enterprise-service-bus/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

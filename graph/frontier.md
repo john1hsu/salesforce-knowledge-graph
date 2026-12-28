@@ -19,10 +19,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
-| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
-| `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
+| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
@@ -48,9 +48,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:agentforce-coworker` | `kt:enterprise-knowledge` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:enterprise-knowledge` | `kt:unified-knowledge` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |

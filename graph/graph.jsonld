@@ -34316,6 +34316,110 @@
       ]
     },
     {
+      "@id": "kt:enterprise-knowledge",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Enterprise Knowledge",
+      "skos:definition": "A Service Cloud feature that extends Lightning Knowledge with external content ingested, harmonized and vector-indexed in Data 360, so reps get one search across Salesforce and third-party sources and Agentforce can generate grounded answers from both.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Enterprise Knowledge: Centralize Search and AI Answers (Get to Know Enterprise Knowledge)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-quick-look/get-to-know-enterprise-knowledge",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Enable Enterprise Knowledge for Unified Support Search (Get Started with Enterprise Knowledge)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-setup/get-started-with-enterprise-knowledge",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Harmonize External Content into One Unified Schema (Harmonize Content with Data 360)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-setup/harmonize-content-with-data-360",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Configure Search Index and Custom Query for Knowledge",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-setup/set-up-search-index-and-query-configuration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Add Enterprise Knowledge to the Case Lightning Page",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/enterprise-knowledge-setup/add-enterprise-knowledge-to-the-case-page",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Introducing Enterprise Knowledge powered by Data Cloud",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/salesforce-enterprise-knowledge-data-cloud-unstructured-data/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/enterprise-knowledge.md",
+      "skos:altLabel": [
+        "Salesforce Enterprise Knowledge",
+        "Enterprise Knowledge component",
+        "Enterprise Knowledge Articles"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:knowledge-base"
+        },
+        {
+          "@id": "kt:unstructured-data-in-data-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:vector-search-in-data-cloud"
+        },
+        {
+          "@id": "kt:retrieval-augmented-generation-in-salesforce"
+        },
+        {
+          "@id": "kt:service-cloud"
+        },
+        {
+          "@id": "kt:data-streams"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:agentforce-coworker"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:unified-knowledge"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce-data-library"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:lightning-app-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:generative-ai-audit-and-feedback-data",
       "@type": "kto:Feature",
       "skos:prefLabel": "Generative AI Audit and Feedback Data",
