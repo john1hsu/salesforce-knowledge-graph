@@ -9,8 +9,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:utilization-management` | `kt:health-cloud` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
+| `kt:utilization-management` | `kt:health-cloud` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
@@ -52,6 +52,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:testvisible-annotation` | `kt:test-isrunningtest-misuse` |
+| `kt:sforce-line-ending-header` | `kt:sforce-disable-batch-retry-header` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |

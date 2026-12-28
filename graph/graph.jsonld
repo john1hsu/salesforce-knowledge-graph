@@ -89951,6 +89951,92 @@
       ]
     },
     {
+      "@id": "kt:sforce-disable-batch-retry-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sforce-Disable-Batch-Retry Header",
+      "skos:definition": "A Bulk API (1.0) request header that, when set to TRUE on a job, stops Salesforce from automatically retrying unfinished batches, so batches that keep timing out fail quickly instead of being re-queued many times.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Batch Retry Header (Bulk API 2.0 and Bulk API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api/async_api_headers_disable_batch_retry.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Headers (Bulk API 2.0 and Bulk API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/async-api-headers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Bulk API and Bulk API 2.0 Limits and Allocations (Salesforce Developer Limits and Allocations Quick Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-bulkapi.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "General Guidelines for Data Loads (Bulk API 2.0 and Bulk API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/asynch-api-planning-guidelines.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "BatchInfo (Bulk API 2.0 and Bulk API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/asynch-api-reference-batchinfo.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Work with Batches (Bulk API 2.0 and Bulk API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/asynch-api-batches-intro.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/sforce-disable-batch-retry-header.md",
+      "skos:altLabel": [
+        "Batch Retry Header",
+        "Sforce-Disable-Batch-Retry",
+        "disable batch retry"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:bulk-api-1"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:record-locking"
+        },
+        {
+          "@id": "kt:sforce-enable-pkchunking-header"
+        },
+        {
+          "@id": "kt:sforce-line-ending-header"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:bulk-api-1"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:bulk-api-allocations"
+        }
+      ]
+    },
+    {
       "@id": "kt:sforce-enable-pkchunking-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sforce-Enable-PKChunking Header",
