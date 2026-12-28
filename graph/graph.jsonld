@@ -62794,6 +62794,114 @@
       ]
     },
     {
+      "@id": "kt:parallel-apex-testing",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Parallel Apex Testing",
+      "skos:definition": "The default behavior in which Apex test classes started from the Salesforce UI, the Developer Console or the asynchronous APIs run concurrently, controlled org-wide by the Disable Parallel Apex Testing option and per class by @IsTest(IsParallel=true); deployment test runs always run serially.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Testing Best Practices (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_best_practices.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "IsTest Annotation (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_annotation_isTest.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run Unit Test Methods (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_unit_tests_running.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce All Tests Execution",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/04/salesforce-all-tests-execution",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "apex run test (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_apex_run_test.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Parallel Apex Unit Tests and Salesforce CLI Plugins",
+          "dcterms:publisher": "Bob Buzzard Blog",
+          "schema:url": "https://bobbuzzard.blogspot.com/2019/09/parallel-apex-unit-tests-and-salesforce.html",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/parallel-apex-testing.md",
+      "skos:altLabel": [
+        "parallel Apex test execution",
+        "Disable Parallel Apex Testing",
+        "isParallel annotation",
+        "parallel test classes",
+        "enableDisableParallelApexTesting"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex-test-suites"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:seealldata"
+        },
+        {
+          "@id": "kt:deployment-test-levels"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:record-locking"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:apex-test-execution-limits"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:developer-console"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:tooling-api"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:mixed-dml-error"
+        }
+      ]
+    },
+    {
       "@id": "kt:partner-business-org",
       "@type": "kto:Concept",
       "skos:prefLabel": "Partner Business Org",
