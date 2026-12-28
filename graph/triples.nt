@@ -29740,6 +29740,28 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-cloud-and-ai" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-layer> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://purl.org/dc/terms/created> "2026-12-28" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2000/01/rdf-schema#label> "Semantic Versioning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#altLabel> "MAJOR.MINOR.PATCH versioning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#altLabel> "SemVer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#altLabel> "semantic version numbers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#definition> "A general version-numbering convention (MAJOR.MINOR.PATCH) in which each part signals what kind of change a release makes to a declared public API; on the Salesforce side it is mandatory for Anypoint Exchange assets and is the model behind the major.minor.patch.build numbers of second-generation managed packages." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#prefLabel> "Semantic Versioning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/package-versioning-and-ancestry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/second-generation-managed-packages> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/version-control-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/anypoint-exchange> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-version-lifecycle> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> <http://purl.org/dc/terms/created> "2026-12-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> <http://www.w3.org/2000/01/rdf-schema#label> "Send Email Action (Flow)" .
@@ -60991,6 +61013,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-layer/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-layer/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-layer/s6> <https://schema.org/url> "https://docs.getdbt.com/docs/build/about-metricflow.md" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s1> <http://purl.org/dc/terms/publisher> "semver.org (Tom Preston-Werner)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s1> <http://purl.org/dc/terms/title> "Semantic Versioning 2.0.0" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s1> <https://schema.org/url> "https://semver.org/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s2> <http://purl.org/dc/terms/title> "Guidance for Package Version Numbering (Second-Generation Managed Packaging Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/dev2gp-version-guidance.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s3> <http://purl.org/dc/terms/title> "Patch Versions for Second-Generation Managed Packages" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/sfdx-dev-dev2gp-create-patch-version.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s4> <http://purl.org/dc/terms/publisher> "MuleSoft Documentation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s4> <http://purl.org/dc/terms/title> "Asset Versions (Anypoint Exchange)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s4> <https://schema.org/url> "https://docs.mulesoft.com/exchange/asset-versions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s5> <http://purl.org/dc/terms/publisher> "MuleSoft Documentation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s5> <http://purl.org/dc/terms/title> "Manage Versions (Anypoint Exchange)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/semantic-versioning/s5> <https://schema.org/url> "https://docs.mulesoft.com/exchange/manage-versions" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/send-email-action/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/send-email-action/s1> <http://purl.org/dc/terms/title> "Simple Email Actions (Actions Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/send-email-action/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

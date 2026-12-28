@@ -65353,6 +65353,80 @@
       ]
     },
     {
+      "@id": "kt:semantic-versioning",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Semantic Versioning",
+      "skos:definition": "A general version-numbering convention (MAJOR.MINOR.PATCH) in which each part signals what kind of change a release makes to a declared public API; on the Salesforce side it is mandatory for Anypoint Exchange assets and is the model behind the major.minor.patch.build numbers of second-generation managed packages.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Semantic Versioning 2.0.0",
+          "dcterms:publisher": "semver.org (Tom Preston-Werner)",
+          "schema:url": "https://semver.org/",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Guidance for Package Version Numbering (Second-Generation Managed Packaging Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/dev2gp-version-guidance.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Patch Versions for Second-Generation Managed Packages",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/sfdx-dev-dev2gp-create-patch-version.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Asset Versions (Anypoint Exchange)",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/exchange/asset-versions",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Versions (Anypoint Exchange)",
+          "dcterms:publisher": "MuleSoft Documentation",
+          "schema:url": "https://docs.mulesoft.com/exchange/manage-versions",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/semantic-versioning.md",
+      "skos:altLabel": [
+        "SemVer",
+        "semantic version numbers",
+        "MAJOR.MINOR.PATCH versioning"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:package-versioning-and-ancestry"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:anypoint-exchange"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:api-version-lifecycle"
+        }
+      ]
+    },
+    {
       "@id": "kt:sfcc-ci",
       "@type": "kto:Tool",
       "skos:prefLabel": "sfcc-ci",
