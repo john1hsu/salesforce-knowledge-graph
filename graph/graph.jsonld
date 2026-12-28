@@ -61682,6 +61682,102 @@
       ]
     },
     {
+      "@id": "kt:org-drift-detection",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Org Drift Detection",
+      "skos:definition": "The practice of finding where an org's metadata and Setup configuration have diverged from source control or from the other orgs in the pipeline, using source tracking previews in orgs that support it, explicit retrieve-and-compare for orgs that don't (production, Partial Copy and Full sandboxes), and the Setup Audit Trail to see who changed what.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Operational Excellence (Well-Architected Framework)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/well-architected/guide/operational-excellence.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Track Changes Between Your Project and Org (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-tracking.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Source Tracking for Your org (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-tracking-which-orgs.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "project retrieve preview (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_retrieve_preview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How DevOps Center Keeps Track of User Changes (DevOps Center Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.devops_center_dev.meta/devops_center_dev/devops_center_dev_workitem.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SetupAuditTrail (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_setupaudittrail.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/org-drift-detection.md",
+      "skos:altLabel": [
+        "configuration drift detection",
+        "metadata drift detection",
+        "org drift",
+        "environment drift",
+        "out-of-band change detection"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        },
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:devops-center"
+        },
+        {
+          "@id": "kt:environment-strategy"
+        },
+        {
+          "@id": "kt:sandbox-refresh"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:changes-made-directly-in-production"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:source-tracking"
+        },
+        {
+          "@id": "kt:setup-audit-trail"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
+        }
+      ]
+    },
+    {
       "@id": "kt:org-shape",
       "@type": "kto:Feature",
       "skos:prefLabel": "Org Shape for Scratch Orgs",

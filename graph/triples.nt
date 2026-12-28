@@ -22167,6 +22167,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-check> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-check> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-check> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://purl.org/dc/terms/created> "2026-12-28" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2000/01/rdf-schema#label> "Org Drift Detection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#altLabel> "configuration drift detection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#altLabel> "environment drift" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#altLabel> "metadata drift detection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#altLabel> "org drift" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#altLabel> "out-of-band change detection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#definition> "The practice of finding where an org's metadata and Setup configuration have diverged from source control or from the other orgs in the pipeline, using source tracking previews in orgs that support it, explicit retrieve-and-compare for orgs that don't (production, Partial Copy and Full sandboxes), and the Setup Audit Trail to see who changed what." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#prefLabel> "Org Drift Detection" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-center> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/environment-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/version-control-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/setup-audit-trail> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source-tracking> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/changes-made-directly-in-production> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-health-assessment> <http://purl.org/dc/terms/created> "2026-11-27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-health-assessment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-health-assessment> <http://www.w3.org/2000/01/rdf-schema#label> "Org Health Assessment" .
@@ -53371,6 +53400,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-check/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-check/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-check/s7> <https://schema.org/url> "https://trailhead.salesforce.com/trailblazer-community/groups/0F94V0000002E6cSAE?tab=discussion" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s1> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s1> <http://purl.org/dc/terms/title> "Operational Excellence (Well-Architected Framework)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s1> <https://schema.org/url> "https://architect.salesforce.com/docs/architect/well-architected/guide/operational-excellence.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s2> <http://purl.org/dc/terms/title> "Track Changes Between Your Project and Org (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-tracking.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s3> <http://purl.org/dc/terms/title> "Manage Source Tracking for Your org (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-source-tracking-which-orgs.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s4> <http://purl.org/dc/terms/title> "project retrieve preview (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_retrieve_preview.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s5> <http://purl.org/dc/terms/title> "How DevOps Center Keeps Track of User Changes (DevOps Center Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.devops_center_dev.meta/devops_center_dev/devops_center_dev_workitem.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s6> <http://purl.org/dc/terms/title> "SetupAuditTrail (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-drift-detection/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_setupaudittrail.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-health-assessment/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-health-assessment/s1> <http://purl.org/dc/terms/title> "Salesforce Org Health Accelerator (datasheet)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/org-health-assessment/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
