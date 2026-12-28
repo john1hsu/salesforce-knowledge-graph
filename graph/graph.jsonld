@@ -66717,6 +66717,85 @@
       ]
     },
     {
+      "@id": "kt:test-isrunningtest-misuse",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Test.isRunningTest Misuse",
+      "skos:definition": "The anti-pattern of branching production Apex on Test.isRunningTest() so that tests skip callouts, return canned data or swallow errors. The tests pass and coverage rises, but the real path never runs under test; Salesforce guidance favours HttpCalloutMock with Test.setMock, the Stub API and @TestVisible instead.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Test Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_methods_system_test.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Best Practices: The 15 Apex Commandments",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2015/01/apex-best-practices-15-apex-commandments",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Month of Testing: Advanced Topics in Salesforce Unit Testing (Part 3 of 3)",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2018/05/month-of-testing-advanced-topics-in-salesforce-unit-testing-part-3-of-3.html",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Apex Testing: Write Unit Tests — Use Mock and Stub Objects",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/apex-testing-write-unit-tests/use-mock-and-stub-objects",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "TestVisible Annotation (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_classes_annotation_testvisible.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/test-isrunningtest-misuse.md",
+      "skos:altLabel": [
+        "Test.isRunningTest() misuse",
+        "isRunningTest branching",
+        "test-only code paths in Apex",
+        "extra logic for tests"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:coverage-only-tests"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:apex-mocks"
+        },
+        {
+          "@id": "kt:technical-debt-in-salesforce"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-stub-api"
+        },
+        {
+          "@id": "kt:testvisible-annotation"
+        }
+      ]
+    },
+    {
       "@id": "kt:tooling-api",
       "@type": "kto:API",
       "skos:prefLabel": "Tooling API",
