@@ -90383,6 +90383,101 @@
       ]
     },
     {
+      "@id": "kt:use-any-api-auth-permission",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Use Any API Auth Permission",
+      "skos:definition": "A Salesforce system permission that, once the org restricts SOAP API login(), decides which users may still authenticate with that username-and-password call; users without it get INSUFFICIENT_ACCESS. It is a stopgap for legacy integrations while login() heads to retirement in Summer '27.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "login() (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-login.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Spring '26 Release Architect Highlights: Security, Stability, and Agents",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/spring-26-release-architect-highlights/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Authorization Through External Client Apps or Connected Apps and OAuth 2.0 (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-oauth-and-connected-apps.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Platform: Security Updates to the \"Use Any API Client\" Permission",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005228838&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Security and the API (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-concepts-security.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/use-any-api-auth-permission.md",
+      "skos:altLabel": [
+        "Use Any API Auth",
+        "Use Any API Auth user permission",
+        "SOAP API login() restriction",
+        "Enable restricting SOAP API login() access"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        },
+        {
+          "@id": "kt:soap-api"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:api-enabled-permission"
+        },
+        {
+          "@id": "kt:api-only-user-permission"
+        },
+        {
+          "@id": "kt:login-scope-header"
+        },
+        {
+          "@id": "kt:session-header"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:profiles"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:use-any-api-client-permission"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ]
+    },
+    {
       "@id": "kt:user-interface-api",
       "@type": "kto:API",
       "skos:prefLabel": "User Interface API",
