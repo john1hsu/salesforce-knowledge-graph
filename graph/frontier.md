@@ -8,6 +8,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room` |
+| `kt:platform-foundations-certification` | `kt:salesforce-ecosystem` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
@@ -21,8 +22,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:query-studio` | `kt:marketing-cloud-sql` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
-| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
+| `kt:decision-matrices` | `kt:decision-tables` |
 | `kt:ui-api` | `kt:field-dependencies` |
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |

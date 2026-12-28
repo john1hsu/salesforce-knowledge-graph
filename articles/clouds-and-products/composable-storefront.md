@@ -56,6 +56,7 @@ sources:
     type: official-learning
     accessed: 2026-11-30
 created: 2026-11-30
+exam_checked: 2026-12-28
 ---
 
 # Composable Storefront

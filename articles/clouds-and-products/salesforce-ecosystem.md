@@ -16,6 +16,7 @@ relations:
   - {predicate: hasPart, object: kt:salesforce-inc}
   - {predicate: hasPart, object: kt:agentexchange}
   - {predicate: hasPart, object: kt:trailhead}
+  - {predicate: coveredBy, object: kt:platform-foundations-certification}
 sources:
   - id: s1
     title: "Discover the Salesforce Ecosystem (The Salesforce Ecosystem: Quick Look)"
@@ -54,6 +55,7 @@ sources:
     type: official-docs
     accessed: 2026-12-08
 created: 2026-12-08
+exam_checked: 2026-12-28
 ---
 
 # Salesforce Ecosystem

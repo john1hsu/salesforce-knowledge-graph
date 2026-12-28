@@ -17,6 +17,7 @@ relations:
   - {predicate: dependsOn, object: kt:contact-builder}
   - {predicate: integratesWith, object: kt:automation-studio}
   - {predicate: integratesWith, object: kt:marketing-cloud-connect}
+  - {predicate: coveredBy, object: kt:marketing-cloud-engagement-consultant-certification}
 sources:
   - id: s1
     title: "Get Started with Journey Builder (Journey Builder Basics)"
@@ -49,6 +50,7 @@ sources:
     type: official-docs
     accessed: 2026-11-19
 created: 2026-11-19
+exam_checked: 2026-12-28
 ---
 
 # Journey Builder

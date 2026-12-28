@@ -18,6 +18,7 @@ relations:
   - {predicate: configuredVia, object: kt:metadata-api}
   - {predicate: configuredVia, object: kt:salesforce-cli}
   - {predicate: alternativeTo, object: kt:flow-builder}
+  - {predicate: coveredBy, object: kt:omnistudio-consultant-certification}
 sources:
   - id: s1
     title: "Get to Know Omnistudio and Its Features (Omnistudio Development Essentials)"
@@ -62,6 +63,7 @@ sources:
     type: official-learning
     accessed: 2026-11-11
 created: 2026-11-11
+exam_checked: 2026-12-28
 ---
 
 # Omnistudio
