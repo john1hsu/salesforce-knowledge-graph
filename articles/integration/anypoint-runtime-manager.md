@@ -9,6 +9,7 @@ summary: >-
   sandbox, staging and production environments, whether they run on CloudHub, CloudHub 2.0, Runtime Fabric or
   customer-hosted (hybrid) Mule runtimes.
 release: "Winter '27"
+exam_checked: 2026-12-28
 status: current
 broader: [kt:mulesoft-anypoint-platform]
 related: [kt:mule-runtime-engine, kt:api-led-connectivity, kt:cloudhub-2, kt:runtime-fabric, kt:anypoint-monitoring]

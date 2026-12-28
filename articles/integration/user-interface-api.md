@@ -9,6 +9,7 @@ summary: >-
   needed to render it (layouts, object info, picklists, actions, list views), already shaped by the running
   user's permissions and locale; it is the API that Lightning Experience and Lightning Data Service build on.
 release: "Winter '27"
+exam_checked: 2026-12-28
 status: current
 broader: [kt:salesforce-apis]
 related: [kt:rest-api, kt:page-layouts, kt:external-objects, kt:wire-service, kt:duplicate-management]
