@@ -4694,6 +4694,85 @@
       ]
     },
     {
+      "@id": "kt:platform-foundations-certification",
+      "@type": "kto:Certification",
+      "skos:prefLabel": "Platform Foundations Certification",
+      "skos:definition": "Salesforce's entry-level credential for people new to the ecosystem, earned through a 40-question proctored exam on the Salesforce ecosystem, navigation, the core data model, and reports and dashboards, with no prerequisite and no maintenance requirement; it was formerly named Salesforce Certified Associate.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Certified Platform Foundations Exam Guide",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298979&language=en_US&type=1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Certification - Salesforce Certified Platform Foundations",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/credentials/platformfoundations",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get Started with Salesforce Platform Foundations Certification Prep",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/es/content/learn/modules/cert-prep-salesforce-certified-associate/get-started-with-salesforce-associate-certification-prep",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Prepare for your Salesforce Platform Foundations Certification",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/trails/prepare-for-your-salesforce-platform-foundations-certification",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Certification Exam Pricing",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005298916&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce to Change the Name of 35 Certifications: What You Need to Know",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforce-to-change-the-name-of-35-certifications-what-you-need-to-know/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/platform-foundations-certification.md",
+      "skos:altLabel": [
+        "Salesforce Certified Platform Foundations",
+        "Salesforce Certified Associate",
+        "Salesforce Associate certification"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-certification-program"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-ecosystem"
+        },
+        {
+          "@id": "kt:platform-administrator-certification"
+        },
+        {
+          "@id": "kt:trailhead"
+        },
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:reports-and-dashboards"
+        },
+        {
+          "@id": "kt:salesforce-ecosystem-roles"
+        }
+      ]
+    },
+    {
       "@id": "kt:product-backlog-management",
       "@type": "kto:Concept",
       "skos:prefLabel": "Product Backlog Management",
