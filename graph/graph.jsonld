@@ -81618,6 +81618,86 @@
       ]
     },
     {
+      "@id": "kt:customer-portal",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Customer Portal",
+      "skos:definition": "Salesforce's legacy self-service portal for customers, configured under Customer Portal Settings and reached through a portal-specific login URL. It hasn't been offered to new orgs since Summer '13; existing portals still run beside Experience Cloud sites, which are the migration path, and API logins for its users need a portal ID.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "deprecated",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Customer Portal Implementation Guide (Spring '17)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/206/latest/en-us/sfdc/pdf/salesforce_customer_portal_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Migrating from Portals to Communities (cheatsheet)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_portal_to_community_migration_cheatsheet.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "LoginScopeHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_loginscopeheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Guide Retired (Getting Started with Communities)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.salesforce_communities_implementation.meta/salesforce_communities_implementation/networks_recs.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/customer-portal.md",
+      "skos:altLabel": [
+        "Salesforce Customer Portal",
+        "legacy Customer Portal",
+        "Service Cloud Portal",
+        "Customer Portal Manager"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:login-scope-header"
+        },
+        {
+          "@id": "kt:customer-community-licenses"
+        },
+        {
+          "@id": "kt:high-volume-experience-cloud-users"
+        },
+        {
+          "@id": "kt:role-hierarchy"
+        },
+        {
+          "@id": "kt:knowledge-base"
+        }
+      ],
+      "kto:replacedBy": [
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:organization-wide-defaults"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-integration",
       "@type": "kto:Concept",
       "skos:prefLabel": "Data Integration",
