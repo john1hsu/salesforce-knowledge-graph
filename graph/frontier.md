@@ -9,10 +9,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
+| `kt:utilization-management` | `kt:health-cloud` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
-| `kt:utilization-management` | `kt:health-cloud` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
@@ -56,7 +56,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
-| `kt:mobile-publisher` | `kt:apple-authentication-provider` |
 | `kt:action-launcher` | `kt:service-process-studio` |
 | `kt:database-querylocator` | `kt:apex-custom-iterators` |
 | `kt:radio-buttons-screen-component` | `kt:visual-picker-screen-component` |

@@ -95853,6 +95853,98 @@
       ]
     },
     {
+      "@id": "kt:mobile-publisher",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Mobile Publisher",
+      "skos:definition": "A licensed, low-code Salesforce offering that turns an Experience Cloud site or a branded copy of the Salesforce mobile app into a native iOS and Android app with its own store listing, built and maintained by Salesforce from assets and settings the customer submits in Setup.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Enhance Mobile Strategy (Branded Mobile Apps with Mobile Publisher)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce1_branded_apps/salesforce1_branded_apps_intro",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create a Branded Mobile App",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce1_branded_apps/salesforce1_branded_apps_create",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Test and Submit the App",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce1_branded_apps/test-and-submit-the-app",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Updating Branded Apps for Mobile Transformation",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce1_branded_apps/salesforce1_branded_apps_maintain",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Release Your Patient or Member Experience Cloud Site as an App (Health Cloud Administration)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.health_cloud.meta/null/admin_community_mobile.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How To Be Your Own Mobile Publisher (Without a Developer)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/introducing-mobile-publisher-community-cloud/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/mobile-publisher.md",
+      "skos:altLabel": [
+        "Salesforce Mobile Publisher",
+        "Mobile Publisher for Experience Cloud",
+        "Mobile Publisher for Community Cloud",
+        "Mobile Publisher for the Salesforce App",
+        "branded mobile app",
+        "Publisher Playground"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-mobile-app"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apple-authentication-provider"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        },
+        {
+          "@id": "kt:push-notification-limits"
+        },
+        {
+          "@id": "kt:mobile-app-security-policies"
+        },
+        {
+          "@id": "kt:health-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:mobile-sdk"
+        }
+      ]
+    },
+    {
       "@id": "kt:multitenancy",
       "@type": "kto:Concept",
       "skos:prefLabel": "Multitenancy",
