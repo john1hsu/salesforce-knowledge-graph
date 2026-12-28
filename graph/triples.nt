@@ -2677,6 +2677,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-switch-statement> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-switch-statement> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-switch-statement> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://purl.org/dc/terms/created> "2026-12-28" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Test Execution Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex test queue limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Apex test run limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "ApexTestQueueItem limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "daily test class limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "test classes per 24 hours limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#definition> "The caps on how many Apex test classes an org can run and queue asynchronously in a rolling 24-hour period (the greater of 500 or 10 times the org's test classes, 20 times in sandboxes and Developer Edition), together with the per-test-method governor limits that Test.startTest and Test.stopTest reset and that ApexTestResultLimits records." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex Test Execution Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-suites> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-integration-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-test-levels> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/test-setup-methods> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/developer-console> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/daily-asynchronous-apex-execution-limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limits-class> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-execution-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-suites> <http://purl.org/dc/terms/created> "2026-12-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-suites> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-test-suites> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Test Suites" .
@@ -34112,6 +34140,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-switch-statement/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-switch-statement/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-switch-statement/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.264.0.apexref.meta/apexref/apex_enum_System_TriggerOperation.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s1> <http://purl.org/dc/terms/title> "Run Unit Test Methods (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_testing_unit_tests_running.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s2> <http://purl.org/dc/terms/title> "Using Limits, startTest, and stopTest (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_tools_start_stop_test.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s3> <http://purl.org/dc/terms/title> "ApexTestResultLimits (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_apextestresultlimits.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s4> <http://purl.org/dc/terms/title> "ApexTestQueueItem (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-execution-limits/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_apextestqueueitem.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-suites/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-suites/s1> <http://purl.org/dc/terms/title> "ApexTestSuite (Metadata API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-test-suites/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
