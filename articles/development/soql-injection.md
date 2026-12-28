@@ -15,6 +15,7 @@ related: [kt:dynamic-soql, kt:apex, kt:field-level-security, kt:experience-cloud
 relations:
   - {predicate: causes, object: kt:data-breach-risk}
   - {predicate: dependsOn, object: kt:salesforce-sharing-model}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
 sources:
   - id: s1
     title: "SOQL Injection (Apex Developer Guide)"
@@ -47,6 +48,7 @@ sources:
     type: official-docs
     accessed: 2026-11-10
 created: 2026-11-10
+exam_checked: 2026-12-28
 ---
 
 # SOQL Injection

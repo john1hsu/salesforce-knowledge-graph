@@ -52,6 +52,7 @@ sources:
     type: official-learning
     accessed: 2026-12-14
 created: 2026-12-14
+exam_checked: 2026-12-28
 ---
 
 # LWC Lifecycle Hooks

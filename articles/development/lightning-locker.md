@@ -54,6 +54,7 @@ sources:
     type: official-docs
     accessed: 2026-11-13
 created: 2026-11-13
+exam_checked: 2026-12-28
 ---
 
 # Lightning Locker
