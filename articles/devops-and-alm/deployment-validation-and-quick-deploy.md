@@ -9,6 +9,7 @@ summary: >-
   job ID without committing anything, and a later quick deploy of that ID within 10 days commits the same components
   without re-running tests.
 release: "Winter '27"
+exam_checked: 2026-12-28
 status: current
 broader: [kt:metadata-api, kt:application-lifecycle-management]
 related: [kt:change-sets, kt:release-management, kt:environment-strategy, kt:deployment-status-monitoring]

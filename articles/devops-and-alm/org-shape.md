@@ -9,6 +9,7 @@ summary: >-
   licenses and Boolean Metadata API settings as an internal shape in the Dev Hub, so scratch orgs can be created
   to mirror that org by naming it as sourceOrg instead of hand-writing every feature and setting.
 release: "Winter '27"
+exam_checked: 2026-12-28
 status: current
 broader: [kt:scratch-orgs, kt:salesforce-dx]
 related: [kt:sandbox-types, kt:first-generation-managed-packages]

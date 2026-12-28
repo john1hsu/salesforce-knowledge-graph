@@ -8,6 +8,7 @@ summary: >-
   The testing layer of DevOps Center (now Lifecycle Center) that syncs test suites from Salesforce and partner
   providers, runs them automatically at pipeline stages, and blocks promotion with quality gate rules.
 release: "Winter '27"
+exam_checked: 2026-12-28
 status: current
 broader: [kt:devops-center, kt:testing-strategy]
 related: [kt:apex-testing, kt:flow-tests, kt:continuous-integration-for-salesforce]

@@ -8,6 +8,7 @@ summary: >-
   The Dev Hub app (Namespace Registries) where a namespace created in a separate Developer Edition org is linked to
   the Dev Hub, so that namespaced scratch orgs, unlocked packages and second-generation managed packages can use it.
 release: "Winter '27"
+exam_checked: 2026-12-28
 status: current
 broader: [kt:salesforce-dx]
 related: [kt:scratch-orgs, kt:first-generation-managed-packages, kt:package-dependencies]
