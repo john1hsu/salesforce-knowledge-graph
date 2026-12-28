@@ -19783,6 +19783,30 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-string-replacement> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-string-replacement> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-string-replacement> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://purl.org/dc/terms/created> "2026-12-28" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2000/01/rdf-schema#label> "MetadataWarningsHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Metadata Warnings Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#altLabel> "MetadataWarningsHeader SOAP header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#altLabel> "ignoreSaveWarnings" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#definition> "The SOAP header, available from API version 35.0, that lets a metadata save through delete(), update() or upsert() succeed when it returns warnings but no errors. It has one boolean field, ignoreSaveWarnings. Without it, the Tooling API fails any metadata save that produces warnings and doesn't return them; the same opt-in is available to REST clients as an ignoreSaveWarnings HTTP request header." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "MetadataWarningsHeader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/allornone-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/debugging-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/session-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soap-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-warnings-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/microservices-architecture> <http://purl.org/dc/terms/created> "2026-12-09" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/microservices-architecture> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/microservices-architecture> <http://www.w3.org/2000/01/rdf-schema#label> "Microservices Architecture" .
@@ -51068,6 +51092,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-string-replacement/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-string-replacement/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-string-replacement/s5> <https://schema.org/url> "https://developer.salesforce.com/blogs/2023/01/developer-tooling-updates-learn-moar-spring-23" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s1> <http://purl.org/dc/terms/title> "MetadataWarningsHeader (SOAP Headers, SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-header-metadatawarningsheader.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s2> <http://purl.org/dc/terms/title> "Allow Metadata Save Operations to Complete with Returned Warnings (Tooling API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_metadata_save_warning.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s3> <http://purl.org/dc/terms/title> "SOAP Headers for Tooling API (Tooling API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/intro_api_tooling_soap_headers.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s4> <http://purl.org/dc/terms/title> "SOAP Headers (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api/guide/soap-headers.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s5> <http://purl.org/dc/terms/title> "Flow (Tooling API Objects, Tooling API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/metadata-warnings-header/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-flow.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/microservices-architecture/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/microservices-architecture/s1> <http://purl.org/dc/terms/title> "Security Strategies for Microservices-based Application Systems: NIST Publishes SP 800-204" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/microservices-architecture/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

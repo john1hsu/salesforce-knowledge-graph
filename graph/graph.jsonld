@@ -84561,6 +84561,84 @@
       ]
     },
     {
+      "@id": "kt:metadata-warnings-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "MetadataWarningsHeader",
+      "skos:definition": "The SOAP header, available from API version 35.0, that lets a metadata save through delete(), update() or upsert() succeed when it returns warnings but no errors. It has one boolean field, ignoreSaveWarnings. Without it, the Tooling API fails any metadata save that produces warnings and doesn't return them; the same opt-in is available to REST clients as an ignoreSaveWarnings HTTP request header.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "MetadataWarningsHeader (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-header-metadatawarningsheader.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Allow Metadata Save Operations to Complete with Returned Warnings (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_metadata_save_warning.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP Headers for Tooling API (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/intro_api_tooling_soap_headers.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP Headers (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/soap-headers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Flow (Tooling API Objects, Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-flow.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/metadata-warnings-header.md",
+      "skos:altLabel": [
+        "Metadata Warnings Header",
+        "ignoreSaveWarnings",
+        "MetadataWarningsHeader SOAP header"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tooling-api"
+        },
+        {
+          "@id": "kt:allornone-header"
+        },
+        {
+          "@id": "kt:debugging-header"
+        },
+        {
+          "@id": "kt:session-header"
+        },
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:tooling-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:microsoft-graph",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Microsoft Graph",
