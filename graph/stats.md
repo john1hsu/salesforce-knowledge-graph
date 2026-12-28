@@ -1,9 +1,9 @@
 # Graph statistics
 
-- Articles (nodes written): **1281**
+- Articles (nodes written): **1282**
 - Frontier nodes (referenced, unwritten): **59**
-- Edges: **12143**
-- Citations: **6936**
+- Edges: **12151**
+- Citations: **6942**
 
 - Weakly connected components: **1**
 - Isolated articles (no edges): **0**
@@ -28,18 +28,18 @@
 | `kt:salesforce-architect` | 0.0081 | yes |
 | `kt:salesforce-cli` | 0.0080 | yes |
 
-## Communities (Louvain): 13
+## Communities (Louvain): 12
 
-1. `kt:account-hierarchy`, `kt:activity-data-model`, `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:apex-formula-evaluation`, `kt:archiving-strategy`, `kt:asset-hierarchy`, `kt:auto-number-fields`, `kt:backup-and-recover`, `kt:backup-and-recover-next`, `kt:big-objects`, `kt:bulk-api-1` …
-2. `kt:agent-actions`, `kt:agent-api`, `kt:agent-development-lifecycle`, `kt:agent-script`, `kt:agent-to-agent-protocol`, `kt:agent-variables`, `kt:agentforce`, `kt:agentforce-architecture-patterns`, `kt:agentforce-custom-lightning-types`, `kt:agentforce-data-library`, `kt:agentforce-employee-agents`, `kt:agentforce-grid` …
-3. `kt:ajax-toolkit`, `kt:allornone-header`, `kt:allow-field-truncation-header`, `kt:amazon-appflow`, `kt:amazon-eventbridge`, `kt:anypoint-api-manager`, `kt:anypoint-code-builder`, `kt:anypoint-exchange`, `kt:anypoint-monitoring`, `kt:anypoint-mq`, `kt:anypoint-mule-gateway`, `kt:anypoint-runtime-manager` …
-4. `kt:account-takeover`, `kt:amazon-route-53`, `kt:apex-crypto-class`, `kt:api-access-control`, `kt:api-enabled-permission`, `kt:api-only-user-permission`, `kt:app-launcher`, `kt:apple-authentication-provider`, `kt:asset-token-flow`, `kt:auth-token-class`, `kt:authenticated-received-chain`, `kt:aws-direct-connect` …
-5. `kt:agentexchange`, `kt:agentexchange-app-analytics`, `kt:agentexchange-go-to-market-app`, `kt:agentforce-dx`, `kt:agentforce-vibes`, `kt:agentforce-vibes-ide`, `kt:ant-migration-tool`, `kt:apex-enterprise-patterns`, `kt:apex-hammer-test`, `kt:apex-interactive-debugger`, `kt:apex-log-analyzer`, `kt:apex-logging-and-debug-logs` …
-6. `kt:authority-to-operate`, `kt:ccpa-and-cpra`, `kt:cjis-security-policy`, `kt:classic-encryption`, `kt:cmmc`, `kt:consent-data-model`, `kt:continuous-monitoring`, `kt:controlled-unclassified-information`, `kt:coso-internal-control-framework`, `kt:crypto-agility`, `kt:cryptographic-inventory`, `kt:csa-star-and-cloud-controls-matrix` …
-7. `kt:agentforce-financial-services-accredited-professional`, `kt:agile-delivery`, `kt:application-architect-certification`, `kt:architectural-runway`, `kt:architecture-decision-records`, `kt:architecture-roadmaps`, `kt:benefits-realization`, `kt:build-vs-buy-decisions`, `kt:business-analyst`, `kt:business-analyst-certification`, `kt:business-architecture`, `kt:business-case` …
-8. `kt:action-button-screen-component`, `kt:agentforce-for-flow`, `kt:apex-defined-types`, `kt:approval-processes`, `kt:autolaunched-flow`, `kt:automation-lightning-app`, `kt:batch-management`, `kt:collection-filter-and-sort`, `kt:custom-flow-screen-components`, `kt:custom-notifications`, `kt:custom-property-editors`, `kt:data-table-screen-component` …
-9. `kt:action-launcher`, `kt:action-plans`, `kt:actionable-relationship-center`, `kt:amazon-connect`, `kt:assignment-rules`, `kt:auto-response-rules`, `kt:automotive-cloud`, `kt:briefcase-builder`, `kt:business-hours`, `kt:business-rules-engine`, `kt:call-center-definition-file`, `kt:case-object` …
-10. `kt:app-manager`, `kt:aura-components`, `kt:bulk-screen-flows-from-list-views`, `kt:canvas-apps`, `kt:clickjack-protection`, `kt:clickjacking`, `kt:content-deliveries`, `kt:content-delivery-network`, `kt:content-security-policy`, `kt:cross-site-scripting`, `kt:csrf-protection`, `kt:custom-buttons-and-links` …
+1. `kt:account-hierarchy`, `kt:account-teams`, `kt:activity-data-model`, `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:apex-managed-sharing`, `kt:archiving-strategy`, `kt:auto-number-fields`, `kt:big-objects`, `kt:bulk-api-1`, `kt:bulk-api-2`, `kt:bulk-api-allocations` …
+2. `kt:access-control-models`, `kt:account-takeover`, `kt:amazon-route-53`, `kt:apex-crypto-class`, `kt:api-access-control`, `kt:api-enabled-permission`, `kt:api-only-user-permission`, `kt:app-launcher`, `kt:apple-authentication-provider`, `kt:asset-token-flow`, `kt:attribute-based-access-control`, `kt:auth-token-class` …
+3. `kt:agent-actions`, `kt:agent-api`, `kt:agent-development-lifecycle`, `kt:agent-script`, `kt:agent-to-agent-protocol`, `kt:agent-variables`, `kt:agentforce`, `kt:agentforce-architecture-patterns`, `kt:agentforce-custom-lightning-types`, `kt:agentforce-data-library`, `kt:agentforce-employee-agents`, `kt:agentforce-grid` …
+4. `kt:ajax-toolkit`, `kt:allornone-header`, `kt:allow-field-truncation-header`, `kt:amazon-appflow`, `kt:amazon-eventbridge`, `kt:anypoint-api-manager`, `kt:anypoint-code-builder`, `kt:anypoint-exchange`, `kt:anypoint-monitoring`, `kt:anypoint-mq`, `kt:anypoint-mule-gateway`, `kt:anypoint-runtime-manager` …
+5. `kt:authority-to-operate`, `kt:backup-and-recover`, `kt:backup-and-recover-next`, `kt:ccpa-and-cpra`, `kt:cjis-security-policy`, `kt:classic-encryption`, `kt:cmmc`, `kt:cobit`, `kt:continuous-monitoring`, `kt:controlled-unclassified-information`, `kt:coso-internal-control-framework`, `kt:crypto-agility` …
+6. `kt:agentexchange`, `kt:agentexchange-app-analytics`, `kt:agentexchange-go-to-market-app`, `kt:agentforce-dx`, `kt:agentforce-vibes`, `kt:agentforce-vibes-ide`, `kt:ant-migration-tool`, `kt:apex-hammer-test`, `kt:apex-log-analyzer`, `kt:apex-test-suites`, `kt:appexchange-security-review`, `kt:application-lifecycle-management` …
+7. `kt:agentforce-financial-services-accredited-professional`, `kt:agile-delivery`, `kt:application-architect-certification`, `kt:architect-decision-guides`, `kt:architectural-runway`, `kt:architecture-decision-records`, `kt:architecture-roadmaps`, `kt:benefits-realization`, `kt:build-vs-buy-decisions`, `kt:business-analyst`, `kt:business-analyst-certification`, `kt:business-architecture` …
+8. `kt:action-button-screen-component`, `kt:agentforce-for-flow`, `kt:apex-defined-types`, `kt:approval-processes`, `kt:autolaunched-flow`, `kt:automation-lightning-app`, `kt:batch-management`, `kt:block-kit`, `kt:bulk-screen-flows-from-list-views`, `kt:collection-filter-and-sort`, `kt:custom-flow-screen-components`, `kt:custom-notifications` …
+9. `kt:apex`, `kt:apex-access-modifiers`, `kt:apex-collections`, `kt:apex-cpu-time-limit`, `kt:apex-cursors`, `kt:apex-custom-iterators`, `kt:apex-dml`, `kt:apex-email-services`, `kt:apex-enterprise-patterns`, `kt:apex-enums`, `kt:apex-flex-queue`, `kt:apex-formula-evaluation` …
+10. `kt:app-manager`, `kt:aura-components`, `kt:call-center-definition-file`, `kt:canvas-apps`, `kt:clickjack-protection`, `kt:clickjacking`, `kt:content-deliveries`, `kt:content-document-model`, `kt:content-security-policy`, `kt:cross-site-scripting`, `kt:csrf-protection`, `kt:custom-buttons-and-links` …
 
 ## By type
 
@@ -48,7 +48,7 @@
 - Certification: 44
 - Concept: 165
 - ExternalConcept: 167
-- Feature: 482
+- Feature: 483
 - Language: 10
 - Limit: 32
 - MetadataType: 4
@@ -64,8 +64,8 @@
 
 | Domain | Written | Target | Gap |
 |---|---|---|---|
-| integration | 154 | 197 | +43 |
 | devops-and-alm | 115 | 158 | +43 |
+| integration | 155 | 197 | +42 |
 | architecture-practice | 104 | 138 | +34 |
 | data-model | 107 | 138 | +31 |
 | platform-architecture | 100 | 118 | +18 |
@@ -87,19 +87,19 @@
 - development: 4
 - devops-and-alm: 5
 - identity: 3
-- integration: 5
+- integration: 4
 - platform-architecture: 6
 - public-sector-and-compliance: 6
 - security-and-sharing: 3
 
 ## By verified release (oldest = most likely stale)
 
-- Winter '27: 1281
+- Winter '27: 1282
 
 ## By status
 
 - beta: 8
 - concept: 298
-- current: 954
+- current: 955
 - deprecated: 16
 - retired: 5

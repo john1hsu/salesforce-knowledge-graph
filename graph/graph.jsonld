@@ -84142,6 +84142,93 @@
       ]
     },
     {
+      "@id": "kt:locale-options-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "LocaleOptions Header",
+      "skos:definition": "The SOAP API header that names the locale (for example de_DE) in which label text comes back from four describe calls: describeSObject(), describeSObjects(), describeDataCategoryGroups() and describeDataCategoryGroupStructures(). It has a single string field, language, and lets one integration user fetch metadata labels in several languages without switching the user's own language setting.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "LocaleOptions (SOAP Headers, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_header_localeheader.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SOAP Headers (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/soap-headers.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "describeSObjects() (Describe Calls, SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-calls-describesobjects.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "describeDataCategoryGroups() (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_describedatacategorygroups.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "describeDataCategoryGroupStructures() (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_describedatacategorygroupstructures.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Translations (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta.%20%20/api_meta/meta_translations.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/locale-options-header.md",
+      "skos:altLabel": [
+        "LocaleOptions",
+        "LocaleOptions SOAP header",
+        "Locale Options Header",
+        "setLocaleOptions"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:session-header"
+        },
+        {
+          "@id": "kt:sforce-call-options-header"
+        },
+        {
+          "@id": "kt:translation-workbench"
+        },
+        {
+          "@id": "kt:data-categories"
+        },
+        {
+          "@id": "kt:apex-schema-describe-methods"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:user-interface-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:login-scope-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "LoginScopeHeader",
