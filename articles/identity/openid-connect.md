@@ -9,6 +9,7 @@ summary: >-
   the end-user and returns a signed JWT ID token (plus a UserInfo endpoint) so a relying party can verify who signed
   in; Salesforce acts both as an OpenID Provider and, through authentication providers, as a relying party.
 release: "Winter '27"
+exam_checked: 2026-12-28
 status: concept
 broader: [kt:oauth-2-0]
 related: [kt:salesforce-identity, kt:connected-apps, kt:external-client-apps, kt:oauth-2-flows-in-salesforce, kt:experience-cloud-identity]
