@@ -60506,6 +60506,99 @@
       ]
     },
     {
+      "@id": "kt:flaky-apex-tests",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Flaky Apex Tests",
+      "skos:definition": "The anti-pattern of Apex tests whose pass or fail result changes between runs of the same code, usually because they depend on org data, on the order of returned records or IDs, or on records shared with tests running in parallel. They erode trust in CI and deployment gates; the fix is test-owned data, explicit ordering and isolation, not re-runs.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Testing Best Practices (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_best_practices.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "IsTest Annotation (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_annotation_isTest.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Run Unit Test Methods (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_unit_tests_running.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Test Data (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_data.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce All Tests Execution",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/04/salesforce-all-tests-execution",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "An Empirical Analysis of Flaky Tests (Luo, Hariri, Eloussi, Marinov; FSE 2014)",
+          "dcterms:publisher": "University of Illinois at Urbana-Champaign / ACM SIGSOFT FSE",
+          "schema:url": "https://huang.isis.vanderbilt.edu/cs8395/paper/flakytest.pdf",
+          "kto:sourceType": "peer-reviewed"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/flaky-apex-tests.md",
+      "skos:altLabel": [
+        "flaky tests",
+        "intermittent Apex test failures",
+        "nondeterministic Apex tests",
+        "order-dependent Apex tests"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:parallel-apex-testing"
+        },
+        {
+          "@id": "kt:coverage-only-tests"
+        },
+        {
+          "@id": "kt:test-data-factory"
+        },
+        {
+          "@id": "kt:test-setup-methods"
+        },
+        {
+          "@id": "kt:deployment-test-levels"
+        },
+        {
+          "@id": "kt:seealldata"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:record-locking"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:forceignore-file",
       "@type": "kto:Feature",
       "skos:prefLabel": ".forceignore File",
