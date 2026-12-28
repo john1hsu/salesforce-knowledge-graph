@@ -58586,6 +58586,78 @@
       ]
     },
     {
+      "@id": "kt:coverage-only-tests",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Coverage-Only Tests",
+      "skos:definition": "The anti-pattern of writing Apex test methods that execute code only to reach the 75% code coverage needed to deploy, without asserting results, testing invalid inputs or exercising bulk and user-context cases. Such tests pass the deployment gate but catch few regressions; Salesforce advises not to focus on the coverage percentage and to prove behaviour with the Assert class.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Testing Best Practices (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_best_practices.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Writing Tests (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_intro_writing_tests.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Write Clear and Intentional Apex Assertions with the New Assert Class",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/11/write-clear-and-intentional-apex-assertions-with-the-new-assert-class",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Best Practices (Apex rules, PMD 7.14.0 documentation)",
+          "dcterms:publisher": "PMD",
+          "schema:url": "https://docs.pmd-code.org/pmd-doc-7.14.0/pmd_rules_apex_bestpractices.html",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/coverage-only-tests.md",
+      "skos:altLabel": [
+        "coverage-only Apex tests",
+        "tests without assertions",
+        "assertion-free tests",
+        "code coverage padding",
+        "ApexUnitTestClassShouldHaveAsserts"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:deployment-test-levels"
+        },
+        {
+          "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:test-data-factory"
+        },
+        {
+          "@id": "kt:flaky-apex-tests"
+        },
+        {
+          "@id": "kt:seealldata"
+        },
+        {
+          "@id": "kt:test-setup-methods"
+        }
+      ]
+    },
+    {
       "@id": "kt:data-mask-and-seed",
       "@type": "kto:Product",
       "skos:prefLabel": "Data Mask & Seed",

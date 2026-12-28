@@ -7024,6 +7024,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/coso-internal-control-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "public-sector-and-compliance" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/coso-internal-control-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/coso-internal-control-framework> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://purl.org/dc/terms/created> "2026-12-28" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#AntiPattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2000/01/rdf-schema#label> "Coverage-Only Tests" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#altLabel> "ApexUnitTestClassShouldHaveAsserts" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#altLabel> "assertion-free tests" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#altLabel> "code coverage padding" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#altLabel> "coverage-only Apex tests" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#altLabel> "tests without assertions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/testing-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#definition> "The anti-pattern of writing Apex test methods that execute code only to reach the 75% code coverage needed to deploy, without asserting results, testing invalid inputs or exercising bulk and user-context cases. Such tests pass the deployment gate but catch few regressions; Salesforce advises not to focus on the coverage percentage and to prove behaviour with the Assert class." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#prefLabel> "Coverage-Only Tests" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/code-analyzer> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-test-levels> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flaky-apex-tests> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/seealldata> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/test-data-factory> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/test-setup-methods> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/coverage-only-tests> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/crm-analytics-and-einstein-discovery-consultant-certification> <http://purl.org/dc/terms/created> "2026-12-25" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/crm-analytics-and-einstein-discovery-consultant-certification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Certification> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/crm-analytics-and-einstein-discovery-consultant-certification> <http://www.w3.org/2000/01/rdf-schema#label> "CRM Analytics and Einstein Discovery Consultant Certification" .
@@ -38495,6 +38520,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coso-internal-control-framework/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coso-internal-control-framework/s8> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coso-internal-control-framework/s8> <https://schema.org/url> "https://developer.salesforce.com/workshops/admin-security-workshop/monitoring-and-response/1-audit-trail" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s1> <http://purl.org/dc/terms/title> "Testing Best Practices (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_best_practices.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s2> <http://purl.org/dc/terms/title> "Writing Tests (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_intro_writing_tests.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s3> <http://purl.org/dc/terms/title> "Write Clear and Intentional Apex Assertions with the New Assert Class" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2022/11/write-clear-and-intentional-apex-assertions-with-the-new-assert-class" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s4> <http://purl.org/dc/terms/publisher> "PMD" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s4> <http://purl.org/dc/terms/title> "Best Practices (Apex rules, PMD 7.14.0 documentation)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/coverage-only-tests/s4> <https://schema.org/url> "https://docs.pmd-code.org/pmd-doc-7.14.0/pmd_rules_apex_bestpractices.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/crm-analytics-and-einstein-discovery-consultant-certification/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/crm-analytics-and-einstein-discovery-consultant-certification/s1> <http://purl.org/dc/terms/title> "Certification - Salesforce Certified CRM Analytics and Einstein Discovery Consultant" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/crm-analytics-and-einstein-discovery-consultant-certification/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
