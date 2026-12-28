@@ -90817,6 +90817,100 @@
       ]
     },
     {
+      "@id": "kt:use-any-api-client-permission",
+      "@type": "kto:SecurityControl",
+      "skos:prefLabel": "Use Any API Client Permission",
+      "skos:definition": "A Salesforce user permission that lets its holder reach Salesforce APIs through any client, bypassing the API Access Control allowlist of connected apps. Since the week of December 8, 2025 it no longer lets holders self-authorize uninstalled connected apps in allowlisting orgs; that also needs Approve Uninstalled Connected Apps.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-28",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Platform: Security Updates to the \"Use Any API Client\" Permission",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005228838&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Platform: Developer Console Access with API Access Control Enabled",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=005132451&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Ready: Changes to Connected App Usage Restrictions Coming This September",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Manage API Access for Connected Apps Effectively (Superbadge: User Authentication Settings)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/superbadges/superbadge-user-authentication-settings/superbadge-user-authentication-settings_api",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Security and the API (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api/guide/sforce-api-concepts-security.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/use-any-api-client-permission.md",
+      "skos:altLabel": [
+        "Use Any API Client",
+        "Use Any API Client user permission",
+        "PermissionsUseAnyApiClient"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-security"
+        },
+        {
+          "@id": "kt:api-access-control"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:use-any-api-auth-permission"
+        },
+        {
+          "@id": "kt:connected-apps-oauth-usage"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        },
+        {
+          "@id": "kt:api-enabled-permission"
+        },
+        {
+          "@id": "kt:device-flow"
+        },
+        {
+          "@id": "kt:developer-console"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:profiles"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:use-any-api-auth-permission"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:connected-apps"
+        }
+      ]
+    },
+    {
       "@id": "kt:user-interface-api",
       "@type": "kto:API",
       "skos:prefLabel": "User Interface API",
