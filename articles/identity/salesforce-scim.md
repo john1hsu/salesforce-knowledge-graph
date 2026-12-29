@@ -9,6 +9,7 @@ summary: >-
   identity provider or provisioning tool create, read, update and deactivate Salesforce users and manage their
   profiles, permission sets, roles and public group memberships.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:salesforce-identity]
 related: [kt:identity-connect, kt:profiles, kt:permission-sets, kt:role-hierarchy, kt:rest-api]

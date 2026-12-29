@@ -9,6 +9,7 @@ summary: >-
   it approves logins by push notification, can auto-approve repeat requests that match a learned pattern
   (including location), and generates 6-digit TOTP codes for offline use and for non-Salesforce accounts.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:multi-factor-authentication]
 related: [kt:identity-verification, kt:salesforce-identity, kt:login-ip-ranges-and-trusted-ip-ranges, kt:session-security-levels, kt:lightning-login]

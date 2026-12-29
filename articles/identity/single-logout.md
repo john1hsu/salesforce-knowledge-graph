@@ -9,6 +9,7 @@ summary: >-
   federated partner over SAML 2.0 or OpenID Connect, whether Salesforce is the identity provider, the service
   provider or the OpenID Connect provider.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:salesforce-identity, kt:single-sign-on-saml]
 related: [kt:connected-apps, kt:my-domain, kt:experience-cloud-identity, kt:event-monitoring, kt:openid-connect-authentication-providers]
