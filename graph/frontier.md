@@ -8,6 +8,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room`, `kt:privacy-enhancing-technologies` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
+| `kt:pull-request-validation-builds` | `kt:peer-code-review`, `kt:pipeline-quality-gates` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -49,10 +50,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:agentforce-coworker` | `kt:enterprise-knowledge` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
-| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:pipeline-quality-gates` | `kt:peer-code-review` |
-| `kt:pull-request-validation-builds` | `kt:peer-code-review` |
 | `kt:soql-and-dml-inside-loops` | `kt:peer-code-review` |
+| `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:testvisible-annotation` | `kt:test-isrunningtest-misuse` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |

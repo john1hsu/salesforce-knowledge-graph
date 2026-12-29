@@ -64146,6 +64146,100 @@
       ]
     },
     {
+      "@id": "kt:pipeline-quality-gates",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Pipeline Quality Gates",
+      "skos:definition": "Automated pass/fail checkpoints in a Salesforce delivery pipeline that evaluate test results, code coverage and static-analysis findings against agreed rules and block a change from moving to the next stage when it falls short.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Shift Left Natively: Testing and Quality Gates in DevOps Center",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/08/shift-left-natively-testing-and-quality-gates-in-devops-center",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Improve Release Quality with Lifecycle Center Testing (DevOps Center Tests: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/devops-center-tests-quick-look/improve-release-quality-with-devops-center-testing",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "DevopsQualityGateRule (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_devopsqualitygaterule.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CI/CD Integration (Salesforce Code Analyzer)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/ci-cd.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Understanding Testing in Apex (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_intro.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/pipeline-quality-gates.md",
+      "skos:altLabel": [
+        "quality gates",
+        "DevOps quality gates",
+        "quality gate rules",
+        "Salesforce release quality gates"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:peer-code-review"
+        },
+        {
+          "@id": "kt:pull-request-validation-builds"
+        },
+        {
+          "@id": "kt:deployment-test-levels"
+        },
+        {
+          "@id": "kt:secure-coding"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:code-analyzer"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:devops-testing"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ]
+    },
+    {
       "@id": "kt:post-install-scripts",
       "@type": "kto:Feature",
       "skos:prefLabel": "Post Install Scripts",

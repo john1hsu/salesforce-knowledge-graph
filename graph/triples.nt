@@ -23908,6 +23908,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-inspection> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://purl.org/dc/terms/created> "2026-12-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2000/01/rdf-schema#label> "Pipeline Quality Gates" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#altLabel> "DevOps quality gates" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce release quality gates" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#altLabel> "quality gate rules" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#altLabel> "quality gates" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-integration-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#definition> "Automated pass/fail checkpoints in a Salesforce delivery pipeline that evaluate test results, code coverage and static-analysis findings against agreed rules and block a change from moving to the next stage when it falls short." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#prefLabel> "Pipeline Quality Gates" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-test-levels> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pull-request-validation-builds> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/secure-coding> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/testing-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/code-analyzer> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-center> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/plan-of-action-and-milestones> <http://purl.org/dc/terms/created> "2026-11-28" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/plan-of-action-and-milestones> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/plan-of-action-and-milestones> <http://www.w3.org/2000/01/rdf-schema#label> "Plan of Action and Milestones (POA&M)" .
@@ -55802,6 +55830,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-inspection/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/revenue-intelligence-setup/enable-and-configure-revenue-intelligence" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s1> <http://purl.org/dc/terms/title> "Shift Left Natively: Testing and Quality Gates in DevOps Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s1> <https://schema.org/url> "https://developer.salesforce.com/blogs/2026/08/shift-left-natively-testing-and-quality-gates-in-devops-center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s2> <http://purl.org/dc/terms/title> "Improve Release Quality with Lifecycle Center Testing (DevOps Center Tests: Quick Look)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/devops-center-tests-quick-look/improve-release-quality-with-devops-center-testing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s3> <http://purl.org/dc/terms/title> "DevopsQualityGateRule (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_devopsqualitygaterule.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s4> <http://purl.org/dc/terms/title> "CI/CD Integration (Salesforce Code Analyzer)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/ci-cd.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s5> <http://purl.org/dc/terms/title> "Understanding Testing in Apex (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pipeline-quality-gates/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_testing_intro.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/plan-of-action-and-milestones/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/plan-of-action-and-milestones/s1> <http://purl.org/dc/terms/title> "plan of action and milestones - Glossary" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/plan-of-action-and-milestones/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
