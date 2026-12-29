@@ -9,6 +9,7 @@ summary: >-
   (Data Owner, Field Usage, Data Sensitivity Level, Compliance Categorization) that records those labels on every field
   so that access, encryption, monitoring and compliance decisions can be driven from one inventory.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:data-governance]
 related: [kt:nist-sp-800-60, kt:fips-199, kt:salesforce-shield, kt:field-level-security]

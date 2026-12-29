@@ -9,6 +9,7 @@ summary: >-
   operational control of a chosen state or bloc; broader than data residency because it also covers who can
   compel access, who operates the service and who controls the encryption keys.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: concept
 broader: [kt:data-governance]
 related: [kt:hyperforce, kt:hyperforce-operating-zones, kt:shield-platform-encryption, kt:gdpr-international-transfers, kt:government-cloud-plus]
