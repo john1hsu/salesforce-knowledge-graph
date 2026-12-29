@@ -89698,6 +89698,101 @@
       ]
     },
     {
+      "@id": "kt:salesforce-platform-apis-postman-collection",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Salesforce Platform APIs Postman Collection",
+      "skos:definition": "A free collection of 250+ ready-made Postman requests and example responses for Salesforce Platform APIs (REST, Bulk, Composite, Connect, GraphQL, Metadata, Tooling, UI and more), published in the Salesforce Developers public Postman workspace so developers can fork it, authorize against an org and explore the APIs without writing code.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce APIs for Postman (forcedotcom/postman-salesforce-apis README)",
+          "dcterms:publisher": "GitHub (forcedotcom)",
+          "schema:url": "https://github.com/forcedotcom/postman-salesforce-apis",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Explore the Salesforce APIs with the Upgraded Postman Collection",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2021/01/explore-the-salesforce-apis-with-the-upgraded-postman-collection",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Explore the Salesforce APIs with a Postman Collection",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/03/explore-the-salesforce-apis-with-a-postman-collection",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Quick Start: Connect Postman to Salesforce — Set Up and Connect Postman",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/quick-start-connect-postman-to-salesforce/set-up-and-connect-postman",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Postman API Client — Get Started with Postman",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/postman-api-client/get-started-with-postman",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Salesforce Developer's Guide to the Winter '27 Release",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/salesforce-platform-apis-postman-collection.md",
+      "skos:altLabel": [
+        "Salesforce APIs for Postman",
+        "Salesforce API Postman Collection",
+        "postman-salesforce-apis",
+        "Salesforce Postman collection"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:workbench"
+        },
+        {
+          "@id": "kt:trailhead-playground"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        },
+        {
+          "@id": "kt:oauth-2-flows-in-salesforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:external-client-apps"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:workbench"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:graphql-api"
+        },
+        {
+          "@id": "kt:connect-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-private-connect",
       "@type": "kto:Product",
       "skos:prefLabel": "Salesforce Private Connect",
