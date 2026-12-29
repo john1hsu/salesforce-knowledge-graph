@@ -5,9 +5,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:nonprofit-success-pack-consultant-certification` |
+| `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room`, `kt:privacy-enhancing-technologies` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
-| `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -37,7 +37,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
-| `kt:privacy-enhancing-technologies` | `kt:data-clean-room` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |

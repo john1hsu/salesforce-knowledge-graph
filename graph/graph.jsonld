@@ -35386,6 +35386,94 @@
       ]
     },
     {
+      "@id": "kt:privacy-enhancing-technologies",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "Privacy-Enhancing Technologies",
+      "skos:definition": "A family of techniques (such as differential privacy, synthetic data, homomorphic encryption, secure multi-party computation, private set intersection and federated learning) that let organizations use, analyze or share personal data while minimizing what is exposed; on Salesforce they appear most visibly in Data 360 Clean Rooms, which relies on private joins and aggregation thresholds.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "How can PETs help with data protection compliance?",
+          "dcterms:publisher": "Information Commissioner's Office (UK)",
+          "schema:url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/privacy-enhancing-technologies/how-can-pets-help-with-data-protection-compliance",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "NIST SP 800-226, Guidelines for Evaluating Differential Privacy Guarantees",
+          "dcterms:publisher": "NIST Computer Security Resource Center",
+          "schema:url": "https://csrc.nist.gov/pubs/sp/800/226/final",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Data 360 Clean Rooms – Secure Data Collaboration",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/data/clean-rooms/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "The New Era of Data Collaboration: Introducing Salesforce Data 360 Clean Rooms",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/introducing-data360-clean-rooms/?bc=OTH",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Understanding Clean Rooms: Security, Roles, and Use Cases (Data 360 Clean Rooms: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-360-clean-rooms-quick-look/get-started-with-data-360-clean-rooms",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Salesforce Data Mask",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-data-mask/get-to-know-salesforce-data-mask",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/privacy-enhancing-technologies.md",
+      "skos:altLabel": [
+        "PETs",
+        "privacy enhancing technologies",
+        "privacy-preserving technologies"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-clean-room"
+        },
+        {
+          "@id": "kt:salesforce-data-mask"
+        },
+        {
+          "@id": "kt:general-data-protection-regulation"
+        },
+        {
+          "@id": "kt:aws-clean-rooms"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:differential-privacy"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-360-clean-rooms"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:shield-platform-encryption"
+        }
+      ]
+    },
+    {
       "@id": "kt:private-connect-for-data-360",
       "@type": "kto:Feature",
       "skos:prefLabel": "Private Connect for Data 360",
