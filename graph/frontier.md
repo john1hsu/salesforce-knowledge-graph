@@ -9,8 +9,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:utilization-management` | `kt:health-cloud` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
+| `kt:utilization-management` | `kt:health-cloud` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
@@ -38,7 +38,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:privacy-enhancing-technologies` | `kt:data-clean-room` |
-| `kt:trunk-based-development` | `kt:long-lived-feature-branches` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
