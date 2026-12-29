@@ -64327,6 +64327,98 @@
       ]
     },
     {
+      "@id": "kt:profile-metadata-deployment-pitfalls",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Profile Metadata Deployment Pitfalls",
+      "skos:definition": "The recurring ways that moving Profile metadata between orgs goes wrong: retrieves that only contain permissions for the components named in the same request, standard objects and fields silently left out, results that differ by org and tracking state, and very large files that are hard to merge or split into packages. The usual remedy is to keep profiles thin and move access in permission sets.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Profile (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/references/meta-types/metadata-profile.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Retrieve Changes to Profiles with Source Tracking (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_source_tracking_source_tracking_profiles.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Permission Sets and Profile Settings in Packages (Second-Generation Managed Packaging Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/pd-distribution-perm-sets-profile-settings.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Migrating to Permission Sets for DX",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2018/12/migrating-to-permission-sets-for-dx",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "DevOps and the transition from Profiles to Permission Sets",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://gearset.com/blog/devops-and-the-transition-from-profiles-to-permission-sets/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/profile-metadata-deployment-pitfalls.md",
+      "skos:altLabel": [
+        "profile deployment problems",
+        "deploying profiles with the Metadata API",
+        "profile retrieve pitfalls",
+        "profiles in source control"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        },
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:profiles"
+        },
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:source-tracking"
+        },
+        {
+          "@id": "kt:forceignore-file"
+        },
+        {
+          "@id": "kt:package-xml-manifest"
+        },
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:permission-set-led-deployment"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:deployment-failures"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:login-ip-ranges-and-trusted-ip-ranges"
+        }
+      ]
+    },
+    {
       "@id": "kt:push-upgrades",
       "@type": "kto:Feature",
       "skos:prefLabel": "Push Upgrades",

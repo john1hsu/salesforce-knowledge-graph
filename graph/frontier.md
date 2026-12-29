@@ -9,8 +9,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:utilization-management` | `kt:health-cloud` |
+| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
@@ -29,10 +29,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:service-territories` | `kt:operating-hours` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
