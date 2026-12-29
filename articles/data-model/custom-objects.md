@@ -9,6 +9,7 @@ summary: >-
   in __c and which hold the business data that Salesforce's standard objects don't cover.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-29
 broader: [kt:data-architecture, kt:metadata-driven-architecture]
 related: [kt:custom-fields, kt:object-relationships, kt:lookup-vs-master-detail, kt:field-history-tracking, kt:page-layouts]
 relations:

@@ -9,6 +9,7 @@ summary: >-
   Salesforce blocks the save and shows a custom error message on a field or at the top of the page.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-29
 broader: [kt:data-quality, kt:formula-fields]
 related: [kt:custom-fields, kt:duplicate-management, kt:data-migration-strategy]
 relations:

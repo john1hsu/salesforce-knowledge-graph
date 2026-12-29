@@ -9,6 +9,7 @@ summary: >-
   and lets admins create custom objects and fields (including formula and relationship fields) directly from that view.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-29
 broader: [kt:salesforce-platform, kt:metadata-driven-architecture]
 related: [kt:object-relationships, kt:custom-fields, kt:formula-fields, kt:salesforce-diagrams, kt:platform-app-builder-certification]
 relations:

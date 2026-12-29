@@ -9,6 +9,7 @@ summary: >-
   record when the key finds exactly one, available in Apex DML, SOAP API, REST API and Bulk API 2.0.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-29
 broader: [kt:data-integration]
 related: [kt:data-loader, kt:data-migration-strategy, kt:batch-data-synchronization, kt:object-relationships, kt:duplicate-management]
 relations:
