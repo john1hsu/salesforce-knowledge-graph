@@ -85178,6 +85178,9 @@
         },
         {
           "@id": "kt:apex-callouts"
+        },
+        {
+          "@id": "kt:ui-update-based-on-data-changes"
         }
       ],
       "kto:hasPart": [
@@ -92047,6 +92050,93 @@
       "kto:contrastsWith": [
         {
           "@id": "kt:jwt-bearer-flow"
+        }
+      ]
+    },
+    {
+      "@id": "kt:ui-update-based-on-data-changes",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "UI Update Based on Data Changes",
+      "skos:definition": "The asynchronous Salesforce integration pattern in which the Salesforce user interface updates itself when underlying data changes, by having a Lightning component subscribe to a streaming event channel instead of polling or waiting for the user to refresh.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "UI Update Based on Data Changes (Integration Patterns and Practices)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integ/integ_pat_ui_updates_from_data_changes.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Integration Patterns Overview",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/fundamentals/integration-patterns",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Emp API (lightning/empApi) — Lightning Component Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-emp-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Subscribe to Platform Event Notifications in a Lightning Component (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_lc.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/ui-update-based-on-data-changes.md",
+      "skos:altLabel": [
+        "UI update pattern",
+        "UI Update Based on Data Changes pattern",
+        "real-time UI update pattern"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lightning-web-components"
+        },
+        {
+          "@id": "kt:lightning-emp-api"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:pub-sub-api"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:streaming-api"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:platform-event-allocations"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:polling-for-data-changes"
         }
       ]
     },

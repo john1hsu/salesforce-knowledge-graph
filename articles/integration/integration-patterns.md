@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:salesforce-architecture-center]
-related: [kt:data-integration, kt:event-driven-architecture, kt:composite-api, kt:pub-sub-api, kt:apex-callouts]
+related: [kt:data-integration, kt:event-driven-architecture, kt:composite-api, kt:pub-sub-api, kt:apex-callouts, kt:ui-update-based-on-data-changes]
 relations:
   - {predicate: hasPart, object: kt:integration-patterns-request-reply-fire-and-forget}
   - {predicate: hasPart, object: kt:batch-data-synchronization}
