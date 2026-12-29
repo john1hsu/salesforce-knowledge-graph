@@ -30602,6 +30602,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-limit-info-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://purl.org/dc/terms/created> "2026-12-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2000/01/rdf-schema#label> "Sforce-Line-Ending Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Bulk API line ending" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Line Ending Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#altLabel> "Sforce-Line-Ending" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#altLabel> "lineEnding job property" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#definition> "A Bulk API request header, with the matching lineEnding job property in Bulk API 2.0, that tells Salesforce whether uploaded CSV data uses LF or CRLF line endings, so rows and multi-line text values are parsed correctly." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sforce-Line-Ending Header" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-call-options-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-disable-batch-retry-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-enable-pkchunking-header> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/text-and-long-text-area-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-line-ending-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://purl.org/dc/terms/created> "2026-12-25" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sforce-query-options-header> <http://www.w3.org/2000/01/rdf-schema#label> "Sforce-Query-Options Header" .
@@ -62149,6 +62175,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-limit-info-header/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/11/api-limits-and-monitoring-your-api-usage" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s1> <http://purl.org/dc/terms/title> "Line Ending Header (Bulk API) — Bulk API 2.0 and Bulk API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api/async_api_headers_line_ending.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s2> <http://purl.org/dc/terms/title> "Line Ending Header (Bulk API 2.0) — Bulk API 2.0 and Bulk API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api/bulk_api_2_0_line_ending_header.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s3> <http://purl.org/dc/terms/title> "Create a Job (Bulk API 2.0) — Bulk API 2.0 and Bulk API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-asynch/guide/create-job.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s4> <http://purl.org/dc/terms/title> "Headers (Bulk API 2.0) — Bulk API 2.0 and Bulk API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-asynch/guide/bulk-api-2-0-headers-intro.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s5> <http://purl.org/dc/terms/title> "Prepare CSV Files (Bulk API 2.0) — Bulk API 2.0 and Bulk API Developer Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-line-ending-header/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api_bulk_v2/datafiles_prepare_csv.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://purl.org/dc/terms/title> "Query Options Header (REST API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sforce-query-options-header/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

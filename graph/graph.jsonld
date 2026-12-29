@@ -90197,6 +90197,88 @@
       ]
     },
     {
+      "@id": "kt:sforce-line-ending-header",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Sforce-Line-Ending Header",
+      "skos:definition": "A Bulk API request header, with the matching lineEnding job property in Bulk API 2.0, that tells Salesforce whether uploaded CSV data uses LF or CRLF line endings, so rows and multi-line text values are parsed correctly.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Line Ending Header (Bulk API) — Bulk API 2.0 and Bulk API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api/async_api_headers_line_ending.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Line Ending Header (Bulk API 2.0) — Bulk API 2.0 and Bulk API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api/bulk_api_2_0_line_ending_header.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Job (Bulk API 2.0) — Bulk API 2.0 and Bulk API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/create-job.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Headers (Bulk API 2.0) — Bulk API 2.0 and Bulk API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/bulk-api-2-0-headers-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Prepare CSV Files (Bulk API 2.0) — Bulk API 2.0 and Bulk API Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api_bulk_v2/datafiles_prepare_csv.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/sforce-line-ending-header.md",
+      "skos:altLabel": [
+        "Line Ending Header",
+        "Sforce-Line-Ending",
+        "Bulk API line ending",
+        "lineEnding job property"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:bulk-api-2"
+        },
+        {
+          "@id": "kt:bulk-api-1"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sforce-disable-batch-retry-header"
+        },
+        {
+          "@id": "kt:sforce-call-options-header"
+        },
+        {
+          "@id": "kt:sforce-enable-pkchunking-header"
+        },
+        {
+          "@id": "kt:text-and-long-text-area-fields"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:bulk-api-2"
+        },
+        {
+          "@id": "kt:bulk-api-1"
+        }
+      ]
+    },
+    {
       "@id": "kt:sforce-query-options-header",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sforce-Query-Options Header",
