@@ -4263,6 +4263,91 @@
       ]
     },
     {
+      "@id": "kt:mobile-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Mobile Strategy",
+      "skos:definition": "The architect's plan for how users will work with Salesforce on mobile devices: which audiences get which app (the Salesforce mobile app, extension apps or custom Mobile SDK apps), which development model each custom app uses, what must work offline, and the team and release process that delivers and maintains the portfolio.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Accelerate Mobile Progress with Salesforce (Mobile Strategy Development)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/mobile_strategy/mobile_strategy_salesforce",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Establish a Process (Mobile Strategy Development)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/mobile_strategy/mobile_strategy_process",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Customize the Salesforce Mobile App, or Create a Custom App? (Mobile SDK Development Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/intro-s1-vs-custom-apps.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "About Native, HTML, and Hybrid Development (Mobile SDK Development Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/intro-choose-scenario.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Mobile App Development with Lightning Web Components and LWC Offline (Mobile and Offline Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-offline/guide/intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "LWC Offline Enabled Apps (Mobile and Offline Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-offline/guide/intro-enabled-apps.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/mobile-strategy.md",
+      "skos:altLabel": [
+        "Salesforce mobile strategy",
+        "mobile app strategy",
+        "mobile app portfolio",
+        "enterprise mobile strategy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-mobile-app"
+        },
+        {
+          "@id": "kt:mobile-sdk"
+        },
+        {
+          "@id": "kt:briefcase-builder"
+        },
+        {
+          "@id": "kt:field-service-mobile-app"
+        },
+        {
+          "@id": "kt:smartstore"
+        },
+        {
+          "@id": "kt:agile-delivery"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:mulesoft-platform-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "MuleSoft Platform Architect Certification",
