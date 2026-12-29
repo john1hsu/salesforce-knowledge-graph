@@ -58293,6 +58293,9 @@
         },
         {
           "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:long-lived-feature-branches"
         }
       ],
       "kto:configuredVia": [
@@ -61506,6 +61509,93 @@
       "kto:alternativeTo": [
         {
           "@id": "kt:lwc-local-development-server"
+        }
+      ]
+    },
+    {
+      "@id": "kt:long-lived-feature-branches",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Long-Lived Feature Branches",
+      "skos:definition": "The anti-pattern of keeping Git feature branches open for weeks or months before merging them back, so work integrates late. On Salesforce, where metadata is XML and shared files such as profiles collect unrelated edits, it multiplies merge conflicts, hides integration problems until release time and lets branches drift from the orgs they deploy to. Short-lived, single-purpose branches merged at least daily are the usual remedy.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Collaborative Teamwork with GitHub Branching (Work with Teams in GitHub, Git and GitHub Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/git-and-git-hub-basics/work-with-teams-in-git-hub",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "DevOps Center for Hybrid Teams",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/09/devops-center-for-hybrid-teams",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Capabilities: Trunk-based development",
+          "dcterms:publisher": "DORA",
+          "schema:url": "https://dora.dev/capabilities/trunk-based-development/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "[DL.SCM.2] Keep feature branches short-lived (AWS Well-Architected DevOps Guidance)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/wellarchitected/latest/devops-guidance/dl.scm.2-keep-feature-branches-short-lived.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "How to avoid and resolve merge conflicts in your Salesforce CI/CD pipeline",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://gearset.com/blog/how-to-resolve-salesforce-merge-conflicts/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/long-lived-feature-branches.md",
+      "skos:altLabel": [
+        "long-running feature branches",
+        "long-lived branches",
+        "stale feature branches",
+        "late integration branches"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:feature-flags"
+        },
+        {
+          "@id": "kt:dora-metrics"
+        },
+        {
+          "@id": "kt:org-drift-detection"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:deployment-failures"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:trunk-based-development"
+        },
+        {
+          "@id": "kt:devops-center"
         }
       ]
     },

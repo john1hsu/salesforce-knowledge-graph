@@ -38,6 +38,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:privacy-enhancing-technologies` | `kt:data-clean-room` |
+| `kt:trunk-based-development` | `kt:long-lived-feature-branches` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
