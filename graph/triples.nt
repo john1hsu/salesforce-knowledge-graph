@@ -23568,6 +23568,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pci-dss> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-breach-risk> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pci-dss> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pci-dss> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://purl.org/dc/terms/created> "2026-12-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2000/01/rdf-schema#label> "Peer Code Review" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce code review" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#altLabel> "code review" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#altLabel> "developer peer review" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#altLabel> "pull request review" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#definition> "The practice of having another developer, lead or architect check a Salesforce change, usually in a pull request, against a shared checklist after automated static analysis has run and before the change is promoted." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#prefLabel> "Peer Code Review" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-integration-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pull-request-validation-builds> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/secure-coding> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-center> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/version-control-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/code-analyzer> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://purl.org/dc/terms/created> "2026-12-08" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/penetration-testing> <http://www.w3.org/2000/01/rdf-schema#label> "Penetration Testing" .
@@ -55454,6 +55482,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pci-dss/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pci-dss/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pci-dss/s5> <https://schema.org/url> "https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s1> <http://purl.org/dc/terms/title> "Drive Consistency and Grow Developer Skills with a Developer Best Practices Checklist" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s1> <https://schema.org/url> "https://developer.salesforce.com/blogs/2022/01/drive-consistency-and-grow-developer-skills-with-a-developer-best-practices-checklist" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s2> <http://purl.org/dc/terms/title> "Improve Your Apex Code (Success Cloud Coding Conventions)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/success-cloud-coding-conventions/improve-your-apex-code-sc" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s3> <http://purl.org/dc/terms/title> "CI/CD Integration with Code Analyzer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/ci-cd.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s4> <http://purl.org/dc/terms/title> "DevOps Center for Hybrid Teams" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/09/devops-center-for-hybrid-teams" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s5> <http://purl.org/dc/terms/title> "devops review create (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/peer-code-review/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_devops_review_create.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> <http://purl.org/dc/terms/publisher> "NIST Computer Security Resource Center" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> <http://purl.org/dc/terms/title> "SP 800-115, Technical Guide to Information Security Testing and Assessment" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/penetration-testing/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

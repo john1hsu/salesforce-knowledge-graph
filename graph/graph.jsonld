@@ -63963,6 +63963,100 @@
       ]
     },
     {
+      "@id": "kt:peer-code-review",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Peer Code Review",
+      "skos:definition": "The practice of having another developer, lead or architect check a Salesforce change, usually in a pull request, against a shared checklist after automated static analysis has run and before the change is promoted.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Drive Consistency and Grow Developer Skills with a Developer Best Practices Checklist",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/01/drive-consistency-and-grow-developer-skills-with-a-developer-best-practices-checklist",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Improve Your Apex Code (Success Cloud Coding Conventions)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/success-cloud-coding-conventions/improve-your-apex-code-sc",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "CI/CD Integration with Code Analyzer",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/ci-cd.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "DevOps Center for Hybrid Teams",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/09/devops-center-for-hybrid-teams",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "devops review create (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_devops_review_create.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/peer-code-review.md",
+      "skos:altLabel": [
+        "code review",
+        "Salesforce code review",
+        "pull request review",
+        "developer peer review"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        },
+        {
+          "@id": "kt:pull-request-validation-builds"
+        },
+        {
+          "@id": "kt:pipeline-quality-gates"
+        },
+        {
+          "@id": "kt:secure-coding"
+        },
+        {
+          "@id": "kt:apex-testing"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:version-control-for-salesforce"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:code-analyzer"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:soql-and-dml-inside-loops"
+        }
+      ]
+    },
+    {
       "@id": "kt:permission-set-led-deployment",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Permission Set-Led Deployment",

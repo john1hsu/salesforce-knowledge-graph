@@ -50,6 +50,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:agentforce-coworker` | `kt:enterprise-knowledge` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:pipeline-quality-gates` | `kt:peer-code-review` |
+| `kt:pull-request-validation-builds` | `kt:peer-code-review` |
+| `kt:soql-and-dml-inside-loops` | `kt:peer-code-review` |
 | `kt:testvisible-annotation` | `kt:test-isrunningtest-misuse` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
