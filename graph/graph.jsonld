@@ -4518,6 +4518,94 @@
       ]
     },
     {
+      "@id": "kt:multi-language-and-localization-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Multi-Language and Localization Strategy",
+      "skos:definition": "The architect's plan for running one Salesforce solution across languages and regions: which languages users and customers get and at what support level, how org and user locale, time zone and currency are set, how metadata labels, site content and data are translated and deployed, and who maintains translations over time.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Regional Settings and Company Information (Company-Wide Org Settings)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/company_wide_org_settings/org_settings_regional",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Metadata API Developer Guide: Translations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_translations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Multilingual LWR Site (LWR Sites for Experience Cloud)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.exp_cloud_lwr.meta/exp_cloud_lwr/multilingual_lwr.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Automatic Language Detection for Multilingual LWR Sites",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.exp_cloud_lwr.meta/exp_cloud_lwr/multilingual_lwr_automatic_language_detection.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Explore Translation and Localization (B2C Commerce Localization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/b2c-localization/b2c-explore-translation-localization",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/multi-language-and-localization-strategy.md",
+      "skos:altLabel": [
+        "localization strategy",
+        "multilingual strategy",
+        "multi-language org design",
+        "internationalization strategy",
+        "globalization strategy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        },
+        {
+          "@id": "kt:org-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:translation-workbench"
+        },
+        {
+          "@id": "kt:custom-labels"
+        },
+        {
+          "@id": "kt:multiple-currencies"
+        },
+        {
+          "@id": "kt:flow-translation"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:non-functional-requirements",
       "@type": "kto:Concept",
       "skos:prefLabel": "Non-Functional Requirements",
