@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:event-driven-architecture]
-related: [kt:platform-events, kt:change-data-capture, kt:bulk-api-2]
+related: [kt:platform-events, kt:change-data-capture, kt:bulk-api-2, kt:pub-sub-api-limits]
 relations:
   - {predicate: integratesWith, object: kt:platform-events}
   - {predicate: integratesWith, object: kt:change-data-capture}

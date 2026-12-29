@@ -25070,6 +25070,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-of-concept> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-of-concept> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#usedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-architect> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/proof-of-concept> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://purl.org/dc/terms/created> "2026-12-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2000/01/rdf-schema#label> "Pub/Sub API Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Pub/Sub API allocations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "Pub/Sub API and event allocations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "gRPC Pub/Sub limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "num_requested limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#definition> "The caps that apply to Salesforce's gRPC Pub/Sub API: 1 MB per event and 4 MB per publish request, 1,000 concurrent streams per gRPC channel, at most 100 events requested per subscription call, 60-second and 270-second keepalive rules, 200 managed subscriptions per org, and the platform event publishing and delivery allocations that Pub/Sub traffic draws down." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#prefLabel> "Pub/Sub API Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-retention-and-replay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/managed-event-subscriptions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-event-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pushtopic-streaming-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://purl.org/dc/terms/created> "2026-11-02" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#API> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/2000/01/rdf-schema#label> "Pub/Sub API" .
@@ -25083,6 +25108,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulk-api-2> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api/s1> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api/s2> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api/s3> .
@@ -56728,6 +56754,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-of-concept/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-of-concept/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/proof-of-concept/s6> <https://schema.org/url> "https://www.salesforce.com/agentforce/process-evolution-playbook/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s1> <http://purl.org/dc/terms/title> "Pub/Sub API and Event Allocations (Pub/Sub API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pub-sub-api/guide/allocations.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s2> <http://purl.org/dc/terms/title> "Pull Subscription and Flow Control (Pub/Sub API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pub-sub-api/guide/flow-control.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s3> <http://purl.org/dc/terms/title> "Subscribe RPC Method (Pub/Sub API RPC Method Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pub-sub-api/references/methods/subscribe-rpc.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s4> <http://purl.org/dc/terms/title> "ManagedSubscribe RPC Method (Beta) (Pub/Sub API RPC Method Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pub-sub-api/references/methods/managedsubscribe-rpc.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s5> <http://purl.org/dc/terms/title> "Default Platform Event Allocations for Event Publishing and Delivery (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api-limits/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-limits-default.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api/s1> <http://purl.org/dc/terms/title> "Get Started with Pub/Sub API (Pub/Sub API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/pub-sub-api/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

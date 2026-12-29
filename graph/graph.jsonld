@@ -87839,6 +87839,85 @@
       ]
     },
     {
+      "@id": "kt:pub-sub-api-limits",
+      "@type": "kto:Limit",
+      "skos:prefLabel": "Pub/Sub API Limits",
+      "skos:definition": "The caps that apply to Salesforce's gRPC Pub/Sub API: 1 MB per event and 4 MB per publish request, 1,000 concurrent streams per gRPC channel, at most 100 events requested per subscription call, 60-second and 270-second keepalive rules, 200 managed subscriptions per org, and the platform event publishing and delivery allocations that Pub/Sub traffic draws down.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Pub/Sub API and Event Allocations (Pub/Sub API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pub-sub-api/guide/allocations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Pull Subscription and Flow Control (Pub/Sub API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pub-sub-api/guide/flow-control.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Subscribe RPC Method (Pub/Sub API RPC Method Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pub-sub-api/references/methods/subscribe-rpc.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ManagedSubscribe RPC Method (Beta) (Pub/Sub API RPC Method Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pub-sub-api/references/methods/managedsubscribe-rpc.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Default Platform Event Allocations for Event Publishing and Delivery (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-limits-default.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/pub-sub-api-limits.md",
+      "skos:altLabel": [
+        "Pub/Sub API allocations",
+        "Pub/Sub API and event allocations",
+        "gRPC Pub/Sub limits",
+        "num_requested limit"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:pub-sub-api"
+        },
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:platform-event-allocations"
+        },
+        {
+          "@id": "kt:change-data-capture-allocations"
+        },
+        {
+          "@id": "kt:event-retention-and-replay"
+        },
+        {
+          "@id": "kt:managed-event-subscriptions"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:pushtopic-streaming-allocations"
+        },
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ]
+    },
+    {
       "@id": "kt:pub-sub-api",
       "@type": "kto:API",
       "skos:prefLabel": "Pub/Sub API",
@@ -87906,6 +87985,9 @@
         },
         {
           "@id": "kt:bulk-api-2"
+        },
+        {
+          "@id": "kt:pub-sub-api-limits"
         }
       ],
       "kto:integratesWith": [
