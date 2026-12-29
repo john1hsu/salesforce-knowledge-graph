@@ -60965,6 +60965,90 @@
       ]
     },
     {
+      "@id": "kt:happy-soup-unpackaged-metadata",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Happy Soup (Unpackaged Metadata)",
+      "skos:definition": "Salesforce's name for an org whose metadata has grown into one large, unpackaged mass: every team's code and customizations deployed together, with no clear boundaries, owners or release units. It makes changes hard to track, upgrade and release independently. The usual remedy is to carve the org, step by step, into unlocked packages kept in a Salesforce DX project under version control.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Break Up Your Metadata (Unlocked Packages for Customers)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/unlocked-packages-for-customers/break-up-your-metadata",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Imagine a New Source of Truth (App Development with Salesforce DX)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sfdx_dev_model/sfdx_dev_model_neworganization",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Package-Based Development Model (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_unlocked_pkg_pkg_dev.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Organize Your Metadata (Unlocked Packages for Customers)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/it/content/learn/modules/unlocked-packages-for-customers/organize-your-metadata",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Specify Unpackaged Metadata or Apex Access for Apex Tests (Unlocked Packages)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.sfdx_dev.meta/sfdx_dev/sfdx_dev_unlocked_pkg_unpackaged_md.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/happy-soup-unpackaged-metadata.md",
+      "skos:altLabel": [
+        "happy soup",
+        "unpackaged metadata",
+        "monolith of unpackaged metadata",
+        "org-based metadata monolith"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-sets"
+        },
+        {
+          "@id": "kt:unmanaged-packages"
+        },
+        {
+          "@id": "kt:salesforce-dx"
+        },
+        {
+          "@id": "kt:package-dependencies"
+        },
+        {
+          "@id": "kt:metadata-coverage-report"
+        },
+        {
+          "@id": "kt:org-drift-detection"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:unlocked-packages"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:package-xml-manifest"
+        }
+      ]
+    },
+    {
       "@id": "kt:hardcoded-record-ids",
       "@type": "kto:AntiPattern",
       "skos:prefLabel": "Hardcoded Record IDs",
