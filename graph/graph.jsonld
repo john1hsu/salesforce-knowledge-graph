@@ -2813,6 +2813,95 @@
       ]
     },
     {
+      "@id": "kt:document-management-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Document Management Strategy",
+      "skos:definition": "The architect's plan for where documents and files linked to Salesforce records live (Salesforce Files or an external repository through Files Connect), how they are shared, versioned and secured, and how they count against file storage, including retiring legacy Attachments, Documents and CRM Content.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Files Storage Allocations",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewHelpDoc?id=files_storage.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Files Connect Implementation Guide (Spring '23)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_files_connect_implementation.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContentVersion (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contentversion.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Work with Notes and Files (Lightning Experience Productivity)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/en/modules/lightning-experience-productivity/units/work-with-notes-and-files",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Pro Tip: Simplify File Management with Salesforce Files in Lightning Experience",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2017/pro-tip-simplify-file-management-salesforce-files-lightning-experience",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/document-management-strategy.md",
+      "skos:altLabel": [
+        "Salesforce document management strategy",
+        "file management strategy",
+        "file storage strategy",
+        "Salesforce file strategy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-files"
+        },
+        {
+          "@id": "kt:content-document-model"
+        },
+        {
+          "@id": "kt:notes-and-attachments"
+        },
+        {
+          "@id": "kt:salesforce-crm-content"
+        },
+        {
+          "@id": "kt:archiving-strategy"
+        },
+        {
+          "@id": "kt:file-upload-and-download-security"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:files-connect"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:data-and-file-storage-allocations"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:enterprise-architecture",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Enterprise Architecture",
