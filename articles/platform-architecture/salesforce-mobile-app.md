@@ -8,6 +8,7 @@ summary: >-
   Salesforce's own iOS and Android app (formerly Salesforce1) that renders an org's metadata-driven apps, records,
   actions and Lightning pages on phones, customized by admins through mobile navigation, compact layouts and quick actions.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:salesforce-platform, kt:metadata-driven-architecture]
 related: [kt:lightning-app-builder, kt:compact-layouts, kt:quick-actions, kt:dynamic-forms, kt:mobile-sdk]

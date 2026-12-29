@@ -8,6 +8,7 @@ summary: >-
   The platform behaviour in which automation that updates a record after it was saved sends that record through the
   save order of execution again in the same transaction, re-running early steps such as triggers while skipping others.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:order-of-execution]
 related: [kt:record-triggered-flow, kt:apex-triggers, kt:trigger-framework-pattern, kt:workflow-rules, kt:process-builder, kt:roll-up-summary-field, kt:transaction-control]

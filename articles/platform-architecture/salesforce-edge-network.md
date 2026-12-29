@@ -9,6 +9,7 @@ summary: >-
   termination, caching of cacheable static content, intelligent routing and TCP optimizations before forwarding
   requests to the org's data center over Salesforce's backbone.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:salesforce-platform]
 related: [kt:hyperforce, kt:custom-domains, kt:login-ip-ranges-and-trusted-ip-ranges, kt:content-delivery-network]

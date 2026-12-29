@@ -9,6 +9,7 @@ summary: >-
   products on Hyperforce on AWS inside a regional boundary, restricts Salesforce-initiated transfers of customer data
   out of that boundary, and supplies 24/7 support from in-region personnel.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:hyperforce]
 related: [kt:data-sovereignty, kt:gdpr-international-transfers, kt:salesforce-shield, kt:custom-domains]

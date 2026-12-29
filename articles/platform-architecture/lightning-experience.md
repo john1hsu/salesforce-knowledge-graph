@@ -9,6 +9,7 @@ summary: >-
   browser and organised into Lightning apps with a navigation bar, App Launcher, utility bar and console views; it
   succeeds Salesforce Classic, which remains supported but receives no new innovation.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:salesforce-platform]
 related: [kt:lightning-app-builder, kt:lightning-service-console, kt:lightning-experience-performance]
