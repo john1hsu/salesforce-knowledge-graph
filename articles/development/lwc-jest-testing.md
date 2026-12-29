@@ -10,6 +10,7 @@ summary: >-
   adapters for Salesforce modules.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-29
 broader: [kt:lightning-web-components, kt:testing-strategy]
 related: [kt:wire-service, kt:lightning-data-service, kt:javascript-developer-certification, kt:ui-test-automation-model]
 relations:

@@ -10,6 +10,7 @@ summary: >-
   and maximum, so Apex code can check org-wide headroom without calling the REST limits resource.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-29
 broader: [kt:apex]
 related: [kt:api-request-limits, kt:rest-api, kt:bulk-api-allocations, kt:platform-event-allocations, kt:event-monitoring, kt:scheduled-apex]
 relations:

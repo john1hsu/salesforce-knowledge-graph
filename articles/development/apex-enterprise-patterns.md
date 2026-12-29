@@ -9,6 +9,7 @@ summary: >-
   splits code into Service, Domain, Selector and Unit of Work layers and is implemented by the open-source fflib library.
 release: "Winter '27"
 status: concept
+exam_checked: 2026-12-29
 broader: [kt:apex]
 related: [kt:trigger-framework-pattern, kt:batch-apex, kt:package-dependencies]
 relations:

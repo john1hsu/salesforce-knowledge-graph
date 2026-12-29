@@ -10,6 +10,7 @@ summary: >-
   with System.debug and a LoggingLevel.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-29
 broader: [kt:apex]
 related: [kt:custom-exceptions, kt:flow-debugging, kt:apex-testing, kt:limits-class]
 relations:
