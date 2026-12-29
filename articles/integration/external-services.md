@@ -11,7 +11,7 @@ summary: >-
 release: "Winter '27"
 status: current
 broader: [kt:data-integration]
-related: [kt:flow-builder, kt:mulesoft-anypoint-platform, kt:heroku]
+related: [kt:external-services-limits, kt:flow-builder, kt:mulesoft-anypoint-platform, kt:heroku]
 relations:
   - {predicate: dependsOn, object: kt:named-credentials}
   - {predicate: alternativeTo, object: kt:apex-callouts}

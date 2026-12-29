@@ -13058,6 +13058,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-objects> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#requiresLicense> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-connect> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-objects> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-objects> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://purl.org/dc/terms/created> "2026-12-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Limit> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2000/01/rdf-schema#label> "External Services Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "External Service registration limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "External Services allocations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "External Services system limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#altLabel> "OpenAPI schema size limit" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#definition> "The per-org caps on Salesforce External Services: 700 registrations, 3,000 active operations and 3,000 active objects (10,000 each when inactive ones are counted), 400,000 object properties, schema sizes of 10,000,000 characters for JSON and 3,000,000 for YAML, and a 100 MB file upload or download size." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#prefLabel> "External Services Limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-callouts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/callout-timeout-handling> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-http-callout> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/named-credentials> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-request-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/2000/01/rdf-schema#label> "External Services" .
@@ -13068,6 +13093,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-integration> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/2004/02/skos/core#definition> "A declarative integration feature that imports an OpenAPI specification for a REST API, authenticated through a named credential, and turns its selected operations into invocable actions for Flow and Agentforce and into strongly typed Apex classes in the ExternalService namespace." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/2004/02/skos/core#prefLabel> "External Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services-limits> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-builder> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/heroku> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mulesoft-anypoint-platform> .
@@ -44711,6 +44737,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-objects/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-objects/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-objects/s7> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_connector_example_github.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s1> <http://purl.org/dc/terms/title> "System Limits (External Services)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.external_services_schema_def_limits.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s2> <http://purl.org/dc/terms/title> "Submit an API Spec With a Relative URL" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=platform.external_services_register_relative.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s3> <http://purl.org/dc/terms/title> "ExternalServiceRegistration (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_externalserviceregistration.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s4> <http://purl.org/dc/terms/title> "Define an API Specification for an External Service (Trailhead)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s4> <https://schema.org/url> "https://trailhead.salesforce.com/en/content/learn/modules/external-services/define-a-schema-for-an-external-service" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s5> <http://purl.org/dc/terms/title> "External Services & API Updates | Learn MOAR Spring '23" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services-limits/s5> <https://schema.org/url> "https://developer.salesforce.com/blogs/2023/01/external-services-api-updates-learn-moar-spring-23" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services/s1> <http://purl.org/dc/terms/title> "ExternalServiceRegistration — Metadata API Developer Guide (Winter '27, API 68.0)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/external-services/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
