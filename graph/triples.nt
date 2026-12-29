@@ -29057,6 +29057,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://purl.org/dc/terms/created> "2026-12-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#AntiPattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2000/01/rdf-schema#label> "Sandbox Sprawl" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#altLabel> "abandoned sandboxes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#altLabel> "orphaned sandboxes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#altLabel> "too many sandboxes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#altLabel> "unmanaged sandboxes" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/environment-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#definition> "The anti-pattern of letting an org's sandbox estate grow without a plan: sandboxes created for one project or person and never retired, nobody sure who owns them, and most of them drifting away from production. It wastes paid sandbox licenses, makes test results unreliable and hides which environment is the real integration point. The remedy is the fewest sandboxes each pipeline stage needs, clear ownership, scheduled refreshes and deletion of sandboxes that no longer serve a stage." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sandbox Sprawl" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-mask-and-seed> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-cli> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/tooling-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/scratch-orgs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-sprawl> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-templates> <http://purl.org/dc/terms/created> "2026-11-09" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-templates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-templates> <http://www.w3.org/2000/01/rdf-schema#label> "Sandbox Templates" .
@@ -60768,6 +60796,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-refresh/s4> <https://schema.org/url> "https://www.salesforce.com/platform/sandboxes-environments/salesforce-sandbox-guide/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s1> <http://purl.org/dc/terms/title> "Create, Clone, or Refresh a Sandbox (Salesforce DX Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-create-clone-sandboxes.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s2> <http://purl.org/dc/terms/title> "SandboxInfo (Tooling API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-sandboxinfo.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s3> <http://purl.org/dc/terms/title> "Sandbox Pricing" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s3> <https://schema.org/url> "https://www.salesforce.com/platform/sandboxes-environments/pricing/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s4> <http://purl.org/dc/terms/title> "Use Sandboxes to Manage Change (Nonprofit Success Pack Health and Optimization)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/nonprofit-success-pack-maintenance/use-sandboxes-to-manage-change" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s5> <http://purl.org/dc/terms/publisher> "Salto" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s5> <http://purl.org/dc/terms/title> "A super solid Salesforce Sandbox strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s5> <https://schema.org/url> "https://www.salto.io/blog/salesforce-configuration/salesforce-sandbox-strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s6> <http://purl.org/dc/terms/publisher> "Salesforce Ben" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s6> <http://purl.org/dc/terms/title> "Salesforce DevOps Center Tips: Environment Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-sprawl/s6> <https://schema.org/url> "https://www.salesforceben.com/salesforce-devops-center-tips-environment-management/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-templates/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-templates/s1> <http://purl.org/dc/terms/title> "Salesforce Sandboxes: Staging Environments for Customizing and Testing (Summer '23 PDF)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sandbox-templates/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

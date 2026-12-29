@@ -65527,6 +65527,99 @@
       ]
     },
     {
+      "@id": "kt:sandbox-sprawl",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "Sandbox Sprawl",
+      "skos:definition": "The anti-pattern of letting an org's sandbox estate grow without a plan: sandboxes created for one project or person and never retired, nobody sure who owns them, and most of them drifting away from production. It wastes paid sandbox licenses, makes test results unreliable and hides which environment is the real integration point. The remedy is the fewest sandboxes each pipeline stage needs, clear ownership, scheduled refreshes and deletion of sandboxes that no longer serve a stage.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Create, Clone, or Refresh a Sandbox (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-create-clone-sandboxes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SandboxInfo (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-sandboxinfo.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Sandbox Pricing",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/platform/sandboxes-environments/pricing/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Use Sandboxes to Manage Change (Nonprofit Success Pack Health and Optimization)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/nonprofit-success-pack-maintenance/use-sandboxes-to-manage-change",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "A super solid Salesforce Sandbox strategy",
+          "dcterms:publisher": "Salto",
+          "schema:url": "https://www.salto.io/blog/salesforce-configuration/salesforce-sandbox-strategy",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Salesforce DevOps Center Tips: Environment Management",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/salesforce-devops-center-tips-environment-management/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/sandbox-sprawl.md",
+      "skos:altLabel": [
+        "too many sandboxes",
+        "unmanaged sandboxes",
+        "orphaned sandboxes",
+        "abandoned sandboxes"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:environment-strategy"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:sandbox-refresh"
+        },
+        {
+          "@id": "kt:org-drift-detection"
+        },
+        {
+          "@id": "kt:data-mask-and-seed"
+        },
+        {
+          "@id": "kt:sandbox-preview"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:scratch-orgs"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:salesforce-cli"
+        },
+        {
+          "@id": "kt:tooling-api"
+        }
+      ]
+    },
+    {
       "@id": "kt:sandbox-templates",
       "@type": "kto:Feature",
       "skos:prefLabel": "Sandbox Templates",
