@@ -9,6 +9,7 @@ summary: >-
   record-triggered flows, creating each flow inactive so it can be tested in Flow Builder before the old
   automation is switched off; some actions convert only partially and others not at all.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:process-automation, kt:flow-builder]
 related: [kt:workflow-rules, kt:process-builder, kt:flow-trigger-explorer, kt:subflows, kt:technical-debt-in-salesforce]

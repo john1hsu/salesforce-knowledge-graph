@@ -9,6 +9,7 @@ summary: >-
   the running user select one or many rows, and, since Spring '26, sort columns and edit values inline, returning the
   selected and edited rows to the flow.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:screen-flow]
 related: [kt:transform-element, kt:collection-filter-and-sort, kt:flow-loop-element, kt:get-records-element]

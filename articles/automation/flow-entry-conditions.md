@@ -8,6 +8,7 @@ summary: >-
   The filter on a record-triggered flow's Start element (field conditions, condition logic or a formula,
   plus the "when to run for updated records" choice) that decides whether a record save launches the flow at all.
 release: "Winter '27"
+exam_checked: 2026-12-29
 status: current
 broader: [kt:record-triggered-flow, kt:flow-builder]
 related: [kt:flow-formula-resources, kt:scheduled-paths, kt:flow-bulkification, kt:flow-decision-element, kt:flow-debugging]
