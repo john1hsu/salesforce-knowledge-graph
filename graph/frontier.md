@@ -15,7 +15,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
-| `kt:lightning-emp-api` | `kt:ui-update-based-on-data-changes` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
 | `kt:marketing-cloud-data-views` | `kt:marketing-cloud-sql` |
@@ -29,8 +28,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
-| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
+| `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |

@@ -85558,6 +85558,98 @@
       ]
     },
     {
+      "@id": "kt:lightning-emp-api",
+      "@type": "kto:API",
+      "skos:prefLabel": "lightning/empApi (Emp API)",
+      "skos:definition": "The Lightning JavaScript module (lightning/empApi for Lightning web components, lightning:empApi for Aura) that lets a component in Lightning Experience subscribe to streaming event channels over the page's shared CometD connection, without writing CometD handshake code.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-29",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "lightning/empApi — Lightning Component Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-emp-api.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Example: Subscribe to and Replay Events Using a Lightning Component (Streaming API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-streaming/guide/code-sample-lightning-cmp.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Building Real-Time Lightning Apps Gets Even Simpler",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2018/10/building-real-time-lightning-apps-gets-even-simpler.html",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "lightning:empApi (Aura) — Lightning Component Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/aura-emp-api.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/lightning-emp-api.md",
+      "skos:altLabel": [
+        "empApi",
+        "Emp API",
+        "lightning-emp-api",
+        "lightning:empApi",
+        "EMP API module"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:streaming-api"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:aura-components"
+        },
+        {
+          "@id": "kt:ui-update-based-on-data-changes"
+        },
+        {
+          "@id": "kt:event-retention-and-replay"
+        },
+        {
+          "@id": "kt:lightning-message-service"
+        },
+        {
+          "@id": "kt:pub-sub-api"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:ui-update-based-on-data-changes"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:platform-event-allocations"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:lightning-experience"
+        }
+      ]
+    },
+    {
       "@id": "kt:lightning-sync",
       "@type": "kto:Feature",
       "skos:prefLabel": "Lightning Sync",

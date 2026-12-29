@@ -18171,6 +18171,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-data-service> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/graphql-api> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-data-service> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-data-service> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://purl.org/dc/terms/created> "2026-12-29" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#API> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2000/01/rdf-schema#label> "lightning/empApi (Emp API)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#altLabel> "EMP API module" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#altLabel> "Emp API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#altLabel> "empApi" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#altLabel> "lightning-emp-api" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#altLabel> "lightning:empApi" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-web-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/streaming-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#definition> "The Lightning JavaScript module (lightning/empApi for Lightning web components, lightning:empApi for Aura) that lets a component in Lightning Experience subscribe to streaming event channels over the page's shared CometD connection, without writing CometD handshake code." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#prefLabel> "lightning/empApi (Emp API)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/aura-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-retention-and-replay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-message-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/ui-update-based-on-data-changes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/ui-update-based-on-data-changes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-experience> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-event-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-emp-api> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-experience-configuration-converter> <http://purl.org/dc/terms/created> "2026-12-13" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-experience-configuration-converter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-experience-configuration-converter> <http://www.w3.org/2000/01/rdf-schema#label> "Lightning Experience Configuration Converter" .
@@ -50018,6 +50047,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-data-service/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-data-service/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-data-service/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/graphql/guide/graphql-wire-lwc.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s1> <http://purl.org/dc/terms/title> "lightning/empApi — Lightning Component Reference" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/lightning-emp-api.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s2> <http://purl.org/dc/terms/title> "Example: Subscribe to and Replay Events Using a Lightning Component (Streaming API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-streaming/guide/code-sample-lightning-cmp.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s3> <http://purl.org/dc/terms/title> "Building Real-Time Lightning Apps Gets Even Simpler" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/2018/10/building-real-time-lightning-apps-gets-even-simpler.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s4> <http://purl.org/dc/terms/title> "lightning:empApi (Aura) — Lightning Component Reference" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-emp-api/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/lightning-component-reference/guide/aura-emp-api.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-experience-configuration-converter/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-experience-configuration-converter/s1> <http://purl.org/dc/terms/title> "Get Started with the Lightning Experience Configuration Converter" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/lightning-experience-configuration-converter/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
