@@ -10,6 +10,7 @@ summary: >-
   else, and sizes and prioritizes the gaps so the team builds only what the standard product cannot do.
 release: "Winter '27"
 status: concept
+exam_checked: 2026-12-30
 broader: [kt:solution-design-tradeoffs]
 related: [kt:requirements-gathering, kt:build-vs-buy-decisions, kt:capability-maps, kt:salesforce-industries, kt:user-acceptance-testing, kt:commerce-cloud]
 relations:

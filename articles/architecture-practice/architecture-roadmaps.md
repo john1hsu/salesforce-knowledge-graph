@@ -10,6 +10,7 @@ summary: >-
   different audiences and grounded in capability gap analysis; TOGAF calls the equivalent artifact the Architecture Roadmap.
 release: "Winter '27"
 status: concept
+exam_checked: 2026-12-30
 broader: [kt:enterprise-architecture]
 related: [kt:capability-maps, kt:togaf, kt:salesforce-center-of-excellence, kt:salesforce-diagrams, kt:fit-gap-analysis, kt:release-management]
 relations:

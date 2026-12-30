@@ -10,6 +10,7 @@ summary: >-
   results across runs.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:testing-strategy]
 related: [kt:sandbox-types, kt:large-data-volumes, kt:record-locking, kt:well-architected-framework]
 relations:
