@@ -10,6 +10,7 @@ summary: >-
   personalization, marketing intelligence and loyalty, with Data 360 as the shared data foundation.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:customer-360]
 related: [kt:commerce-cloud, kt:sales-cloud, kt:journey-builder]
 relations:

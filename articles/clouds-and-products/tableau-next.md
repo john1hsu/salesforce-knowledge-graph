@@ -10,6 +10,7 @@ summary: >-
   analytics skills and Slack and Flow actions built in.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:tableau, kt:salesforce-analytics]
 related: [kt:crm-analytics, kt:data-model-objects, kt:slack-platform, kt:flow-builder]
 relations:

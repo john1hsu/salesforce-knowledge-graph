@@ -10,6 +10,7 @@ summary: >-
   campaign assistance; sold as Growth and Advanced editions for B2B, B2C and hybrid marketing.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:salesforce-marketing-solutions]
 related: [kt:marketing-cloud-account-engagement, kt:loyalty-management, kt:tableau-next, kt:experience-cloud]
 relations:
@@ -19,6 +20,7 @@ relations:
   - {predicate: configuredVia, object: kt:flow-builder}
   - {predicate: integratesWith, object: kt:agentforce}
   - {predicate: alternativeTo, object: kt:marketing-cloud-engagement}
+  - {predicate: coveredBy, object: kt:marketing-cloud-next-consultant-certification}
 sources:
   - id: s1
     title: "Get Started with Marketing Cloud Next Channel Marketing"

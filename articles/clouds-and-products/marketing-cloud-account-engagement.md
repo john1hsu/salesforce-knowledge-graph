@@ -10,6 +10,7 @@ summary: >-
   contacts and campaigns through the Salesforce connector and per-business-unit configuration.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:salesforce-marketing-solutions]
 related: [kt:marketing-cloud-next, kt:lead-conversion]
 relations:
@@ -17,6 +18,7 @@ relations:
   - {predicate: integratesWith, object: kt:sales-cloud}
   - {predicate: hasPart, object: kt:engagement-studio}
   - {predicate: dependsOn, object: kt:connected-apps}
+  - {predicate: coveredBy, object: kt:marketing-cloud-account-engagement-specialist-certification}
 sources:
   - id: s1
     title: "Discover Salesforce Marketing Solutions (Salesforce Marketing Cloud Quick Look)"
