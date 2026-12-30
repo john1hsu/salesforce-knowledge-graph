@@ -86207,6 +86207,106 @@
       ]
     },
     {
+      "@id": "kt:large-file-transfer-integration",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Large File Transfer Integration",
+      "skos:definition": "The design choices for moving large binary files (documents, images, media) between Salesforce and other systems: multipart uploads of blob fields through the REST, Connect REST or UI APIs instead of base64 JSON, keeping Apex callouts out of the file path, and referencing files in external storage with Files Connect rather than copying them in.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Insert or Update Blob Data (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/dome-sobject-insert-update-blob.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Inputs and Binary File Upload Examples (Connect REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/connect-rest-api/guide/intro_input.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Upload Files (User Interface API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.uiapi.meta/uiapi/ui_api_features_records_content_document.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Callout Limits and Limitations (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_timeouts.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Files Connect Implementation Guide",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_files_connect_implementation.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/large-file-transfer-integration.md",
+      "skos:altLabel": [
+        "large file integration",
+        "binary file integration",
+        "file upload integration",
+        "blob data integration",
+        "moving large files into Salesforce"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-files"
+        },
+        {
+          "@id": "kt:content-document-model"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:data-and-file-storage-allocations"
+        },
+        {
+          "@id": "kt:rest-api"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:integration-payload-size-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:content-document-model"
+        },
+        {
+          "@id": "kt:apex-callouts"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:connect-api"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:user-interface-api"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:files-connect"
+        }
+      ]
+    },
+    {
       "@id": "kt:legacy-named-credentials",
       "@type": "kto:Feature",
       "skos:prefLabel": "Legacy Named Credentials",

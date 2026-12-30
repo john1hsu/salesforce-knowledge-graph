@@ -35,8 +35,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:service-territories` | `kt:operating-hours` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
+| `kt:service-territories` | `kt:operating-hours` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
