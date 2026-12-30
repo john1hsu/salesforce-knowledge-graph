@@ -28182,6 +28182,104 @@
       ]
     },
     {
+      "@id": "kt:agentforce-coworker",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Agentforce Coworker",
+      "skos:definition": "Salesforce's employee-facing AI teammate that answers questions from permissioned CRM, Slack and connected-source context and carries out work by updating records or routing requests to other Agentforce agents, available in Lightning, Slack, Microsoft Teams, and desktop and mobile apps.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Agentforce Coworker Benefits and Use Cases",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-benefits-and-use-cases.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Agentforce Coworker",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-a-setup-home.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Agentforce Coworker Limits and Guidelines",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-limits-and-guidelines.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Agentforce Coworker Billing Considerations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-billing-considerations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Meet Your Users' New AI Teammate: Introducing Agentforce Coworker",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2026/meet-your-users-new-ai-teammate-introducing-agentforce-coworker",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce's Agentforce Coworker Usage Soars 21x in Three Months as Enterprises Delegate Real Work to AI",
+          "dcterms:publisher": "Salesforce Newsroom",
+          "schema:url": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/agentforce-coworker.md",
+      "skos:altLabel": [
+        "Coworker",
+        "Salesforce AI teammate"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agentforce-employee-agents"
+        },
+        {
+          "@id": "kt:enterprise-knowledge"
+        },
+        {
+          "@id": "kt:agentforce-in-slack"
+        },
+        {
+          "@id": "kt:agentforce-sales-coach"
+        },
+        {
+          "@id": "kt:data-360-access-policies"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:permission-set-licenses"
+        },
+        {
+          "@id": "kt:models-api"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:slack-api-rate-limits"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:digital-wallet"
+        }
+      ]
+    },
+    {
       "@id": "kt:agentforce-custom-lightning-types",
       "@type": "kto:Feature",
       "skos:prefLabel": "Custom Lightning Types",
