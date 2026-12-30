@@ -27,9 +27,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:k-anonymity` | `kt:differential-privacy` |
-| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
+| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:document-checklist-items` | `kt:action-plans` |
