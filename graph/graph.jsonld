@@ -62257,6 +62257,103 @@
       ]
     },
     {
+      "@id": "kt:hotfix-process",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Hotfix Process",
+      "skos:definition": "A defined fast path for shipping an urgent fix to a Salesforce production org outside the normal release cadence: the fix is cut from the code that matches production, tested and validated against production, deployed (often with a quick deploy), and then merged and back-promoted into every lower branch and sandbox so the next scheduled release doesn't overwrite it.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Build Your Release Pipeline (DevOps Center Setup)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/devops-center-setup/build-your-release-pipeline",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "project deploy quick (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_deploy_quick.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Running a Subset of Tests in a Deployment (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-deploy-run-specific-tests.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Deploy a Recently Validated Component Set Without Tests (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-rest-deploy-recentvalidation.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What is back promotion in Salesforce, and why your DevOps platform needs to do it well",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://gearset.com/blog/salesforce-back-promotion/",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Choosing the right Git branching strategy for your Salesforce team",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://gearset.com/blog/choosing-the-right-git-branching-strategy-for-your-team/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/hotfix-process.md",
+      "skos:altLabel": [
+        "Salesforce hotfix process",
+        "hotfix workflow",
+        "emergency fix process",
+        "urgent production fix process",
+        "hotfix branch"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:rollback-plan"
+        },
+        {
+          "@id": "kt:sandbox-refresh"
+        },
+        {
+          "@id": "kt:change-control-board"
+        },
+        {
+          "@id": "kt:devops-center"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:deployment-validation-and-quick-deploy"
+        },
+        {
+          "@id": "kt:deployment-test-levels"
+        },
+        {
+          "@id": "kt:back-promotion"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:changes-made-directly-in-production"
+        }
+      ]
+    },
+    {
       "@id": "kt:install-request-approvals",
       "@type": "kto:Feature",
       "skos:prefLabel": "Install Request Approvals",

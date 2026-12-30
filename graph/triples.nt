@@ -16404,6 +16404,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/business-hours> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/holidays> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://purl.org/dc/terms/created> "2026-12-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2000/01/rdf-schema#label> "Hotfix Process" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce hotfix process" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#altLabel> "emergency fix process" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#altLabel> "hotfix branch" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#altLabel> "hotfix workflow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#altLabel> "urgent production fix process" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#definition> "A defined fast path for shipping an urgent fix to a Salesforce production org outside the normal release cadence: the fix is cut from the code that matches production, tested and validated against production, deployed (often with a quick deploy), and then merged and back-promoted into every lower branch and sandbox so the next scheduled release doesn't overwrite it." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hotfix Process" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-control-board> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-center> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rollback-plan> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-refresh> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/changes-made-directly-in-production> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/back-promotion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-test-levels> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-validation-and-quick-deploy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://purl.org/dc/terms/created> "2026-12-26" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/http-semantics-rfc-9110> <http://www.w3.org/2000/01/rdf-schema#label> "HTTP Semantics (RFC 9110)" .
@@ -48835,6 +48865,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/holidays/s5> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=platform.ls_set_up_holiday.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s1> <http://purl.org/dc/terms/title> "Build Your Release Pipeline (DevOps Center Setup)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/devops-center-setup/build-your-release-pipeline" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s2> <http://purl.org/dc/terms/title> "project deploy quick (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_deploy_quick.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s3> <http://purl.org/dc/terms/title> "Running a Subset of Tests in a Deployment (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-deploy-run-specific-tests.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s4> <http://purl.org/dc/terms/title> "Deploy a Recently Validated Component Set Without Tests (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-rest-deploy-recentvalidation.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s5> <http://purl.org/dc/terms/publisher> "Gearset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s5> <http://purl.org/dc/terms/title> "What is back promotion in Salesforce, and why your DevOps platform needs to do it well" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s5> <https://schema.org/url> "https://gearset.com/blog/salesforce-back-promotion/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s6> <http://purl.org/dc/terms/publisher> "Gearset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s6> <http://purl.org/dc/terms/title> "Choosing the right Git branching strategy for your Salesforce team" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/hotfix-process/s6> <https://schema.org/url> "https://gearset.com/blog/choosing-the-right-git-branching-strategy-for-your-team/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> <http://purl.org/dc/terms/title> "RFC 9110: HTTP Semantics" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/http-semantics-rfc-9110/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
