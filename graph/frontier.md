@@ -8,7 +8,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room`, `kt:privacy-enhancing-technologies` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
-| `kt:pull-request-validation-builds` | `kt:peer-code-review`, `kt:pipeline-quality-gates` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:utilization-management` | `kt:health-cloud` |
@@ -36,12 +35,13 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
-| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:service-territories` | `kt:operating-hours` |
+| `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
+| `kt:soql-and-dml-inside-loops` | `kt:peer-code-review` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
@@ -50,7 +50,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:agentforce-coworker` | `kt:enterprise-knowledge` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
-| `kt:soql-and-dml-inside-loops` | `kt:peer-code-review` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:testvisible-annotation` | `kt:test-isrunningtest-misuse` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
