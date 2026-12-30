@@ -47610,6 +47610,99 @@
       ]
     },
     {
+      "@id": "kt:search-layouts",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Search Layouts",
+      "skos:definition": "The per-object layout settings that choose which fields appear as columns in search results, lookup dialogs, search filters and recent-record lists, plus the list view and mass quick action buttons; stored in the object's CustomObject metadata and assignable per profile.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SearchLayouts (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_searchlayouts.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ProfileSearchLayouts (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_profilesearchlayouts.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "SearchLayout (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_api_objects_searchlayout.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Search Result Layouts (REST API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api/resources_search_layouts.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/search-layouts.md",
+      "skos:altLabel": [
+        "search layout",
+        "SearchLayouts metadata type",
+        "ProfileSearchLayouts",
+        "profile search layouts",
+        "search results layout",
+        "Search Result Layouts"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:metadata-driven-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:page-layouts"
+        },
+        {
+          "@id": "kt:compact-layouts"
+        },
+        {
+          "@id": "kt:list-views"
+        },
+        {
+          "@id": "kt:sosl"
+        },
+        {
+          "@id": "kt:custom-buttons-and-links"
+        },
+        {
+          "@id": "kt:custom-objects"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-api"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:tooling-api"
+        },
+        {
+          "@id": "kt:rest-api"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:profiles"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:quick-actions"
+        }
+      ]
+    },
+    {
       "@id": "kt:self-relationships",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Self-Relationships",
