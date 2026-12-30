@@ -81896,6 +81896,102 @@
       ]
     },
     {
+      "@id": "kt:batch-vs-real-time-integration",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Batch vs Real-Time Integration",
+      "skos:definition": "The integration timing decision for Salesforce: whether data or process calls flow synchronously in real time (the caller blocks for a response), asynchronously in near real time (one-way, queue or event based), or in scheduled batches, a choice that drives which integration pattern and API an architect selects.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Pattern Selection Guide (Integration Patterns and Practices)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integ/integ_pat_selection_guide.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Improve Application Integration with Layered Approach (App Integration Patterns)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-integration-patterns/app-integration-patterns-2",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Introduction to Bulk API 2.0 and Bulk API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-asynch/guide/asynch-api-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Processing Large Amounts of Data with APIs (Part 1 of 2)",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/12/processing-large-amounts-of-data-with-apis-part-1-of-2",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Integration Patterns and Designs Guide (App Integration Patterns)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/app-integration-patterns/app-integration-patterns-1",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Integration Patterns Overview",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/fundamentals/integration-patterns",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/batch-vs-real-time-integration.md",
+      "skos:altLabel": [
+        "integration timing",
+        "synchronous vs asynchronous integration",
+        "real-time vs batch integration",
+        "batch versus real-time integration"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:data-integration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:batch-data-synchronization"
+        },
+        {
+          "@id": "kt:integration-patterns-request-reply-fire-and-forget"
+        },
+        {
+          "@id": "kt:data-virtualization"
+        },
+        {
+          "@id": "kt:remote-call-in"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:bulk-api-2"
+        },
+        {
+          "@id": "kt:composite-api"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ]
+    },
+    {
       "@id": "kt:bulk-api-1",
       "@type": "kto:API",
       "skos:prefLabel": "Bulk API 1.0",
