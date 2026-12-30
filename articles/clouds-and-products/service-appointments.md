@@ -9,6 +9,7 @@ summary: >-
   the schedulable unit that Field Service dispatches to mobile workers and that Salesforce Scheduler books for
   customer meetings.
 release: "Winter '27"
+exam_checked: 2026-12-30
 status: current
 broader: [kt:field-service, kt:standard-objects]
 related: [kt:work-orders, kt:dispatcher-console, kt:field-service-mobile-app, kt:service-cloud]

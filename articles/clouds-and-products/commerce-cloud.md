@@ -8,6 +8,7 @@ summary: >-
   Salesforce's commerce product family, now taught on Trailhead under the umbrella name Agentforce Commerce, spanning
   B2C Commerce storefronts, B2B and D2C Commerce stores on the core platform, Order Management, Payments and point of sale.
 release: "Winter '27"
+exam_checked: 2026-12-30
 status: current
 broader: [kt:customer-360]
 related: [kt:experience-cloud, kt:lightning-web-components, kt:marketing-cloud-engagement, kt:service-cloud, kt:connect-api]

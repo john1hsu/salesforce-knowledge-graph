@@ -9,6 +9,7 @@ summary: >-
   server routing module, built on an MVC variant with JavaScript controllers, JSON ViewModels and ISML views, which
   merchants extend by layering custom, LINK and plug-in cartridges on the cartridge path.
 release: "Winter '27"
+exam_checked: 2026-12-30
 status: current
 broader: [kt:b2c-commerce]
 related: [kt:composable-storefront, kt:link-cartridges, kt:commerce-cloud]
