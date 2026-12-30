@@ -16620,6 +16620,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/in-app-guidance> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/in-app-guidance> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/in-app-guidance> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://purl.org/dc/terms/created> "2026-12-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2000/01/rdf-schema#label> "Inbound Webhooks" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce webhook endpoint" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#altLabel> "public Apex REST webhook" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#altLabel> "receiving webhooks in Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#altLabel> "webhook listener" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/remote-call-in> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#definition> "The pattern of letting an external service push event notifications into Salesforce by calling an HTTP endpoint, usually a public Apex REST class exposed through a Salesforce Site or Experience Cloud site and run as the guest user." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#prefLabel> "Inbound Webhooks" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-crypto-class> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sites> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/polling-for-data-changes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/guest-user-record-access> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/inbound-webhooks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/individual-object> <http://purl.org/dc/terms/created> "2026-12-14" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/individual-object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/individual-object> <http://www.w3.org/2000/01/rdf-schema#label> "Individual Object" .
@@ -48633,6 +48659,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/in-app-guidance/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/in-app-guidance/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/in-app-guidance/s4> <https://schema.org/url> "https://www.salesforce.com/blog/in-app-guidance/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s1> <http://purl.org/dc/terms/title> "Quick Tip – Public RESTful Web Services on Salesforce Sites" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s1> <https://schema.org/url> "https://developer.salesforce.com/blogs/developer-relations/2012/02/quick-tip-public-restful-web-services-on-force-com-sites" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s2> <http://purl.org/dc/terms/title> "Exposing Apex Classes as REST Web Services (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_rest.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s3> <http://purl.org/dc/terms/title> "Limit Access to Apex Classes (Experience Cloud Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/communities-dev/guide/communities-dev-security-guest-users-apex-access.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s4> <http://purl.org/dc/terms/title> "Unauthenticated Guest User Guidelines (Experience Cloud Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_security_guest_user_guidelines.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s5> <http://purl.org/dc/terms/title> "Crypto Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s6> <http://purl.org/dc/terms/title> "Encryption and Signature Techniques in Apex" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/inbound-webhooks/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2023/12/encryption-and-signature-techniques-in-apex" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/individual-object/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/individual-object/s1> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: Individual" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/individual-object/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

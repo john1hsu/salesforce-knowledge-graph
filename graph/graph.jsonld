@@ -85316,6 +85316,93 @@
       ]
     },
     {
+      "@id": "kt:inbound-webhooks",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Inbound Webhooks",
+      "skos:definition": "The pattern of letting an external service push event notifications into Salesforce by calling an HTTP endpoint, usually a public Apex REST class exposed through a Salesforce Site or Experience Cloud site and run as the guest user.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Quick Tip – Public RESTful Web Services on Salesforce Sites",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/developer-relations/2012/02/quick-tip-public-restful-web-services-on-force-com-sites",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Exposing Apex Classes as REST Web Services (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/api/apex_rest.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Limit Access to Apex Classes (Experience Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/communities-dev/guide/communities-dev-security-guest-users-apex-access.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Unauthenticated Guest User Guidelines (Experience Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_security_guest_user_guidelines.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Crypto Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_classes_restful_crypto.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Encryption and Signature Techniques in Apex",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2023/12/encryption-and-signature-techniques-in-apex",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/inbound-webhooks.md",
+      "skos:altLabel": [
+        "webhook listener",
+        "Salesforce webhook endpoint",
+        "receiving webhooks in Salesforce",
+        "public Apex REST webhook"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:remote-call-in"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-sites"
+        },
+        {
+          "@id": "kt:apex-crypto-class"
+        },
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:apex-rest-services"
+        },
+        {
+          "@id": "kt:guest-user-record-access"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:polling-for-data-changes"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Integration Architect Certification",
