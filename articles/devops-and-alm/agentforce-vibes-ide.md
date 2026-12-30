@@ -10,6 +10,7 @@ summary: >-
   Vibes AI extension, and loads the org's metadata into a Salesforce DX project with no local install.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:salesforce-dx]
 related: [kt:scratch-orgs, kt:sandbox-types, kt:devops-center, kt:agentforce-dx, kt:apex, kt:lightning-web-components]
 relations:

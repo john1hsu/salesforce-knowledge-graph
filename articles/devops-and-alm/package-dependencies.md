@@ -9,6 +9,7 @@ summary: >-
   the other package versions it builds on, which fixes the install order and lets an org be split into layered, modular packages.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:application-lifecycle-management, kt:salesforce-dx]
 related: [kt:unlocked-packages, kt:second-generation-managed-packages, kt:custom-metadata-types, kt:apex-enterprise-patterns]
 relations:

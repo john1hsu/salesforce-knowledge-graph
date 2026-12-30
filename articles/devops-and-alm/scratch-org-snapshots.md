@@ -10,6 +10,7 @@ summary: >-
   from scratch each time.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:scratch-orgs, kt:salesforce-dx]
 related: [kt:org-shape, kt:continuous-integration-for-salesforce, kt:salesforce-cli, kt:sandbox-types]
 relations:

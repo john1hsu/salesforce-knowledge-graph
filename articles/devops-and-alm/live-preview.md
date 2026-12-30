@@ -10,6 +10,7 @@ summary: >-
   isolated component preview, without deploying to the org.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:salesforce-dx, kt:lightning-web-components]
 related: [kt:salesforce-extensions-for-vs-code, kt:lwc-jest-testing, kt:scratch-orgs, kt:experience-cloud, kt:salesforce-mobile-app, kt:static-resources]
 relations:
