@@ -41,7 +41,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
 | `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
-| `kt:soql-and-dml-inside-loops` | `kt:peer-code-review` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |

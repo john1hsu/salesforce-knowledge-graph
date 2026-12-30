@@ -32160,6 +32160,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-aggregate-functions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-aggregate-functions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-aggregate-functions> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://purl.org/dc/terms/created> "2026-12-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#AntiPattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2000/01/rdf-schema#label> "SOQL and DML Inside Loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#altLabel> "DML in loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#altLabel> "SOQL queries inside FOR loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#altLabel> "database operations in loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#altLabel> "queries inside for loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/governor-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#definition> "The anti-pattern of running a SOQL query or DML statement on every iteration of an Apex for loop (or a Get, Create, Update or Delete Records element inside a flow Loop). It works for one record but breaks on bulk input, because each iteration spends from the 100-query and 150-DML-statement per-transaction limits, and the resulting LimitException can't be caught." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#prefLabel> "SOQL and DML Inside Loops" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-triggers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulkification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-loop-element> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limits-class> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/peer-code-review> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#causes> <https://github.com/john1hsu/salesforce-knowledge-graph/id/limit-exception> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/bulkification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "platform-architecture" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/dml-statement-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-query-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-and-dml-inside-loops> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://purl.org/dc/terms/created> "2026-12-18" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql-for-loops> <http://www.w3.org/2000/01/rdf-schema#label> "SOQL For Loops" .
@@ -64224,6 +64255,41 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-aggregate-functions/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-aggregate-functions/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-aggregate-functions/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/soql-for-admins/use-bind-variables-and-aggregate-functions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s1> <http://purl.org/dc/terms/title> "Running Apex within Governor Execution Limits (Apex Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_limits_tips.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s2> <http://purl.org/dc/terms/title> "Execution Governors and Limits (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_gov_limits.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s3> <http://purl.org/dc/terms/title> "Apex Best Practices: The 15 Apex Commandments" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s3> <https://schema.org/url> "https://developer.salesforce.com/blogs/developer-relations/2015/01/apex-best-practices-15-apex-commandments" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s4> <http://purl.org/dc/terms/title> "Optimize Salesforce Flow Limits & Best Practices (Flow Implementation 1)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/flow-implementation-1/avoid-flow-limits" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s5> <http://purl.org/dc/terms/title> "AvoidDatabaseOperationInLoop Rule (Retired), Salesforce Code Analyzer v4" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/avoiddatabaseoperationinloop-rule.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s6> <http://purl.org/dc/terms/publisher> "PMD Source Code Analyzer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s6> <http://purl.org/dc/terms/title> "Performance rules for Apex (OperationWithLimitsInLoop)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s6> <https://schema.org/url> "https://docs.pmd-code.org/latest/pmd_rules_apex_performance.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s7> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s7> <http://purl.org/dc/terms/title> "Limits Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-and-dml-inside-loops/s7> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apex/apex_methods_system_limits.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> <http://purl.org/dc/terms/title> "SOQL For Loops (Apex Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/soql-for-loops/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

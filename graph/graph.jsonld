@@ -101926,6 +101926,113 @@
       ]
     },
     {
+      "@id": "kt:soql-and-dml-inside-loops",
+      "@type": "kto:AntiPattern",
+      "skos:prefLabel": "SOQL and DML Inside Loops",
+      "skos:definition": "The anti-pattern of running a SOQL query or DML statement on every iteration of an Apex for loop (or a Get, Create, Update or Delete Records element inside a flow Loop). It works for one record but breaks on bulk input, because each iteration spends from the 100-query and 150-DML-statement per-transaction limits, and the resulting LimitException can't be caught.",
+      "kto:domain": "platform-architecture",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Running Apex within Governor Execution Limits (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_limits_tips.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Execution Governors and Limits (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_gov_limits.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Best Practices: The 15 Apex Commandments",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/developer-relations/2015/01/apex-best-practices-15-apex-commandments",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Optimize Salesforce Flow Limits & Best Practices (Flow Implementation 1)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/flow-implementation-1/avoid-flow-limits",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "AvoidDatabaseOperationInLoop Rule (Retired), Salesforce Code Analyzer v4",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/avoiddatabaseoperationinloop-rule.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Performance rules for Apex (OperationWithLimitsInLoop)",
+          "dcterms:publisher": "PMD Source Code Analyzer",
+          "schema:url": "https://docs.pmd-code.org/latest/pmd_rules_apex_performance.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Limits Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apex/apex_methods_system_limits.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+      "skos:altLabel": [
+        "DML in loops",
+        "queries inside for loops",
+        "database operations in loops",
+        "SOQL queries inside FOR loops"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:governor-limits"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:bulkification"
+        },
+        {
+          "@id": "kt:soql-for-loops"
+        },
+        {
+          "@id": "kt:flow-loop-element"
+        },
+        {
+          "@id": "kt:apex-triggers"
+        },
+        {
+          "@id": "kt:limits-class"
+        },
+        {
+          "@id": "kt:peer-code-review"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:limit-exception"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:soql-query-limits"
+        },
+        {
+          "@id": "kt:dml-statement-limits"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:bulkification"
+        }
+      ]
+    },
+    {
       "@id": "kt:soql-query-limits",
       "@type": "kto:Limit",
       "skos:prefLabel": "SOQL Query Limits",

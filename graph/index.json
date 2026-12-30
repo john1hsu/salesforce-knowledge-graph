@@ -28059,6 +28059,31 @@
     ]
   },
   {
+    "id": "kt:soql-and-dml-inside-loops",
+    "title": "SOQL and DML Inside Loops",
+    "aliases": [
+      "DML in loops",
+      "queries inside for loops",
+      "database operations in loops",
+      "SOQL queries inside FOR loops"
+    ],
+    "type": "AntiPattern",
+    "domain": "platform-architecture",
+    "file": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+    "created": "2026-12-30",
+    "release": "Winter '27",
+    "status": "current",
+    "source_urls": [
+      "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_limits_tips.htm",
+      "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexref/apex_gov_limits.htm",
+      "https://developer.salesforce.com/blogs/developer-relations/2015/01/apex-best-practices-15-apex-commandments",
+      "https://trailhead.salesforce.com/content/learn/modules/flow-implementation-1/avoid-flow-limits",
+      "https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/avoiddatabaseoperationinloop-rule.html",
+      "https://docs.pmd-code.org/latest/pmd_rules_apex_performance.html",
+      "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apex/apex_methods_system_limits.htm"
+    ]
+  },
+  {
     "id": "kt:soql-for-loops",
     "title": "SOQL For Loops",
     "aliases": [
