@@ -5,7 +5,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:nonprofit-success-pack-consultant-certification` |
-| `kt:differential-privacy` | `kt:aws-clean-rooms`, `kt:data-clean-room`, `kt:privacy-enhancing-technologies` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
@@ -27,6 +26,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:k-anonymity` | `kt:differential-privacy` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
