@@ -12768,6 +12768,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-ordering-and-duplicate-delivery> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/parallel-subscriptions> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-ordering-and-duplicate-delivery> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-ordering-and-duplicate-delivery> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://purl.org/dc/terms/created> "2026-12-30" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2000/01/rdf-schema#label> "Event Payload Design" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#altLabel> "event message design" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#altLabel> "event schema design" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#altLabel> "platform event payload design" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#altLabel> "thin vs fat events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-driven-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#definition> "The design choices behind what a Salesforce event message carries: which fields a custom platform event defines, how much record data to include versus a reference for subscribers to fetch, which identifiers subscribers use to deduplicate and order, and how to change the schema without breaking consumers. CDC payloads are predefined by Salesforce, so for them design means reading the header and body correctly." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#prefLabel> "Event Payload Design" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-ordering-and-duplicate-delivery> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s8> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-retention-and-replay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-payload-size-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-event-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-relay> <http://purl.org/dc/terms/created> "2026-12-02" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-relay> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-relay> <http://www.w3.org/2000/01/rdf-schema#label> "Event Relay" .
@@ -44931,6 +44961,46 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-ordering-and-duplicate-delivery/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-ordering-and-duplicate-delivery/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-ordering-and-duplicate-delivery/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_compare_checkpoint_retryable.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s1> <http://purl.org/dc/terms/title> "Platform Event Fields (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-define-ui.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s2> <http://purl.org/dc/terms/title> "Considerations for Defining and Publishing Platform Events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-considerations.md" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s3> <http://purl.org/dc/terms/title> "Common Platform Event Allocations" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-limits-common.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s4> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s4> <http://purl.org/dc/terms/title> "Event-Driven Architecture (Platform Decision Guides)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s4> <https://schema.org/url> "https://architect.salesforce.com/decision-guides/event-driven" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s5> <http://purl.org/dc/terms/title> "ChangeEventHeader Fields (Change Data Capture Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-event-fields-header.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s6> <http://purl.org/dc/terms/title> "Change Event Body Fields (Change Data Capture Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-event-fields-body.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s7> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s7> <http://purl.org/dc/terms/title> "Design Considerations for Change Data Capture and Platform Events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s7> <https://schema.org/url> "https://developer.salesforce.com/blogs/2022/10/design-considerations-for-change-data-capture-and-platform-events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s8> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s8> <http://purl.org/dc/terms/title> "Change Event Message Structure (Change Data Capture Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s8> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-payload-design/s8> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-message-structure.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-relay/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-relay/s1> <http://purl.org/dc/terms/title> "Event Relay (Salesforce Developers)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/event-relay/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

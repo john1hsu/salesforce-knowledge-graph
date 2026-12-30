@@ -10,9 +10,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:utilization-management` | `kt:health-cloud` |
+| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
-| `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |

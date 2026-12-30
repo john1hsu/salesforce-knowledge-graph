@@ -84433,6 +84433,111 @@
       ]
     },
     {
+      "@id": "kt:event-payload-design",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Event Payload Design",
+      "skos:definition": "The design choices behind what a Salesforce event message carries: which fields a custom platform event defines, how much record data to include versus a reference for subscribers to fetch, which identifiers subscribers use to deduplicate and order, and how to change the schema without breaking consumers. CDC payloads are predefined by Salesforce, so for them design means reading the header and body correctly.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Platform Event Fields (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-define-ui.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Considerations for Defining and Publishing Platform Events",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-considerations.md",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Common Platform Event Allocations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-limits-common.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Event-Driven Architecture (Platform Decision Guides)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/decision-guides/event-driven",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ChangeEventHeader Fields (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-event-fields-header.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Change Event Body Fields (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-event-fields-body.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Design Considerations for Change Data Capture and Platform Events",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2022/10/design-considerations-for-change-data-capture-and-platform-events",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Change Event Message Structure (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-message-structure.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/event-payload-design.md",
+      "skos:altLabel": [
+        "platform event payload design",
+        "event message design",
+        "event schema design",
+        "thin vs fat events"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:event-driven-architecture"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:pub-sub-api"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:event-ordering-and-duplicate-delivery"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:integration-payload-size-limits"
+        },
+        {
+          "@id": "kt:platform-event-allocations"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:event-retention-and-replay"
+        }
+      ]
+    },
+    {
       "@id": "kt:event-relay",
       "@type": "kto:Feature",
       "skos:prefLabel": "Event Relay",
