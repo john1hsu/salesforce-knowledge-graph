@@ -2571,6 +2571,97 @@
       ]
     },
     {
+      "@id": "kt:declarative-vs-programmatic-development",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Declarative vs. Programmatic Development",
+      "skos:definition": "The recurring Salesforce design choice between building with declarative (no-code and low-code) tools such as Flow, formulas and Lightning App Builder and building with code such as Apex and Lightning Web Components, now decided less by who builds it than by complexity, automation density, volume and maintainability.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Platform Development Basics: Develop Without Code",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/platform-development-basics/develop-without-code-01",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "AgentExchange App Strategy: Identify Tools to Build Your App",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/isv_plan/isv_plan_identify_salesforce_technologies",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "When to Use Declarative vs. Programmatic Tools to Create Salesforce Apps (Salesforce App Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.216.0.salesforce1.meta/salesforce1/dev_salesforce1_clicks_vs_code.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Record-Triggered Automation (Platform Decision Guides)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/decision-guides/guide/record-triggered",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Record-Triggered Automation: Apex or Flow?",
+          "dcterms:publisher": "Salesforce Architecture Blog",
+          "schema:url": "https://www.salesforce.com/blog/record-triggered-automation-apex-or-flow",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Cert Prep: Platform Developer: Review Developer Fundamentals",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/platform-developer-i-certification-prep-fundamentals-and-database-modeling/pd1-1-review-fundamentals",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Well-Architected: Make Solutions Easy",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-well-architected/make-solutions-easy",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/declarative-vs-programmatic-development.md",
+      "skos:altLabel": [
+        "clicks vs. code",
+        "clicks not code",
+        "low-code vs. pro-code",
+        "declarative-first development",
+        "point-and-click vs. code"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:build-vs-buy-decisions"
+        },
+        {
+          "@id": "kt:record-triggered-flow"
+        },
+        {
+          "@id": "kt:trigger-framework-pattern"
+        },
+        {
+          "@id": "kt:automation-strategy"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:governor-limits"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:definition-of-done",
       "@type": "kto:Concept",
       "skos:prefLabel": "Definition of Done",
