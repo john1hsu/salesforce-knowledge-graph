@@ -4774,6 +4774,104 @@
       ]
     },
     {
+      "@id": "kt:notification-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Notification Strategy",
+      "skos:definition": "The architect's plan for how a Salesforce solution tells people that something needs their attention: which events deserve a notification, which channel carries each one (email alerts, custom in-app and push notifications, Chatter posts, Slack messages), who receives it, and how channel limits and notification fatigue shape the design.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Mobile Notifications Overview (Salesforce Mobile Notifications Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/mobile-push-notifications/guide/pns-overview.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Communicate Using the Action Element (Data and Actions in Flows)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data-and-actions-in-flows/communicate-with-users-flow",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Automate This! — Migrate Processes to Flow and Use Custom Notifications",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2022/automate-this-migrate-processes-to-flow-and-use-custom-notifications",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Overview of Salesforce Email Limit Types",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/apex/HTViewSolution?id=000386730",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Slack Actions (Actions Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.242.0.api_action.meta/api_action/actions_obj_slack.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "How Admins Can Connect Salesforce and Slack",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2021/how-admins-can-connect-salesforce-and-slack",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/notification-strategy.md",
+      "skos:altLabel": [
+        "Salesforce notification strategy",
+        "user notification design",
+        "alerting strategy for users",
+        "notification channel strategy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:custom-notifications"
+        },
+        {
+          "@id": "kt:email-alerts"
+        },
+        {
+          "@id": "kt:post-to-chatter-action"
+        },
+        {
+          "@id": "kt:slack-actions-in-flow"
+        },
+        {
+          "@id": "kt:salesforce-mobile-app"
+        },
+        {
+          "@id": "kt:change-management-and-adoption"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:email-limits"
+        },
+        {
+          "@id": "kt:push-notification-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:flow-builder"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:org-health-assessment",
       "@type": "kto:Concept",
       "skos:prefLabel": "Org Health Assessment",
