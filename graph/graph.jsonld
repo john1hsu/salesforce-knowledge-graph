@@ -40038,6 +40038,100 @@
       ]
     },
     {
+      "@id": "kt:compound-fields",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Compound Fields",
+      "skos:definition": "Read-only structured fields, such as standard and custom Address fields and Geolocation fields, that group several primitive component fields into one value readable through the SOAP API, REST API and Apex, while every write goes to the individual components.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Compound Fields — Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/compound_fields.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Compound Field Considerations and Limitations — Object Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/compound_fields_limitations.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Address Compound Fields — Object Reference",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/guide/compound-fields-address.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Address Class — Apex Reference Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_system_Address.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Custom Address Fields Requirements and Limitations — Custom Address Fields Developer Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.caf_dev_guide.meta/caf_dev_guide/caf_dev_limitations.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/compound-fields.md",
+      "skos:altLabel": [
+        "compound field",
+        "address compound field",
+        "Address type field",
+        "Location compound type",
+        "structured address field"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-fields"
+        },
+        {
+          "@id": "kt:custom-fields"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:geolocation-fields"
+        },
+        {
+          "@id": "kt:custom-address-fields"
+        },
+        {
+          "@id": "kt:state-and-country-territory-picklists"
+        },
+        {
+          "@id": "kt:formula-fields"
+        },
+        {
+          "@id": "kt:lookup-filters"
+        },
+        {
+          "@id": "kt:data-loader"
+        }
+      ],
+      "kto:queriedWith": [
+        {
+          "@id": "kt:soql"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:soap-api"
+        },
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:apex"
+        }
+      ]
+    },
+    {
       "@id": "kt:consent-data-model",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "Consent Data Model",
