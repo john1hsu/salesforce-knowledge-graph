@@ -59331,6 +59331,91 @@
       ]
     },
     {
+      "@id": "kt:back-promotion",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Back Promotion",
+      "skos:definition": "The practice of moving changes that have already reached production or a higher pipeline stage back down into lower branches and sandboxes, so that development and test environments stay in step with production and the next release doesn't overwrite a fix or collide with work that has already shipped.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-30",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce DevOps with Copado: Support Collaboration with Continuous Integration",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-devops-with-copado/support-collaboration-with-continuous-integration",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How Promotions Work (DevOps Center Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.devops_center_dev.meta/devops_center_dev/devops_center_dev_promotions.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Unbundled Promotions: A Deeper Look (DevOps Center Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.devops_center_dev.meta/devops_center_dev/devops_center_dev_promotions_unbundled.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What is back promotion in Salesforce, and why your DevOps platform needs to do it well",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://gearset.com/blog/salesforce-back-promotion/",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "How to Sync Salesforce Environments with Back Promotions",
+          "dcterms:publisher": "Copado",
+          "schema:url": "https://www.copado.com/resources/blog/how-to-sync-salesforce-environments-with-back-promotions",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/back-promotion.md",
+      "skos:altLabel": [
+        "back-promotion",
+        "back promote",
+        "back-promoting changes",
+        "downstream sync of lower environments",
+        "back propagation"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hotfix-process"
+        },
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:metadata-merge-conflicts"
+        },
+        {
+          "@id": "kt:long-lived-feature-branches"
+        },
+        {
+          "@id": "kt:org-drift-detection"
+        },
+        {
+          "@id": "kt:devops-center"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:sandbox-refresh"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:continuous-integration-for-salesforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:branching-strategy",
       "@type": "kto:Concept",
       "skos:prefLabel": "Branching Strategy",
