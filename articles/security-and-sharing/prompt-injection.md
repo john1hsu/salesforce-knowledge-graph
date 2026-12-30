@@ -10,6 +10,7 @@ summary: >-
   templates that merge untrusted record data, and is mitigated in layers rather than prevented outright.
 release: "Winter '27"
 status: concept
+exam_checked: 2026-12-30
 broader: [kt:secure-coding]
 related: [kt:einstein-trust-layer, kt:agentforce, kt:prompt-builder, kt:retrieval-augmented-generation-in-salesforce, kt:agentexchange]
 relations:

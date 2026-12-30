@@ -10,6 +10,7 @@ summary: >-
   policies such as Stricter CSP and Lightning Web Security, and map login methods to session security levels.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:salesforce-identity]
 related: [kt:profiles, kt:login-ip-ranges-and-trusted-ip-ranges, kt:security-health-check, kt:experience-cloud, kt:clickjack-protection]
 relations:

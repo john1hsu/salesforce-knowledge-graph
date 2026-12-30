@@ -10,6 +10,7 @@ summary: >-
   EmailAdministrationSettings settings type.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:salesforce-platform]
 related: [kt:email-alerts, kt:email-templates, kt:send-email-action, kt:apex-email-services, kt:sandbox-types]
 relations:

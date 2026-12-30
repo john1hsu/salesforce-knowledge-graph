@@ -10,6 +10,7 @@ summary: >-
   standard sharing and reports; both come in member-based and login-based variants.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:user-licenses, kt:experience-cloud]
 related: [kt:external-identity-license, kt:salesforce-sharing-model, kt:role-hierarchy, kt:person-accounts, kt:implicit-sharing]
 relations:
