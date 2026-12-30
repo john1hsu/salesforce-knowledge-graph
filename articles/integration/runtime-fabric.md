@@ -9,6 +9,7 @@ summary: >-
   customer owns, while Anypoint Platform's cloud control plane manages them through an in-cluster agent.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:mulesoft-anypoint-platform]
 related: [kt:cloudhub-2, kt:anypoint-runtime-manager, kt:anypoint-monitoring, kt:data-residency, kt:kubernetes]
 relations:

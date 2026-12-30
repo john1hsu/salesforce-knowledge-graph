@@ -10,6 +10,7 @@ summary: >-
   changes and pushes database edits back through the SOAP or Bulk API.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:heroku, kt:data-integration]
 related: [kt:heroku-applink, kt:batch-data-synchronization]
 relations:

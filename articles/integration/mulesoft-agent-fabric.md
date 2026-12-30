@@ -10,6 +10,7 @@ summary: >-
   at Omni Gateway, and maps live agent traffic in Agent Visualizer.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-30
 broader: [kt:mulesoft-anypoint-platform]
 related: [kt:multi-agent-orchestration, kt:agent-script, kt:anypoint-exchange, kt:anypoint-monitoring, kt:cloudhub-2, kt:runtime-fabric]
 relations:
