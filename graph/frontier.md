@@ -8,11 +8,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:nonprofit-success-pack-consultant-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
+| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:utilization-management` | `kt:health-cloud` |
-| `kt:invocable-methods` | `kt:apex-defined-types` |
-| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
+| `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
@@ -26,7 +26,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:k-anonymity` | `kt:differential-privacy` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
 | `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |

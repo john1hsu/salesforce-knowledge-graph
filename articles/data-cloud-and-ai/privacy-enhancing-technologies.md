@@ -12,7 +12,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:data-governance]
-related: [kt:data-clean-room, kt:salesforce-data-mask, kt:general-data-protection-regulation, kt:aws-clean-rooms]
+related: [kt:data-clean-room, kt:salesforce-data-mask, kt:general-data-protection-regulation, kt:aws-clean-rooms, kt:k-anonymity]
 relations:
   - {predicate: hasPart, object: kt:differential-privacy}
   - {predicate: consumedBy, object: kt:data-360-clean-rooms}

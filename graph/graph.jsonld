@@ -35603,6 +35603,88 @@
       ]
     },
     {
+      "@id": "kt:k-anonymity",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "K-Anonymity",
+      "skos:definition": "A de-identification model in which every combination of quasi-identifier values (such as birth year, ZIP code and sex) is shared by at least k records, so no released row points to fewer than k people; on Salesforce its idea shows up as the aggregation thresholds that Data 360 Clean Rooms and AWS Clean Rooms enforce on query output.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "NIST SP 800-188, De-Identifying Government Datasets: Techniques and Governance",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-188.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "NISTIR 8053, De-Identification of Personal Information",
+          "dcterms:publisher": "NIST",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Data 360 Clean Rooms (Salesforce Architects, Fundamentals)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/fundamentals/guide/data360-cleanrooms",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Building Data 360 Clean Rooms: Zero-Copy Architecture for Privacy-Safe Data Collaboration",
+          "dcterms:publisher": "Salesforce Engineering",
+          "schema:url": "https://engineering.salesforce.com/?p=8345",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Minimum aggregation thresholds (AWS Clean Rooms User Guide)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/clean-rooms/latest/userguide/custom-min-agg-thresholds.html",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/k-anonymity.md",
+      "skos:altLabel": [
+        "k-anonymous dataset",
+        "k-anonymization",
+        "minimum aggregation threshold privacy model"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:privacy-enhancing-technologies"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:data-clean-room"
+        },
+        {
+          "@id": "kt:salesforce-data-mask"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:privacy-enhancing-technologies"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-360-clean-rooms"
+        },
+        {
+          "@id": "kt:aws-clean-rooms"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:differential-privacy"
+        }
+      ]
+    },
+    {
       "@id": "kt:large-language-models",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "Large Language Models",
@@ -36201,6 +36283,9 @@
         },
         {
           "@id": "kt:aws-clean-rooms"
+        },
+        {
+          "@id": "kt:k-anonymity"
         }
       ],
       "kto:hasPart": [
