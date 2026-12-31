@@ -43272,6 +43272,86 @@
       ]
     },
     {
+      "@id": "kt:emailmessage-object",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "EmailMessage Object",
+      "skos:definition": "The standard object that stores an email as its own record in orgs using Email-to-Case or Enhanced Email, with sender and recipients held in EmailMessageRelation and access driven by the parent case or the linked task.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "EmailMessage (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_emailmessage.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "EmailMessageRelation (SOAP API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_emailmessagerelation.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Boost Sales Rep Productivity with Salesforce Activities: Email Integration with Salesforce Guide",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/sales_admin_maximize_productivity/sales_admin_maximize_productivity_unit_2",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/emailmessage-object.md",
+      "skos:altLabel": [
+        "EmailMessage",
+        "Email Message object",
+        "EmailMessage standard object",
+        "Enhanced Email records"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:activity-data-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:email-to-case"
+        },
+        {
+          "@id": "kt:case-object"
+        },
+        {
+          "@id": "kt:shared-activities"
+        },
+        {
+          "@id": "kt:einstein-activity-capture"
+        },
+        {
+          "@id": "kt:send-email-action"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:polymorphic-relationships"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:email-to-case"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:content-document-model"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:external-id-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "External ID Fields",

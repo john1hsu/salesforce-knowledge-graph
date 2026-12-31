@@ -12533,6 +12533,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://purl.org/dc/terms/created> "2026-12-31" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2000/01/rdf-schema#label> "EmailMessage Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Email Message object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#altLabel> "EmailMessage standard object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#altLabel> "EmailMessage" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Enhanced Email records" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/activity-data-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#definition> "The standard object that stores an email as its own record in orgs using Email-to-Case or Enhanced Email, with sender and recipients held in EmailMessageRelation and access driven by the parent case or the linked task." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#prefLabel> "EmailMessage Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/einstein-activity-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/send-email-action> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shared-activities> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-to-case> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/polymorphic-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/content-document-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/emailmessage-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/embedded-login> <http://purl.org/dc/terms/created> "2026-12-03" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/embedded-login> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/embedded-login> <http://www.w3.org/2000/01/rdf-schema#label> "Embedded Login" .
@@ -45355,6 +45381,21 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/email-to-case/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000384980&language=en_US&type=1" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s1> <http://purl.org/dc/terms/title> "EmailMessage (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_emailmessage.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s2> <http://purl.org/dc/terms/title> "EmailMessageRelation (SOAP API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_emailmessagerelation.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s3> <http://purl.org/dc/terms/title> "Boost Sales Rep Productivity with Salesforce Activities: Email Integration with Salesforce Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/emailmessage-object/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/sales_admin_maximize_productivity/sales_admin_maximize_productivity_unit_2" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/embedded-login/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/embedded-login/s1> <http://purl.org/dc/terms/title> "Implement Embedded Login" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/embedded-login/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
