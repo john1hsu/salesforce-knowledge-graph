@@ -86713,6 +86713,97 @@
       ]
     },
     {
+      "@id": "kt:integration-load-testing",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Integration Load Testing",
+      "skos:definition": "The practice of driving production-like API, event and middleware traffic at a Salesforce sandbox to prove that integrations meet throughput and response-time targets within platform limits, run under Salesforce's pre-approval rules for performance and scale tests.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Salesforce Performance and Scale Test FAQs (Knowledge Article)",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000230841",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Introduction to Performance Testing",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/09/introduction-to-performance-testing",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Performance Testing on the Lightning Platform",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/09/performance-testing-on-the-lightning-platform",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Load Test on the Salesforce Platform Using Scalability Tools",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/02/load-test-on-the-salesforce-platform-using-scalability-tools",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/integration-load-testing.md",
+      "skos:altLabel": [
+        "load testing Salesforce integrations",
+        "API load testing",
+        "integration performance testing",
+        "integration throughput testing"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:scale-test"
+        },
+        {
+          "@id": "kt:scale-center"
+        },
+        {
+          "@id": "kt:sandbox-types"
+        },
+        {
+          "@id": "kt:integration-monitoring-and-alerting"
+        },
+        {
+          "@id": "kt:client-credentials-flow"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:api-request-limits"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:multitenancy"
+        },
+        {
+          "@id": "kt:event-monitoring"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:record-locking"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-monitoring-and-alerting",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Integration Monitoring and Alerting",
