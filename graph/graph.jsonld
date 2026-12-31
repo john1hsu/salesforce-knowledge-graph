@@ -82969,6 +82969,96 @@
       ]
     },
     {
+      "@id": "kt:cdc-gap-and-overflow-events",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Change Data Capture Gap and Overflow Events",
+      "skos:definition": "Header-only Change Data Capture messages that Salesforce sends instead of normal change events when it can't build them (gap events) or when one transaction exceeds 100,000 changes (overflow events); subscribers must treat them as signals to re-read records or re-sync whole objects from the source.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Gap Events (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-other-events-gap.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Overflow Events (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_other_events_overflow.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Transaction-Based Replication Steps (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-replication-steps.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "General Considerations (Change Data Capture Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-general-considerations.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/cdc-gap-and-overflow-events.md",
+      "skos:altLabel": [
+        "CDC gap events",
+        "CDC overflow events",
+        "gap events",
+        "overflow events",
+        "GAP_OVERFLOW",
+        "GAP_CREATE",
+        "GAP_UPDATE",
+        "GAP_DELETE",
+        "GAP_UNDELETE"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:change-data-capture-allocations"
+        },
+        {
+          "@id": "kt:event-retention-and-replay"
+        },
+        {
+          "@id": "kt:event-ordering-and-duplicate-delivery"
+        },
+        {
+          "@id": "kt:batch-data-synchronization"
+        },
+        {
+          "@id": "kt:pub-sub-api"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:batch-data-synchronization"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:field-type-conversion"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ]
+    },
+    {
       "@id": "kt:change-data-capture-allocations",
       "@type": "kto:Limit",
       "skos:prefLabel": "Change Data Capture Allocations",

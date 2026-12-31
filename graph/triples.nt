@@ -5521,6 +5521,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "public-sector-and-compliance" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://purl.org/dc/terms/created> "2026-12-31" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2000/01/rdf-schema#label> "Change Data Capture Gap and Overflow Events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "CDC gap events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "CDC overflow events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "GAP_CREATE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "GAP_DELETE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "GAP_OVERFLOW" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "GAP_UNDELETE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "GAP_UPDATE" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "gap events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#altLabel> "overflow events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#definition> "Header-only Change Data Capture messages that Salesforce sends instead of normal change events when it can't build them (gap events) or when one transaction exceeds 100,000 changes (overflow events); subscribers must treat them as signals to re-read records or re-sync whole objects from the source." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#prefLabel> "Change Data Capture Gap and Overflow Events" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-ordering-and-duplicate-delivery> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-retention-and-replay> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pub-sub-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#causes> <https://github.com/john1hsu/salesforce-knowledge-graph/id/batch-data-synchronization> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-type-conversion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/cdc-gap-and-overflow-events> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> <http://purl.org/dc/terms/created> "2026-11-16" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/certificate-and-key-management> <http://www.w3.org/2000/01/rdf-schema#label> "Certificate and Key Management" .
@@ -38142,6 +38173,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/data-models/guide/privacy-overview.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s1> <http://purl.org/dc/terms/title> "Gap Events (Change Data Capture Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-other-events-gap.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s2> <http://purl.org/dc/terms/title> "Overflow Events (Change Data Capture Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_other_events_overflow.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s3> <http://purl.org/dc/terms/title> "Transaction-Based Replication Steps (Change Data Capture Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-replication-steps.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s4> <http://purl.org/dc/terms/title> "General Considerations (Change Data Capture Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cdc-gap-and-overflow-events/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/change-data-capture/guide/cdc-general-considerations.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/certificate-and-key-management/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/certificate-and-key-management/s1> <http://purl.org/dc/terms/title> "Certificate (Metadata API Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/certificate-and-key-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
