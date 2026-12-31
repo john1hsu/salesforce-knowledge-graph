@@ -49188,6 +49188,92 @@
       ]
     },
     {
+      "@id": "kt:user-object",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "User Object",
+      "skos:definition": "The standard User object stores one record per person who can log in to an org, holding the username, profile, role, manager, locale settings and SSO identifiers; it supports create and update but never delete, and DML on it counts as setup-object DML that can't be mixed with ordinary record DML in one transaction.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "User (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-user.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "sObjects That Can't Be Used Together in DML Operations (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apex/apex_dml_non_mix_sobjects.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "User Setup and Management: Add Users",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/lex_implementation_user_setup_mgmt/lex_implementation_user_setup_mgmt_adding_users-hoc",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Users May Come and Go, But Records Must Live On",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2015/users-may-come-go-records-must-live",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/data-model/user-object.md",
+      "skos:altLabel": [
+        "User sObject",
+        "User standard object",
+        "User record",
+        "Salesforce User record"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:user-management"
+        },
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:role-hierarchy"
+        },
+        {
+          "@id": "kt:record-ownership"
+        },
+        {
+          "@id": "kt:user-visibility-settings"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:user-licenses"
+        },
+        {
+          "@id": "kt:profiles"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:mixed-dml-error"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:single-sign-on-saml"
+        }
+      ]
+    },
+    {
       "@id": "kt:validation-rules",
       "@type": "kto:Feature",
       "skos:prefLabel": "Validation Rules",

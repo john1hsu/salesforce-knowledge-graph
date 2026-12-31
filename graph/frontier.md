@@ -21,15 +21,15 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:data-cloud-code-extension` | `kt:vector-search-in-data-cloud` |
 | `kt:legacy-chat` | `kt:messaging-for-in-app-and-web` |
 | `kt:destructive-changes` | `kt:rollback-plan` |
-| `kt:ui-api` | `kt:field-dependencies` |
 | `kt:decision-matrices` | `kt:decision-tables` |
+| `kt:ui-api` | `kt:field-dependencies` |
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
 | `kt:k-anonymity` | `kt:differential-privacy` |
+| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
-| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:document-checklist-items` | `kt:action-plans` |
