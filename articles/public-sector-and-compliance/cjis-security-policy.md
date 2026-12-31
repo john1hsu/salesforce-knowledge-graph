@@ -9,6 +9,7 @@ summary: >-
   contractor or cloud provider that touches Criminal Justice Information (CJI); Salesforce Government Cloud Plus and
   MuleSoft Government Cloud publish CJIS attestations for law-enforcement customers.
 release: "Winter '27"
+exam_checked: 2026-12-31
 status: concept
 broader: [kt:security-compliance-frameworks]
 related: [kt:government-cloud-plus, kt:multi-factor-authentication, kt:mulesoft-anypoint-platform, kt:public-sector-solutions]
