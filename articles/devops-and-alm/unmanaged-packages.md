@@ -10,9 +10,11 @@ summary: >-
   package cannot be upgraded, so it suits open-source drops, samples and one-time templates rather than ongoing delivery.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-31
 broader: [kt:application-lifecycle-management]
 related: [kt:first-generation-managed-packages, kt:agentexchange, kt:package-xml-manifest, kt:tooling-api]
 relations:
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
   - {predicate: alternativeTo, object: kt:unlocked-packages}
   - {predicate: alternativeTo, object: kt:change-sets}
   - {predicate: contrastsWith, object: kt:push-upgrades}

@@ -9,6 +9,7 @@ summary: >-
   identical 2GP version with Salesforce CLI, then install that version over the 1GP package in each subscriber org.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-31
 broader: [kt:second-generation-managed-packages, kt:application-lifecycle-management]
 related: [kt:first-generation-managed-packages, kt:push-upgrades, kt:package-dependencies, kt:package-versioning-and-ancestry, kt:package-installation, kt:apex-testing]
 relations:

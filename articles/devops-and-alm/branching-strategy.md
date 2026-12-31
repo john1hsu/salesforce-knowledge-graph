@@ -9,9 +9,11 @@ summary: >-
   decides how metadata changes move from development orgs through test sandboxes to production.
 release: "Winter '27"
 status: concept
+exam_checked: 2026-12-31
 broader: [kt:application-lifecycle-management]
 related: [kt:environment-strategy, kt:scratch-orgs, kt:source-tracking, kt:change-sets, kt:continuous-integration-for-salesforce, kt:version-control-for-salesforce, kt:long-lived-feature-branches, kt:trunk-based-development, kt:branch-per-environment-model]
 relations:
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
   - {predicate: configuredVia, object: kt:devops-center}
   - {predicate: dependsOn, object: kt:sandbox-types}
   - {predicate: integratesWith, object: kt:salesforce-cli}

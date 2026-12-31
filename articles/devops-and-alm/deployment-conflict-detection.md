@@ -9,6 +9,7 @@ summary: >-
   is newer than the developer's last sync, so a deploy doesn't silently overwrite someone else's work.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-31
 broader: [kt:salesforce-extensions-for-vs-code]
 related: [kt:source-tracking, kt:version-control-for-salesforce, kt:sandbox-types, kt:scratch-orgs, kt:salesforce-dx]
 relations:

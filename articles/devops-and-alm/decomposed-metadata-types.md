@@ -9,6 +9,7 @@ summary: >-
   and their translations, and by beta opt-in for permission sets, custom labels, sharing rules, workflows and external services.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-31
 broader: [kt:salesforce-dx]
 related: [kt:source-tracking, kt:version-control-for-salesforce, kt:custom-objects, kt:permission-sets]
 relations:
