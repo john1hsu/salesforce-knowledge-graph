@@ -15684,6 +15684,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/get-records-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/get-records-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/get-records-element> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://purl.org/dc/terms/created> "2026-12-31" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2000/01/rdf-schema#label> "Gitflow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#altLabel> "Driessen branching model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#altLabel> "Git Flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#altLabel> "Gitflow branching model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#altLabel> "Gitflow workflow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#altLabel> "git-flow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#definition> "A multi-branch Git model with two permanent branches (main for production, develop for integration) plus short-lived feature, release and hotfix branches. On Salesforce it maps develop to an integration sandbox and a release branch to test and staging orgs, which suits batched, scheduled releases but not continuous delivery." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#prefLabel> "Gitflow" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/back-promotion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-merge-conflicts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/version-control-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/trunk-based-development> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/long-lived-feature-branches> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://purl.org/dc/terms/created> "2026-12-18" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/github-actions> <http://www.w3.org/2000/01/rdf-schema#label> "GitHub Actions" .
@@ -48324,6 +48354,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/get-records-element/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/get-records-element/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/get-records-element/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/ai/loan-agent/guide/create-flow-element-to-get-contact-id.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s1> <http://purl.org/dc/terms/publisher> "nvie.com (Vincent Driessen)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s1> <http://purl.org/dc/terms/title> "A successful Git branching model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s1> <https://schema.org/url> "https://nvie.com/posts/a-successful-git-branching-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s2> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s2> <http://purl.org/dc/terms/title> "Branches in a Gitflow strategy (Choosing a Git branching approach)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s2> <https://schema.org/url> "https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-git-branch-approach/branches-in-a-gitflow-strategy.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s3> <http://purl.org/dc/terms/title> "Advantages and disadvantages of the Gitflow strategy (Choosing a Git branching approach)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s3> <https://schema.org/url> "https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-git-branch-approach/advantages-and-disadvantages-of-the-gitflow-strategy.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s4> <http://purl.org/dc/terms/publisher> "Salesforce.org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s4> <http://purl.org/dc/terms/title> "CumulusCI Flow (CumulusCI documentation)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s4> <https://schema.org/url> "https://cumulusci.readthedocs.io/en/stable/cumulusci-flow.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s5> <http://purl.org/dc/terms/title> "Collaborative Teamwork with GitHub Branching (Work with Teams in GitHub, Git and GitHub Basics)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/git-and-git-hub-basics/work-with-teams-in-git-hub" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s6> <http://purl.org/dc/terms/publisher> "Gearset Help Center" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s6> <http://purl.org/dc/terms/title> "The Gitflow branching strategy in Pipelines" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/gitflow/s6> <https://schema.org/url> "https://docs.gearset.com/en/articles/14151578-the-gitflow-branching-strategy-in-pipelines" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> <http://purl.org/dc/terms/title> "Authenticate a Salesforce Org for GitHub Actions (Salesforce Code Analyzer)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/github-actions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

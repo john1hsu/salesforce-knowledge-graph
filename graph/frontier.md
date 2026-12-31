@@ -8,9 +8,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:nonprofit-success-pack-consultant-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
-| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:utilization-management` | `kt:health-cloud` |
+| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -36,7 +36,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |
 | `kt:unrestricted-file-upload` | `kt:file-upload-and-download-security` |
 | `kt:service-territories` | `kt:operating-hours` |
-| `kt:gitflow` | `kt:branch-per-environment-model` |
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
@@ -47,8 +46,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
-| `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:partner-accounts` | `kt:account-partners` |
+| `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:testvisible-annotation` | `kt:test-isrunningtest-misuse` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |

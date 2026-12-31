@@ -62630,6 +62630,103 @@
       ]
     },
     {
+      "@id": "kt:gitflow",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Gitflow",
+      "skos:definition": "A multi-branch Git model with two permanent branches (main for production, develop for integration) plus short-lived feature, release and hotfix branches. On Salesforce it maps develop to an integration sandbox and a release branch to test and staging orgs, which suits batched, scheduled releases but not continuous delivery.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "A successful Git branching model",
+          "dcterms:publisher": "nvie.com (Vincent Driessen)",
+          "schema:url": "https://nvie.com/posts/a-successful-git-branching-model",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Branches in a Gitflow strategy (Choosing a Git branching approach)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-git-branch-approach/branches-in-a-gitflow-strategy.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Advantages and disadvantages of the Gitflow strategy (Choosing a Git branching approach)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-git-branch-approach/advantages-and-disadvantages-of-the-gitflow-strategy.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "CumulusCI Flow (CumulusCI documentation)",
+          "dcterms:publisher": "Salesforce.org",
+          "schema:url": "https://cumulusci.readthedocs.io/en/stable/cumulusci-flow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Collaborative Teamwork with GitHub Branching (Work with Teams in GitHub, Git and GitHub Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/git-and-git-hub-basics/work-with-teams-in-git-hub",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "The Gitflow branching strategy in Pipelines",
+          "dcterms:publisher": "Gearset Help Center",
+          "schema:url": "https://docs.gearset.com/en/articles/14151578-the-gitflow-branching-strategy-in-pipelines",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/gitflow.md",
+      "skos:altLabel": [
+        "git-flow",
+        "Git Flow",
+        "Gitflow branching model",
+        "Gitflow workflow",
+        "Driessen branching model"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hotfix-process"
+        },
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:version-control-for-salesforce"
+        },
+        {
+          "@id": "kt:semantic-versioning"
+        },
+        {
+          "@id": "kt:back-promotion"
+        },
+        {
+          "@id": "kt:metadata-merge-conflicts"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:trunk-based-development"
+        },
+        {
+          "@id": "kt:branch-per-environment-model"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:long-lived-feature-branches"
+        }
+      ]
+    },
+    {
       "@id": "kt:github-actions",
       "@type": "kto:Tool",
       "skos:prefLabel": "GitHub Actions",
