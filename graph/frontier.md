@@ -49,6 +49,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-accounts` | `kt:account-partners` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:api-catalog` | `kt:openapi-specification` |
+| `kt:json-schema` | `kt:openapi-specification` |
 | `kt:testvisible-annotation` | `kt:test-isrunningtest-misuse` |
 | `kt:marketing-intelligence` | `kt:segment-intelligence` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |

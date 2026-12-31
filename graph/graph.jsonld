@@ -90304,6 +90304,99 @@
       ]
     },
     {
+      "@id": "kt:openapi-specification",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "OpenAPI Specification",
+      "skos:definition": "The vendor-neutral, language-agnostic standard for describing HTTP APIs in a JSON or YAML document; on Salesforce it is the contract format that External Services imports, that the platform can generate for the sObjects REST API and for Apex REST classes, and that turns API operations into Flow and Agentforce actions.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "OpenAPI Specification v3.1.0",
+          "dcterms:publisher": "OpenAPI Initiative",
+          "schema:url": "https://spec.openapis.org/oas/v3.1.0.html",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "ExternalServiceRegistration (Tooling API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-tooling/references/tooling-objects/tooling-externalserviceregistration.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Define an API Specification for an External Service (External Services module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/external-services/define-a-schema-for-an-external-service",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Generating an OpenAPI 3.0 Document for sObjects REST API (Beta)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-rest/guide/openapi-beta.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Generate OpenAPI and Metadata Documents and Configure an Agent Action",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-generate-spec.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Make Apex REST APIs Available as Agent Actions",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/03/make-apex-rest-apis-available-as-agent-actions",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/openapi-specification.md",
+      "skos:altLabel": [
+        "OpenAPI",
+        "OAS",
+        "OpenAPI document",
+        "OpenAPI spec",
+        "Swagger specification",
+        "OpenAPI 3.0",
+        "OpenAPI 2.0"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-integration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:rest-api"
+        },
+        {
+          "@id": "kt:apex-rest-services"
+        },
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        },
+        {
+          "@id": "kt:api-catalog"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:external-services"
+        },
+        {
+          "@id": "kt:agent-actions"
+        },
+        {
+          "@id": "kt:salesforce-extensions-for-vs-code"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:json-schema"
+        }
+      ]
+    },
+    {
       "@id": "kt:outbound-messaging",
       "@type": "kto:Feature",
       "skos:prefLabel": "Outbound Messaging",
