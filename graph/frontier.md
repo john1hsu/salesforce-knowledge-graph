@@ -8,9 +8,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:nonprofit-success-pack-consultant-certification` |
 | `kt:partner-relationship-management` | `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
+| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:utilization-management` | `kt:health-cloud` |
-| `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
 | `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
@@ -46,7 +46,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
-| `kt:json-schema` | `kt:openapi-specification` |
 | `kt:partner-accounts` | `kt:account-partners` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |

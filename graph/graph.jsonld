@@ -88373,6 +88373,96 @@
       ]
     },
     {
+      "@id": "kt:json-schema",
+      "@type": "kto:ExternalConcept",
+      "skos:prefLabel": "JSON Schema",
+      "skos:definition": "The vocabulary-based specification (current version 2020-12, split into Core and Validation) for describing the structure and constraints of JSON data; on Salesforce it underpins the schema.json of custom Lightning types used by Agentforce, Prompt Builder and Experience Builder, and the schema objects in OpenAPI documents that External Services imports.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "JSON Schema Specification",
+          "dcterms:publisher": "JSON Schema",
+          "schema:url": "https://json-schema.org/specification",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "JSON Schema: A Media Type for Describing JSON Documents (draft 2020-12, Core)",
+          "dcterms:publisher": "JSON Schema (IETF Internet-Draft draft-bhutton-json-schema-01)",
+          "schema:url": "https://json-schema.org/draft/2020-12/json-schema-core",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "JSON Schema Validation: A Vocabulary for Structural Validation of JSON (draft 2020-12)",
+          "dcterms:publisher": "JSON Schema (IETF Internet-Draft draft-bhutton-json-schema-validation-01)",
+          "schema:url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Core Concepts of Custom Lightning Types (Lightning Types Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-types/guide/lightning-types-core.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Object-Based Custom Lightning Types (Lightning Types Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/lightning-types/guide/lightning-types-object.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "External Services OpenAPI 3.0 Schema",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.external_services_examples_openapi_3_0.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/json-schema.md",
+      "skos:altLabel": [
+        "JSON Schema 2020-12",
+        "JSON Schema specification",
+        "application/schema+json",
+        "schema.json validation keywords"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-integration"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:openapi-specification"
+        },
+        {
+          "@id": "kt:apex-json-serialization"
+        },
+        {
+          "@id": "kt:lightning-web-components"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:json"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce-custom-lightning-types"
+        },
+        {
+          "@id": "kt:prompt-builder"
+        },
+        {
+          "@id": "kt:external-services"
+        },
+        {
+          "@id": "kt:experience-builder"
+        }
+      ]
+    },
+    {
       "@id": "kt:json",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "JSON (JavaScript Object Notation)",

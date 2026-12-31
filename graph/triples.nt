@@ -17993,6 +17993,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/journey-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/marketing-cloud-engagement> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/journey-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/journey-builder> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://purl.org/dc/terms/created> "2026-12-31" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2000/01/rdf-schema#label> "JSON Schema" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#altLabel> "JSON Schema 2020-12" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#altLabel> "JSON Schema specification" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#altLabel> "application/schema+json" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#altLabel> "schema.json validation keywords" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-integration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#definition> "The vocabulary-based specification (current version 2020-12, split into Core and Validation) for describing the structure and constraints of JSON data; on Salesforce it underpins the schema.json of custom Lightning types used by Agentforce, Prompt Builder and Experience Builder, and the schema objects in OpenAPI documents that External Services imports." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#prefLabel> "JSON Schema" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-json-serialization> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/lightning-web-components> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/openapi-specification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-custom-lightning-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/experience-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/prompt-builder> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/json> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/json-schema> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-encryption> <http://purl.org/dc/terms/created> "2026-12-17" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-encryption> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/json-web-encryption> <http://www.w3.org/2000/01/rdf-schema#label> "JSON Web Encryption" .
@@ -50831,6 +50858,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/journey-builder/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/journey-builder/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/journey-builder/s5> <https://schema.org/url> "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/mc_jb_implementation_guide.pdf" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s1> <http://purl.org/dc/terms/publisher> "JSON Schema" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s1> <http://purl.org/dc/terms/title> "JSON Schema Specification" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s1> <https://schema.org/url> "https://json-schema.org/specification" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s2> <http://purl.org/dc/terms/publisher> "JSON Schema (IETF Internet-Draft draft-bhutton-json-schema-01)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s2> <http://purl.org/dc/terms/title> "JSON Schema: A Media Type for Describing JSON Documents (draft 2020-12, Core)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s2> <https://schema.org/url> "https://json-schema.org/draft/2020-12/json-schema-core" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s3> <http://purl.org/dc/terms/publisher> "JSON Schema (IETF Internet-Draft draft-bhutton-json-schema-validation-01)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s3> <http://purl.org/dc/terms/title> "JSON Schema Validation: A Vocabulary for Structural Validation of JSON (draft 2020-12)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s3> <https://schema.org/url> "https://json-schema.org/draft/2020-12/json-schema-validation" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s4> <http://purl.org/dc/terms/title> "Core Concepts of Custom Lightning Types (Lightning Types Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/lightning-types/guide/lightning-types-core.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s5> <http://purl.org/dc/terms/title> "Object-Based Custom Lightning Types (Lightning Types Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/lightning-types/guide/lightning-types-object.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s6> <http://purl.org/dc/terms/title> "External Services OpenAPI 3.0 Schema" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-schema/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sf.external_services_examples_openapi_3_0.htm&language=en_US&type=5" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-encryption/s1> <http://purl.org/dc/terms/publisher> "IETF / RFC Editor" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-encryption/s1> <http://purl.org/dc/terms/title> "RFC 7516: JSON Web Encryption (JWE)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/json-web-encryption/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
