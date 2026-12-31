@@ -9,6 +9,7 @@ summary: >-
   entries and assigning the record to the first matching user or queue.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-31
 broader: [kt:process-automation]
 related: [kt:order-of-execution, kt:sales-cloud, kt:service-cloud, kt:apex]
 relations:

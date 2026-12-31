@@ -10,6 +10,7 @@ summary: >-
   runtime and error-email options; in metadata it is the FlowSettings settings type.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-31
 broader: [kt:process-automation, kt:flow-builder]
 related: [kt:schedule-triggered-flow, kt:flow-versioning, kt:workflow-rules, kt:flow-fault-handling, kt:change-sets]
 relations:
