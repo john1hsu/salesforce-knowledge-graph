@@ -4759,6 +4759,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/block-kit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/slack-platform> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/block-kit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/block-kit> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://purl.org/dc/terms/created> "2026-12-31" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2000/01/rdf-schema#label> "Branch-per-Environment Model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#altLabel> "branch per sandbox" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#altLabel> "environment branches" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#altLabel> "environment branching model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#altLabel> "expanded branching model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#altLabel> "stage branches" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#definition> "A Git branching pattern in which each pipeline stage keeps its own long-lived branch that is tied to one Salesforce org, such as int for an integration sandbox, uat for a Full Copy sandbox and main for production, so a change is promoted by merging it from one stage branch into the next and deploying that branch to the stage's org." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#prefLabel> "Branch-per-Environment Model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/back-promotion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/environment-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/long-lived-feature-branches> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-merge-conflicts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/org-drift-detection> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/pipeline-quality-gates> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/trunk-based-development> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/devops-center> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-types> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/2000/01/rdf-schema#label> "Branching Strategy" .
@@ -4769,6 +4799,7 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/application-lifecycle-management> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/2004/02/skos/core#definition> "The team convention for how Git branches are created, named, merged and mapped to Salesforce environments, which decides how metadata changes move from development orgs through test sandboxes to production." .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Branching Strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branch-per-environment-model> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-sets> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/continuous-integration-for-salesforce> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/environment-strategy> .
@@ -37498,6 +37529,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/block-kit/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/block-kit/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/block-kit/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/slack-block-kit/manage-interactivity" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s1> <http://purl.org/dc/terms/title> "Build and Activate a Lifecycle Center Release Pipeline (Lifecycle Center Setup)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/devops-center-setup/build-your-release-pipeline" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s2> <http://purl.org/dc/terms/title> "devops stage branch add (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_devops_stage_branch_add.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s3> <http://purl.org/dc/terms/title> "project deploy pipeline start (Beta) (Salesforce CLI Command Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_deploy_pipeline_start.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s4> <http://purl.org/dc/terms/publisher> "Gearset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s4> <http://purl.org/dc/terms/title> "Choosing the right Git branching strategy for your Salesforce team" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s4> <https://schema.org/url> "https://gearset.com/blog/choosing-the-right-git-branching-strategy-for-your-team/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s5> <http://purl.org/dc/terms/publisher> "Flosum" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s5> <http://purl.org/dc/terms/title> "Salesforce Branching Strategies: The Five Models and How to Choose" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s5> <https://schema.org/url> "https://www.flosum.com/blog/salesforce-branching-strategies" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s6> <http://purl.org/dc/terms/publisher> "Gearset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s6> <http://purl.org/dc/terms/title> "How to avoid and resolve merge conflicts in your Salesforce CI/CD pipeline" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branch-per-environment-model/s6> <https://schema.org/url> "https://gearset.com/blog/how-to-resolve-salesforce-merge-conflicts/" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branching-strategy/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branching-strategy/s1> <http://purl.org/dc/terms/title> "Build and Activate a Lifecycle Center Release Pipeline (Lifecycle Center Setup)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/branching-strategy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

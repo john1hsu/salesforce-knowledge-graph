@@ -59865,6 +59865,105 @@
       ]
     },
     {
+      "@id": "kt:branch-per-environment-model",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Branch-per-Environment Model",
+      "skos:definition": "A Git branching pattern in which each pipeline stage keeps its own long-lived branch that is tied to one Salesforce org, such as int for an integration sandbox, uat for a Full Copy sandbox and main for production, so a change is promoted by merging it from one stage branch into the next and deploying that branch to the stage's org.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Build and Activate a Lifecycle Center Release Pipeline (Lifecycle Center Setup)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/devops-center-setup/build-your-release-pipeline",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "devops stage branch add (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_devops_stage_branch_add.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "project deploy pipeline start (Beta) (Salesforce CLI Command Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_project_deploy_pipeline_start.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Choosing the right Git branching strategy for your Salesforce team",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://gearset.com/blog/choosing-the-right-git-branching-strategy-for-your-team/",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Salesforce Branching Strategies: The Five Models and How to Choose",
+          "dcterms:publisher": "Flosum",
+          "schema:url": "https://www.flosum.com/blog/salesforce-branching-strategies",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "How to avoid and resolve merge conflicts in your Salesforce CI/CD pipeline",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://gearset.com/blog/how-to-resolve-salesforce-merge-conflicts/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/branch-per-environment-model.md",
+      "skos:altLabel": [
+        "environment branches",
+        "environment branching model",
+        "expanded branching model",
+        "stage branches",
+        "branch per sandbox"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:branching-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:environment-strategy"
+        },
+        {
+          "@id": "kt:back-promotion"
+        },
+        {
+          "@id": "kt:metadata-merge-conflicts"
+        },
+        {
+          "@id": "kt:org-drift-detection"
+        },
+        {
+          "@id": "kt:pipeline-quality-gates"
+        },
+        {
+          "@id": "kt:long-lived-feature-branches"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:devops-center"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:sandbox-types"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:trunk-based-development"
+        },
+        {
+          "@id": "kt:gitflow"
+        }
+      ]
+    },
+    {
       "@id": "kt:branching-strategy",
       "@type": "kto:Concept",
       "skos:prefLabel": "Branching Strategy",
@@ -59947,6 +60046,9 @@
         },
         {
           "@id": "kt:trunk-based-development"
+        },
+        {
+          "@id": "kt:branch-per-environment-model"
         }
       ],
       "kto:configuredVia": [
