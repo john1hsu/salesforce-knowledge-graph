@@ -11,8 +11,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:invocable-methods` | `kt:apex-defined-types` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
@@ -26,11 +26,11 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
-| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
-| `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
+| `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:document-checklist-items` | `kt:action-plans` |
 | `kt:salesforce-surveys` | `kt:translation-workbench` |
 | `kt:custom-field-allocations` | `kt:deleted-fields-and-field-undelete` |

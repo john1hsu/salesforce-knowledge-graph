@@ -87361,6 +87361,95 @@
       ]
     },
     {
+      "@id": "kt:integration-environment-configuration",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Integration Environment Configuration",
+      "skos:definition": "The practice of keeping an integration's code and metadata identical across sandboxes and production while the parts that differ per org, such as endpoint URLs, credentials and tokens, live in per-org configuration like named credentials, protected custom metadata or deploy-time string replacement.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Named Credentials as Callout Endpoints (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts_named_credentials.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Named Credentials",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/named-credentials/guide/get-started.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Package Named Credentials (Named Credentials Packaging Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/named-credentials/guide/nc-package-credentials.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Protect Secrets Using Platform Features (Secure Secrets Storage)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/secure-secrets-storage/protect-secrets-using-platform-features",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Replace Strings in Code Before Deploying or Packaging (Salesforce DX Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-ws-string-replace.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Domain Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apex/apex_class_System_Domain.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/integration-environment-configuration.md",
+      "skos:altLabel": [
+        "per-environment integration configuration",
+        "environment-specific endpoints",
+        "sandbox vs production integration settings",
+        "integration config per org"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:environment-strategy"
+        },
+        {
+          "@id": "kt:integration-security"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sandbox-refresh"
+        },
+        {
+          "@id": "kt:sandboxpostcopy-interface"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:named-credentials"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:metadata-string-replacement"
+        },
+        {
+          "@id": "kt:custom-metadata-types"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:second-generation-managed-packages"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-error-handling-and-retry",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Integration Error Handling and Retry",
