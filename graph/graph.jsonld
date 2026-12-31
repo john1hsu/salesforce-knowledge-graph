@@ -86690,6 +86690,93 @@
       ]
     },
     {
+      "@id": "kt:federated-search",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Federated Search",
+      "skos:definition": "A Salesforce search feature that sends a user's global search to an external, OpenSearch-compliant search provider and shows the returned hits on the Salesforce search results page as external object records, so documents in outside repositories can be found without copying them into the org.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Federated Search Developer Guide: Introduction",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/federated-search/guide/federated-search-intro.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Federated Search Developer Guide: Constraints",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/federated-search/guide/federated-search-constraints.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Federated Search Developer Guide: Salesforce Extensions",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/federated-search/guide/federated-search-extensions.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Federated Search Developer Guide: Request: URL Template Parameters",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/federated-search/guide/federated-search-url-template-parameters.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Federated Search Developer Guide: Response: Elements",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/federated-search/guide/federated-search-atom-elements.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Federated Search for Salesforce ISVs",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2017/08/federated-search-for-salesforce-isvs",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/federated-search.md",
+      "skos:altLabel": [
+        "Salesforce Federated Search",
+        "Federated Search API",
+        "Federated Search connector",
+        "Federated Search: OpenSearch"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-virtualization"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:search-strategy"
+        },
+        {
+          "@id": "kt:sosl"
+        },
+        {
+          "@id": "kt:search-layouts"
+        },
+        {
+          "@id": "kt:first-generation-managed-packages"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:external-objects"
+        },
+        {
+          "@id": "kt:oauth-2-0"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:salesforce-connect"
+        }
+      ]
+    },
+    {
       "@id": "kt:fhir",
       "@type": "kto:ExternalConcept",
       "skos:prefLabel": "FHIR (Fast Healthcare Interoperability Resources)",
