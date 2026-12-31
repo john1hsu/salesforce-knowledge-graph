@@ -4882,6 +4882,88 @@
       ]
     },
     {
+      "@id": "kt:naming-conventions",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Naming Conventions",
+      "skos:definition": "The agreed rules an org or project uses to name Salesforce metadata (Apex classes, objects, fields, automation, components) so that names are readable, predictable and safe to change. They sit inside an org's design standards, work within the platform's fixed API-name rules (the __c suffix, namespace prefixes), and are recorded and enforced through governance, ADRs and CI checks.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Choose Naming Conventions (Success Cloud Coding Conventions)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/success-cloud-coding-conventions/choose-naming-conventions-sc",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Well-Architected Design Standards Template",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/1/asset/immutable/s/d6327ee/assets/pdf/design-standards-template.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Custom Fields (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/guide/custom-fields.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Build Salesforce Conventions That Adapt to Change",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://salesforce.com/blog/salesforce-conventions-adapt-to-change",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Register a Namespace for a First-Generation Managed Package",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.pkg1_dev.meta/pkg1_dev/register_namespace_prefix.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Namespace Prefix (Apex Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_namespace_prefix.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/naming-conventions.md",
+      "skos:altLabel": [
+        "Salesforce naming conventions",
+        "metadata naming standards",
+        "API naming conventions",
+        "naming standards"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:architecture-decision-records"
+        },
+        {
+          "@id": "kt:custom-fields"
+        },
+        {
+          "@id": "kt:automation-strategy"
+        },
+        {
+          "@id": "kt:code-analyzer"
+        },
+        {
+          "@id": "kt:namespace-registry"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:non-functional-requirements",
       "@type": "kto:Concept",
       "skos:prefLabel": "Non-Functional Requirements",
