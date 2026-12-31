@@ -8,6 +8,7 @@ summary: >-
   Salesforce's paid backup and restore product, formerly Own Recover, that keeps automated, independently stored
   backups of an org's data, files and metadata and lets admins compare backups and restore selected records or fields.
 release: "Winter '27"
+exam_checked: 2026-12-31
 status: current
 broader: [kt:data-governance]
 related: [kt:shared-responsibility-model, kt:backup-and-recover-next, kt:sandbox-types, kt:data-loader, kt:shield-platform-encryption]
