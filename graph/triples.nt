@@ -2998,6 +2998,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-access-control> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-access-control> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-access-control> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://purl.org/dc/terms/created> "2026-12-31" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2000/01/rdf-schema#label> "API Catalog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#altLabel> "API Catalog Connect REST API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#altLabel> "API Catalog in Setup" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce API Catalog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-apis> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#definition> "The Setup registry that lists API definitions from several sources in one place, such as Apex REST classes and AuraEnabled methods registered through OpenAPI documents and Connect API endpoints, so admins can turn their operations into Agentforce agent actions and tools on Salesforce-hosted MCP servers." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#prefLabel> "API Catalog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-rest-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/auraenabled-annotation> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/model-context-protocol-in-agentforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/openapi-specification> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s7> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s8> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-vibes> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-actions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-hosted-mcp-servers> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/external-services> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/api-catalog> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-community-manager> <http://purl.org/dc/terms/created> "2026-12-05" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-community-manager> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Product> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-community-manager> <http://www.w3.org/2000/01/rdf-schema#label> "API Community Manager" .
@@ -35881,6 +35909,46 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-access-control/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-access-control/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-access-control/s6> <https://schema.org/url> "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s1> <http://purl.org/dc/terms/title> "APIs from API Catalog (Hosted MCP Servers Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/api-catalog.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s2> <http://purl.org/dc/terms/title> "Prerequisites for Custom Agent Actions Using Apex REST (Agentforce Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-prerequisites.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s3> <http://purl.org/dc/terms/title> "Generate OpenAPI and Metadata Documents and Configure an Agent Action (Agentforce Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-generate-spec.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s4> <http://purl.org/dc/terms/title> "Make Apex REST APIs Available as Agent Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/2025/03/make-apex-rest-apis-available-as-agent-actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s5> <http://purl.org/dc/terms/title> "Create Agent Actions from API Operations (Agentforce Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-auraenabled-generate-spec.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s6> <http://purl.org/dc/terms/title> "AuraEnabled Apex Methods Are Now Available as Agent Actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2025/09/auraenabled-apex-methods-are-now-available-as-agent-actions" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s7> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s7> <http://purl.org/dc/terms/title> "Limits on Apex REST APIs (Agentforce Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s7> <https://schema.org/url> "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-limits.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s8> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s8> <http://purl.org/dc/terms/title> "API Catalog Connect REST API" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s8> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-catalog/s8> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-catalog-connectapi/references" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-community-manager/s1> <http://purl.org/dc/terms/publisher> "MuleSoft Documentation (Salesforce)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-community-manager/s1> <http://purl.org/dc/terms/title> "API Community Manager" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/api-community-manager/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

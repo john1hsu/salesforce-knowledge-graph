@@ -81694,6 +81694,109 @@
       ]
     },
     {
+      "@id": "kt:api-catalog",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "API Catalog",
+      "skos:definition": "The Setup registry that lists API definitions from several sources in one place, such as Apex REST classes and AuraEnabled methods registered through OpenAPI documents and Connect API endpoints, so admins can turn their operations into Agentforce agent actions and tools on Salesforce-hosted MCP servers.",
+      "kto:domain": "integration",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "APIs from API Catalog (Hosted MCP Servers Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/api-catalog.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Prerequisites for Custom Agent Actions Using Apex REST (Agentforce Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-prerequisites.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Generate OpenAPI and Metadata Documents and Configure an Agent Action (Agentforce Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-generate-spec.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Make Apex REST APIs Available as Agent Actions",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/03/make-apex-rest-apis-available-as-agent-actions",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Create Agent Actions from API Operations (Agentforce Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-auraenabled-generate-spec.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "AuraEnabled Apex Methods Are Now Available as Agent Actions",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/09/auraenabled-apex-methods-are-now-available-as-agent-actions",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Limits on Apex REST APIs (Agentforce Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-apex-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "API Catalog Connect REST API",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/api-catalog-connectapi/references",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/api-catalog.md",
+      "skos:altLabel": [
+        "Salesforce API Catalog",
+        "API Catalog in Setup",
+        "API Catalog Connect REST API"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:salesforce-apis"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:openapi-specification"
+        },
+        {
+          "@id": "kt:apex-rest-services"
+        },
+        {
+          "@id": "kt:auraenabled-annotation"
+        },
+        {
+          "@id": "kt:model-context-protocol-in-agentforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:external-services"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agent-actions"
+        },
+        {
+          "@id": "kt:salesforce-hosted-mcp-servers"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:agentforce-vibes"
+        }
+      ]
+    },
+    {
       "@id": "kt:api-community-manager",
       "@type": "kto:Product",
       "skos:prefLabel": "API Community Manager",
