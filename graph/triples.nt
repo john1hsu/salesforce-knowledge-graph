@@ -87,6 +87,38 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/b2c-commerce> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-manager> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://purl.org/dc/terms/created> "2026-12-31" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2000/01/rdf-schema#label> "Account Partners" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#altLabel> "AccountPartner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#altLabel> "OpportunityPartner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#altLabel> "Partner object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#altLabel> "PartnerRole" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#altLabel> "Partners related list" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#altLabel> "opportunity partners" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#altLabel> "partner roles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/object-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#definition> "The standard Partners related list on accounts and opportunities, which records which other account works with you on a customer or deal and in what role, stored through the Partner object and surfaced as auto-created, reciprocal AccountPartner and OpportunityPartner records." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#prefLabel> "Account Partners" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-loader> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-competitors> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contacts-to-multiple-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/partner-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sharing-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/account-partners> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://purl.org/dc/terms/created> "2026-11-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> <http://www.w3.org/2000/01/rdf-schema#label> "Account Takeover" .
@@ -32803,6 +32835,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-manager/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c_cc_roles.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s1> <http://purl.org/dc/terms/title> "Drive Sales with Partners" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=sales.partners.htm&language=en_US&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s2> <http://purl.org/dc/terms/title> "Add Partner Relationships" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s2> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=sales.partners_edit.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s3> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: Partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_partner.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s4> <http://purl.org/dc/terms/title> "Object Reference for the Salesforce Platform: AccountPartner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_accountpartner.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s5> <http://purl.org/dc/terms/title> "Salesforce Field Reference Guide: OpportunityPartner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.202.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_OpportunityPartner.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s6> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s6> <http://purl.org/dc/terms/title> "Create a partner relationship between Accounts and Opportunities with Data Loader" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-partners/s6> <https://schema.org/url> "https://help.salesforce.com/s/articleView?id=000385479&language=en_US&type=1" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://purl.org/dc/terms/title> "Multi-Factor Authentication (Identity Implementation Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/account-takeover/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

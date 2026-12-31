@@ -39191,6 +39191,107 @@
       ]
     },
     {
+      "@id": "kt:account-partners",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Account Partners",
+      "skos:definition": "The standard Partners related list on accounts and opportunities, which records which other account works with you on a customer or deal and in what role, stored through the Partner object and surfaced as auto-created, reciprocal AccountPartner and OpportunityPartner records.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Drive Sales with Partners",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sales.partners.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Add Partner Relationships",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.partners_edit.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: Partner",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_partner.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: AccountPartner",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/api/sforce_api_objects_accountpartner.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Field Reference Guide: OpportunityPartner",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.202.0.sfFieldRef.meta/sfFieldRef/salesforce_field_reference_OpportunityPartner.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a partner relationship between Accounts and Opportunities with Data Loader",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=000385479&language=en_US&type=1",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/account-partners.md",
+      "skos:altLabel": [
+        "Partners related list",
+        "Partner object",
+        "AccountPartner",
+        "OpportunityPartner",
+        "opportunity partners",
+        "partner roles",
+        "PartnerRole"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:object-relationships"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:contact-roles"
+        },
+        {
+          "@id": "kt:opportunity-object"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:data-loader"
+        },
+        {
+          "@id": "kt:opportunity-competitors"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:partner-accounts"
+        },
+        {
+          "@id": "kt:contacts-to-multiple-accounts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:activity-data-model",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "Activity Data Model",
