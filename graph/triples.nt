@@ -17310,6 +17310,33 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-breach-risk> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://purl.org/dc/terms/created> "2026-12-31" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2000/01/rdf-schema#label> "Integration Strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce integration strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "enterprise integration strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "integration catalog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "integration roadmap" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-governance> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/solution-design-tradeoffs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#definition> "The landscape-level plan an architect sets for how Salesforce connects to other systems: an inventory (catalog) of every data flow with its system of record, a review that removes redundant, insecure or outdated interfaces, default tool choices made with the Salesforce integration decision guides (virtualize before replicating, reuse existing middleware, API-led layering), shared security standards, and a governance process that keeps new integrations compliant." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Integration Strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/api-led-connectivity> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/interface-specification-document> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/point-to-point-integration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/system-landscape-diagrams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/architect-decision-guides> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "architecture-practice" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#usedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-architect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/interface-specification-document> <http://purl.org/dc/terms/created> "2026-11-23" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/interface-specification-document> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/interface-specification-document> <http://www.w3.org/2000/01/rdf-schema#label> "Interface Specification Document" .
@@ -49785,6 +49812,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-security/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-security/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-security/s4> <https://schema.org/url> "https://admin.salesforce.com/blog/2023/best-practices-for-configuring-your-integration-user" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s1> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s1> <http://purl.org/dc/terms/title> "Get Started with Integration Decision Guides" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s1> <https://schema.org/url> "https://architect.salesforce.com/docs/architect/decision-guides/guide/get-started-integration-decision-guides.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s2> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s2> <http://purl.org/dc/terms/title> "Data Integration with Salesforce (Integration Decision Guides)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s2> <https://schema.org/url> "https://architect.salesforce.com/decision-guides/data-integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s3> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s3> <http://purl.org/dc/terms/title> "Four Steps to Build an Integration Strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s3> <https://schema.org/url> "https://medium.com/salesforce-architects/four-steps-to-build-an-integration-strategy-b5c21791807d" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s4> <http://purl.org/dc/terms/title> "Integrate Your Systems (MuleSoft Basics)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/mulesoft-basics/integrate-systems" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s5> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s5> <http://purl.org/dc/terms/title> "Introduction to Integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/integration-strategy/s5> <https://schema.org/url> "https://admin.salesforce.com/blog/2021/introduction-to-integration" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/interface-specification-document/s1> <http://purl.org/dc/terms/publisher> "Salesforce Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/interface-specification-document/s1> <http://purl.org/dc/terms/title> "Get Started with the Technical Project Documentation (Project Documentation for Salesforce B2C Commerce Technical Architects)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/interface-specification-document/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
