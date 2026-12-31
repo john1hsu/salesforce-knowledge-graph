@@ -45864,6 +45864,96 @@
       ]
     },
     {
+      "@id": "kt:opportunity-competitors",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Opportunity Competitors",
+      "skos:definition": "The standard Competitors related list on opportunities, backed by the OpportunityCompetitor object, which records each rival company on a deal along with its strengths and weaknesses, using names from an admin-defined competitor list or typed in by the rep.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2026-12-31",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Track Your Competitors",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.competitors.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Define Competitors",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.competitors_add.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "OpportunityCompetitor (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-opportunitycompetitor.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Competitor Tracking in Salesforce: Configure System Custom Fields",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/competitor-tracking-in-salesforce/configure-the-system",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Opportunities with Competitors Report",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/s/articleView?id=sf.reports_opps_with_competitors.htm&language=en_US&type=5",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/opportunity-competitors.md",
+      "skos:altLabel": [
+        "OpportunityCompetitor",
+        "Competitors related list",
+        "competitor tracking",
+        "track competitors",
+        "Define Competitors"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:opportunity-object"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:account-partners"
+        },
+        {
+          "@id": "kt:contact-roles"
+        },
+        {
+          "@id": "kt:reports-and-dashboards"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        },
+        {
+          "@id": "kt:validation-rules"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:sales-cloud"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:custom-fields"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ]
+    },
+    {
       "@id": "kt:opportunity-object",
       "@type": "kto:StandardObject",
       "skos:prefLabel": "Opportunity Object",
