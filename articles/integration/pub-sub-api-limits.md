@@ -11,6 +11,7 @@ summary: >-
   delivery allocations that Pub/Sub traffic draws down.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-31
 broader: [kt:pub-sub-api, kt:governor-limits]
 related: [kt:platform-event-allocations, kt:change-data-capture-allocations, kt:event-retention-and-replay, kt:managed-event-subscriptions]
 relations:

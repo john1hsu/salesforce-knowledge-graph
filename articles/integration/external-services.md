@@ -10,6 +10,7 @@ summary: >-
   strongly typed Apex classes in the ExternalService namespace.
 release: "Winter '27"
 status: current
+exam_checked: 2026-12-31
 broader: [kt:data-integration]
 related: [kt:external-services-limits, kt:flow-builder, kt:mulesoft-anypoint-platform, kt:heroku]
 relations:

@@ -10,6 +10,7 @@ summary: >-
   platform event trigger retries and middleware recovery.
 release: "Winter '27"
 status: concept
+exam_checked: 2026-12-31
 broader: [kt:integration-patterns]
 related: [kt:idempotent-integration-design, kt:event-retention-and-replay, kt:platform-events, kt:mulesoft-anypoint-platform, kt:flow-fault-handling]
 relations:
@@ -17,6 +18,7 @@ relations:
   - {predicate: implements, object: kt:event-driven-architecture}
   - {predicate: integratesWith, object: kt:platform-events}
   - {predicate: mitigates, object: kt:limit-exception}
+  - {predicate: coveredBy, object: kt:integration-architect-certification}
 sources:
   - id: s1
     title: "Retry Event Triggers with EventBus.RetryableException (Platform Events Developer Guide)"
