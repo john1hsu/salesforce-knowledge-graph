@@ -9,6 +9,7 @@ summary: >-
   package licenses, public groups and queues for every user who matches a set of criteria, either
   automatically when users are created or updated, or on demand as a bulk migration.
 release: "Winter '27"
+exam_checked: 2027-01-01
 status: current
 broader: [kt:user-management]
 related: [kt:permission-sets, kt:permission-set-groups, kt:permission-set-licenses, kt:public-groups, kt:queues]

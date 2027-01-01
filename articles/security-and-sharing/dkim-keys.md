@@ -9,6 +9,7 @@ summary: >-
   DomainKeys Identified Mail, published through two Salesforce-generated CNAME records, rotated automatically,
   and now the recommended way to satisfy Salesforce's email-sending domain verification requirement.
 release: "Winter '27"
+exam_checked: 2027-01-01
 status: current
 broader: [kt:email-administration, kt:certificate-and-key-management]
 related: [kt:organization-wide-email-addresses, kt:email-alerts, kt:send-email-action, kt:sandbox-types, kt:apex-email-services]

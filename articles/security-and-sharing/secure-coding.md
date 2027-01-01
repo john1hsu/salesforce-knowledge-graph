@@ -9,6 +9,7 @@ summary: >-
   access and resists common web attacks. Salesforce's Secure Coding Guidelines catalogue the issues it finds most
   often (injection, XSS, CSRF, broken access control, insecure secrets) and note where the platform already helps.
 release: "Winter '27"
+exam_checked: 2027-01-01
 status: concept
 broader: [kt:shared-responsibility-model, kt:salesforce-platform]
 related: [kt:apex-user-mode, kt:apex-security-with-sharing, kt:appexchange-security-review, kt:open-redirect]
@@ -16,6 +17,7 @@ relations:
   - {predicate: hasPart, object: kt:soql-injection}
   - {predicate: hasPart, object: kt:cross-site-scripting}
   - {predicate: mitigates, object: kt:data-breach-risk}
+  - {predicate: coveredBy, object: kt:platform-developer-certification}
 sources:
   - id: s1
     title: "Secure Coding Guidelines"

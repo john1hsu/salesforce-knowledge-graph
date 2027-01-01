@@ -9,6 +9,7 @@ summary: >-
   traffic between two endpoints. Salesforce services accept TLS 1.2 and 1.3 only, negotiate the strongest version and
   cipher suite the client offers, and recommend moving off RSA key exchange toward TLS 1.3.
 release: "Winter '27"
+exam_checked: 2027-01-01
 status: concept
 broader: [kt:cryptography]
 related: [kt:mutual-tls-authentication, kt:bearer-token-security, kt:login-history, kt:hyperforce, kt:certificate-and-key-management]
