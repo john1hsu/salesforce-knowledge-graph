@@ -46689,6 +46689,101 @@
       ]
     },
     {
+      "@id": "kt:partner-accounts",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Partner Account Enablement",
+      "skos:definition": "Business accounts that have been enabled as partners so that their contacts can become partner users of an Experience Cloud site; enabling one adds account-specific partner roles under the account owner's role, and disabling it permanently deletes those roles and groups.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Object Reference for the Salesforce Platform: Account",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_account.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Designate a Partner Account and User",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/create-a-partner-community/designate-a-partner-account-and-user",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Account Roles and Role Hierarchy",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/communities_share_crm_data/account_roles_hierarchy",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Create a Portal and Users",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/communities_share_crm_data/create_portal_and_users",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Partner Portal Guide (Spring '18)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/salesforce_partner_portal_guide.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/partner-accounts.md",
+      "skos:altLabel": [
+        "Partner Accounts",
+        "partner account",
+        "Enable as Partner",
+        "Enable As Partner",
+        "Disable Partner Account",
+        "IsPartner",
+        "partner account roles"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:experience-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:role-hierarchy"
+        },
+        {
+          "@id": "kt:external-account-hierarchies"
+        },
+        {
+          "@id": "kt:merge-records"
+        },
+        {
+          "@id": "kt:high-volume-experience-cloud-users"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:account-partners"
+        },
+        {
+          "@id": "kt:person-accounts"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:role-hierarchy"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:partner-community-licenses"
+        },
+        {
+          "@id": "kt:partner-relationship-management"
+        }
+      ]
+    },
+    {
       "@id": "kt:path",
       "@type": "kto:Feature",
       "skos:prefLabel": "Path",
