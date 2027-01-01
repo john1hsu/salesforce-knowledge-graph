@@ -53,6 +53,7 @@ sources:
     type: official-learning
     accessed: 2026-11-10
 created: 2026-11-10
+exam_checked: 2027-01-01
 ---
 
 # Platform as a Service

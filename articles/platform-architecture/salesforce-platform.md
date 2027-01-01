@@ -49,6 +49,7 @@ sources:
     type: news
     accessed: 2026-11-01
 created: 2026-11-01
+exam_checked: 2027-01-01
 ---
 
 # Salesforce Platform

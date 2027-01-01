@@ -17,6 +17,8 @@ relations:
   - {predicate: alternativeTo, object: kt:scratch-orgs}
   - {predicate: dependsOn, object: kt:sandbox-templates}
   - {predicate: configuredVia, object: kt:salesforce-cli}
+  - {predicate: coveredBy, object: kt:platform-app-builder-certification}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Sandboxes: Staging Environments for Customizing and Testing (Salesforce Help PDF)"
@@ -55,6 +57,7 @@ sources:
     type: official-learning
     accessed: 2026-10-31
 created: 2026-10-31
+exam_checked: 2027-01-01
 ---
 
 # Sandbox Types
