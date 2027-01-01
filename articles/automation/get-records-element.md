@@ -10,6 +10,7 @@ summary: >-
   the transaction's limits.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:flow-builder]
 related: [kt:flow-data-elements, kt:flow-loop-element, kt:record-triggered-flow, kt:autolaunched-flow, kt:flow-bulkification, kt:flow-fault-handling]
 relations:

@@ -10,6 +10,7 @@ summary: >-
   schedule-triggered interviews per 24 hours.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:governor-limits, kt:flow-builder]
 related: [kt:flow-bulkification, kt:flow-transaction-boundaries, kt:schedule-triggered-flow, kt:flow-fault-handling, kt:flow-versioning, kt:workflow-rules]
 relations:

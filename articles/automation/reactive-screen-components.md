@@ -10,6 +10,7 @@ summary: >-
   output in another component's input.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:screen-flow]
 related: [kt:data-table-screen-component, kt:flow-choice-resources, kt:repeater-screen-component, kt:action-button-screen-component, kt:screen-actions, kt:flow-versioning]
 relations:
