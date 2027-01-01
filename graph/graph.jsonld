@@ -66552,6 +66552,104 @@
       ]
     },
     {
+      "@id": "kt:post-deployment-smoke-testing",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Post-Deployment Smoke Testing",
+      "skos:definition": "A short, scripted check of the most critical functions of a Salesforce org, run right after a deployment lands in an environment (above all production), to confirm the release arrived intact and the org still works before users depend on it, and to trigger the rollback plan quickly if it does not.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Effective Strategies for Testing and Deploying Changes (Org Development Model)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/org-development-model/test-and-deploy-changes",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Operational Excellence (Well-Architected Framework)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/well-architected/guide/operational-excellence.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Learn About Performance Testing Types (Performance Testing Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/performance-testing-basics/learn-about-performance-testing-types",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Improve Release Quality with Lifecycle Center Testing",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/devops-center-tests-quick-look/improve-release-quality-with-devops-center-testing",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Smoke testing in CI/CD pipelines",
+          "dcterms:publisher": "CircleCI",
+          "schema:url": "https://circleci.com/blog/smoke-tests-in-cicd-pipelines",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Integrating Smoke Tests into your Continuous Delivery Pipeline",
+          "dcterms:publisher": "Microsoft Azure DevOps Blog",
+          "schema:url": "https://devblogs.microsoft.com/devops/integrating-smoke-tests-into-your-continuous-delivery-pipeline/",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/post-deployment-smoke-testing.md",
+      "skos:altLabel": [
+        "smoke test",
+        "smoke testing",
+        "post-deployment verification",
+        "production sanity check",
+        "deployment smoke test",
+        "post-release verification"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:rollback-plan"
+        },
+        {
+          "@id": "kt:deployment-validation-and-quick-deploy"
+        },
+        {
+          "@id": "kt:feature-flags"
+        },
+        {
+          "@id": "kt:pipeline-quality-gates"
+        },
+        {
+          "@id": "kt:hypercare"
+        },
+        {
+          "@id": "kt:devops-testing"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:pre-and-post-deployment-steps"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:user-acceptance-testing"
+        },
+        {
+          "@id": "kt:scale-test"
+        }
+      ]
+    },
+    {
       "@id": "kt:post-install-scripts",
       "@type": "kto:Feature",
       "skos:prefLabel": "Post Install Scripts",
