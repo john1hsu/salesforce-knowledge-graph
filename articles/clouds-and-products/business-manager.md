@@ -10,6 +10,7 @@ summary: >-
   Administration for organization-wide settings, sites, cartridge paths, code versions, replication and roles.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:b2c-commerce]
 related: [kt:storefront-reference-architecture, kt:composable-storefront, kt:salesforce-commerce-api, kt:page-designer, kt:b2c-commerce-architect-certification]
 relations:

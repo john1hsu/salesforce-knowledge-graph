@@ -10,6 +10,7 @@ summary: >-
   user or, for dynamic dashboards, by the viewer.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:salesforce-analytics, kt:salesforce-platform]
 related: [kt:lightning-experience, kt:lightning-usage-app, kt:experience-cloud, kt:report-types]
 relations:

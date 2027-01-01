@@ -10,6 +10,7 @@ summary: >-
   Rules Engine) or constraint models (Constraint Rules Engine) and handing the result to pricing and the quote or order.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:revenue-cloud]
 related: [kt:salesforce-pricing, kt:constraint-modeling-language, kt:business-rules-engine]
 relations:

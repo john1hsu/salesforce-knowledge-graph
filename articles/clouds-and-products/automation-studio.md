@@ -10,6 +10,7 @@ summary: >-
   immediately, from an API trigger or when a file lands in a folder.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:marketing-cloud-engagement]
 related: [kt:salesforce-marketing-solutions, kt:schedule-triggered-flow, kt:data-extensions]
 relations:
@@ -17,6 +18,7 @@ relations:
   - {predicate: integratesWith, object: kt:journey-builder}
   - {predicate: dependsOn, object: kt:contact-builder}
   - {predicate: queriedWith, object: kt:marketing-cloud-sql}
+  - {predicate: coveredBy, object: kt:marketing-cloud-engagement-consultant-certification}
 sources:
   - id: s1
     title: "Automate Marketing Cloud Engagement Tasks with Automation Studio (Automation Studio Activities)"
