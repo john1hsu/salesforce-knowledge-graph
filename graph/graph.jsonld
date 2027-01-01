@@ -36110,6 +36110,106 @@
       ]
     },
     {
+      "@id": "kt:marketing-intelligence",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Marketing Intelligence",
+      "skos:definition": "The agentic marketing analytics layer of Marketing Cloud Next, built natively on the Salesforce Platform, that ingests paid, owned and CRM data through Data 360 pipelines into a prebuilt marketing semantic model and presents performance, attribution and AI recommendations in embedded Tableau Next dashboards.",
+      "kto:domain": "data-cloud-and-ai",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Set Up Marketing Intelligence for Data-Driven Decisions (AI-Powered Analytics with Marketing Intelligence)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/ai-powered-analytics-with-marketing-intelligence/set-up-marketing-intelligence",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Connect Your Data for Powerful Marketing Insights (AI-Powered Analytics with Marketing Intelligence)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/ai-powered-analytics-with-marketing-intelligence/connect-your-data-to-marketing-intelligence",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Unlocking the Power of Marketing Intelligence (Marketing Intelligence in Marketing Cloud Next: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/marketing-intelligence-quick-look/explore-marketing-intelligence",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Marketing Intelligence Integrations",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mi-integrations.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "MC Intelligence Reports Connector",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mci-reports.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up MC Intelligence Reports for MI",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-mci-reports-for-mi.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Marketing Analytics Tools",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/marketing/analytics/intelligence/",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/data-cloud-and-ai/marketing-intelligence.md",
+      "skos:altLabel": [
+        "Marketing Intelligence in Marketing Cloud Next",
+        "Marketing Cloud Next Marketing Intelligence",
+        "MI (Marketing Cloud Next)"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:marketing-cloud-next"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:segment-intelligence"
+        },
+        {
+          "@id": "kt:campaign-influence"
+        },
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:tableau-next"
+        },
+        {
+          "@id": "kt:tableau-semantics"
+        },
+        {
+          "@id": "kt:data-streams"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-spaces"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:marketing-cloud-intelligence"
+        }
+      ]
+    },
+    {
       "@id": "kt:model-context-protocol-in-agentforce",
       "@type": "kto:Feature",
       "skos:prefLabel": "MCP for Agentforce",
