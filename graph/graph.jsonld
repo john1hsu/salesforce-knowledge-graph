@@ -93835,6 +93835,108 @@
       ]
     },
     {
+      "@id": "kt:saga-pattern",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Saga Pattern",
+      "skos:definition": "A pattern for keeping data consistent across systems without a distributed transaction: a business process runs as a sequence of local transactions, and if a later step fails, compensating transactions undo the earlier ones; on Salesforce each step is an ordinary all-or-none transaction, coordinated by platform events or by middleware.",
+      "kto:domain": "integration",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SAGAS (Technical Report TR-070-87)",
+          "dcterms:publisher": "Princeton University Department of Computer Science (Garcia-Molina and Salem)",
+          "schema:url": "https://www.cs.princeton.edu/research/techreps/598",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Pattern: Saga",
+          "dcterms:publisher": "microservices.io (Chris Richardson)",
+          "schema:url": "https://microservices.io/patterns/data/saga",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Saga distributed transactions pattern (Azure Architecture Center)",
+          "dcterms:publisher": "Microsoft",
+          "schema:url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Remote Process Invocation—Request and Reply (Integration Patterns and Practices)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integ/integ_pat_remote_process_invocation_state.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Event-Driven Architecture (Salesforce Architects Decision Guides)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/decision-guides/event-driven",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Event-Driven Software Architecture (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-intro-architecture.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/saga-pattern.md",
+      "skos:altLabel": [
+        "saga",
+        "sagas",
+        "saga distributed transactions pattern",
+        "compensating transactions pattern",
+        "long-lived transaction saga"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:transactional-outbox-pattern"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:event-ordering-and-duplicate-delivery"
+        },
+        {
+          "@id": "kt:enterprise-service-bus"
+        },
+        {
+          "@id": "kt:composite-api"
+        },
+        {
+          "@id": "kt:flow-orchestrator"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:transactional-outbox-pattern"
+        },
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:idempotent-integration-design"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:transaction-control"
+        }
+      ]
+    },
+    {
       "@id": "kt:salesforce-apis",
       "@type": "kto:Concept",
       "skos:prefLabel": "Salesforce APIs",

@@ -28236,6 +28236,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runtime-manager-agent> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/mule-runtime-engine> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runtime-manager-agent> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/runtime-manager-agent> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://purl.org/dc/terms/created> "2027-01-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2000/01/rdf-schema#label> "Saga Pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "compensating transactions pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "long-lived transaction saga" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "saga distributed transactions pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "saga" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "sagas" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-driven-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#definition> "A pattern for keeping data consistent across systems without a distributed transaction: a business process runs as a sequence of local transactions, and if a later step fails, compensating transactions undo the earlier ones; on Salesforce each step is an ordinary all-or-none transaction, coordinated by platform events or by middleware." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#prefLabel> "Saga Pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/composite-api> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/enterprise-service-bus> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-ordering-and-duplicate-delivery> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-orchestrator> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transactional-outbox-pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transaction-control> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transactional-outbox-pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/saga-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud-consultant-certification> <http://purl.org/dc/terms/created> "2026-11-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud-consultant-certification> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Certification> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/sales-cloud-consultant-certification> <http://www.w3.org/2000/01/rdf-schema#label> "Agentforce Sales Consultant Certification" .
@@ -61349,6 +61380,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runtime-manager-agent/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runtime-manager-agent/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/runtime-manager-agent/s6> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/anypoint-platform-deployment-and-management-of-apis/learn-deployment-models-for-mule-applications" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s1> <http://purl.org/dc/terms/publisher> "Princeton University Department of Computer Science (Garcia-Molina and Salem)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s1> <http://purl.org/dc/terms/title> "SAGAS (Technical Report TR-070-87)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s1> <https://schema.org/url> "https://www.cs.princeton.edu/research/techreps/598" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s2> <http://purl.org/dc/terms/publisher> "microservices.io (Chris Richardson)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s2> <http://purl.org/dc/terms/title> "Pattern: Saga" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s2> <https://schema.org/url> "https://microservices.io/patterns/data/saga" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s3> <http://purl.org/dc/terms/publisher> "Microsoft" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s3> <http://purl.org/dc/terms/title> "Saga distributed transactions pattern (Azure Architecture Center)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s3> <https://schema.org/url> "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s4> <http://purl.org/dc/terms/title> "Remote Process Invocation—Request and Reply (Integration Patterns and Practices)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integ/integ_pat_remote_process_invocation_state.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s5> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s5> <http://purl.org/dc/terms/title> "Event-Driven Architecture (Salesforce Architects Decision Guides)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s5> <https://schema.org/url> "https://architect.salesforce.com/decision-guides/event-driven" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s6> <http://purl.org/dc/terms/title> "Event-Driven Software Architecture (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/saga-pattern/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-intro-architecture.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sales-cloud-consultant-certification/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sales-cloud-consultant-certification/s1> <http://purl.org/dc/terms/title> "Certification - Salesforce Certified Agentforce Sales Consultant" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/sales-cloud-consultant-certification/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
