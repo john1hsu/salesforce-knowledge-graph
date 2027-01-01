@@ -64868,6 +64868,111 @@
       ]
     },
     {
+      "@id": "kt:nebula-logger",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Nebula Logger",
+      "skos:definition": "A free, MIT-licensed logging and observability framework built natively on Salesforce that captures log entries from Apex, Lightning components, Flow and OmniStudio, publishes them through a platform event so they survive a failed transaction, and stores them in custom objects for reporting, tagging, masking and scheduled purge.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "NebulaLogger (jongpie/NebulaLogger) README",
+          "dcterms:publisher": "GitHub",
+          "schema:url": "https://www.Github.com/jongpie/NebulaLogger",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Nebula Logger Apex documentation",
+          "dcterms:publisher": "jongpie (GitHub Pages)",
+          "schema:url": "https://jongpie.github.io/NebulaLogger/apex",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Enterprise Messaging Platform Events (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-intro-emp.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CodeLive: Log You Some Events for Great Good",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/12/codelive-log-you-some-events-for-great-good",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Decoupled Publishing and Subscription (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-considerations-decoupled-processes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Easily Debug Salesforce Using Nebula Logger",
+          "dcterms:publisher": "Salesforce Ben",
+          "schema:url": "https://www.salesforceben.com/easily-debug-salesforce-using-nebula-logger/",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/nebula-logger.md",
+      "skos:altLabel": [
+        "NebulaLogger",
+        "jongpie/NebulaLogger",
+        "Nebula Logger for Salesforce"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:observability"
+        },
+        {
+          "@id": "kt:application-lifecycle-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:logging-strategy"
+        },
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        },
+        {
+          "@id": "kt:flow-logging"
+        },
+        {
+          "@id": "kt:custom-settings"
+        },
+        {
+          "@id": "kt:custom-metadata-types"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:unlocked-packages"
+        }
+      ],
+      "kto:implements": [
+        {
+          "@id": "kt:logging-strategy"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:apex"
+        },
+        {
+          "@id": "kt:omnistudio"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        }
+      ]
+    },
+    {
       "@id": "kt:org-browser",
       "@type": "kto:Feature",
       "skos:prefLabel": "Org Browser",
