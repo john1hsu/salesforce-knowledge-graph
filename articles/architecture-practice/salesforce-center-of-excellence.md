@@ -15,6 +15,7 @@ related: [kt:architecture-decision-records, kt:application-lifecycle-management,
 relations:
   - {predicate: mitigates, object: kt:technical-debt-in-salesforce}
   - {predicate: dependsOn, object: kt:salesforce-architect}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Learn About Salesforce Governance and Why It Matters (Salesforce Governance with a Center of Excellence)"
@@ -41,6 +42,7 @@ sources:
     type: official-blog
     accessed: 2026-11-09
 created: 2026-11-09
+exam_checked: 2027-01-01
 ---
 
 # Salesforce Center of Excellence

@@ -47,6 +47,7 @@ sources:
     type: official-learning
     accessed: 2026-10-30
 created: 2026-10-30
+exam_checked: 2027-01-01
 ---
 
 # Salesforce Well-Architected Framework

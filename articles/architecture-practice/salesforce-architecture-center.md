@@ -55,6 +55,7 @@ sources:
     type: official-blog
     accessed: 2026-11-04
 created: 2026-11-04
+exam_checked: 2027-01-01
 ---
 
 # Salesforce Architecture Center

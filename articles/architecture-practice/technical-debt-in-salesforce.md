@@ -43,6 +43,7 @@ sources:
     type: official-learning
     accessed: 2026-11-02
 created: 2026-11-02
+exam_checked: 2027-01-01
 ---
 
 # Technical Debt in Salesforce
