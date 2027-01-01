@@ -10,7 +10,6 @@ summary: >-
   model, and no longer enhanced.
 release: "Winter '27"
 status: deprecated
-exam_checked: 2026-12-31
 broader: [kt:integration-security]
 related: [kt:apex-callouts, kt:remote-site-settings]
 relations:

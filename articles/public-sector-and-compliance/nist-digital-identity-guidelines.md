@@ -9,7 +9,6 @@ summary: >-
   federation, which defines identity, authentication and federation assurance levels (IAL, AAL, FAL); Revision 4
   (July 2025) is the benchmark Salesforce architects map MFA, session and SSO designs against.
 release: "Winter '27"
-exam_checked: 2026-12-29
 status: concept
 broader: [kt:security-compliance-frameworks]
 related: [kt:multi-factor-authentication, kt:session-security-levels, kt:single-sign-on-saml, kt:fedramp]

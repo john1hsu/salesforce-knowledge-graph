@@ -10,7 +10,6 @@ summary: >-
   to model hierarchies and peer links among records of one type outside the User object.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-29
 broader: [kt:object-relationships]
 related: [kt:lookup-vs-master-detail, kt:lookup-filters, kt:junction-object, kt:account-hierarchy]
 relations:

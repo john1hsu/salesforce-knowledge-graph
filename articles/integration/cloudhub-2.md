@@ -9,7 +9,6 @@ summary: >-
   isolated replicas in shared spaces or in private spaces with their own network, firewall rules and TLS contexts.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-30
 broader: [kt:mulesoft-anypoint-platform]
 related: [kt:anypoint-runtime-manager, kt:runtime-fabric, kt:anypoint-monitoring, kt:mule-runtime-engine]
 relations:

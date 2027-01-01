@@ -55,7 +55,6 @@ sources:
     type: news
     accessed: 2026-11-06
 created: 2026-11-06
-exam_checked: 2026-12-26
 ---
 
 # Salesforce, Inc.

@@ -9,7 +9,6 @@ summary: >-
   see their open work items on a record page and complete them by running the step's screen flow.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-31
 broader: [kt:flow-orchestrator]
 related: [kt:approval-processes, kt:queues, kt:omni-channel, kt:experience-builder]
 relations:

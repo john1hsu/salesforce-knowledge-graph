@@ -37,7 +37,6 @@ sources:
     type: official-docs
     accessed: 2026-11-07
 created: 2026-11-07
-exam_checked: 2026-12-24
 ---
 
 # Future Methods

@@ -9,7 +9,6 @@ summary: >-
   security, availability, processing integrity, confidentiality or privacy; Salesforce publishes SOC 2 reports per
   service and infrastructure, covering security, availability and confidentiality, behind a login on its compliance site.
 release: "Winter '27"
-exam_checked: 2026-12-31
 status: concept
 broader: [kt:security-compliance-frameworks]
 related: [kt:hyperforce, kt:nist-sp-800-53, kt:fedramp, kt:marketing-cloud-engagement, kt:data-residency]

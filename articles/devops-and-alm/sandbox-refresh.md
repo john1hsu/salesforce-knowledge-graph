@@ -40,7 +40,6 @@ sources:
     type: official-docs
     accessed: 2026-12-11
 created: 2026-12-11
-exam_checked: 2026-12-25
 ---
 
 # Sandbox Refresh

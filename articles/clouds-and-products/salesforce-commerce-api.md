@@ -10,7 +10,6 @@ summary: >-
   older session-based OCAPI.
 release: "Winter '27"
 status: current
-exam_checked: 2027-01-01
 broader: [kt:b2c-commerce, kt:salesforce-apis]
 related: [kt:composable-storefront, kt:storefront-reference-architecture, kt:oauth-2-0, kt:omnichannel-inventory]
 relations:

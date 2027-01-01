@@ -9,7 +9,6 @@ summary: >-
   and their channel addresses under one contact key, and links data extensions into attribute groups and
   populations that Journey Builder and the messaging channels use.
 release: "Winter '27"
-exam_checked: 2026-12-31
 status: current
 broader: [kt:marketing-cloud-engagement]
 related: [kt:journey-builder, kt:automation-studio, kt:marketing-cloud-connect]

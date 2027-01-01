@@ -10,7 +10,6 @@ summary: >-
   design, test and monitor against them within platform limits.
 release: "Winter '27"
 status: concept
-exam_checked: 2026-12-30
 broader: [kt:requirements-engineering]
 related: [kt:well-architected-framework, kt:solution-design-tradeoffs, kt:architecture-decision-records, kt:scale-test, kt:testing-strategy]
 relations:

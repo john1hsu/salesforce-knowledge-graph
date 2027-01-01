@@ -9,7 +9,6 @@ summary: >-
   letting an attacker act with the viewing user's session. On Salesforce it arises mainly from unescaped Visualforce
   output and formulas and from manual DOM manipulation in Lightning components.
 release: "Winter '27"
-exam_checked: 2027-01-01
 status: concept
 broader: [kt:secure-coding]
 related: [kt:visualforce, kt:lightning-web-components, kt:lightning-web-security, kt:content-security-policy, kt:soql-injection, kt:static-resources]

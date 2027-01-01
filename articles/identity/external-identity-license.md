@@ -9,7 +9,6 @@ summary: >-
   users a login identity (self-registration, sign-in, profile management and single sign-on to web and mobile apps)
   with only narrow CRM data access; it underpins Salesforce Customer Identity and can be upgraded to a Community license.
 release: "Winter '27"
-exam_checked: 2026-12-28
 status: current
 broader: [kt:salesforce-identity, kt:user-licenses]
 related: [kt:experience-cloud-identity, kt:headless-identity, kt:permission-set-licenses, kt:profiles, kt:experience-cloud]

@@ -10,7 +10,6 @@ summary: >-
   Classic Dispatch Console alongside the newer Scheduling Console.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-30
 broader: [kt:field-service]
 related: [kt:service-appointments, kt:field-service-scheduling-policies, kt:scheduling-console, kt:field-sets, kt:custom-permissions]
 relations:

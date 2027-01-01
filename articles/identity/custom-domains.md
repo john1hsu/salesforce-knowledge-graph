@@ -9,7 +9,6 @@ summary: >-
   custom URL records, to Experience Cloud sites and Salesforce Sites so external users reach them on a branded address
   instead of a Salesforce-managed host.
 release: "Winter '27"
-exam_checked: 2026-12-28
 status: current
 broader: [kt:experience-cloud]
 related: [kt:my-domain, kt:salesforce-edge-network, kt:experience-builder, kt:experience-cloud-identity, kt:hyperforce]

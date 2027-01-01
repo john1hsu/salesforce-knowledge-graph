@@ -55,7 +55,6 @@ sources:
     type: official-docs
     accessed: 2026-11-11
 created: 2026-11-11
-exam_checked: 2026-12-26
 ---
 
 # Connect REST API

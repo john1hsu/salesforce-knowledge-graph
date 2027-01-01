@@ -10,7 +10,6 @@ summary: >-
   and saved in bulk.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-31
 broader: [kt:screen-flow]
 related: [kt:data-table-screen-component, kt:get-records-element, kt:flow-assignment-element, kt:collection-filter-and-sort, kt:flow-data-elements]
 relations:

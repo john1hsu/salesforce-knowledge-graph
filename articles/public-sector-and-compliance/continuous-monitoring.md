@@ -9,7 +9,6 @@ summary: >-
   a system is authorized, defined by NIST SP 800-137 and operationalized by FedRAMP; it is what keeps an Authority to
   Operate for a Salesforce government cloud deployment valid over time.
 release: "Winter '27"
-exam_checked: 2026-12-29
 status: concept
 broader: [kt:nist-risk-management-framework, kt:security-compliance-frameworks]
 related: [kt:fisma, kt:fedramp, kt:event-monitoring, kt:security-center]

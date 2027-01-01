@@ -55,7 +55,6 @@ sources:
     type: news
     accessed: 2026-11-14
 created: 2026-11-14
-exam_checked: 2026-12-26
 ---
 
 # AgentExchange

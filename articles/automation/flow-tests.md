@@ -9,7 +9,6 @@ summary: >-
   assertions about its path and results, stored as FlowTest metadata and runnable from the UI or the Salesforce CLI.
 release: "Winter '27"
 status: current
-exam_checked: 2027-01-01
 broader: [kt:flow-builder, kt:testing-strategy]
 related: [kt:record-triggered-flow, kt:autolaunched-flow, kt:apex-testing, kt:process-automation-settings, kt:flow-fault-handling]
 relations:

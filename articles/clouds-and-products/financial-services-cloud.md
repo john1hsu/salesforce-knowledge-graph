@@ -9,7 +9,6 @@ summary: >-
   Services, which adds financial-account, household, onboarding/KYC and compliance data models and tools on top of
   Sales Cloud and Service Cloud.
 release: "Winter '27"
-exam_checked: 2026-12-31
 status: current
 broader: [kt:salesforce-industries]
 related: [kt:sales-cloud, kt:service-cloud, kt:omnistudio, kt:experience-cloud, kt:health-cloud]

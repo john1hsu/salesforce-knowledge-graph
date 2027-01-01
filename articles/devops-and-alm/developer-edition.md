@@ -9,7 +9,6 @@ summary: >-
   expire while it is used, ships with Agentforce and Data 360, can host a Dev Hub with small allocations, but holds no
   production metadata or data and has tight storage limits.
 release: "Winter '27"
-exam_checked: 2026-12-28
 status: current
 broader: [kt:environment-strategy]
 related: [kt:trailhead, kt:agentforce-vibes-ide, kt:salesforce-hosted-mcp-servers, kt:partner-business-org]

@@ -9,7 +9,6 @@ summary: >-
   JSON Web Signature or JSON Web Encryption; Salesforce uses JWTs as bearer assertions in the JWT bearer flow, as
   OpenID Connect ID tokens, and optionally as self-contained RS256-signed access tokens.
 release: "Winter '27"
-exam_checked: 2026-12-29
 status: concept
 broader: [kt:integration-security]
 related: [kt:oauth-2-0, kt:salesforce-identity, kt:certificate-and-key-management, kt:external-client-apps, kt:json-web-encryption]

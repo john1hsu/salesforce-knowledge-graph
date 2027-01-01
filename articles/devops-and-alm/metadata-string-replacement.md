@@ -9,7 +9,6 @@ summary: >-
   contents just before a deployment or package version build, without changing the files in the project.
 release: "Winter '27"
 status: current
-exam_checked: 2027-01-01
 broader: [kt:salesforce-dx]
 related: [kt:continuous-integration-for-salesforce, kt:forceignore-file, kt:named-credentials, kt:agentforce-dx]
 relations:

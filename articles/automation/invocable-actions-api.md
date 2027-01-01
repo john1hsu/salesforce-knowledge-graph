@@ -9,7 +9,6 @@ summary: >-
   invocable actions, such as autolaunched flows, invocable Apex methods, quick actions, email alerts and Chatter
   posts, through one common endpoint and a shared JSON "inputs" request format.
 release: "Winter '27"
-exam_checked: 2026-12-29
 status: current
 broader: [kt:rest-api, kt:process-automation]
 related: [kt:autolaunched-flow, kt:subflows, kt:apex, kt:bulkification, kt:prompt-builder, kt:agent-actions, kt:invocable-apex-actions]

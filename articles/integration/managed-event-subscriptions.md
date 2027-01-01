@@ -10,7 +10,6 @@ summary: >-
   processed event without keeping its own replay store.
 release: "Winter '27"
 status: beta
-exam_checked: 2026-12-30
 broader: [kt:pub-sub-api]
 related: [kt:platform-events, kt:change-data-capture, kt:event-driven-architecture, kt:platform-event-channel-member]
 relations:

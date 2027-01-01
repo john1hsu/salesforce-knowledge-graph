@@ -10,7 +10,6 @@ summary: >-
   permission set licenses can raise it, but profiles and permission sets can never exceed it.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-30
 broader: [kt:salesforce-licensing]
 related: [kt:permission-set-licenses, kt:profiles, kt:permission-sets, kt:external-identity-license, kt:customer-community-licenses, kt:integration-security, kt:experience-cloud]
 relations:

@@ -42,7 +42,6 @@ sources:
     type: official-blog
     accessed: 2026-11-03
 created: 2026-11-03
-exam_checked: 2026-12-21
 ---
 
 # Workflow Rules

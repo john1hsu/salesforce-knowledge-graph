@@ -10,7 +10,6 @@ summary: >-
   Browser SSO and Single Logout profiles underpin Salesforce's SAML single sign-on as both service provider and
   identity provider.
 release: "Winter '27"
-exam_checked: 2026-12-28
 status: concept
 broader: [kt:integration-security]
 related: [kt:salesforce-identity, kt:my-domain, kt:multi-factor-authentication, kt:just-in-time-provisioning]

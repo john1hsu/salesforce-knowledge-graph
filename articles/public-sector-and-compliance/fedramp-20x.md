@@ -9,7 +9,6 @@ summary: >-
   document-heavy control narratives with machine-readable Key Security Indicators validated continuously; it runs
   alongside the legacy Rev5 path and opened Classes A-C under the Consolidated Rules for 2026.
 release: "Winter '27"
-exam_checked: 2026-12-31
 status: concept
 broader: [kt:fedramp]
 related: [kt:govramp, kt:soc-2, kt:authority-to-operate]

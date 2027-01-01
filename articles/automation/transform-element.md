@@ -10,7 +10,6 @@ summary: >-
   collections on a shared key, often replacing Loop and Assignment patterns.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-31
 broader: [kt:flow-builder]
 related: [kt:flow-bulkification, kt:screen-flow, kt:flow-http-callout, kt:autolaunched-flow, kt:data-transforms]
 relations:

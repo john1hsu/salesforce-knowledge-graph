@@ -9,7 +9,6 @@ summary: >-
   certificates and key pairs it uses to sign SAML and JWT assertions, present a client certificate on mutual-TLS
   callouts, and trust inbound mutual-authentication clients.
 release: "Winter '27"
-exam_checked: 2026-12-28
 status: current
 broader: [kt:salesforce-identity]
 related: [kt:custom-domains, kt:mutual-tls-authentication, kt:salesforce-as-identity-provider, kt:mulesoft-anypoint-platform]

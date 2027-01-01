@@ -9,7 +9,6 @@ summary: >-
   system operate and to accept its residual risk; for a Salesforce government org it is the agency's own sign-off,
   usually issued by reusing the provider's FedRAMP security package.
 release: "Winter '27"
-exam_checked: 2026-12-31
 status: concept
 broader: [kt:security-compliance-frameworks, kt:nist-risk-management-framework]
 related: [kt:fisma, kt:government-cloud-plus, kt:fedramp-high, kt:public-sector-solutions]

@@ -9,7 +9,6 @@ summary: >-
   Delete operations run as shared SOQL queries and DML statements, and the matching design rule of keeping data
   elements out of loops so a flow stays within per-transaction governor limits.
 release: "Winter '27"
-exam_checked: 2026-12-29
 status: current
 broader: [kt:bulkification, kt:flow-builder]
 related: [kt:record-triggered-flow, kt:flow-transaction-boundaries, kt:flow-fault-handling, kt:code-analyzer, kt:apex-triggers]

@@ -57,7 +57,6 @@ sources:
     type: community
     accessed: 2026-11-07
 created: 2026-11-07
-exam_checked: 2026-12-25
 ---
 
 # Transaction Security Policies

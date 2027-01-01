@@ -9,7 +9,6 @@ summary: >-
   FedRAMP Moderate agency ATO and now sold as Government Cloud Plus, Plus - Defense and Plus - Premium editions on
   AWS GovCloud (US).
 release: "Winter '27"
-exam_checked: 2026-12-29
 status: current
 broader: [kt:salesforce-platform]
 related: [kt:public-sector-solutions, kt:il4-and-il5, kt:salesforce-shield, kt:data-residency, kt:multitenancy]

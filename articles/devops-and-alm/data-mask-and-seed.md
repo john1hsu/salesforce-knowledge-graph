@@ -9,7 +9,6 @@ summary: >-
   data while masking sensitive fields; it combines the original Data Mask with seeding capabilities from Own Accelerate.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-30
 broader: [kt:environment-strategy, kt:data-governance]
 related: [kt:sandbox-types, kt:test-data-factory, kt:scratch-orgs, kt:testing-strategy, kt:backup-and-recover]
 relations:

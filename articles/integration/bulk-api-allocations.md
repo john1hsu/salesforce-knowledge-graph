@@ -9,7 +9,6 @@ summary: >-
   24 hours, a separate daily allowance of Bulk API 2.0 query jobs and result storage, and size, lifespan, retry and
   CPU limits on individual jobs and batches.
 release: "Winter '27"
-exam_checked: 2026-12-28
 status: current
 broader: [kt:governor-limits]
 related: [kt:bulk-api-1, kt:bulk-api-2, kt:large-data-volumes, kt:data-migration-strategy, kt:data-loader]

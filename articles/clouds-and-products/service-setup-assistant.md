@@ -9,7 +9,6 @@ summary: >-
   profiles, queues, Email-to-Case, routing and sample data; it isn't offered in orgs created in Spring '26 or later,
   which use Salesforce Go instead.
 release: "Winter '27"
-exam_checked: 2026-12-31
 status: current
 broader: [kt:service-cloud]
 related: [kt:lightning-service-console, kt:macros]

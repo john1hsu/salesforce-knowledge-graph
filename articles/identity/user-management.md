@@ -9,7 +9,6 @@ summary: >-
   license, profile and optional role, resetting passwords and unlocking accounts, freezing logins, and
   deactivating users (who can't be deleted) so their licenses are released.
 release: "Winter '27"
-exam_checked: 2026-12-29
 status: current
 broader: [kt:salesforce-identity]
 related: [kt:profiles, kt:permission-sets, kt:password-policies, kt:just-in-time-provisioning, kt:hierarchical-relationships]

@@ -10,7 +10,6 @@ summary: >-
   synchronized into Marketing Cloud data extensions, and email tracking and Journey Builder activity flow back to CRM.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-31
 broader: [kt:data-integration]
 related: [kt:heroku-connect, kt:marketing-cloud-account-engagement, kt:salesforce-marketing-solutions]
 relations:

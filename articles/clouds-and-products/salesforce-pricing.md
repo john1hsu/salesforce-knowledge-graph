@@ -9,7 +9,6 @@ summary: >-
   procedures of pricing elements over a context definition, with price adjustment methods, decision-table lookups
   and a price waterfall that explains each step.
 release: "Winter '27"
-exam_checked: 2026-12-30
 status: current
 broader: [kt:revenue-cloud]
 related: [kt:product-configurator, kt:sales-cloud]

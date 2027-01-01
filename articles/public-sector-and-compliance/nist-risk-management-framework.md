@@ -9,7 +9,6 @@ summary: >-
   Rev. 2 that US federal agencies use to manage security and privacy risk across a system's life cycle; FedRAMP applies
   it to cloud services, and agency authorizations of Salesforce Government Cloud Plus follow it.
 release: "Winter '27"
-exam_checked: 2026-12-31
 status: concept
 broader: [kt:security-compliance-frameworks]
 related: [kt:fedramp, kt:government-cloud-plus, kt:shared-responsibility-model, kt:fips-200]

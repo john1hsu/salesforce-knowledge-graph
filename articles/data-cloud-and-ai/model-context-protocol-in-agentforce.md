@@ -55,7 +55,6 @@ sources:
     url: https://modelcontextprotocol.io/specification/2025-11-25/architecture
     type: standards-body
     accessed: 2026-11-12
-exam_checked: 2026-12-27
 created: 2026-11-12
 ---
 

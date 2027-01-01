@@ -9,7 +9,6 @@ summary: >-
   CRM Analytics, the Tableau family (including the Data 360-based Tableau Next) and Tableau Semantics. Choosing
   among these layers is a recurring architecture decision about data scope, licensing and where insights surface.
 release: "Winter '27"
-exam_checked: 2026-12-30
 status: concept
 broader: [kt:salesforce-platform]
 related: [kt:data-cloud, kt:calculated-insights, kt:agentforce, kt:salesforce-sharing-model]

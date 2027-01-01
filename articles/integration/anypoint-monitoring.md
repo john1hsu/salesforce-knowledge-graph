@@ -9,7 +9,6 @@ summary: >-
   applications, APIs and agentic assets across CloudHub, CloudHub 2.0, Runtime Fabric and hybrid deployments, with
   features gated by subscription tier and control plane.
 release: "Winter '27"
-exam_checked: 2026-12-28
 status: current
 broader: [kt:mulesoft-anypoint-platform]
 related: [kt:anypoint-runtime-manager, kt:api-visualizer, kt:cloudhub-2, kt:runtime-fabric, kt:api-led-connectivity]

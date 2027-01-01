@@ -56,7 +56,6 @@ sources:
     type: standards-body
     accessed: 2026-12-24
 created: 2026-12-24
-exam_checked: 2026-12-24
 ---
 
 # API Throttling and Rate Limiting

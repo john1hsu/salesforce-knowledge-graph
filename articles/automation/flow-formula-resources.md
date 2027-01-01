@@ -9,7 +9,6 @@ summary: >-
   references it, used in assignments, decisions and entry conditions.
 release: "Winter '27"
 status: current
-exam_checked: 2027-01-01
 broader: [kt:flow-builder]
 related: [kt:record-triggered-flow, kt:workflow-rules, kt:custom-labels, kt:flow-variables]
 relations:

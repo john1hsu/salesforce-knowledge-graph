@@ -9,7 +9,6 @@ summary: >-
   pass/fail work rules filter out ineligible mobile workers, and weighted service objectives rank the remaining
   candidates and time slots.
 release: "Winter '27"
-exam_checked: 2026-12-31
 status: current
 broader: [kt:field-service]
 related: [kt:dispatcher-console, kt:service-appointments, kt:scheduling-console, kt:enhanced-scheduling-and-optimization, kt:public-sector-solutions, kt:batch-apex]

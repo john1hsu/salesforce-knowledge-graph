@@ -9,7 +9,6 @@ summary: >-
   job and then splits its data into batches of CSV, XML or JSON that it submits, monitors and collects results for
   itself, with options such as serial concurrency mode and PK chunking that Bulk API 2.0 does not expose.
 release: "Winter '27"
-exam_checked: 2026-12-28
 status: current
 broader: [kt:salesforce-apis, kt:data-integration]
 related: [kt:large-data-volumes, kt:record-locking, kt:external-id-fields, kt:data-loader, kt:soql]

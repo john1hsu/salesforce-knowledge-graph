@@ -49,7 +49,6 @@ sources:
     type: official-blog
     accessed: 2026-12-08
 created: 2026-12-08
-exam_checked: 2026-12-25
 ---
 
 # Flow Builder Free-Form Canvas

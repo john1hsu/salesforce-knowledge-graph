@@ -10,7 +10,6 @@ summary: >-
   automation) and give a decision framework, recommendations and anti-patterns; first published in June 2020.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-30
 broader: [kt:solution-design-tradeoffs]
 related: [kt:record-triggered-flow, kt:apex-triggers, kt:asynchronous-apex, kt:event-driven-architecture, kt:data-integration, kt:screen-flow]
 relations:

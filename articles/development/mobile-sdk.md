@@ -10,7 +10,6 @@ summary: >-
   database synchronised through Mobile Sync.
 release: "Winter '27"
 status: current
-exam_checked: 2026-12-29
 broader: [kt:salesforce-platform]
 related: [kt:salesforce-mobile-app, kt:mobile-app-security-policies, kt:experience-cloud, kt:lightning-web-components, kt:smartstore, kt:mobile-sync]
 relations:
