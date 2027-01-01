@@ -10,7 +10,7 @@ summary: >-
 release: "Winter '27"
 status: concept
 broader: [kt:solution-design-tradeoffs]
-related: [kt:environment-strategy, kt:data-residency, kt:data-cloud, kt:single-sign-on-saml]
+related: [kt:environment-strategy, kt:data-residency, kt:data-cloud, kt:single-sign-on-saml, kt:org-consolidation]
 relations:
   - {predicate: dependsOn, object: kt:integration-patterns}
   - {predicate: mitigates, object: kt:data-skew}
