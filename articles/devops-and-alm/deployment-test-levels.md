@@ -9,6 +9,7 @@ summary: >-
   RunLocalTests, RunAllTestsInOrg or the beta RunRelevantTests, each with its own defaults and code coverage rules.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:metadata-api, kt:apex-testing]
 related: [kt:deployment-validation-and-quick-deploy, kt:continuous-integration-for-salesforce, kt:testing-strategy, kt:apex-test-suites]
 relations:
@@ -16,6 +17,7 @@ relations:
   - {predicate: configuredVia, object: kt:salesforce-cli}
   - {predicate: consumedBy, object: kt:continuous-integration-for-salesforce}
   - {predicate: dependsOn, object: kt:apex-testing}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Running Tests in a Deployment"

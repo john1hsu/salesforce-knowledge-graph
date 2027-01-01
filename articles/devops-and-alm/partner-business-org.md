@@ -10,6 +10,7 @@ summary: >-
   License Management App, Channel Order App and Checkout Management App; Salesforce recommends it as the partner's Dev Hub.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:agentexchange, kt:environment-strategy]
 related: [kt:dev-hub, kt:scratch-orgs, kt:second-generation-managed-packages]
 relations:

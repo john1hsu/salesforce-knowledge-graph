@@ -10,6 +10,7 @@ summary: >-
   status of those licenses in subscriber orgs.
 release: "Winter '27"
 status: current
+exam_checked: 2027-01-01
 broader: [kt:agentexchange, kt:application-lifecycle-management]
 related: [kt:agentexchange-app-analytics, kt:first-generation-managed-packages, kt:second-generation-managed-packages, kt:push-upgrades, kt:feature-management-app]
 relations:

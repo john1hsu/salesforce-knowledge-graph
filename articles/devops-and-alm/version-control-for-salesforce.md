@@ -9,12 +9,14 @@ summary: >-
   such as GitHub, so that the repository rather than any org becomes the shared source of truth for team development.
 release: "Winter '27"
 status: concept
+exam_checked: 2027-01-01
 broader: [kt:application-lifecycle-management]
 related: [kt:branching-strategy, kt:source-tracking, kt:salesforce-dx]
 relations:
   - {predicate: enables, object: kt:continuous-integration-for-salesforce}
   - {predicate: integratesWith, object: kt:devops-center}
   - {predicate: contrastsWith, object: kt:change-sets}
+  - {predicate: coveredBy, object: kt:development-lifecycle-and-deployment-architect-certification}
 sources:
   - id: s1
     title: "Learn Why Version Control Is Important for Team-Based Development (Git and GitHub Basics)"
