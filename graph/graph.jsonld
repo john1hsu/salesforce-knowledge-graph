@@ -96328,6 +96328,105 @@
       ]
     },
     {
+      "@id": "kt:transactional-outbox-pattern",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Transactional Outbox Pattern",
+      "skos:definition": "An integration pattern that avoids the dual-write problem by saving an outgoing message in the same database transaction as the business change and letting a separate relay publish it; on Salesforce, Publish After Commit platform events give part of this guarantee, and a custom outbox object covers the rest.",
+      "kto:domain": "integration",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Pattern: Transactional outbox",
+          "dcterms:publisher": "microservices.io (Chris Richardson)",
+          "schema:url": "https://microservices.io/patterns/data/transactional-outbox",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Transactional outbox pattern (AWS Prescriptive Guidance)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Enterprise Messaging Platform Events (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-intro-emp.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Decoupled Publishing and Subscription (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-considerations-decoupled-processes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get the Result of Asynchronous Platform Event Publishing with Apex Publish Callbacks",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_publish_callbacks.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Event-Driven Architecture (Salesforce Architects Decision Guides)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/decision-guides/event-driven",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/integration/transactional-outbox-pattern.md",
+      "skos:altLabel": [
+        "transactional outbox",
+        "outbox pattern",
+        "outbox table",
+        "application events pattern"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        },
+        {
+          "@id": "kt:event-ordering-and-duplicate-delivery"
+        },
+        {
+          "@id": "kt:saga-pattern"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:idempotent-integration-design"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        },
+        {
+          "@id": "kt:saga-pattern"
+        }
+      ]
+    },
+    {
       "@id": "kt:ui-update-based-on-data-changes",
       "@type": "kto:Pattern",
       "skos:prefLabel": "UI Update Based on Data Changes",
