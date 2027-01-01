@@ -291,6 +291,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/activity-data-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/activity-data-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/activity-data-model> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://purl.org/dc/terms/created> "2027-01-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2000/01/rdf-schema#label> "Address Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Address sObject" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Address standard object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Schema.Address" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#altLabel> "location address record" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#definition> "The Address standard object stores a mailing, shipping, billing or home address as its own record, tied by a lookup to a parent Location; it is available when Field Service or another location-based feature is on, and is different from the address compound fields on Account, Contact, Lead and other objects." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#prefLabel> "Address Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/custom-address-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/geolocation-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/state-and-country-territory-picklists> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/work-orders> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/compound-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-actions> <http://purl.org/dc/terms/created> "2026-11-05" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-actions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/agent-actions> <http://www.w3.org/2000/01/rdf-schema#label> "Agent Actions" .
@@ -33719,6 +33745,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/activity-data-model/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/activity-data-model/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/activity-data-model/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.change_data_capture.meta/change_data_capture/cdc_standard_objects_task_event_shared.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s1> <http://purl.org/dc/terms/title> "Address (Field Service Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_address.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s2> <http://purl.org/dc/terms/title> "Location (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_location.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s3> <http://purl.org/dc/terms/title> "Address Compound Fields" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/guide/compound-fields-address.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s4> <http://purl.org/dc/terms/title> "Address Class (Apex Reference Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_system_Address.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s5> <http://purl.org/dc/terms/title> "ContactPointAddress (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/address-object/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contactpointaddress.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agent-actions/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agent-actions/s1> <http://purl.org/dc/terms/title> "Customize Your Agents (Agent Customization: Quick Look)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/agent-actions/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

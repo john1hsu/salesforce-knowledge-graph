@@ -40124,6 +40124,92 @@
       ]
     },
     {
+      "@id": "kt:address-object",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Address Object",
+      "skos:definition": "The Address standard object stores a mailing, shipping, billing or home address as its own record, tied by a lookup to a parent Location; it is available when Field Service or another location-based feature is on, and is different from the address compound fields on Account, Contact, Lead and other objects.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Address (Field Service Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_address.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Location (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_location.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Address Compound Fields",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/guide/compound-fields-address.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Address Class (Apex Reference Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_class_system_Address.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContactPointAddress (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contactpointaddress.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/address-object.md",
+      "skos:altLabel": [
+        "Address standard object",
+        "Schema.Address",
+        "Address sObject",
+        "location address record"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:custom-address-fields"
+        },
+        {
+          "@id": "kt:geolocation-fields"
+        },
+        {
+          "@id": "kt:state-and-country-territory-picklists"
+        },
+        {
+          "@id": "kt:work-orders"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:location-object"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:field-service"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:compound-fields"
+        },
+        {
+          "@id": "kt:contact-point-address"
+        }
+      ]
+    },
+    {
       "@id": "kt:asset-hierarchy",
       "@type": "kto:Feature",
       "skos:prefLabel": "Asset Hierarchy",
