@@ -27469,6 +27469,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/relational-database> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://purl.org/dc/terms/created> "2027-01-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2000/01/rdf-schema#label> "Release Branches" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#altLabel> "branch for release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#altLabel> "cutting a release branch" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#altLabel> "release branch" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#altLabel> "release/ branch" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/branching-strategy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#definition> "A Git branch that collects the changes for one planned release so they can be stabilized, validated and promoted through test orgs to production while other work continues elsewhere. It is used in Gitflow, in CumulusCI Flow for large package releases and in tools such as Gearset Pipelines, and it is not needed when teams release many times a day." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#prefLabel> "Release Branches" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/back-promotion> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-validation-and-quick-deploy> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/metadata-merge-conflicts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/semantic-versioning> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/trunk-based-development> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/version-control-for-salesforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/gitflow> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/release-branches> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> <http://purl.org/dc/terms/created> "2026-11-14" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> <http://www.w3.org/2000/01/rdf-schema#label> "Release Management" .
@@ -60786,6 +60812,26 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/relational-database/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-concepts-multitenancy-and-metadata.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s1> <http://purl.org/dc/terms/publisher> "Salesforce.org" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s1> <http://purl.org/dc/terms/title> "CumulusCI Flow (CumulusCI documentation)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s1> <https://schema.org/url> "https://cumulusci.readthedocs.io/en/stable/cumulusci-flow.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s2> <http://purl.org/dc/terms/publisher> "DORA" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s2> <http://purl.org/dc/terms/title> "Capabilities: Trunk-based development" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s2> <https://schema.org/url> "https://dora.dev/capabilities/trunk-based-development/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s3> <http://purl.org/dc/terms/publisher> "Amazon Web Services" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s3> <http://purl.org/dc/terms/title> "Branches in a Gitflow strategy (Choosing a Git branching approach)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s3> <https://schema.org/url> "https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-git-branch-approach/branches-in-a-gitflow-strategy.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s4> <http://purl.org/dc/terms/publisher> "Gearset" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s4> <http://purl.org/dc/terms/title> "Releases in the Pipelines (expanded branching model)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-branches/s4> <https://schema.org/url> "https://docs.gearset.com/en/articles/6963012-releases-in-pipelines" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-management/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-management/s1> <http://purl.org/dc/terms/title> "Org Development Model: Plan for Changes to Your Org" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/release-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

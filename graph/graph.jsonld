@@ -68075,6 +68075,89 @@
       ]
     },
     {
+      "@id": "kt:release-branches",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Release Branches",
+      "skos:definition": "A Git branch that collects the changes for one planned release so they can be stabilized, validated and promoted through test orgs to production while other work continues elsewhere. It is used in Gitflow, in CumulusCI Flow for large package releases and in tools such as Gearset Pipelines, and it is not needed when teams release many times a day.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "CumulusCI Flow (CumulusCI documentation)",
+          "dcterms:publisher": "Salesforce.org",
+          "schema:url": "https://cumulusci.readthedocs.io/en/stable/cumulusci-flow.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Capabilities: Trunk-based development",
+          "dcterms:publisher": "DORA",
+          "schema:url": "https://dora.dev/capabilities/trunk-based-development/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Branches in a Gitflow strategy (Choosing a Git branching approach)",
+          "dcterms:publisher": "Amazon Web Services",
+          "schema:url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-git-branch-approach/branches-in-a-gitflow-strategy.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Releases in the Pipelines (expanded branching model)",
+          "dcterms:publisher": "Gearset",
+          "schema:url": "https://docs.gearset.com/en/articles/6963012-releases-in-pipelines",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/release-branches.md",
+      "skos:altLabel": [
+        "release branch",
+        "release/ branch",
+        "cutting a release branch",
+        "branch for release"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:branching-strategy"
+        },
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:hotfix-process"
+        },
+        {
+          "@id": "kt:semantic-versioning"
+        },
+        {
+          "@id": "kt:back-promotion"
+        },
+        {
+          "@id": "kt:metadata-merge-conflicts"
+        },
+        {
+          "@id": "kt:deployment-validation-and-quick-deploy"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:gitflow"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:trunk-based-development"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:version-control-for-salesforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:release-management",
       "@type": "kto:Concept",
       "skos:prefLabel": "Release Management",
