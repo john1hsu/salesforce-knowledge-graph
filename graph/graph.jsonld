@@ -3812,6 +3812,93 @@
       ]
     },
     {
+      "@id": "kt:identity-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Identity Strategy",
+      "skos:definition": "The architect's plan for how each audience of a Salesforce solution (employees, partners, customers) proves who it is and reaches the apps it needs: which system is the identity provider, which protocols carry single sign-on, how user accounts are created and kept in sync, and how strongly each audience is authenticated.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learn the Language of Identity (Identity Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/identity_basics/identity_basics_protocols",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Identity Users Benefits (Identity Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/identity_basics/identity_basics_users",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "How to Use Identity (Identity Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.identityImplGuide.meta/%20identityImplGuide/identity_how_to.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Single Sign-On from an External Identity Provider (Identity Implementation Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.identityImplGuide.meta/%20identityImplGuide/identity_sso_id_provider.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Start with Accounts: Design Identity and Access That Scales",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/experience-cloud-identity-access-account/",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/identity-strategy.md",
+      "skos:altLabel": [
+        "Salesforce identity strategy",
+        "identity and access strategy",
+        "IAM strategy for Salesforce",
+        "authentication strategy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-identity"
+        },
+        {
+          "@id": "kt:single-sign-on-saml"
+        },
+        {
+          "@id": "kt:salesforce-as-identity-provider"
+        },
+        {
+          "@id": "kt:social-sign-on"
+        },
+        {
+          "@id": "kt:identity-connect"
+        },
+        {
+          "@id": "kt:experience-cloud-identity"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:my-domain"
+        },
+        {
+          "@id": "kt:multi-factor-authentication"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-strategy",
       "@type": "kto:Concept",
       "skos:prefLabel": "Integration Strategy",
