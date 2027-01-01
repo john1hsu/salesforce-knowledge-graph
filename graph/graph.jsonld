@@ -49650,6 +49650,97 @@
       ]
     },
     {
+      "@id": "kt:service-contracts",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Service Contracts",
+      "skos:definition": "ServiceContract records a customer support agreement (such as a warranty or SLA) and ContractLineItem records each product it covers; both form parent-root hierarchies, line items inherit the contract's sharing, and entitlements attach to a contract to drive SLA milestones on cases.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ServiceContract | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-servicecontract.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContractLineItem | Object Reference for the Salesforce Platform",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-contractlineitem.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Entitlement Management (implementation guide, Spring '23)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/salesforce_entitlements_implementation_guide.pdf",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Set Up Case Escalation with Entitlements: Enable Entitlements and Set Up Service Contracts",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/set-up-case-escalation-entitlements/enable-entitlements-set-up-service-contracts",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Set Up Case Escalation with Entitlements: Create Service Contracts with Entitlements",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/projects/set-up-case-escalation-entitlements/create-service-contracts-with-entitlements",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/service-contracts.md",
+      "skos:altLabel": [
+        "ServiceContract",
+        "Service Contract object",
+        "Contract Line Items",
+        "ContractLineItem",
+        "service contract hierarchy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:entitlement-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:contracts"
+        },
+        {
+          "@id": "kt:case-object"
+        },
+        {
+          "@id": "kt:asset-hierarchy"
+        },
+        {
+          "@id": "kt:products-and-product-families"
+        },
+        {
+          "@id": "kt:field-service"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:price-books"
+        },
+        {
+          "@id": "kt:hierarchical-relationships"
+        },
+        {
+          "@id": "kt:implicit-sharing"
+        }
+      ]
+    },
+    {
       "@id": "kt:shared-activities",
       "@type": "kto:Feature",
       "skos:prefLabel": "Shared Activities",
