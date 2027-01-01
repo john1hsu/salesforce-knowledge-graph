@@ -26,9 +26,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
-| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
+| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:document-checklist-items` | `kt:action-plans` |
@@ -39,9 +39,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
@@ -49,6 +49,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-intelligence` | `kt:marketing-intelligence` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:agentforce-it-service` | `kt:deployment-freeze-windows` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |

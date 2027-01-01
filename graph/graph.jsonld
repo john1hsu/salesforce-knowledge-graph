@@ -62080,6 +62080,103 @@
       ]
     },
     {
+      "@id": "kt:deployment-freeze-windows",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Deployment Freeze Windows",
+      "skos:definition": "Planned periods when a Salesforce team deploys nothing (or only approved emergency fixes) to production, set around Salesforce's own major-release and maintenance windows and around the business's critical periods, so deployments don't collide with platform upgrades, read-only maintenance or peak business activity.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Slow Deployments (Metadata API Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_deployment_service_upgrade.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Preferred Salesforce Maintenance Schedule",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000176208",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "What Admins Need to Know About Salesforce Releases",
+          "dcterms:publisher": "Salesforce Admins",
+          "schema:url": "https://admin.salesforce.com/blog/2021/salesforce-release-overview",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Get to Know Release Management (Release Management in Agentforce IT Service)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/release-management-in-agentforce-it-service/get-to-know-release-management",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Explore the Release Process (Release Management in Agentforce IT Service)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/fr/content/learn/modules/release-management-in-agentforce-it-service/explore-the-release-process",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Keep Your Org in Tip-Top Shape with Deployment Best Practices",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2018/09/keep-your-org-in-tip-top-shape-with-deployment-best-practices",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/deployment-freeze-windows.md",
+      "skos:altLabel": [
+        "deployment freeze",
+        "change freeze",
+        "code freeze window",
+        "release moratorium",
+        "deployment blackout window",
+        "business moratorium"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sandbox-preview"
+        },
+        {
+          "@id": "kt:patch-releases"
+        },
+        {
+          "@id": "kt:hotfix-process"
+        },
+        {
+          "@id": "kt:change-control-board"
+        },
+        {
+          "@id": "kt:cutover-plan"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:salesforce-seasonal-releases"
+        },
+        {
+          "@id": "kt:trust-and-status-site"
+        }
+      ],
+      "kto:configuredVia": [
+        {
+          "@id": "kt:agentforce-it-service"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:changes-made-directly-in-production"
+        }
+      ]
+    },
+    {
       "@id": "kt:deployment-status-monitoring",
       "@type": "kto:Feature",
       "skos:prefLabel": "Deployment Status Monitoring",

@@ -10468,6 +10468,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-failures> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-failures> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-failures> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://purl.org/dc/terms/created> "2027-01-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2000/01/rdf-schema#label> "Deployment Freeze Windows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#altLabel> "business moratorium" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#altLabel> "change freeze" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#altLabel> "code freeze window" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#altLabel> "deployment blackout window" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#altLabel> "deployment freeze" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#altLabel> "release moratorium" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#definition> "Planned periods when a Salesforce team deploys nothing (or only approved emergency fixes) to production, set around Salesforce's own major-release and maintenance windows and around the business's critical periods, so deployments don't collide with platform upgrades, read-only maintenance or peak business activity." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#prefLabel> "Deployment Freeze Windows" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-control-board> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/cutover-plan> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hotfix-process> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/patch-releases> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/sandbox-preview> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#configuredVia> <https://github.com/john1hsu/salesforce-knowledge-graph/id/agentforce-it-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/changes-made-directly-in-production> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-seasonal-releases> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/trust-and-status-site> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-freeze-windows> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-status-monitoring> <http://purl.org/dc/terms/created> "2026-11-29" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-status-monitoring> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/deployment-status-monitoring> <http://www.w3.org/2000/01/rdf-schema#label> "Deployment Status Monitoring" .
@@ -43632,6 +43662,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-failures/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-failures/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-failures/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/api-metadata/guide/meta-error-handling.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s1> <http://purl.org/dc/terms/title> "Slow Deployments (Metadata API Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_deployment_service_upgrade.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s2> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s2> <http://purl.org/dc/terms/title> "Preferred Salesforce Maintenance Schedule" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s2> <https://schema.org/url> "https://help.salesforce.com/HTViewSolution?id=000176208" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s3> <http://purl.org/dc/terms/publisher> "Salesforce Admins" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s3> <http://purl.org/dc/terms/title> "What Admins Need to Know About Salesforce Releases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s3> <https://schema.org/url> "https://admin.salesforce.com/blog/2021/salesforce-release-overview" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s4> <http://purl.org/dc/terms/title> "Get to Know Release Management (Release Management in Agentforce IT Service)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/release-management-in-agentforce-it-service/get-to-know-release-management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s5> <http://purl.org/dc/terms/title> "Explore the Release Process (Release Management in Agentforce IT Service)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s5> <https://schema.org/url> "https://trailhead.salesforce.com/fr/content/learn/modules/release-management-in-agentforce-it-service/explore-the-release-process" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s6> <http://purl.org/dc/terms/title> "Keep Your Org in Tip-Top Shape with Deployment Best Practices" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-freeze-windows/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2018/09/keep-your-org-in-tip-top-shape-with-deployment-best-practices" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-status-monitoring/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-status-monitoring/s1> <http://purl.org/dc/terms/title> "Monitor Deployments" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/deployment-status-monitoring/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
