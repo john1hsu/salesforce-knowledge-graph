@@ -5586,6 +5586,37 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/entitlement-management> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://purl.org/dc/terms/created> "2027-01-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2000/01/rdf-schema#label> "Case Teams" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#altLabel> "Case Team" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#altLabel> "CaseTeamMember" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#altLabel> "CaseTeamRole" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#altLabel> "CaseTeamTemplate" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#altLabel> "case team roles" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#altLabel> "predefined case teams" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/case-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sharing-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#definition> "Service feature that lets a group of users (and portal-enabled contacts) work one case together, each member holding a case team role that sets their case access, with reusable predefined teams that assignment rules can add to matching cases automatically." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#prefLabel> "Case Teams" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/assignment-rules> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/education-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-alerts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/opportunity-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/manual-sharing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-teams> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/organization-wide-defaults> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-and-file-storage-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/case-teams> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://purl.org/dc/terms/created> "2026-11-27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#ExternalConcept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/ccpa-and-cpra> <http://www.w3.org/2000/01/rdf-schema#label> "CCPA and CPRA" .
@@ -38783,6 +38814,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-object/s9> <https://schema.org/url> "https://help.salesforce.com/apex/HTViewHelpDoc?id=sf.cases_intro_considerations.htm&language=en_us" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s1> <http://purl.org/dc/terms/title> "Case Teams (Salesforce Help)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s1> <https://schema.org/url> "https://help.salesforce.com/s/articleView?language=en_US&id=service.caseteam_setup.htm&type=5" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s2> <http://purl.org/dc/terms/title> "CaseTeamRole (Object Reference for Salesforce and Force.com, API 32.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.192.0.object_reference.meta/object_reference/sforce_api_objects_caseteamrole.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s3> <http://purl.org/dc/terms/title> "CaseTeamTemplate (Object Reference for Salesforce and Force.com, API 30.0)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.188.0.object_reference.meta/object_reference/sforce_api_objects_caseteamtemplate.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s4> <http://purl.org/dc/terms/title> "CaseShare (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_caseshare.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s5> <http://purl.org/dc/terms/title> "Manage Success Teams and Cases (Student Success with Education Cloud)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/case-teams/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/student-success-with-education-cloud/manage-success-teams-and-cases" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://purl.org/dc/terms/publisher> "California Privacy Protection Agency" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://purl.org/dc/terms/title> "Frequently Asked Questions (FAQs)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/ccpa-and-cpra/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

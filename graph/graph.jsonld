@@ -40677,6 +40677,107 @@
       ]
     },
     {
+      "@id": "kt:case-teams",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Case Teams",
+      "skos:definition": "Service feature that lets a group of users (and portal-enabled contacts) work one case together, each member holding a case team role that sets their case access, with reusable predefined teams that assignment rules can add to matching cases automatically.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Case Teams (Salesforce Help)",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://help.salesforce.com/s/articleView?language=en_US&id=service.caseteam_setup.htm&type=5",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CaseTeamRole (Object Reference for Salesforce and Force.com, API 32.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.192.0.object_reference.meta/object_reference/sforce_api_objects_caseteamrole.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CaseTeamTemplate (Object Reference for Salesforce and Force.com, API 30.0)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.188.0.object_reference.meta/object_reference/sforce_api_objects_caseteamtemplate.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CaseShare (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_caseshare.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Manage Success Teams and Cases (Student Success with Education Cloud)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/student-success-with-education-cloud/manage-success-teams-and-cases",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/case-teams.md",
+      "skos:altLabel": [
+        "Case Team",
+        "case team roles",
+        "predefined case teams",
+        "CaseTeamRole",
+        "CaseTeamTemplate",
+        "CaseTeamMember"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:case-object"
+        },
+        {
+          "@id": "kt:salesforce-sharing-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:account-teams"
+        },
+        {
+          "@id": "kt:opportunity-teams"
+        },
+        {
+          "@id": "kt:assignment-rules"
+        },
+        {
+          "@id": "kt:email-alerts"
+        },
+        {
+          "@id": "kt:education-cloud"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:service-cloud"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:organization-wide-defaults"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:data-and-file-storage-allocations"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:account-teams"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:manual-sharing"
+        }
+      ]
+    },
+    {
       "@id": "kt:checkbox-fields",
       "@type": "kto:Feature",
       "skos:prefLabel": "Checkbox Fields",
