@@ -5691,6 +5691,105 @@
       ]
     },
     {
+      "@id": "kt:performance-and-scalability-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Performance and Scalability Strategy",
+      "skos:definition": "The architect's plan for keeping a Salesforce solution fast as users, records and transactions grow: setting measurable performance targets, designing data and automation to avoid skew, locking and unselective work, proving the design with approved load tests in a full sandbox, and watching production with Scale Center.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Introduction (Best Practices for Deployments with Large Data Volumes)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-introduction.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "General (Best Practices for Deployments with Large Data Volumes)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/salesforce-large-data-volumes-bp/guide/ldv-deployments-best-practices-general.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Salesforce Performance and Scale Test FAQs",
+          "dcterms:publisher": "Salesforce Help",
+          "schema:url": "https://help.salesforce.com/HTViewSolution?id=000230841",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "View and Compare Org Performance Metrics with Scale Center (Scale Center: Quick Look)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/scale-center-quick-look/view-and-compare-org-performance-metrics-with-scale-center",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Load Test on the Salesforce Platform Using Scalability Products",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2025/02/load-test-on-the-salesforce-platform-using-scalability-tools",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Empowering Admins: Build Org Scalability With New Scale Center Features",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2026/empowering-admins-build-org-scalability-with-new-scale-center-features",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/performance-and-scalability-strategy.md",
+      "skos:altLabel": [
+        "Salesforce performance strategy",
+        "scalability strategy",
+        "performance engineering strategy",
+        "scale strategy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:non-functional-requirements"
+        },
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:large-data-volumes"
+        },
+        {
+          "@id": "kt:data-skew"
+        },
+        {
+          "@id": "kt:record-locking"
+        },
+        {
+          "@id": "kt:lightning-experience-performance"
+        },
+        {
+          "@id": "kt:testing-strategy"
+        },
+        {
+          "@id": "kt:archiving-strategy"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:scale-test"
+        },
+        {
+          "@id": "kt:scale-center"
+        },
+        {
+          "@id": "kt:integration-load-testing"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:platform-foundations-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Platform Foundations Certification",
