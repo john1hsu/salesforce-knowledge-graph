@@ -27,7 +27,8 @@ sources:                               # >= 3 total, >= 2 strong, >= 1 official 
     type: official-docs
     accessed: 2026-10-30
 created: 2026-10-30
-exam_checked: 2026-12-20                # optional: date the exam guides were checked for coveredBy edges
+exam_checked: 2026-12-20                # optional: date the exam outlines were read for coveredBy edges
+exam_retry_after: 2027-01-08            # optional: skip exam-link batches until this date (no outline could be opened)
 ---
 
 # Platform Events

@@ -203,6 +203,8 @@ def validate(arts: list[dict], warns: list[str] | None = None) -> list[str]:
                             f"on the platform ({sorted(SALESFORCE_SOURCE_TYPES)}); if none exists, it is out of scope")
         if a.get("exam_checked") and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(a["exam_checked"])):
             errs.append(f"{p}: exam_checked must be a date like 2026-12-20")
+        if a.get("exam_retry_after") and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(a["exam_retry_after"])):
+            errs.append(f"{p}: exam_retry_after must be a date like 2027-01-08")
         for f in REQUIRED:
             if not a.get(f):
                 errs.append(f"{p}: missing required field '{f}'")
@@ -648,6 +650,10 @@ def seeds(arts: list[dict]) -> None:
 
 CITATION_BATCH = 3
 EXAM_BATCH = 5
+# An article whose exam guides were read but listed it gets another look after this many days,
+# because Salesforce revises exam outlines. An article tried while no outline could be opened
+# carries exam_retry_after instead and is skipped until that date.
+EXAM_RECHECK_DAYS = 120
 
 
 def pagerank(arts: list[dict]) -> dict[str, float]:
@@ -667,9 +673,23 @@ def has_exam_link(a: dict) -> bool:
     return any(isinstance(r, dict) and r.get("predicate") == "coveredBy" for r in (a.get("relations") or []))
 
 
+def exam_due(a: dict, today: date) -> int | None:
+    """0 = never checked, 1 = checked long ago with no link; None = not due."""
+    if a.get("type") == "Certification" or has_exam_link(a):
+        return None
+    if a.get("exam_retry_after") and str(a["exam_retry_after"]) > today.isoformat():
+        return None
+    if not a.get("exam_checked"):
+        return 0
+    if str(a["exam_checked"]) <= (today - timedelta(days=EXAM_RECHECK_DAYS)).isoformat():
+        return 1
+    return None
+
+
 def backlog(arts: list[dict]) -> None:
     """Print the next maintenance batch. Uncited bullets come first; once there are none, articles
-    with no exam link (no coveredBy edge and no exam_checked date), most central first, in one domain."""
+    with no exam link that are due a look (never checked, or checked over EXAM_RECHECK_DAYS ago, and
+    not waiting on exam_retry_after), never-checked first, most central first, in one domain."""
     warns: list[str] = []
     validate(arts, warns)
     per_file = Counter(w.split(": ", 1)[0] for w in warns if ": uncited bullet:" in w)
@@ -679,16 +699,23 @@ def backlog(arts: list[dict]) -> None:
         for f, n in sorted(per_file.items(), key=lambda kv: (-kv[1], kv[0]))[:CITATION_BATCH]:
             print(f"  {f}  ({n} uncited bullet{'s' if n > 1 else ''})")
         return
-    todo = [a for a in arts if a.get("type") != "Certification" and not has_exam_link(a) and not a.get("exam_checked")]
+    today = datetime.now(timezone.utc).date()
+    due = {a["id"]: exam_due(a, today) for a in arts}
+    todo = [a for a in arts if due[a["id"]] is not None]
+    waiting = sum(1 for a in arts if a.get("type") != "Certification" and not has_exam_link(a)
+                  and a.get("exam_retry_after") and str(a["exam_retry_after"]) > today.isoformat())
     if not todo:
-        print("Backlog empty: no uncited bullets, and every article has an exam link or an exam_checked date.")
+        print("Backlog empty: no uncited bullets, and no article without an exam link is due a look"
+              + (f" ({waiting} waiting on exam_retry_after)." if waiting else "."))
         return
     pr = pagerank(arts)
-    todo.sort(key=lambda a: (-pr.get(a["id"], 0.0), a["id"]))
+    todo.sort(key=lambda a: (due[a["id"]], -pr.get(a["id"], 0.0), a["id"]))
     dom = todo[0]["domain"]
     batch = [a for a in todo if a["domain"] == dom][:EXAM_BATCH]
     guides = (seeds_config().get("exam_guides") or {}).get(dom) or []
-    print(f"Articles without an exam link: {len(todo)}.")
+    never = sum(1 for a in todo if due[a["id"]] == 0)
+    print(f"Articles without an exam link due a look: {len(todo)} ({never} never checked, "
+          f"{len(todo) - never} rechecks; {waiting} waiting on exam_retry_after).")
     print(f"Exam-link batch for this run ({len(batch)}, domain {dom}):")
     for a in batch:
         print(f"  {a['id']}  {a['title']}  ({a['_path']})")

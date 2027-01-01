@@ -42,7 +42,7 @@ Use this for each article in the odd-hour refresh batch from `kg.py stale`, or (
 - If the change is notable, add a short **What changed in <release>** section with citations.
 - If nothing changed, still bump `release` and the `accessed` dates of the sources you re-opened.
 - Clear the article's warnings while you have its sources open: run `python3 scripts/kg.py check --warnings` and add a footnote citation to each of its long bullets that lacks one, using a source you re-opened that actually supports the bullet. If no source supports it, cut or correct the bullet.
-- Add missing `coveredBy` edges under the rule in step 4 (only for exam guides you opened this run). If you checked the exam guides for the article, set `exam_checked` to today's date.
+- Add missing `coveredBy` edges under the rule in step 4 (only for exam guides you opened this run). If you read the exam outlines the article could fall under, set `exam_checked` to today's date (and remove any `exam_retry_after`).
 - If you cannot open enough sources to re-verify an article, don't refresh it. If no article in the batch can be refreshed, pick a different topic.
 
 ## 2b. Fix citations (odd hour, nothing stale)
@@ -57,11 +57,12 @@ For each article in the **Citation batch** from `kg.py backlog`:
 
 ## 2c. Add exam links (odd hour, nothing stale, no citation batch)
 For the **Exam-link batch** from `kg.py backlog`:
-- Open the official exam guide of each certification it lists under "Exam guides to open first" (Trailhead exam guide pages). Also open the guide of any other certification a topic in the batch clearly belongs to.
-- For each article, add a `coveredBy` relation to each certification whose guide, opened this run, lists the topic (by name or as a clearly named objective). Never add one from memory.
-- Set `exam_checked: <today's date>` in the frontmatter of **every** article in the batch, whether or not you added an edge, so it isn't picked again.
+- Open the current official exam outline of each certification it lists under "Exam guides to open first". The outline is the exam guide itself: the "Salesforce Certified … Exam Guide" article on help.salesforce.com, or a current exam guide PDF. A Trailhead credential page or cert prep unit that shows only a blurb or section weights is **not** an outline. A guide older than the certification's latest exam revision doesn't count either. Also open the outline of any other certification a topic in the batch clearly belongs to.
+- For each article, add a `coveredBy` relation to each certification whose outline, opened this run, lists the topic (by name or as a clearly named objective). Never add one from memory.
+- Set `exam_checked: <today's date>` only on an article whose likely certifications' outlines you actually read this run, whether or not you added an edge. `kg.py backlog` brings an article with no link back after 120 days, because outlines change.
+- If you could not read any outline that the article could fall under, don't set `exam_checked`. Set `exam_retry_after: <today + 7 days>` instead, so later runs move on to other articles and come back to this one.
 - Change nothing else in those articles.
-- Commit as `Add exam links to <Title>[, <Title>…]`, with one line per article in the body (e.g. `kt:platform-events: coveredBy integration-architect-certification` or `kt:x: no opened guide lists it`).
+- Commit as `Add exam links to <Title>[, <Title>…]`, with one line per article in the body (e.g. `kt:platform-events: coveredBy integration-architect-certification`, `kt:x: no opened outline lists it` or `kt:y: no outline could be opened, retry after 2027-01-08`). If no outline at all could be opened, still commit the `exam_retry_after` dates, so the batch doesn't repeat every run.
 
 ## 3. Research
 - Run several web searches; read the actual pages (WebFetch), don't rely on snippets or memory.
