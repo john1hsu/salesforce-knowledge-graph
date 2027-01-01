@@ -11,8 +11,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:invocable-methods` | `kt:apex-defined-types` |
 | `kt:utilization-management` | `kt:health-cloud` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
-| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:service-presence-statuses` | `kt:presence-configuration` |
+| `kt:enhanced-letterheads` | `kt:email-templates` |
 | `kt:data-cloud-query-api` | `kt:data-graphs` |
 | `kt:document-ai` | `kt:unstructured-data-in-data-cloud` |
 | `kt:platform-cache-partitions` | `kt:platform-cache` |
@@ -49,6 +49,7 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:salesforce-contracts` | `kt:contracts` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:nebula-logger` | `kt:logging-strategy` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |

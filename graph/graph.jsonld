@@ -4331,6 +4331,96 @@
       ]
     },
     {
+      "@id": "kt:logging-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Logging Strategy",
+      "skos:definition": "The architect's plan for what a Salesforce solution records about its own behaviour, how log entries survive a failed transaction, where they are stored and for how long, and how they are read; it combines platform telemetry such as Event Monitoring and debug logs with a custom application log built on platform events and custom or big objects.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2027-01-01",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Decoupled Publishing and Subscription (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-considerations-decoupled-processes.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "CodeLive: Log You Some Events for Great Good",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2020/12/codelive-log-you-some-events-for-great-good",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "An Architect's Guide to Event Monitoring",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/architect-guide-event-monitoring/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "The Big Objects Playbook: Payload Capture and Replay",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2026/06/big-objects-playbook-payload-capture-and-replay",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "NebulaLogger (jongpie/NebulaLogger)",
+          "dcterms:publisher": "GitHub",
+          "schema:url": "https://www.Github.com/jongpie/NebulaLogger",
+          "kto:sourceType": "community"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/logging-strategy.md",
+      "skos:altLabel": [
+        "Salesforce logging strategy",
+        "application logging strategy",
+        "logging and error-capture strategy",
+        "logging framework design"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        },
+        {
+          "@id": "kt:non-functional-requirements"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:observability"
+        },
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        },
+        {
+          "@id": "kt:event-monitoring"
+        },
+        {
+          "@id": "kt:flow-logging"
+        },
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        },
+        {
+          "@id": "kt:nebula-logger"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:big-objects"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:marketing-cloud-account-engagement-consultant-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Marketing Cloud Account Engagement Consultant Certification",

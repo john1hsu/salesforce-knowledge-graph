@@ -19504,6 +19504,34 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/locale-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/locale-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/locale-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://purl.org/dc/terms/created> "2027-01-01" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2000/01/rdf-schema#label> "Logging Strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce logging strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "application logging strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "logging and error-capture strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "logging framework design" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/non-functional-requirements> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/solution-design-tradeoffs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#definition> "The architect's plan for what a Salesforce solution records about its own behaviour, how log entries survive a failed transaction, where they are stored and for how long, and how they are read; it combines platform telemetry such as Event Monitoring and debug logs with a custom application log built on platform events and custom or big objects." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Logging Strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-logging-and-debug-logs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-monitoring> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/flow-logging> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/nebula-logger> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/observability> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/big-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "architecture-practice" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#usedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-architect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-flows> <http://purl.org/dc/terms/created> "2026-11-06" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-flows> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/login-flows> <http://www.w3.org/2000/01/rdf-schema#label> "Login Flows" .
@@ -52595,6 +52623,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/locale-options-header/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/locale-options-header/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/locale-options-header/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta.%20%20/api_meta/meta_translations.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> <http://purl.org/dc/terms/title> "Decoupled Publishing and Subscription (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-considerations-decoupled-processes.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s2> <http://purl.org/dc/terms/title> "CodeLive: Log You Some Events for Great Good" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s2> <https://schema.org/url> "https://developer.salesforce.com/blogs/2020/12/codelive-log-you-some-events-for-great-good" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s3> <http://purl.org/dc/terms/title> "An Architect's Guide to Event Monitoring" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s3> <https://schema.org/url> "https://www.salesforce.com/blog/architect-guide-event-monitoring/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s4> <http://purl.org/dc/terms/title> "The Big Objects Playbook: Payload Capture and Replay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/2026/06/big-objects-playbook-payload-capture-and-replay" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s5> <http://purl.org/dc/terms/publisher> "GitHub" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s5> <http://purl.org/dc/terms/title> "NebulaLogger (jongpie/NebulaLogger)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s5> <https://schema.org/url> "https://www.Github.com/jongpie/NebulaLogger" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-flows/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-flows/s1> <http://purl.org/dc/terms/title> "Custom Login Flows" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/login-flows/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
