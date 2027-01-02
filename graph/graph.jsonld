@@ -50206,6 +50206,97 @@
       ]
     },
     {
+      "@id": "kt:service-territories",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Service Territories",
+      "skos:definition": "Service territories (the ServiceTerritory standard object) are the regions where Field Service, Salesforce Scheduler and Workforce Engagement work can be done. They form a parent-child hierarchy, carry operating hours and an address, and link service resources through ServiceTerritoryMember and locations through ServiceTerritoryLocation.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ServiceTerritory (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-serviceterritory.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ServiceTerritoryMember (Salesforce Scheduler Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/salesforce-scheduler-dev-guide/guide/sforce-api-objects-serviceterritorymember.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ServiceTerritoryLocation (Field Service Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/sforce_api_objects_serviceterritorylocation.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create Service Territories (Salesforce Scheduler Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/service/salesforce-scheduler-dev-guide/guide/uc11-create-service-territories.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Configure Field Service Users, Resources, and Dispatchers",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/field_service_basics/field_service_basics_set",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/service-territories.md",
+      "skos:altLabel": [
+        "ServiceTerritory",
+        "ServiceTerritory object",
+        "service territory",
+        "ServiceTerritoryMember",
+        "service territory members"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:field-service"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:location-object"
+        },
+        {
+          "@id": "kt:service-appointments"
+        },
+        {
+          "@id": "kt:work-orders"
+        },
+        {
+          "@id": "kt:enterprise-territory-management"
+        },
+        {
+          "@id": "kt:service-resources"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:field-service"
+        },
+        {
+          "@id": "kt:salesforce-scheduler"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:operating-hours"
+        },
+        {
+          "@id": "kt:hierarchical-relationships"
+        }
+      ]
+    },
+    {
       "@id": "kt:shared-activities",
       "@type": "kto:Feature",
       "skos:prefLabel": "Shared Activities",
