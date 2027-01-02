@@ -7,7 +7,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:partner-relationship-management` | `kt:partner-accounts`, `kt:partner-community-licenses`, `kt:partner-connect` |
 | `kt:prospect-scoring-and-grading` | `kt:einstein-behavior-scoring`, `kt:marketing-cloud-account-engagement-consultant-certification`, `kt:marketing-cloud-account-engagement-specialist-certification` |
 | `kt:nonprofit-success-pack` | `kt:agentforce-nonprofit`, `kt:agentforce-nonprofit-consultant-certification`, `kt:nonprofit-success-pack-consultant-certification` |
-| `kt:location-groups` | `kt:location-object`, `kt:omnichannel-inventory` |
 | `kt:service-territories` | `kt:location-object`, `kt:operating-hours` |
 | `kt:duplicate-records` | `kt:idempotent-integration-design` |
 | `kt:constraint-modeling-language` | `kt:product-configurator` |
