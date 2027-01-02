@@ -57,6 +57,7 @@ sources:
     type: official-blog
     accessed: 2026-11-16
 created: 2026-11-16
+exam_checked: 2027-01-02
 ---
 
 # Certificate and Key Management

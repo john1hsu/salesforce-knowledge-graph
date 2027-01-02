@@ -17,6 +17,7 @@ relations:
   - {predicate: alternativeTo, object: kt:customer-community-licenses}
   - {predicate: dependsOn, object: kt:role-hierarchy}
   - {predicate: consumedBy, object: kt:api-experience-hub}
+  - {predicate: coveredBy, object: kt:identity-and-access-management-architect-certification}
 sources:
   - id: s1
     title: "External Identity License Details (Salesforce Identity Implementation Guide)"
@@ -49,6 +50,7 @@ sources:
     type: official-docs
     accessed: 2026-11-12
 created: 2026-11-12
+exam_checked: 2027-01-02
 ---
 
 # External Identity License

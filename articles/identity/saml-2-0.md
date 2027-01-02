@@ -18,6 +18,7 @@ relations:
   - {predicate: consumedBy, object: kt:single-logout}
   - {predicate: contrastsWith, object: kt:openid-connect}
   - {predicate: contrastsWith, object: kt:oauth-2-0}
+  - {predicate: coveredBy, object: kt:identity-and-access-management-architect-certification}
 sources:
   - id: s1
     title: "Security Assertion Markup Language (SAML) V2.0 Technical Overview (Committee Draft 02)"
@@ -50,6 +51,7 @@ sources:
     type: official-learning
     accessed: 2026-11-11
 created: 2026-11-11
+exam_checked: 2027-01-02
 ---
 
 # SAML 2.0
