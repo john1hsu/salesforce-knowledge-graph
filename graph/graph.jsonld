@@ -86308,6 +86308,105 @@
       ]
     },
     {
+      "@id": "kt:claim-check-pattern",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Claim Check Pattern",
+      "skos:definition": "A messaging pattern that stores a large message body in an external data store and sends only a small reference (the claim check) through the event bus or queue; subscribers use the reference to fetch the body when they are ready. Salesforce Architects publish it as a design pattern and reference diagram.",
+      "kto:domain": "integration",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Claim Check (Design Patterns)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/design/design-patterns/claim-check-pattern/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Claim Check (Reference Diagrams: Interaction Process Flow)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/docs/architect/reference-diagrams/guide/claim-check",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Common Platform Event Allocations (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_limits_common.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "FAQ: Anypoint MQ",
+          "dcterms:publisher": "MuleSoft (Salesforce)",
+          "schema:url": "https://docs.mulesoft.com/mq/mq-faq",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Claim Check pattern (Azure Architecture Center)",
+          "dcterms:publisher": "Microsoft",
+          "schema:url": "https://learn.microsoft.com/azure/architecture/patterns/claim-check",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Claim Check (Enterprise Integration Patterns)",
+          "dcterms:publisher": "Enterprise Integration Patterns (Gregor Hohpe, Bobby Woolf)",
+          "schema:url": "https://enterpriseintegrationpatterns.com/StoreInLibrary.html",
+          "kto:sourceType": "textbook"
+        }
+      ],
+      "kto:file": "articles/integration/claim-check-pattern.md",
+      "skos:altLabel": [
+        "claim check",
+        "claim-check",
+        "reference-based messaging",
+        "store in library pattern"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:event-driven-architecture"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:integration-payload-size-limits"
+        },
+        {
+          "@id": "kt:event-payload-design"
+        },
+        {
+          "@id": "kt:large-file-transfer-integration"
+        },
+        {
+          "@id": "kt:reference-architectures"
+        },
+        {
+          "@id": "kt:idempotent-integration-design"
+        }
+      ],
+      "kto:governedBy": [
+        {
+          "@id": "kt:platform-event-allocations"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:platform-events"
+        },
+        {
+          "@id": "kt:anypoint-mq"
+        },
+        {
+          "@id": "kt:heroku-postgres"
+        },
+        {
+          "@id": "kt:amazon-s3"
+        }
+      ]
+    },
+    {
       "@id": "kt:cloud-to-ground-integration",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Cloud-to-Ground Integration",

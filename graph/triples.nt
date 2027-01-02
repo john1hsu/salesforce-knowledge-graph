@@ -6160,6 +6160,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cjis-security-policy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "public-sector-and-compliance" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cjis-security-policy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/cjis-security-policy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://purl.org/dc/terms/created> "2027-01-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2000/01/rdf-schema#label> "Claim Check Pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "claim check" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "claim-check" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "reference-based messaging" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#altLabel> "store in library pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-driven-architecture> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-patterns> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#definition> "A messaging pattern that stores a large message body in an external data store and sends only a small reference (the claim check) through the event bus or queue; subscribers use the reference to fetch the body when they are ready. Salesforce Architects publish it as a design pattern and reference diagram." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#prefLabel> "Claim Check Pattern" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/event-payload-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/idempotent-integration-design> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-payload-size-limits> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/large-file-transfer-integration> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/reference-architectures> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#governedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-event-allocations> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/amazon-s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/anypoint-mq> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/heroku-postgres> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/claim-check-pattern> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/classic-encryption> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/classic-encryption> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/classic-encryption> <http://www.w3.org/2000/01/rdf-schema#label> "Classic Encryption" .
@@ -39894,6 +39924,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cjis-security-policy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cjis-security-policy/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/cjis-security-policy/s5> <https://schema.org/url> "https://compliance.salesforce.com/en/documents/a006e000013GLo5AAG" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s1> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s1> <http://purl.org/dc/terms/title> "Claim Check (Design Patterns)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s1> <https://schema.org/url> "https://architect.salesforce.com/design/design-patterns/claim-check-pattern/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s2> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s2> <http://purl.org/dc/terms/title> "Claim Check (Reference Diagrams: Interaction Process Flow)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s2> <https://schema.org/url> "https://architect.salesforce.com/docs/architect/reference-diagrams/guide/claim-check" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s3> <http://purl.org/dc/terms/title> "Common Platform Event Allocations (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_limits_common.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s4> <http://purl.org/dc/terms/publisher> "MuleSoft (Salesforce)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s4> <http://purl.org/dc/terms/title> "FAQ: Anypoint MQ" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s4> <https://schema.org/url> "https://docs.mulesoft.com/mq/mq-faq" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s5> <http://purl.org/dc/terms/publisher> "Microsoft" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s5> <http://purl.org/dc/terms/title> "Claim Check pattern (Azure Architecture Center)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s5> <https://schema.org/url> "https://learn.microsoft.com/azure/architecture/patterns/claim-check" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s6> <http://purl.org/dc/terms/publisher> "Enterprise Integration Patterns (Gregor Hohpe, Bobby Woolf)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s6> <http://purl.org/dc/terms/title> "Claim Check (Enterprise Integration Patterns)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/claim-check-pattern/s6> <https://schema.org/url> "https://enterpriseintegrationpatterns.com/StoreInLibrary.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/classic-encryption/s1> <http://purl.org/dc/terms/publisher> "Salesforce" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/classic-encryption/s1> <http://purl.org/dc/terms/title> "Custom Field Types (Salesforce Help)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/classic-encryption/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
