@@ -61543,6 +61543,89 @@
       ]
     },
     {
+      "@id": "kt:blue-green-deployments",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Blue-Green Deployments",
+      "skos:definition": "A release pattern that keeps two production environments, one live and one idle, deploys and tests the new version in the idle one, then switches traffic to it so rollback is a switch back; on the Salesforce platform it applies directly to Heroku apps (preboot, rolling deploys, pipeline promotion) and only by approximation to a core org.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Blue Green Deployment",
+          "dcterms:publisher": "martinfowler.com (Martin Fowler)",
+          "schema:url": "https://www.martinfowler.com/bliki/BlueGreenDeployment.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Preboot",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/preboot",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Rolling Deploys",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/rolling-deploys",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Pipelines",
+          "dcterms:publisher": "Heroku Dev Center (Salesforce)",
+          "schema:url": "https://devcenter.heroku.com/articles/pipelines",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Create a Heroku Pipeline and Run Review Apps (Heroku Flow for Lifecycle Management)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/heroku-flow/create-a-heroku-pipeline-and-run-review-apps",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Why You Should Add Custom Permissions to Your #AwesomeAdmin Tool Belt",
+          "dcterms:publisher": "Salesforce Admins Blog",
+          "schema:url": "https://admin.salesforce.com/blog/2021/why-you-should-add-custom-permissions-to-your-awesomeadmin-tool-belt",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/blue-green-deployments.md",
+      "skos:altLabel": [
+        "blue-green deployment",
+        "blue/green deployment",
+        "blue green release"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:feature-flags"
+        },
+        {
+          "@id": "kt:rollback-plan"
+        },
+        {
+          "@id": "kt:post-deployment-smoke-testing"
+        },
+        {
+          "@id": "kt:cutover-plan"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:canary-releases"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:heroku"
+        }
+      ]
+    },
+    {
       "@id": "kt:branch-per-environment-model",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Branch-per-Environment Model",
