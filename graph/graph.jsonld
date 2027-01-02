@@ -61834,6 +61834,87 @@
       ]
     },
     {
+      "@id": "kt:canary-releases",
+      "@type": "kto:Pattern",
+      "skos:prefLabel": "Canary Releases",
+      "skos:definition": "A release pattern that rolls a new version out to a small subset of users or instances first, compares its health with the rest of production, and widens the rollout only if it behaves; on the Salesforce platform it shows up as staggered managed-package push upgrades, per-subscriber feature enablement, and Salesforce's own staged Hyperforce releases.",
+      "kto:domain": "devops-and-alm",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Canary Release",
+          "dcterms:publisher": "martinfowler.com (Danilo Sato)",
+          "schema:url": "https://www.martinfowler.com/bliki/CanaryRelease.html",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Chapter 16 - Canarying Releases (The Site Reliability Workbook)",
+          "dcterms:publisher": "Google SRE / O'Reilly",
+          "schema:url": "https://sre.google/workbook/canarying-releases/",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Automated Software Releases at Scale: Orchestrating 250,000 Weekly Code Changes Across Hyperforce",
+          "dcterms:publisher": "Salesforce Engineering Blog",
+          "schema:url": "https://engineering.salesforce.com/automated-software-releases-at-scale-orchestrating-250000-weekly-code-changes-across-hyperforce/",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Push Upgrade Best Practices",
+          "dcterms:publisher": "Salesforce Developers (Second-Generation Managed Packaging Developer Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/push-upgrade-best-practices.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Best Practices for Feature Management",
+          "dcterms:publisher": "Salesforce Developers (First-Generation Managed Packaging Developer Guide)",
+          "schema:url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/fma-best-practices.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/devops-and-alm/canary-releases.md",
+      "skos:altLabel": [
+        "canary release",
+        "canary deployment",
+        "canarying",
+        "staged rollout"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:release-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:push-upgrades"
+        },
+        {
+          "@id": "kt:feature-flags"
+        },
+        {
+          "@id": "kt:feature-management-app"
+        },
+        {
+          "@id": "kt:rollback-plan"
+        },
+        {
+          "@id": "kt:post-deployment-smoke-testing"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:blue-green-deployments"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:hyperforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:change-sets",
       "@type": "kto:Tool",
       "skos:prefLabel": "Change Sets",

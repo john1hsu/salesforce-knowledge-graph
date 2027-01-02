@@ -5488,6 +5488,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/change-data-capture> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/campaigns-and-campaign-members> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://purl.org/dc/terms/created> "2027-01-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2000/01/rdf-schema#label> "Canary Releases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#altLabel> "canary deployment" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#altLabel> "canary release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#altLabel> "canarying" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#altLabel> "staged rollout" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/release-management> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#definition> "A release pattern that rolls a new version out to a small subset of users or instances first, compares its health with the rest of production, and widens the rollout only if it behaves; on the Salesforce platform it shows up as staggered managed-package push upgrades, per-subscriber feature enablement, and Salesforce's own staged Hyperforce releases." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#prefLabel> "Canary Releases" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/feature-flags> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/feature-management-app> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/post-deployment-smoke-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/push-upgrades> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/rollback-plan> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/salesforce-knowledge-graph/id/blue-green-deployments> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "devops-and-alm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#integratesWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hyperforce> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/canary-releases> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/canvas-apps> <http://purl.org/dc/terms/created> "2026-12-11" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/canvas-apps> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/canvas-apps> <http://www.w3.org/2000/01/rdf-schema#label> "Canvas Framework" .
@@ -39189,6 +39214,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/campaigns-and-campaign-members/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/campaign_basics/campaigns_basics_unit_3" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s1> <http://purl.org/dc/terms/publisher> "martinfowler.com (Danilo Sato)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s1> <http://purl.org/dc/terms/title> "Canary Release" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s1> <https://schema.org/url> "https://www.martinfowler.com/bliki/CanaryRelease.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s2> <http://purl.org/dc/terms/publisher> "Google SRE / O'Reilly" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s2> <http://purl.org/dc/terms/title> "Chapter 16 - Canarying Releases (The Site Reliability Workbook)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s2> <https://schema.org/url> "https://sre.google/workbook/canarying-releases/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s3> <http://purl.org/dc/terms/publisher> "Salesforce Engineering Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s3> <http://purl.org/dc/terms/title> "Automated Software Releases at Scale: Orchestrating 250,000 Weekly Code Changes Across Hyperforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s3> <https://schema.org/url> "https://engineering.salesforce.com/automated-software-releases-at-scale-orchestrating-250000-weekly-code-changes-across-hyperforce/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers (Second-Generation Managed Packaging Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s4> <http://purl.org/dc/terms/title> "Push Upgrade Best Practices" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/push-upgrade-best-practices.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers (First-Generation Managed Packaging Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s5> <http://purl.org/dc/terms/title> "Best Practices for Feature Management" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canary-releases/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/fma-best-practices.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canvas-apps/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canvas-apps/s1> <http://purl.org/dc/terms/title> "Introducing Canvas (Canvas Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/canvas-apps/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
