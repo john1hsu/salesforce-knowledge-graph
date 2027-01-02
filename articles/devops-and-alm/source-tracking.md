@@ -8,6 +8,7 @@ summary: >-
   Salesforce DX capability that records metadata changes made in a local project and in a scratch org or
   Developer/Developer Pro sandbox, so Salesforce CLI can preview, deploy or retrieve only what changed and flag conflicts.
 release: "Winter '27"
+exam_checked: 2027-01-02
 status: current
 broader: [kt:salesforce-dx, kt:application-lifecycle-management]
 related: [kt:scratch-orgs, kt:devops-center, kt:sandbox-types, kt:change-sets, kt:deployment-conflict-detection]

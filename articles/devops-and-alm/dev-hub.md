@@ -9,6 +9,7 @@ summary: >-
   scratch orgs, owns second-generation and unlocked packages, and links registered namespaces. It cannot be disabled
   after it is turned on.
 release: "Winter '27"
+exam_checked: 2027-01-02
 status: current
 broader: [kt:salesforce-dx]
 related: [kt:scratch-orgs, kt:source-tracking, kt:environment-strategy, kt:developer-edition]

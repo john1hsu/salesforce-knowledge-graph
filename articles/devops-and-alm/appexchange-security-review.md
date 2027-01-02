@@ -8,6 +8,7 @@ summary: >-
   The mandatory security assessment Salesforce Product Security performs on partner solutions (managed packages,
   API-only and Marketing Cloud apps) before they can be listed and distributed on AgentExchange, formerly AppExchange.
 release: "Winter '27"
+exam_checked: 2027-01-02
 status: current
 broader: [kt:application-lifecycle-management, kt:agentexchange]
 related: [kt:first-generation-managed-packages, kt:second-generation-managed-packages, kt:external-client-apps, kt:field-level-security, kt:integration-security]

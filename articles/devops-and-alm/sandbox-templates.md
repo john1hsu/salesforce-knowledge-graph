@@ -8,6 +8,7 @@ summary: >-
   Saved, reusable selections of standard and custom objects that decide which production records are copied into a
   Partial Copy sandbox (where a template is mandatory) or a Full sandbox (where it is optional).
 release: "Winter '27"
+exam_checked: 2027-01-02
 status: current
 broader: [kt:sandbox-types, kt:environment-strategy]
 related: [kt:lookup-vs-master-detail, kt:testing-strategy, kt:big-objects, kt:field-history-tracking]

@@ -8,6 +8,7 @@ summary: >-
   Salesforce's built-in change and release management tool, being renamed Lifecycle Center from October 2026, that
   tracks changes as work items in source control and promotes them through a pipeline of stages to production.
 release: "Winter '27"
+exam_checked: 2027-01-02
 status: current
 broader: [kt:application-lifecycle-management]
 related: [kt:environment-strategy, kt:scratch-orgs, kt:sandbox-types, kt:source-tracking, kt:devops-testing]
