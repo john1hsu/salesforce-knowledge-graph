@@ -4725,6 +4725,105 @@
       ]
     },
     {
+      "@id": "kt:master-data-management-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Master Data Management Strategy",
+      "skos:definition": "The architectural plan for creating and governing one authoritative version (the golden record) of core business entities such as customers and products across Salesforce and other systems: which system owns each entity, which MDM implementation style to use, and how matching, stewardship and distribution work.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get Started with Master Data Management (Informatica Cloud Master Data Management Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/informatica-cloud-master-data-management-basics/get-started-with-master-data-management",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover Master Data Management Capabilities (Informatica Cloud Master Data Management Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/informatica-cloud-master-data-management-basics/discover-master-data-management-capabilities",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Compare Customer Profile Unification Approaches (Customer Context and Profile Unification Fundamentals)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/ja/content/learn/modules/customer-context-and-profile-unification-fundamentals/compare-customer-profile-unification-approaches",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "MDM Implementation: Styles, Steps & Best Practices",
+          "dcterms:publisher": "Informatica (from Salesforce)",
+          "schema:url": "https://www.informatica.com/resources/articles/mdm-implementation.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "MDM Integration Architecture: Patterns & Best Practices",
+          "dcterms:publisher": "Informatica (from Salesforce)",
+          "schema:url": "https://www.informatica.com/resources/articles/mdm-integration-architecture.html",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/master-data-management-strategy.md",
+      "skos:altLabel": [
+        "MDM strategy",
+        "master data management",
+        "MDM",
+        "golden record strategy",
+        "MDM implementation style"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:data-architecture"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:identity-resolution"
+        },
+        {
+          "@id": "kt:duplicate-management"
+        },
+        {
+          "@id": "kt:data-stewardship"
+        },
+        {
+          "@id": "kt:customer-360"
+        },
+        {
+          "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:informatica-mdm"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:identity-resolution"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:data-stewardship"
+        },
+        {
+          "@id": "kt:integration-patterns"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:minimum-viable-product",
       "@type": "kto:Concept",
       "skos:prefLabel": "Minimum Viable Product",
