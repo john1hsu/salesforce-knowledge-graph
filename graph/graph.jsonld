@@ -41553,6 +41553,99 @@
       ]
     },
     {
+      "@id": "kt:contact-point-address",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Contact Point Address",
+      "skos:definition": "A standard object that stores one billing or shipping address as a child record of an Account or Individual, with usage type, preference rank, active dates and best-time-to-contact fields, so a customer can have many ranked addresses that consent records can point to; Data 360 models the same concept as the Contact Point Address DMO.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ContactPointAddress (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contactpointaddress.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContactPointAddress (Nonprofit Cloud Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.nonprofit_cloud.meta/nonprofit_cloud/npc_fundraising_api_objects_contactpointaddress.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ContactPointConsent (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contactpointconsent.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Contact Point Address DMO (Data 360 Reference)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360dm-contact-point-address-dmo.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Privacy Consent Management data model (Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Architects",
+          "schema:url": "https://architect.salesforce.com/assets/pdf/data-models/platform-privacy-consent-data-model.pdf",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/contact-point-address.md",
+      "skos:altLabel": [
+        "ContactPointAddress",
+        "ContactPointAddress object",
+        "Contact Point Address object",
+        "Contact Point Address DMO",
+        "ssot__ContactPointAddress__dlm"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        },
+        {
+          "@id": "kt:consent-data-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:address-object"
+        },
+        {
+          "@id": "kt:compound-fields"
+        },
+        {
+          "@id": "kt:person-accounts"
+        },
+        {
+          "@id": "kt:email-phone-and-url-fields"
+        },
+        {
+          "@id": "kt:identity-resolution"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:individual-object"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:address-object"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:data-model-objects"
+        },
+        {
+          "@id": "kt:consent-management-in-data-cloud"
+        }
+      ]
+    },
+    {
       "@id": "kt:contact-roles",
       "@type": "kto:Feature",
       "skos:prefLabel": "Contact Roles",

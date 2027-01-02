@@ -6980,6 +6980,35 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#queriedWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/soql> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-hierarchy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://purl.org/dc/terms/created> "2027-01-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2000/01/rdf-schema#label> "Contact Point Address" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#altLabel> "Contact Point Address DMO" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#altLabel> "Contact Point Address object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#altLabel> "ContactPointAddress object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#altLabel> "ContactPointAddress" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#altLabel> "ssot__ContactPointAddress__dlm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/consent-data-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#definition> "A standard object that stores one billing or shipping address as a child record of an Account or Individual, with usage type, preference rank, active dates and best-time-to-contact fields, so a customer can have many ranked addresses that consent records can point to; Data 360 models the same concept as the Contact Point Address DMO." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#prefLabel> "Contact Point Address" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/compound-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/email-phone-and-url-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/identity-resolution> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/person-accounts> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/consent-management-in-data-cloud> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/data-model-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/individual-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-point-address> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://purl.org/dc/terms/created> "2026-12-07" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/contact-roles> <http://www.w3.org/2000/01/rdf-schema#label> "Contact Roles" .
@@ -40412,6 +40441,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-hierarchy/s7> <https://schema.org/url> "https://arpedio.com/resources/blog/salesforce-contact-hierarchy-org-chart" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s1> <http://purl.org/dc/terms/title> "ContactPointAddress (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contactpointaddress.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s2> <http://purl.org/dc/terms/title> "ContactPointAddress (Nonprofit Cloud Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.nonprofit_cloud.meta/nonprofit_cloud/npc_fundraising_api_objects_contactpointaddress.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s3> <http://purl.org/dc/terms/title> "ContactPointConsent (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_contactpointconsent.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s4> <http://purl.org/dc/terms/title> "Contact Point Address DMO (Data 360 Reference)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360dm-contact-point-address-dmo.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s5> <http://purl.org/dc/terms/publisher> "Salesforce Architects" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s5> <http://purl.org/dc/terms/title> "Privacy Consent Management data model (Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-point-address/s5> <https://schema.org/url> "https://architect.salesforce.com/assets/pdf/data-models/platform-privacy-consent-data-model.pdf" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://purl.org/dc/terms/publisher> "Salesforce Help" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://purl.org/dc/terms/title> "Considerations for Using Contact Roles" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/contact-roles/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

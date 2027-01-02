@@ -26,9 +26,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:appexchange` | `kt:link-cartridges` |
 | `kt:guest-user-sharing-rules` | `kt:share-groups` |
 | `kt:location-groups` | `kt:omnichannel-inventory` |
+| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:account-based-marketing` | `kt:b2b-marketing-analytics` |
 | `kt:connected-campaigns` | `kt:b2b-marketing-analytics` |
-| `kt:forward-secrecy` | `kt:harvest-now-decrypt-later` |
 | `kt:sfdx-project-structure` | `kt:forceignore-file` |
 | `kt:pharmacy-benefits-verification` | `kt:life-sciences-cloud` |
 | `kt:document-checklist-items` | `kt:action-plans` |
@@ -47,11 +47,10 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
 | `kt:web-accessibility-directive` | `kt:en-301-549` |
 | `kt:marketing-cloud-intelligence` | `kt:marketing-intelligence` |
+| `kt:location-object` | `kt:address-object` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
 | `kt:agentforce-it-service` | `kt:deployment-freeze-windows` |
-| `kt:contact-point-address` | `kt:address-object` |
-| `kt:location-object` | `kt:address-object` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |
