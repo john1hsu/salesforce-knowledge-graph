@@ -19621,6 +19621,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/locale-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/locale-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/locale-options-header> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://purl.org/dc/terms/created> "2027-01-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#StandardObject> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2000/01/rdf-schema#label> "Location Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Location sObject" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Location standard object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#altLabel> "Schema.Location" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#altLabel> "inventory location" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#altLabel> "mobile location" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/standard-objects> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#definition> "The Location standard object represents a warehouse, service vehicle, work site, store or other physical place where a team works or keeps stock; it forms a self-referencing hierarchy, anchors Field Service inventory and Omnichannel Inventory, and is turned on by location-based features rather than available in every org." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#prefLabel> "Location Object" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/geolocation-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/hierarchical-relationships> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/location-groups> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/picklist-fields> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/service-territories> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-service> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/omnichannel-inventory> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/public-sector-solutions> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "data-model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/salesforce-knowledge-graph/id/address-object> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/location-object> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://purl.org/dc/terms/created> "2027-01-01" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/logging-strategy> <http://www.w3.org/2000/01/rdf-schema#label> "Logging Strategy" .
@@ -53026,6 +53056,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/locale-options-header/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/locale-options-header/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/locale-options-header/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta.%20%20/api_meta/meta_translations.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s1> <http://purl.org/dc/terms/title> "Location (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-location.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s2> <http://purl.org/dc/terms/title> "Field Service Inventory Management Data Model" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/fsl_dev_soap_inventory.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s3> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s3> <http://purl.org/dc/terms/title> "Get Started with Field Service and Operations (Field Service Basics)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s3> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/field_service_basics/field_service_basics_intro" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s4> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s4> <http://purl.org/dc/terms/title> "Use the Omnichannel Inventory App" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s4> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/omnichannel-inventory/use-the-omnichannel-inventory-app" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s5> <http://purl.org/dc/terms/title> "LocationGroup (Object Reference for the Salesforce Platform)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-locationgroup.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s6> <http://purl.org/dc/terms/title> "Location (Public Sector Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/location-object/s6> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.psc_api.meta/psc_api/sforce_psc_api_objects_location.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> <http://purl.org/dc/terms/title> "Decoupled Publishing and Subscription (Platform Events Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/logging-strategy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .

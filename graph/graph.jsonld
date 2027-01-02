@@ -45844,6 +45844,103 @@
       ]
     },
     {
+      "@id": "kt:location-object",
+      "@type": "kto:StandardObject",
+      "skos:prefLabel": "Location Object",
+      "skos:definition": "The Location standard object represents a warehouse, service vehicle, work site, store or other physical place where a team works or keeps stock; it forms a self-referencing hierarchy, anchors Field Service inventory and Omnichannel Inventory, and is turned on by location-based features rather than available in every org.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Location (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-location.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Field Service Inventory Management Data Model",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.field_service_dev.meta/field_service_dev/fsl_dev_soap_inventory.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Started with Field Service and Operations (Field Service Basics)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/field_service_basics/field_service_basics_intro",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Use the Omnichannel Inventory App",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/omnichannel-inventory/use-the-omnichannel-inventory-app",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "LocationGroup (Object Reference for the Salesforce Platform)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/object-reference/references/standard-objects/object-locationgroup.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Location (Public Sector Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.psc_api.meta/psc_api/sforce_psc_api_objects_location.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/data-model/location-object.md",
+      "skos:altLabel": [
+        "Location standard object",
+        "Schema.Location",
+        "Location sObject",
+        "inventory location",
+        "mobile location"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:standard-objects"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:address-object"
+        },
+        {
+          "@id": "kt:geolocation-fields"
+        },
+        {
+          "@id": "kt:hierarchical-relationships"
+        },
+        {
+          "@id": "kt:service-territories"
+        },
+        {
+          "@id": "kt:location-groups"
+        },
+        {
+          "@id": "kt:picklist-fields"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:field-service"
+        },
+        {
+          "@id": "kt:omnichannel-inventory"
+        },
+        {
+          "@id": "kt:public-sector-solutions"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:address-object"
+        }
+      ]
+    },
+    {
       "@id": "kt:lookup-filters",
       "@type": "kto:Feature",
       "skos:prefLabel": "Lookup Filters",
