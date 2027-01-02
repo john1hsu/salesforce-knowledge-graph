@@ -89712,6 +89712,130 @@
       ]
     },
     {
+      "@id": "kt:informatica-intelligent-data-management-cloud",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Informatica Intelligent Data Management Cloud",
+      "skos:definition": "Informatica's cloud data management platform, part of Salesforce since November 2025, that bundles data integration and ingestion, application integration, data quality, catalog and governance, MDM and a data marketplace around the CLAIRE AI engine, and feeds governed data into Data 360 and Agentforce through native connectors.",
+      "kto:domain": "integration",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore Intelligent Data Management Cloud (Informatica Intelligent Data Management Cloud Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/informatica-intelligent-data-management-cloud-basics/explore-intelligent-data-management-cloud",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Solve Business Challenges with Intelligent Data Management Cloud Services",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/informatica-intelligent-data-management-cloud-basics/solve-business-challenges-with-intelligent-data-management-cloud-services",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Understand the Foundations of AI-Driven Data Management (Informatica CLAIRE AI Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/informatica-claire-ai-basics/understand-the-foundations-of-ai-driven-data-management",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Get to Know Informatica (Informatica: Quick Look)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/quick-look-informatica/get-to-know-informatica-ql",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Completes Acquisition of Informatica",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/news/press-releases/2025/11/18/salesforce-completes-acquisition-of-informatica/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Informatica Connector for Salesforce Data 360: Providing Trusted Context for Agentic Enterprise",
+          "dcterms:publisher": "Informatica (from Salesforce)",
+          "schema:url": "https://www.informatica.com/blogs/informatica-connector-for-salesforce-data-360-providing-trusted-context-for-agentic-enterprise.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Enabling Bulk API ingestion mode (Salesforce Data 360 Connector)",
+          "dcterms:publisher": "Informatica Online Help",
+          "schema:url": "https://onlinehelp.informatica.com/iics/prod/cdi/en/cloud-data-integration-salesforce-data-360-connector/Enabling_Bulk_API_ingestion_mode.html",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Troubleshooting a bulk job (Salesforce Connector)",
+          "dcterms:publisher": "Informatica Documentation",
+          "schema:url": "https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/salesforce-connector/troubleshooting/troubleshooting-a-bulk-job.html",
+          "kto:sourceType": "partner"
+        }
+      ],
+      "kto:file": "articles/integration/informatica-intelligent-data-management-cloud.md",
+      "skos:altLabel": [
+        "IDMC",
+        "Informatica IDMC",
+        "Informatica Intelligent Cloud Services",
+        "IICS",
+        "Informatica Cloud"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:middleware-selection"
+        },
+        {
+          "@id": "kt:data-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:informatica-mdm"
+        },
+        {
+          "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:bulk-api-2"
+        },
+        {
+          "@id": "kt:connected-apps"
+        },
+        {
+          "@id": "kt:ingestion-api"
+        },
+        {
+          "@id": "kt:change-data-capture"
+        }
+      ],
+      "kto:acquiredBy": [
+        {
+          "@id": "kt:salesforce-inc"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:informatica-mdm"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:connected-apps"
+        }
+      ]
+    },
+    {
       "@id": "kt:integration-architect-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Integration Architect Certification",

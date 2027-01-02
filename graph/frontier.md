@@ -48,7 +48,6 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-intelligence` | `kt:marketing-intelligence` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
-| `kt:informatica-intelligent-data-management-cloud` | `kt:informatica-mdm` |
 | `kt:agentforce-it-service` | `kt:deployment-freeze-windows` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
