@@ -8119,6 +8119,92 @@
       ]
     },
     {
+      "@id": "kt:security-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Security Strategy",
+      "skos:definition": "The architect's plan for how a Salesforce solution keeps people, data and systems safe: who may log in and how, how sessions are protected, which objects, fields and records each persona can reach, what is encrypted, and how activity is audited and monitored, all sized to what the customer (not Salesforce) is responsible for.",
+      "kto:domain": "architecture-practice",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "concept",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Overview of Data Security (Data Security)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/data_security/data_security_overview",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Make Solutions Trusted (Salesforce Well-Architected)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/salesforce-well-architected/make-solutions-secure",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Security as a Shared Responsibility Between Provider and Customer",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/blog/shared-responsibility-model/?bc=OTH",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Data Security Model — Explained Visually",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/developer-relations/2017/04/salesforce-data-security-model-explained-visually",
+          "kto:sourceType": "official-blog"
+        },
+        {
+          "dcterms:title": "Salesforce Security Guide",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/admin_delegate.htm",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/architecture-practice/security-strategy.md",
+      "skos:altLabel": [
+        "Salesforce security strategy",
+        "security architecture strategy",
+        "security design strategy",
+        "org security strategy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:solution-design-tradeoffs"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:salesforce-sharing-model"
+        },
+        {
+          "@id": "kt:field-level-security"
+        },
+        {
+          "@id": "kt:permission-sets"
+        },
+        {
+          "@id": "kt:shield-platform-encryption"
+        },
+        {
+          "@id": "kt:security-governance"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:principle-of-least-privilege"
+        }
+      ],
+      "kto:partOf": [
+        {
+          "@id": "kt:well-architected-framework"
+        }
+      ],
+      "kto:usedBy": [
+        {
+          "@id": "kt:salesforce-architect"
+        }
+      ]
+    },
+    {
       "@id": "kt:slack-developer-certification",
       "@type": "kto:Certification",
       "skos:prefLabel": "Slack Developer Certification",

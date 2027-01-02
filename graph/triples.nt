@@ -31820,6 +31820,32 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/salesforce-knowledge-graph/id/account-takeover> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-keys> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://purl.org/dc/terms/created> "2027-01-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2000/01/rdf-schema#label> "Security Strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "Salesforce security strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "org security strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "security architecture strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#altLabel> "security design strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/solution-design-tradeoffs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#definition> "The architect's plan for how a Salesforce solution keeps people, data and systems safe: who may log in and how, how sessions are protected, which objects, fields and records each persona can reach, what is encrypted, and how activity is audited and monitored, all sized to what the customer (not Salesforce) is responsible for." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Security Strategy" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/field-level-security> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/permission-sets> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-sharing-model> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-governance> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/shield-platform-encryption> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/salesforce-knowledge-graph/id/principle-of-least-privilege> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "architecture-practice" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/salesforce-knowledge-graph/id/well-architected-framework> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "concept" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#usedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/salesforce-architect> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/security-strategy> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-stripinaccessible> <http://purl.org/dc/terms/created> "2026-11-18" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-stripinaccessible> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#SecurityControl> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/security-stripinaccessible> <http://www.w3.org/2000/01/rdf-schema#label> "Security.stripInaccessible" .
@@ -65404,6 +65430,31 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-keys/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-keys/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "standards-body" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-keys/s6> <https://schema.org/url> "https://www.w3.org/TR/webauthn-3/" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s1> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s1> <http://purl.org/dc/terms/title> "Overview of Data Security (Data Security)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s1> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/data_security/data_security_overview" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s2> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s2> <http://purl.org/dc/terms/title> "Make Solutions Trusted (Salesforce Well-Architected)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s2> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/salesforce-well-architected/make-solutions-secure" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s3> <http://purl.org/dc/terms/publisher> "Salesforce" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s3> <http://purl.org/dc/terms/title> "Security as a Shared Responsibility Between Provider and Customer" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s3> <https://schema.org/url> "https://www.salesforce.com/blog/shared-responsibility-model/?bc=OTH" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s4> <http://purl.org/dc/terms/title> "Salesforce Data Security Model — Explained Visually" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s4> <https://schema.org/url> "https://developer.salesforce.com/blogs/developer-relations/2017/04/salesforce-data-security-model-explained-visually" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s5> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s5> <http://purl.org/dc/terms/title> "Salesforce Security Guide" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-strategy/s5> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/admin_delegate.htm" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-stripinaccessible/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-stripinaccessible/s1> <http://purl.org/dc/terms/title> "Enforce Security with the stripInaccessible Method (Apex Developer Guide)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/security-stripinaccessible/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
