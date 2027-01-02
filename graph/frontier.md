@@ -38,9 +38,9 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:rebate-management` | `kt:manufacturing-cloud` |
 | `kt:sales-agreements` | `kt:manufacturing-cloud` |
 | `kt:paused-flow-interviews` | `kt:flow-stages` |
-| `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:maintenance-plans` | `kt:asset-hierarchy` |
 | `kt:salesforce-contracts` | `kt:contracts` |
+| `kt:system-of-records-notice` | `kt:privacy-act-of-1974` |
 | `kt:sales-programs` | `kt:sales-planning` |
 | `kt:fido-u2f` | `kt:client-to-authenticator-protocol` |
 | `kt:iso-iec-27701` | `kt:iso-iec-29100` |
@@ -48,8 +48,8 @@ Nodes referenced by existing articles but not yet written. Ranked by how many ar
 | `kt:marketing-cloud-intelligence` | `kt:marketing-intelligence` |
 | `kt:trade-promotion-management` | `kt:consumer-goods-cloud` |
 | `kt:greenhouse-gas-protocol` | `kt:net-zero-cloud` |
+| `kt:informatica-intelligent-data-management-cloud` | `kt:informatica-mdm` |
 | `kt:agentforce-it-service` | `kt:deployment-freeze-windows` |
-| `kt:informatica-mdm` | `kt:master-data-management-strategy` |
 | `kt:suggested-articles` | `kt:einstein-article-recommendations` |
 | `kt:auth-token-class` | `kt:third-party-account-links` |
 | `kt:configurable-self-registration` | `kt:contactless-users` |

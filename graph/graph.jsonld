@@ -45733,6 +45733,110 @@
       ]
     },
     {
+      "@id": "kt:informatica-mdm",
+      "@type": "kto:Product",
+      "skos:prefLabel": "Informatica MDM",
+      "skos:definition": "Informatica's cloud-native, multidomain master data management service on the Intelligent Data Management Cloud (IDMC), which cleanses, matches, merges and enriches records from many systems into governed golden records; part of Salesforce since its 2025 acquisition of Informatica and positioned to feed Data 360 and Agentforce.",
+      "kto:domain": "data-model",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explore Master Data Management (Informatica Cloud Master Data Management Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/informatica-cloud-master-data-management-basics/explore-master-data-management",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Discover Master Data Management Capabilities (Informatica Cloud Master Data Management Basics)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/informatica-cloud-master-data-management-basics/discover-master-data-management-capabilities",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Resolve Data Conflicts with Merge and Unmerge (Informatica Cloud MDM Match, Merge, and Survivorship)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/match-merge-and-survivorship/resolve-data-conflicts-with-merge-and-unmerge",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Salesforce Completes Acquisition of Informatica",
+          "dcterms:publisher": "Salesforce",
+          "schema:url": "https://www.salesforce.com/news/press-releases/2025/11/18/salesforce-completes-acquisition-of-informatica/",
+          "kto:sourceType": "news"
+        },
+        {
+          "dcterms:title": "Powering Digital Business with Intelligent Multidomain Master Data Management SaaS",
+          "dcterms:publisher": "Informatica (from Salesforce)",
+          "schema:url": "https://www.informatica.com/products/master-data-management/multidomain-mdm",
+          "kto:sourceType": "partner"
+        },
+        {
+          "dcterms:title": "Informatica Cloud Master Data Management Basics (module overview)",
+          "dcterms:publisher": "Salesforce Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/informatica-cloud-master-data-management-basics",
+          "kto:sourceType": "official-learning"
+        }
+      ],
+      "kto:file": "articles/data-model/informatica-mdm.md",
+      "skos:altLabel": [
+        "Informatica MDM SaaS",
+        "Informatica Master Data Management SaaS",
+        "Informatica Cloud MDM",
+        "Intelligent Multidomain MDM SaaS",
+        "Informatica Multidomain MDM"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:master-data-management-strategy"
+        },
+        {
+          "@id": "kt:informatica-intelligent-data-management-cloud"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:duplicate-management"
+        },
+        {
+          "@id": "kt:merge-records"
+        },
+        {
+          "@id": "kt:data-stewardship"
+        },
+        {
+          "@id": "kt:data-quality"
+        },
+        {
+          "@id": "kt:customer-360"
+        }
+      ],
+      "kto:acquiredBy": [
+        {
+          "@id": "kt:salesforce-inc"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:identity-resolution"
+        }
+      ],
+      "kto:integratesWith": [
+        {
+          "@id": "kt:data-cloud"
+        },
+        {
+          "@id": "kt:mulesoft-anypoint-platform"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:agentforce"
+        }
+      ]
+    },
+    {
       "@id": "kt:junction-object",
       "@type": "kto:Pattern",
       "skos:prefLabel": "Junction Object",
