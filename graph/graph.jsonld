@@ -83165,6 +83165,85 @@
       ]
     },
     {
+      "@id": "kt:apex-publish-callbacks",
+      "@type": "kto:Feature",
+      "skos:prefLabel": "Apex Publish Callbacks",
+      "skos:definition": "Apex classes that implement EventBus.EventPublishFailureCallback and/or EventPublishSuccessCallback and are passed to EventBus.publish so code learns the final, asynchronous outcome of publishing high-volume platform events, for example to retry failed publishes.",
+      "kto:domain": "integration",
+      "dcterms:created": "2027-01-02",
+      "kto:verifiedRelease": "Winter '27",
+      "kto:status": "current",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Get the Result of Asynchronous Platform Event Publishing with Apex Publish Callbacks (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_publish_callbacks.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Publish Callback Class (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_publish_callback_class.htm",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Apex Publish Callback Limits (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-publish-callback-limits.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Test Apex Publish Callbacks (Platform Events Developer Guide)",
+          "dcterms:publisher": "Salesforce Developers",
+          "schema:url": "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-publish-callback-test.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Get Asynchronous Publish Results with Apex Publish Callbacks (Platform Events Debugging module)",
+          "dcterms:publisher": "Trailhead",
+          "schema:url": "https://trailhead.salesforce.com/content/learn/modules/platform-events-debugging/get-asynchronous-publish-results-with-apex-publish-callbacks",
+          "kto:sourceType": "official-learning"
+        },
+        {
+          "dcterms:title": "Track Platform Event Publishing Using Apex Callbacks",
+          "dcterms:publisher": "Salesforce Developers Blog",
+          "schema:url": "https://developer.salesforce.com/blogs/2024/08/track-platform-event-publishing-using-apex-callbacks.html",
+          "kto:sourceType": "official-blog"
+        }
+      ],
+      "kto:file": "articles/integration/apex-publish-callbacks.md",
+      "skos:altLabel": [
+        "publish callbacks",
+        "EventPublishFailureCallback",
+        "EventPublishSuccessCallback",
+        "platform event publish callback"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:platform-events"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:apex"
+        },
+        {
+          "@id": "kt:transactional-outbox-pattern"
+        },
+        {
+          "@id": "kt:apex-testing"
+        },
+        {
+          "@id": "kt:apex-logging-and-debug-logs"
+        }
+      ],
+      "kto:consumedBy": [
+        {
+          "@id": "kt:integration-error-handling-and-retry"
+        }
+      ]
+    },
+    {
       "@id": "kt:apex-rest-services",
       "@type": "kto:Feature",
       "skos:prefLabel": "Apex REST Services",

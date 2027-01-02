@@ -2519,6 +2519,30 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-pattern-and-matcher-classes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "development" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-pattern-and-matcher-classes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-pattern-and-matcher-classes> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://purl.org/dc/terms/created> "2027-01-02" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Feature> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Publish Callbacks" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#altLabel> "EventPublishFailureCallback" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#altLabel> "EventPublishSuccessCallback" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#altLabel> "platform event publish callback" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#altLabel> "publish callbacks" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/salesforce-knowledge-graph/id/platform-events> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#definition> "Apex classes that implement EventBus.EventPublishFailureCallback and/or EventPublishSuccessCallback and are passed to EventBus.publish so code learns the final, asynchronous outcome of publishing high-volume platform events, for example to retry failed publishes." .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#prefLabel> "Apex Publish Callbacks" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-logging-and-debug-logs> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-testing> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/salesforce-knowledge-graph/id/transactional-outbox-pattern> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s1> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s2> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s3> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s4> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s5> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s6> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#consumedBy> <https://github.com/john1hsu/salesforce-knowledge-graph/id/integration-error-handling-and-retry> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#domain> "integration" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#status> "current" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-publish-callbacks> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#verifiedRelease> "Winter '27" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-replay-debugger> <http://purl.org/dc/terms/created> "2026-12-02" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-replay-debugger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Tool> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/apex-replay-debugger> <http://www.w3.org/2000/01/rdf-schema#label> "Apex Replay Debugger" .
@@ -36036,6 +36060,36 @@
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-pattern-and-matcher-classes/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-pattern-and-matcher-classes/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "partner" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-pattern-and-matcher-classes/s4> <https://schema.org/url> "https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s1> <http://purl.org/dc/terms/title> "Get the Result of Asynchronous Platform Event Publishing with Apex Publish Callbacks (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s1> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s1> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_publish_callbacks.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s2> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s2> <http://purl.org/dc/terms/title> "Apex Publish Callback Class (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s2> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s2> <https://schema.org/url> "https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_publish_callback_class.htm" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s3> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s3> <http://purl.org/dc/terms/title> "Apex Publish Callback Limits (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s3> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s3> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-publish-callback-limits.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s4> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s4> <http://purl.org/dc/terms/title> "Test Apex Publish Callbacks (Platform Events Developer Guide)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s4> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s4> <https://schema.org/url> "https://developer.salesforce.com/docs/platform/platform-events/guide/platform-events-publish-callback-test.html" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s5> <http://purl.org/dc/terms/publisher> "Trailhead" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s5> <http://purl.org/dc/terms/title> "Get Asynchronous Publish Results with Apex Publish Callbacks (Platform Events Debugging module)" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s5> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-learning" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s5> <https://schema.org/url> "https://trailhead.salesforce.com/content/learn/modules/platform-events-debugging/get-asynchronous-publish-results-with-apex-publish-callbacks" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s6> <http://purl.org/dc/terms/publisher> "Salesforce Developers Blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s6> <http://purl.org/dc/terms/title> "Track Platform Event Publishing Using Apex Callbacks" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s6> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#sourceType> "official-blog" .
+<https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-publish-callbacks/s6> <https://schema.org/url> "https://developer.salesforce.com/blogs/2024/08/track-platform-event-publishing-using-apex-callbacks.html" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-replay-debugger/s1> <http://purl.org/dc/terms/publisher> "Salesforce Developers" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-replay-debugger/s1> <http://purl.org/dc/terms/title> "Apex Replay Debugger (Salesforce Extensions for Visual Studio Code)" .
 <https://github.com/john1hsu/salesforce-knowledge-graph/id/source/apex-replay-debugger/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/salesforce-knowledge-graph/ontology#Source> .
