@@ -57,6 +57,7 @@ sources:
     type: official-learning
     accessed: 2026-11-04
 created: 2026-11-04
+exam_checked: 2027-01-02
 ---
 
 # REST API

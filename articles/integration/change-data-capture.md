@@ -55,6 +55,7 @@ sources:
     type: official-blog
     accessed: 2026-12-20
 created: 2026-10-31
+exam_checked: 2027-01-02
 ---
 
 # Change Data Capture
